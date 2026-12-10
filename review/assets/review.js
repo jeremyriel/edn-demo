@@ -40,6 +40,7 @@
   app.innerHTML = `
   <header class="top">
     <h1>${esc(CODE)} review</h1>
+    <select id="crs" aria-label="Switch course">${(D.courses || []).map(c => `<option value="${c.code}" ${c.code === CODE ? "selected" : ""}>${c.ready ? "✅" : "❌"} ${c.code} ${esc(c.title)}</option>`).join("")}</select>
     <button class="export" id="exp" type="button">Export review file</button>
     <label class="btn">Import<input id="imp" type="file" accept=".json,.md" hidden></label>
     <button id="help" type="button">Instructions</button>
@@ -77,7 +78,7 @@
     <h3>Tips</h3>
     <ul><li>Use <b>Needs my attention</b> in the menu to see pages with open flags, undecided red text or undecided interactive ideas.</li>
     <li>The header shows how many changes are not exported yet.</li>
-    <li>One course is about one sitting. Each course has its own page and its own file.</li></ul>
+    <li>One course is about one sitting. Each course has its own page and its own file. Use the course menu at the top to switch. ✅ means ready for review. ❌ means Claude is still preparing it.</li></ul>
     <p><button type="button" class="mini" id="hideHelp">Hide instructions</button></p>`;
   }
 
@@ -231,6 +232,10 @@
   }
   $("prev").onclick = () => go(-1); $("next").onclick = () => go(1);
   $("flt").onchange = renderList;
+  $("crs").onchange = () => {
+    if (S.meta.dirty && !confirm("You have changes that are not exported. They stay in this browser, but export first to be safe. Switch course anyway?")) { $("crs").value = CODE; return; }
+    location.href = $("crs").value + ".html";
+  };
   $("help").onclick = () => { $("howto").hidden = !$("howto").hidden; if (!$("howto").hidden) $("howto").scrollIntoView(); };
   document.addEventListener("click", e => { if (e.target.id === "hideHelp") { $("howto").hidden = true; S.meta.seenHelp = true; save(); } });
   document.addEventListener("keydown", e => {
