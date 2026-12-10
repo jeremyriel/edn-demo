@@ -27,8 +27,25 @@
    "audio": [
     {
      "src": "hd/R5Xj7pLOeloi.mp3",
-     "captions": [],
-     "orig": "media/R5Xj7pLOeloi.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.33,
+       "text": "May I have your attention please."
+      },
+      {
+       "start": 2.33,
+       "end": 7.09,
+       "text": "Before you begin, make sure your sound is ON and your volume is Up."
+      },
+      {
+       "start": 7.42,
+       "end": 10.86,
+       "text": "Click on Next or Previous to move through the program."
+      }
+     ],
+     "orig": "media/R5Xj7pLOeloi.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -57,8 +74,20 @@
    "audio": [
     {
      "src": "hd/R6IROEG0afSB.mp3",
-     "captions": [],
-     "orig": "media/R6IROEG0afSB.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.38,
+       "text": "Math at Home is brought to you by a generous donation from the Chicago Mercantile"
+      },
+      {
+       "start": 5.38,
+       "end": 10.77,
+       "text": "Exchange Group Foundation and support from the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/R6IROEG0afSB.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -106,8 +135,70 @@
    "audio": [
     {
      "src": "hd/R6JTxRYcTOlX.mp3",
-     "captions": [],
-     "orig": "media/R6JTxRYcTOlX.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.35,
+       "text": "Welcome to Math at Home’s early childhood professional development program."
+      },
+      {
+       "start": 4.91,
+       "end": 8.87,
+       "text": "My name is Jennifer Asimow and I will be your facilitator for this course."
+      },
+      {
+       "start": 9.44,
+       "end": 12.12,
+       "text": "Patterns is the third course in an eight-part series designed"
+      },
+      {
+       "start": 12.12,
+       "end": 16.07,
+       "text": "to support math competencies in teachers of young children."
+      },
+      {
+       "start": 16.76,
+       "end": 18.7,
+       "text": "This course is divided into sections with opportunities"
+      },
+      {
+       "start": 18.7,
+       "end": 22.52,
+       "text": "for you to review the material and check for understanding."
+      },
+      {
+       "start": 23.03,
+       "end": 25.74,
+       "text": "At the end, there is a short, self-correcting quiz."
+      },
+      {
+       "start": 26.09,
+       "end": 28.34,
+       "text": "Once you pass the quiz, you will receive your certificate"
+      },
+      {
+       "start": 28.34,
+       "end": 31.77,
+       "text": "of completion and you can move on to Course #4."
+      },
+      {
+       "start": 32.14,
+       "end": 34.74,
+       "text": "Take moment now to get some paper and something to write with as"
+      },
+      {
+       "start": 34.74,
+       "end": 38.26,
+       "text": "you might want to take notes as you move through the program."
+      },
+      {
+       "start": 38.26,
+       "end": 41.38,
+       "text": "These will also help you complete the quiz at the end."
+      }
+     ],
+     "orig": "media/R6JTxRYcTOlX.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -147,8 +238,75 @@
    "audio": [
     {
      "src": "hd/R6MMgp2fxWQp.mp3",
-     "captions": [],
-     "orig": "media/R6MMgp2fxWQp.mp3"
+     "captions": [
+      {
+       "start": 0.48,
+       "end": 2.89,
+       "text": "There are patterns all around you."
+      },
+      {
+       "start": 3.3,
+       "end": 5.84,
+       "text": "Take a moment to look down at the floor or up at the"
+      },
+      {
+       "start": 5.84,
+       "end": 8.8,
+       "text": "ceiling to see if there are patterns in the room you are in?"
+      },
+      {
+       "start": 9.37,
+       "end": 13.67,
+       "text": "A pattern is a series that repeats itself and is defined by a set of rules."
+      },
+      {
+       "start": 14.01,
+       "end": 19.82,
+       "text": "For example, when building a fence, the rule might be that you place 4 short posts in the"
+      },
+      {
+       "start": 19.82,
+       "end": 24.68,
+       "text": "ground followed by one long post, and then repeat the pattern until the fence is complete."
+      },
+      {
+       "start": 25.17,
+       "end": 29.91,
+       "text": "The rule might be for safety, or for beauty, or for the best use of space."
+      },
+      {
+       "start": 30.41,
+       "end": 31.55,
+       "text": "The rules don’t matter."
+      },
+      {
+       "start": 31.9,
+       "end": 34.21,
+       "text": "What matters is that the pattern repeats itself."
+      },
+      {
+       "start": 34.64,
+       "end": 38.57,
+       "text": "Even in nature, patterns exist and they, too, follow rules."
+      },
+      {
+       "start": 39.07,
+       "end": 41.47,
+       "text": "As children begin to recognize patterns in the world,"
+      },
+      {
+       "start": 41.47,
+       "end": 44.28,
+       "text": "they learn to extend them and replicate them."
+      },
+      {
+       "start": 44.28,
+       "end": 49.83,
+       "text": "These are important foundational math skills that will be very important as they develop."
+      }
+     ],
+     "orig": "media/R6MMgp2fxWQp.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R6OWY9CgTGD4.mp3",
@@ -183,8 +341,50 @@
    "audio": [
     {
      "src": "hd/R6KXiTVXDcKV.mp3",
-     "captions": [],
-     "orig": "media/R6KXiTVXDcKV.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.68,
+       "text": "When we hear the word Algebra, we don’t naturally think “young children.” However,"
+      },
+      {
+       "start": 5.18,
+       "end": 10.56,
+       "text": "the National Council of Teachers of Mathematics include patterns in their list of"
+      },
+      {
+       "start": 10.56,
+       "end": 15.31,
+       "text": "standards for children as a foundational necessity for later algebraic thinking."
+      },
+      {
+       "start": 15.92,
+       "end": 20.34,
+       "text": "The early childhood standards in the broad content area of algebra have"
+      },
+      {
+       "start": 20.34,
+       "end": 24.42,
+       "text": "listed the outcomes for young children so they include sorting,"
+      },
+      {
+       "start": 24.42,
+       "end": 28.22,
+       "text": "classifying, and ordering objects by size, number and other properties."
+      },
+      {
+       "start": 28.61,
+       "end": 34.01,
+       "text": "In addition, young children should be able to recognize, describe, and extend"
+      },
+      {
+       "start": 34.01,
+       "end": 39.26,
+       "text": "patterns and define and analyze the properties of repeating and growing patterns."
+      }
+     ],
+     "orig": "media/R6KXiTVXDcKV.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -203,8 +403,65 @@
    "audio": [
     {
      "src": "hd/R6J3RHPHyWXY.mp3",
-     "captions": [],
-     "orig": "media/R6J3RHPHyWXY.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.9,
+       "text": "Once you have completed this course, you will be able to: Define"
+      },
+      {
+       "start": 3.23,
+       "end": 8.37,
+       "text": "what a pattern is and identify different kinds of patterns."
+      },
+      {
+       "start": 8.72,
+       "end": 11.34,
+       "text": "You will recognize the ways ordering, sequencing and patterning are"
+      },
+      {
+       "start": 11.34,
+       "end": 15.21,
+       "text": "connected and plan activities for young children around patterns."
+      },
+      {
+       "start": 15.21,
+       "end": 20.46,
+       "text": "In addition, you will recognize the typical developmental trajectory of young children’s"
+      },
+      {
+       "start": 20.46,
+       "end": 25.54,
+       "text": "understandings of patterns and support those understandings through careful planning."
+      },
+      {
+       "start": 25.54,
+       "end": 30.07,
+       "text": "At certain points in this course, you will have an opportunity to Check Your"
+      },
+      {
+       "start": 30.07,
+       "end": 35.24,
+       "text": "Understandings by answering a few questions based on the content that has been covered."
+      },
+      {
+       "start": 35.76,
+       "end": 38.84,
+       "text": "If you struggle with any of these questions, you can go back"
+      },
+      {
+       "start": 38.84,
+       "end": 42.72,
+       "text": "over the content as many times as needed until you feel confident"
+      },
+      {
+       "start": 42.72,
+       "end": 46.06,
+       "text": "that you have met the learning outcomes for this course."
+      }
+     ],
+     "orig": "media/R6J3RHPHyWXY.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -235,8 +492,60 @@
    "audio": [
     {
      "src": "hd/R5wOethkv4cf.mp3",
-     "captions": [],
-     "orig": "media/R5wOethkv4cf.mp3"
+     "captions": [
+      {
+       "start": 1.15,
+       "end": 5.31,
+       "text": "As teachers of young children, we need to ensure our own understandings"
+      },
+      {
+       "start": 5.31,
+       "end": 8.65,
+       "text": "of the academic disciplines in areas such as mathematics."
+      },
+      {
+       "start": 8.65,
+       "end": 11.87,
+       "text": "The Math at Home site has developed several short video"
+      },
+      {
+       "start": 11.87,
+       "end": 15.05,
+       "text": "tutorials designed for adults who work with young children."
+      },
+      {
+       "start": 15.35,
+       "end": 18.14,
+       "text": "These are a simple way to review math content so"
+      },
+      {
+       "start": 18.14,
+       "end": 20.23,
+       "text": "we can support young children in their learning."
+      },
+      {
+       "start": 20.99,
+       "end": 25.23,
+       "text": "Click on the link to watch this short video that provides and overview of"
+      },
+      {
+       "start": 25.23,
+       "end": 28.71,
+       "text": "why Patterns are a foundational mathematical concept for young children."
+      },
+      {
+       "start": 29.3,
+       "end": 34.2,
+       "text": "Consider the examples the narrator provides about how and where teachers of young"
+      },
+      {
+       "start": 34.2,
+       "end": 38.71,
+       "text": "children can support children’s developmental understandings of this concept."
+      }
+     ],
+     "orig": "media/R5wOethkv4cf.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -255,8 +564,35 @@
    "audio": [
     {
      "src": "hd/R6cRritTBOl2.mp3",
-     "captions": [],
-     "orig": "media/R6cRritTBOl2.mp3"
+     "captions": [
+      {
+       "start": 0.34,
+       "end": 2.9,
+       "text": "Here is your first check for understanding."
+      },
+      {
+       "start": 3.26,
+       "end": 5.92,
+       "text": "There are three multiple choice questions in this check."
+      },
+      {
+       "start": 6.32,
+       "end": 9.15,
+       "text": "Read each question carefully and choose your"
+      },
+      {
+       "start": 9.15,
+       "end": 11.21,
+       "text": "answer by clicking on your choice and submitting."
+      },
+      {
+       "start": 11.6,
+       "end": 15.93,
+       "text": "Once you have all three questions correctly, you can move on."
+      }
+     ],
+     "orig": "media/R6cRritTBOl2.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R6LzmbJOHvA9.mp3",
@@ -286,8 +622,15 @@
    "audio": [
     {
      "src": "hd/R6dSTRwUazLP.mp3",
-     "captions": [],
-     "orig": "media/R6dSTRwUazLP.mp3"
+     "captions": [
+      {
+       "start": 1.11,
+       "end": 6.24,
+       "text": "Click on your answer and submit to see if you are correct for question #2."
+      }
+     ],
+     "orig": "media/R6dSTRwUazLP.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5bPQaPc5AqQ.mp3",
@@ -317,8 +660,20 @@
    "audio": [
     {
      "src": "hd/R6BWG8Xhcequ.mp3",
-     "captions": [],
-     "orig": "media/R6BWG8Xhcequ.mp3"
+     "captions": [
+      {
+       "start": 0.31,
+       "end": 3.53,
+       "text": "Here is your 3rd and final question for this check."
+      },
+      {
+       "start": 3.93,
+       "end": 6.89,
+       "text": "Choose your answer and submit to see If you are correct."
+      }
+     ],
+     "orig": "media/R6BWG8Xhcequ.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5Zx3OSMhVht.mp3",
@@ -359,8 +714,35 @@
    "audio": [
     {
      "src": "hd/R5YdIFQeuolV.mp3",
-     "captions": [],
-     "orig": "media/R5YdIFQeuolV.mp3"
+     "captions": [
+      {
+       "start": 0.44,
+       "end": 3.62,
+       "text": "In this video, the child replicates the pattern"
+      },
+      {
+       "start": 3.62,
+       "end": 6.12,
+       "text": "once he identifies the rule of the pattern."
+      },
+      {
+       "start": 6.74,
+       "end": 10.44,
+       "text": "Watch how he also extends the pattern with the help of his teacher."
+      },
+      {
+       "start": 10.99,
+       "end": 14.37,
+       "text": "Identifying the rule and then labeling it is very"
+      },
+      {
+       "start": 14.37,
+       "end": 18.02,
+       "text": "helpful to the child as he works to create and extend."
+      }
+     ],
+     "orig": "media/R5YdIFQeuolV.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": [],
@@ -401,8 +783,45 @@
    "audio": [
     {
      "src": "hd/R6gTt46Uvuc8.mp3",
-     "captions": [],
-     "orig": "media/R6gTt46Uvuc8.mp3"
+     "captions": [
+      {
+       "start": 0.3,
+       "end": 6.12,
+       "text": "Identifying and labeling a pattern as “Up, Down, Up, Down” and then “Yellow, Green Blue,"
+      },
+      {
+       "start": 6.41,
+       "end": 11.8,
+       "text": "Yellow Green Blue” is important for the very young child because replacing these"
+      },
+      {
+       "start": 12.05,
+       "end": 18.31,
+       "text": "concrete and observable attributes with symbols is not developmentally appropriate."
+      },
+      {
+       "start": 18.76,
+       "end": 23.84,
+       "text": "However, in due time, and with the support of adults, children will begin to"
+      },
+      {
+       "start": 23.84,
+       "end": 30.78,
+       "text": "identify the rules of the pattern with symbols such as “ABAB” or “ABCABC.” Later,"
+      },
+      {
+       "start": 31.47,
+       "end": 35.51,
+       "text": "children will encounter algebra and will use these skills as they replace numbers"
+      },
+      {
+       "start": 35.51,
+       "end": 41.05,
+       "text": "with symbols and follow general rules about numbers and number relationships."
+      }
+     ],
+     "orig": "media/R6gTt46Uvuc8.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -422,8 +841,25 @@
    "audio": [
     {
      "src": "hd/R6ICmF0w0Qig.mp3",
-     "captions": [],
-     "orig": "media/R6ICmF0w0Qig.mp3"
+     "captions": [
+      {
+       "start": 0.44,
+       "end": 3.27,
+       "text": "This is your second check for understanding."
+      },
+      {
+       "start": 3.59,
+       "end": 7.45,
+       "text": "In this check, there are 3 statements that are either True or False."
+      },
+      {
+       "start": 7.97,
+       "end": 11.14,
+       "text": "Once you answer all three correctly, you can move on."
+      }
+     ],
+     "orig": "media/R6ICmF0w0Qig.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5cM0iEgAzFr.mp3",
@@ -529,8 +965,30 @@
    "audio": [
     {
      "src": "hd/R66BanwLWNtr.mp3",
-     "captions": [],
-     "orig": "media/R66BanwLWNtr.mp3"
+     "captions": [
+      {
+       "start": 0.37,
+       "end": 3.8,
+       "text": "Children as young as two will begin to recognize a pattern."
+      },
+      {
+       "start": 4.33,
+       "end": 9.39,
+       "text": "They know that in the book “Chicka, Chicka, Boom, Boom” that every time they hear “at the"
+      },
+      {
+       "start": 9.72,
+       "end": 14.58,
+       "text": "top” the next words are “of the coconut tree.” This repeats over and over during the book"
+      },
+      {
+       "start": 14.58,
+       "end": 19.92,
+       "text": "and they begin to predict when it will happen, possibly even saying the words themselves."
+      }
+     ],
+     "orig": "media/R66BanwLWNtr.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -567,8 +1025,40 @@
    "audio": [
     {
      "src": "hd/R6jbAVYcTLxo.mp3",
-     "captions": [],
-     "orig": "media/R6jbAVYcTLxo.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.64,
+       "text": "At ages 4 and 5, children can look at a pattern and know if it breaks the rule."
+      },
+      {
+       "start": 6.13,
+       "end": 8.04,
+       "text": "When a teacher asks the children to line up, “Boy, girl, boy,"
+      },
+      {
+       "start": 8.45,
+       "end": 12.65,
+       "text": "girl” and they see that there are 2 boys standing next to one"
+      },
+      {
+       "start": 12.65,
+       "end": 15.67,
+       "text": "another, they are quick to identify the problem and fix it."
+      },
+      {
+       "start": 15.96,
+       "end": 19.45,
+       "text": "They can easily extend simple repeating patterns,"
+      },
+      {
+       "start": 19.45,
+       "end": 22.85,
+       "text": "and some will be able to extend more complex patterns."
+      }
+     ],
+     "orig": "media/R6jbAVYcTLxo.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -617,8 +1107,30 @@
    "audio": [
     {
      "src": "hd/R5zFNxLjD6Pz.mp3",
-     "captions": [],
-     "orig": "media/R5zFNxLjD6Pz.mp3"
+     "captions": [
+      {
+       "start": 0.32,
+       "end": 4.43,
+       "text": "Once children are school aged, they can recognize a growing pattern."
+      },
+      {
+       "start": 4.88,
+       "end": 8.48,
+       "text": "These are patterns that increase or decrease in value such"
+      },
+      {
+       "start": 8.48,
+       "end": 11.72,
+       "text": "as block towers that increase by one, or decrease by two."
+      },
+      {
+       "start": 12.13,
+       "end": 16.0,
+       "text": "Look at the picture to see an example of a growing pattern."
+      }
+     ],
+     "orig": "media/R5zFNxLjD6Pz.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -642,8 +1154,45 @@
    "audio": [
     {
      "src": "hd/R5xAbOmtHfCL.mp3",
-     "captions": [],
-     "orig": "media/R5xAbOmtHfCL.mp3"
+     "captions": [
+      {
+       "start": 0.44,
+       "end": 4.02,
+       "text": "As children become more comfortable creating patterns,"
+      },
+      {
+       "start": 4.02,
+       "end": 8.03,
+       "text": "recognizing patterns, extending patterns, and replicating patterns,"
+      },
+      {
+       "start": 8.36,
+       "end": 11.18,
+       "text": "they will begin to observe patterns that are found in numbers."
+      },
+      {
+       "start": 11.77,
+       "end": 15.09,
+       "text": "We all know that multiples of 10 always end in a 0."
+      },
+      {
+       "start": 15.83,
+       "end": 18.82,
+       "text": "That is a patterns that repeats itself all the way to infinity."
+      },
+      {
+       "start": 19.46,
+       "end": 24.87,
+       "text": "Using a large number chart with 10 rows of 10 numbers going up to 100 is"
+      },
+      {
+       "start": 24.87,
+       "end": 29.51,
+       "text": "a wonderful way for children to begin identifying patterns in numbers."
+      }
+     ],
+     "orig": "media/R5xAbOmtHfCL.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -673,8 +1222,45 @@
    "audio": [
     {
      "src": "hd/R5XhclFuZdzX.mp3",
-     "captions": [],
-     "orig": "media/R5XhclFuZdzX.mp3"
+     "captions": [
+      {
+       "start": 1.07,
+       "end": 5.14,
+       "text": "This simple Hundreds Chart is a very useful tool in an early childhood program."
+      },
+      {
+       "start": 5.4,
+       "end": 8.46,
+       "text": "Not only can it support children’s Number Sense awareness,"
+      },
+      {
+       "start": 8.81,
+       "end": 12.66,
+       "text": "but it provides a perfect vehicle for identifying patterns in number."
+      },
+      {
+       "start": 13.38,
+       "end": 17.08,
+       "text": "The patterns might not be immediately recognizable for very young children,"
+      },
+      {
+       "start": 17.08,
+       "end": 21.39,
+       "text": "but using the chart on a regular basis will acquaint them the way numbers work."
+      },
+      {
+       "start": 22.1,
+       "end": 25.16,
+       "text": "Try to think of this as a tool for all sorts of number activity"
+      },
+      {
+       "start": 25.16,
+       "end": 28.98,
+       "text": "and encourage children to use it when they are playing with number."
+      }
+     ],
+     "orig": "media/R5XhclFuZdzX.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -705,8 +1291,35 @@
    "audio": [
     {
      "src": "hd/R6HDmOxh5w4N.mp3",
-     "captions": [],
-     "orig": "media/R6HDmOxh5w4N.mp3"
+     "captions": [
+      {
+       "start": 0.77,
+       "end": 4.71,
+       "text": "In this video, the teacher plays with patterns as a regular part of the day."
+      },
+      {
+       "start": 5.28,
+       "end": 6.87,
+       "text": "Watch how she creates simple, difficult,"
+      },
+      {
+       "start": 7.12,
+       "end": 11.28,
+       "text": "and increasingly complex patterns for the children to extend."
+      },
+      {
+       "start": 11.63,
+       "end": 15.04,
+       "text": "Watch how the children point to each unifix block as"
+      },
+      {
+       "start": 15.04,
+       "end": 18.53,
+       "text": "they try to determine the rules so they can follow them."
+      }
+     ],
+     "orig": "media/R6HDmOxh5w4N.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -747,8 +1360,45 @@
    "audio": [
     {
      "src": "hd/R616WvqjvfJo.mp3",
-     "captions": [],
-     "orig": "media/R616WvqjvfJo.mp3"
+     "captions": [
+      {
+       "start": 0.78,
+       "end": 3.87,
+       "text": "In this second classroom, the teacher is reading “I"
+      },
+      {
+       "start": 3.87,
+       "end": 6.89,
+       "text": "Ain’t Gonna Paint No More” to a group of 3 year olds."
+      },
+      {
+       "start": 7.35,
+       "end": 11.32,
+       "text": "Notice how the language in the story repeats….every time the character"
+      },
+      {
+       "start": 11.32,
+       "end": 15.08,
+       "text": "paints another part of her body, she say’s “I ain’t gonna paint no"
+      },
+      {
+       "start": 15.53,
+       "end": 18.88,
+       "text": "more.” That is the pattern of the story and it is also very predictable."
+      },
+      {
+       "start": 19.45,
+       "end": 22.65,
+       "text": "There is a growing pattern as well in this story."
+      },
+      {
+       "start": 22.65,
+       "end": 27.86,
+       "text": "The character adds one more body part to her painting until she paints her whole body."
+      }
+     ],
+     "orig": "media/R616WvqjvfJo.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -780,8 +1430,40 @@
    "audio": [
     {
      "src": "hd/R6N9DNXMK0gM.mp3",
-     "captions": [],
-     "orig": "media/R6N9DNXMK0gM.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.87,
+       "text": "Click on the link to visit the Math at Home blog."
+      },
+      {
+       "start": 3.17,
+       "end": 5.34,
+       "text": "Remember, you can search by keywords."
+      },
+      {
+       "start": 5.61,
+       "end": 9.38,
+       "text": "Scroll through the blog posts and choose one about patterns that speaks to you."
+      },
+      {
+       "start": 9.94,
+       "end": 13.43,
+       "text": "Read through the conversation and add a question or a response."
+      },
+      {
+       "start": 13.72,
+       "end": 16.64,
+       "text": "You can subscribe to the Math Blog at the bottom of the page."
+      },
+      {
+       "start": 17.03,
+       "end": 21.85,
+       "text": "Once you have finished, exit out of the website and return to this module."
+      }
+     ],
+     "orig": "media/R6N9DNXMK0gM.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -844,8 +1526,40 @@
    "audio": [
     {
      "src": "hd/R6Nv49ixuzSn.mp3",
-     "captions": [],
-     "orig": "media/R6Nv49ixuzSn.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.64,
+       "text": "Click on this link that will take you to the Math at Home lessons."
+      },
+      {
+       "start": 4.04,
+       "end": 7.6,
+       "text": "Use the search engine to explore lessons connected to patterns."
+      },
+      {
+       "start": 8.12,
+       "end": 10.41,
+       "text": "You can begin searching using key words like"
+      },
+      {
+       "start": 10.41,
+       "end": 13.09,
+       "text": "“sequence” or “pattern” and see what comes up."
+      },
+      {
+       "start": 13.76,
+       "end": 15.55,
+       "text": "Once you find a lesson that speaks to you, write your name in"
+      },
+      {
+       "start": 15.81,
+       "end": 20.39,
+       "text": "the comments box and write a few comments about the lesson."
+      }
+     ],
+     "orig": "media/R6Nv49ixuzSn.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -866,8 +1580,40 @@
    "audio": [
     {
      "src": "hd/R6GcJSk6b42l.mp3",
-     "captions": [],
-     "orig": "media/R6GcJSk6b42l.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 1.07,
+       "text": "Congratulations."
+      },
+      {
+       "start": 1.07,
+       "end": 3.98,
+       "text": "You have almost completed this module."
+      },
+      {
+       "start": 4.26,
+       "end": 8.29,
+       "text": "In order to receive your certificate you will need to complete the final quiz."
+      },
+      {
+       "start": 8.86,
+       "end": 13.56,
+       "text": "The final quiz consists of questions related to the topics discussed in this module."
+      },
+      {
+       "start": 14.07,
+       "end": 17.19,
+       "text": "When you finish the quiz, complete the course evaluation"
+      },
+      {
+       "start": 17.56,
+       "end": 21.57,
+       "text": "We hope you have enjoyed this module about Patterns."
+      }
+     ],
+     "orig": "media/R6GcJSk6b42l.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []

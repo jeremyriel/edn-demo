@@ -27,8 +27,20 @@
    "audio": [
     {
      "src": "hd/R6LlHm8nmymg.mp3",
-     "captions": [],
-     "orig": "media/R6LlHm8nmymg.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.23,
+       "text": "May I have your attention please."
+      },
+      {
+       "start": 2.58,
+       "end": 10.99,
+       "text": "Before you begin, make sure your sound is ON and your volume is Up."
+      }
+     ],
+     "orig": "media/R6LlHm8nmymg.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -57,8 +69,20 @@
    "audio": [
     {
      "src": "hd/R5zof2MbvpPS.mp3",
-     "captions": [],
-     "orig": "media/R5zof2MbvpPS.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.38,
+       "text": "Math at Home is brought to you by a generous donation from the Chicago Mercantile"
+      },
+      {
+       "start": 5.38,
+       "end": 10.75,
+       "text": "Exchange Group Foundation and support from the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/R5zof2MbvpPS.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -106,8 +130,70 @@
    "audio": [
     {
      "src": "hd/R6DgaTeyFzfq.mp3",
-     "captions": [],
-     "orig": "media/R6DgaTeyFzfq.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.4,
+       "text": "Welcome to Math at Home’s early childhood professional development series."
+      },
+      {
+       "start": 4.69,
+       "end": 8.69,
+       "text": "My name is Jennifer Asimow and I will be your facilitator for this program."
+      },
+      {
+       "start": 9.15,
+       "end": 13.69,
+       "text": "Making Sense of Number Sense is the second course in an eight-part series"
+      },
+      {
+       "start": 13.69,
+       "end": 17.71,
+       "text": "designed to support math competencies in teachers of young children."
+      },
+      {
+       "start": 18.09,
+       "end": 21.27,
+       "text": "This course is divided into sections with opportunities"
+      },
+      {
+       "start": 21.27,
+       "end": 24.11,
+       "text": "for you to review the material and check for understanding."
+      },
+      {
+       "start": 24.74,
+       "end": 27.61,
+       "text": "At the end, there is a short quiz."
+      },
+      {
+       "start": 28.01,
+       "end": 30.52,
+       "text": "Once you pass the quiz, you will receive your certificate"
+      },
+      {
+       "start": 30.52,
+       "end": 33.7,
+       "text": "of completion and you can move on to the next course."
+      },
+      {
+       "start": 34.09,
+       "end": 37.73,
+       "text": "Take moment now to get some paper and something to write with as"
+      },
+      {
+       "start": 37.73,
+       "end": 40.29,
+       "text": "you might want to take notes as you move through the program."
+      },
+      {
+       "start": 40.62,
+       "end": 44.82,
+       "text": "These will also help you complete the quiz at the end."
+      }
+     ],
+     "orig": "media/R6DgaTeyFzfq.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -138,8 +224,55 @@
    "audio": [
     {
      "src": "hd/R6RRnFMyKfue.mp3",
-     "captions": [],
-     "orig": "media/R6RRnFMyKfue.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.24,
+       "text": "Number sense refers to an interconnected knowledge of numbers and"
+      },
+      {
+       "start": 4.24,
+       "end": 8.41,
+       "text": "operations but may be defined differently in different fields of study."
+      },
+      {
+       "start": 8.82,
+       "end": 13.1,
+       "text": "For our purposes, we will use the National Council of Teachers of"
+      },
+      {
+       "start": 13.1,
+       "end": 17.53,
+       "text": "Mathematics to define Number Sense as an understanding of number and"
+      },
+      {
+       "start": 17.53,
+       "end": 21.31,
+       "text": "number operations and the ability to use numbers for problem solving."
+      },
+      {
+       "start": 21.9,
+       "end": 27.1,
+       "text": "For example number sense includes the meaning of a number, ways of representing"
+      },
+      {
+       "start": 27.42,
+       "end": 31.55,
+       "text": "numbers, relationships among numbers, and the relative magnitude of numbers."
+      },
+      {
+       "start": 32.0,
+       "end": 36.63,
+       "text": "In addition to these skills is the flexibility of thought required to"
+      },
+      {
+       "start": 36.63,
+       "end": 41.19,
+       "text": "use number sense in a variety of situations for a variety of purposes."
+      }
+     ],
+     "orig": "media/R6RRnFMyKfue.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -171,8 +304,45 @@
    "audio": [
     {
      "src": "hd/R61A5uGajfc9.mp3",
-     "captions": [],
-     "orig": "media/R61A5uGajfc9.mp3"
+     "captions": [
+      {
+       "start": 0.6,
+       "end": 5.05,
+       "text": "We have chosen Number Sense as the focus of our second course because the"
+      },
+      {
+       "start": 5.05,
+       "end": 9.75,
+       "text": "development of strong skills associated with this broad concept is indicative"
+      },
+      {
+       "start": 9.75,
+       "end": 13.6,
+       "text": "of later mathematical achievement as well as later success in school."
+      },
+      {
+       "start": 13.97,
+       "end": 17.07,
+       "text": "Much of what we will cover in this course is"
+      },
+      {
+       "start": 17.33,
+       "end": 19.46,
+       "text": "foundational and is used in other mathematical areas."
+      },
+      {
+       "start": 20.14,
+       "end": 23.34,
+       "text": "As you move through the rest of the Math at Home courses,"
+      },
+      {
+       "start": 23.34,
+       "end": 27.73,
+       "text": "you will see how Number Sense informs other broad mathematical concepts."
+      }
+     ],
+     "orig": "media/R61A5uGajfc9.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -191,8 +361,60 @@
    "audio": [
     {
      "src": "hd/R5plzLmMwsIJ.mp3",
-     "captions": [],
-     "orig": "media/R5plzLmMwsIJ.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.52,
+       "text": "Once you have completed Course #2 – Making Sense of"
+      },
+      {
+       "start": 4.79,
+       "end": 6.25,
+       "text": "Number Sense, you will be able to do the following."
+      },
+      {
+       "start": 6.74,
+       "end": 11.37,
+       "text": "Define number sense Identify the 5 counting principles Discern"
+      },
+      {
+       "start": 11.73,
+       "end": 15.15,
+       "text": "between number labels and counting skills Plan for supporting"
+      },
+      {
+       "start": 15.15,
+       "end": 19.59,
+       "text": "number sense in your classroom And Assess children’s number sense."
+      },
+      {
+       "start": 19.59,
+       "end": 24.71,
+       "text": "At certain points in this course, you will have an opportunity to Check Your"
+      },
+      {
+       "start": 24.71,
+       "end": 30.98,
+       "text": "Understandings by answering a few questions based on the content that has been covered."
+      },
+      {
+       "start": 31.37,
+       "end": 34.6,
+       "text": "If you struggle with any of these questions, you can go back"
+      },
+      {
+       "start": 34.6,
+       "end": 38.98,
+       "text": "over the content as many times as needed until you feel confident"
+      },
+      {
+       "start": 38.98,
+       "end": 42.75,
+       "text": "that you have met the learning outcomes for this course."
+      }
+     ],
+     "orig": "media/R5plzLmMwsIJ.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -223,8 +445,80 @@
    "audio": [
     {
      "src": "hd/R6fM5ajO981g.mp3",
-     "captions": [],
-     "orig": "media/R6fM5ajO981g.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.76,
+       "text": "Here, again you can see another definition of Number Sense."
+      },
+      {
+       "start": 3.76,
+       "end": 9.5,
+       "text": "You may be asking yourself, “Which one is correct?” The truth is, they all are."
+      },
+      {
+       "start": 10.12,
+       "end": 12.67,
+       "text": "The most important thing to remember is that Number Sense for"
+      },
+      {
+       "start": 12.67,
+       "end": 16.95,
+       "text": "young children is developmental and will happen in stages."
+      },
+      {
+       "start": 17.33,
+       "end": 21.39,
+       "text": "We don’t expect 3-year-olds to have a fully established number sense, but we do"
+      },
+      {
+       "start": 21.39,
+       "end": 26.21,
+       "text": "see the beginnings of this when they count, or assign a number as a quantity –"
+      },
+      {
+       "start": 26.65,
+       "end": 30.72,
+       "text": "even if they are not quite counting correctly, or assigning numbers correctly."
+      },
+      {
+       "start": 31.4,
+       "end": 36.51,
+       "text": "Frequent supported exposure to these early concepts is far more important than accuracy."
+      },
+      {
+       "start": 37.17,
+       "end": 42.28,
+       "text": "You can do this throughout the day by providing abundant opportunities for counting,"
+      },
+      {
+       "start": 42.28,
+       "end": 46.47,
+       "text": "comparing, predicting, and applying number skills to classroom activities."
+      },
+      {
+       "start": 46.77,
+       "end": 50.01,
+       "text": "Click on the icon to watch a short video about Number Sense."
+      },
+      {
+       "start": 50.48,
+       "end": 54.57,
+       "text": "Pay close attention to the narrator’s definition as well as"
+      },
+      {
+       "start": 54.57,
+       "end": 57.36,
+       "text": "the examples of how to support number sense in your program."
+      },
+      {
+       "start": 57.86,
+       "end": 63.93,
+       "text": "Once you have finished watching the video, exit the website and return to this program."
+      }
+     ],
+     "orig": "media/R6fM5ajO981g.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -258,8 +552,50 @@
    "audio": [
     {
      "src": "hd/R66LnveZNgdp.mp3",
-     "captions": [],
-     "orig": "media/R66LnveZNgdp.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.39,
+       "text": "Children do not achieve number sense until they are able to"
+      },
+      {
+       "start": 4.39,
+       "end": 8.0,
+       "text": "follow 5 basic counting principles and count successfully."
+      },
+      {
+       "start": 8.33,
+       "end": 10.89,
+       "text": "The first is one-to-one correspondence."
+      },
+      {
+       "start": 11.45,
+       "end": 16.36,
+       "text": "Children who are able to recognize that each number word is used"
+      },
+      {
+       "start": 16.36,
+       "end": 21.49,
+       "text": "for one object, no more and no less, and can match objects correctly,"
+      },
+      {
+       "start": 21.49,
+       "end": 24.57,
+       "text": "in a one-to-one structure have one-to-one correspondence.."
+      },
+      {
+       "start": 24.89,
+       "end": 31.45,
+       "text": "Placing one small block in each space of an egg carton, no more and no less,"
+      },
+      {
+       "start": 31.45,
+       "end": 38.89,
+       "text": "uses one-to-one correspondence as does putting one sock on each foot and then one foot in each shoe."
+      }
+     ],
+     "orig": "media/R66LnveZNgdp.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -285,8 +621,65 @@
    "audio": [
     {
      "src": "hd/R6nJF7aWlF98.mp3",
-     "captions": [],
-     "orig": "media/R6nJF7aWlF98.mp3"
+     "captions": [
+      {
+       "start": 0.43,
+       "end": 4.29,
+       "text": "The Stable Order Rule is used when children use their"
+      },
+      {
+       "start": 4.29,
+       "end": 7.54,
+       "text": "number words consistently in the same order or sequence."
+      },
+      {
+       "start": 8.07,
+       "end": 12.29,
+       "text": "They know that the number words are always used in the"
+      },
+      {
+       "start": 12.29,
+       "end": 16.37,
+       "text": "same order and it doesn’t make sense to go out of order."
+      },
+      {
+       "start": 16.37,
+       "end": 23.07,
+       "text": "When a child counts 1,2,3,6,5,8 that child has not internalized the Stable Order Rule."
+      },
+      {
+       "start": 23.6,
+       "end": 26.99,
+       "text": "One way to check if the child knows the order of the numbers"
+      },
+      {
+       "start": 26.99,
+       "end": 30.89,
+       "text": "is to have them start counting from a number other than 1."
+      },
+      {
+       "start": 31.22,
+       "end": 36.15,
+       "text": "If the child begins at 4 but then cannot move to 5 he probably doesn’t ."
+      },
+      {
+       "start": 36.57,
+       "end": 40.09,
+       "text": "Don’t be fooled by the child who can count easily,"
+      },
+      {
+       "start": 40.09,
+       "end": 45.11,
+       "text": "“1,2,3,4,5,6,7,8,9,10” as it is entirely possible that that child has"
+      },
+      {
+       "start": 45.11,
+       "end": 49.98,
+       "text": "memorized the number words in order but does not have number sense."
+      }
+     ],
+     "orig": "media/R6nJF7aWlF98.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -314,8 +707,30 @@
    "audio": [
     {
      "src": "hd/R6hQduazyciN.mp3",
-     "captions": [],
-     "orig": "media/R6hQduazyciN.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.08,
+       "text": "When children apply the Cardinality Rule they know that the final"
+      },
+      {
+       "start": 5.08,
+       "end": 9.02,
+       "text": "number word said when counting is the total number in the set."
+      },
+      {
+       "start": 9.33,
+       "end": 13.82,
+       "text": "That means if the child counts 3 items, “one, two,"
+      },
+      {
+       "start": 13.82,
+       "end": 17.88,
+       "text": "three” the last number that is said is the quantity."
+      }
+     ],
+     "orig": "media/R6hQduazyciN.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -345,8 +760,100 @@
    "audio": [
     {
      "src": "hd/R64isQf22gaM.mp3",
-     "captions": [],
-     "orig": "media/R64isQf22gaM.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.96,
+       "text": "The Abstraction Rule says that objects that are"
+      },
+      {
+       "start": 2.96,
+       "end": 6.32,
+       "text": "not the same cannot be counted in the same group."
+      },
+      {
+       "start": 6.74,
+       "end": 10.47,
+       "text": "So, if you were to ask a child how many “boys” are there in our group,"
+      },
+      {
+       "start": 10.47,
+       "end": 14.68,
+       "text": "that child knows that he cannot include “girls” in his counting."
+      },
+      {
+       "start": 15.24,
+       "end": 18.54,
+       "text": "The Abstraction Rule is further complicated when we ask children"
+      },
+      {
+       "start": 18.54,
+       "end": 22.35,
+       "text": "to consider more than one aspect of a problem at a time."
+      },
+      {
+       "start": 22.65,
+       "end": 25.16,
+       "text": "The egocentric child struggles with this and will"
+      },
+      {
+       "start": 25.16,
+       "end": 28.16,
+       "text": "focus on the most obvious part of the question."
+      },
+      {
+       "start": 28.47,
+       "end": 31.91,
+       "text": "If you were to ask a child, “How many big, red blocks” there"
+      },
+      {
+       "start": 31.91,
+       "end": 35.76,
+       "text": "are in a group, the child may only be able to count the “big”"
+      },
+      {
+       "start": 35.76,
+       "end": 39.42,
+       "text": "blocks, or the “red” blocks but not both at the same time."
+      },
+      {
+       "start": 39.42,
+       "end": 42.38,
+       "text": "Be sure to practice this with simple directions"
+      },
+      {
+       "start": 42.38,
+       "end": 44.89,
+       "text": "that describe only one attribute at a time."
+      },
+      {
+       "start": 45.17,
+       "end": 50.39,
+       "text": "The Abstraction Rule also allows that if dissimilar objects are placed together as a"
+      },
+      {
+       "start": 50.39,
+       "end": 54.91,
+       "text": "group with a shared identity, the child knows to count them as a part of the group."
+      },
+      {
+       "start": 55.39,
+       "end": 60.1,
+       "text": "For example, if you have a collection of farm animals such as chickens,"
+      },
+      {
+       "start": 60.1,
+       "end": 64.58,
+       "text": "cows, and goats, and you ask a child, “How many animals are there?” the"
+      },
+      {
+       "start": 64.58,
+       "end": 69.25,
+       "text": "child will group all of the animals into one group and count them as such."
+      }
+     ],
+     "orig": "media/R64isQf22gaM.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -378,8 +885,40 @@
    "audio": [
     {
      "src": "hd/R6SwcVc90ovo.mp3",
-     "captions": [],
-     "orig": "media/R6SwcVc90ovo.mp3"
+     "captions": [
+      {
+       "start": 0.49,
+       "end": 4.8,
+       "text": "The Order Irrelevant Principle allows that items can be counted"
+      },
+      {
+       "start": 4.8,
+       "end": 8.69,
+       "text": "in any order as long as each object is only counted once."
+      },
+      {
+       "start": 9.16,
+       "end": 12.01,
+       "text": "It is irrelevant if a child goes right to left, up to down, or around"
+      },
+      {
+       "start": 12.3,
+       "end": 18.62,
+       "text": "in a circle when she counts as long as she only counts each item once."
+      },
+      {
+       "start": 18.98,
+       "end": 22.75,
+       "text": "Children who use a system such as moving items as they are counted,"
+      },
+      {
+       "start": 22.75,
+       "end": 28.48,
+       "text": "or checking them off, are ensuring that they are applying the Order Irrelevant Rule."
+      }
+     ],
+     "orig": "media/R6SwcVc90ovo.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -415,8 +954,35 @@
    "audio": [
     {
      "src": "hd/R6kvzpHhz433.mp3",
-     "captions": [],
-     "orig": "media/R6kvzpHhz433.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.19,
+       "text": "Setting the table is one way children can practice one-to-one correspondence."
+      },
+      {
+       "start": 5.78,
+       "end": 10.05,
+       "text": "Take a look at each of these videos and watch how both children set the table."
+      },
+      {
+       "start": 10.36,
+       "end": 15.07,
+       "text": "See how the first child places the items in a haphazard fashion and"
+      },
+      {
+       "start": 15.07,
+       "end": 18.74,
+       "text": "how the second child systematically places each item at each place."
+      },
+      {
+       "start": 19.16,
+       "end": 23.08,
+       "text": "Which child has achieved one-to-one correspondence?"
+      }
+     ],
+     "orig": "media/R6kvzpHhz433.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -531,8 +1097,60 @@
    "audio": [
     {
      "src": "hd/R6IaPffVqDNB.mp3",
-     "captions": [],
-     "orig": "media/R6IaPffVqDNB.mp3"
+     "captions": [
+      {
+       "start": 0.89,
+       "end": 3.88,
+       "text": "The skill of counting happens in stages for young children."
+      },
+      {
+       "start": 4.43,
+       "end": 8.41,
+       "text": "Even though infants and young toddlers are exposed to number and quantity,"
+      },
+      {
+       "start": 8.77,
+       "end": 14.19,
+       "text": "it is not until the later toddler years when we begin to see counting as a developing skill."
+      },
+      {
+       "start": 14.56,
+       "end": 18.73,
+       "text": "There is a difference between the skill of counting orally"
+      },
+      {
+       "start": 18.73,
+       "end": 22.09,
+       "text": "and the skill of assigning numbers in order to objects."
+      },
+      {
+       "start": 22.7,
+       "end": 27.11,
+       "text": "Subitizing is the ability to look at a group of objects for a very short time,"
+      },
+      {
+       "start": 27.11,
+       "end": 31.26,
+       "text": "and being able to tell how many are in the group without counting each object."
+      },
+      {
+       "start": 31.7,
+       "end": 36.16,
+       "text": "It is like taking a mental snapshot of a quantity and recognizing the quantity ."
+      },
+      {
+       "start": 36.54,
+       "end": 40.09,
+       "text": "We do this when we toss a pair of dice, or see a dozen eggs."
+      },
+      {
+       "start": 40.44,
+       "end": 46.08,
+       "text": "We know instinctively what 5 on a die looks like without needing to count the pips."
+      }
+     ],
+     "orig": "media/R6IaPffVqDNB.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -558,8 +1176,60 @@
    "audio": [
     {
      "src": "hd/R6V3C4o5IEuS.mp3",
-     "captions": [],
-     "orig": "media/R6V3C4o5IEuS.mp3"
+     "captions": [
+      {
+       "start": 0.47,
+       "end": 3.62,
+       "text": "When children compose and decompose number they use the fingers on"
+      },
+      {
+       "start": 3.92,
+       "end": 8.4,
+       "text": "both hands to put numbers together and then take them apart again."
+      },
+      {
+       "start": 8.88,
+       "end": 12.5,
+       "text": "If you were to ask a child to make 7 with their fingers,"
+      },
+      {
+       "start": 12.5,
+       "end": 15.68,
+       "text": "he may hold up 5 fingers on one hand and 2 fingers on the other."
+      },
+      {
+       "start": 16.24,
+       "end": 19.67,
+       "text": "He may also hold up 3 fingers on one hand and 4 on the other."
+      },
+      {
+       "start": 20.31,
+       "end": 23.51,
+       "text": "Both of these groupings create 7 and they are both correct."
+      },
+      {
+       "start": 24.1,
+       "end": 27.8,
+       "text": "You can also ask children to decompose number by asking"
+      },
+      {
+       "start": 27.8,
+       "end": 30.0,
+       "text": "them to take their 7 fingers and take away 4 fingers."
+      },
+      {
+       "start": 30.61,
+       "end": 34.52,
+       "text": "That will leave 3 fingers that may be represented by"
+      },
+      {
+       "start": 34.52,
+       "end": 37.78,
+       "text": "3 fingers on one hand or 2 on 1 and 1 on the other."
+      }
+     ],
+     "orig": "media/R6V3C4o5IEuS.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -586,8 +1256,25 @@
    "audio": [
     {
      "src": "hd/R6VYNGL1HfWH.mp3",
-     "captions": [],
-     "orig": "media/R6VYNGL1HfWH.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.86,
+       "text": "By the time children are in kindergarten, they are able to count easily by"
+      },
+      {
+       "start": 6.28,
+       "end": 9.25,
+       "text": "1s and 10s and may be able to add and subtract numbers with single digits."
+      },
+      {
+       "start": 9.6,
+       "end": 15.32,
+       "text": "They may also be able to compose and decompose numbers that using the number 10."
+      }
+     ],
+     "orig": "media/R6VYNGL1HfWH.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -617,8 +1304,70 @@
    "audio": [
     {
      "src": "hd/R6ASvZr1gfB0.mp3",
-     "captions": [],
-     "orig": "media/R6ASvZr1gfB0.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.93,
+       "text": "One of the earliest signs that infants understand quantity can be observed when they eat."
+      },
+      {
+       "start": 6.36,
+       "end": 9.34,
+       "text": "They will indicate they want “more” in a variety of ways."
+      },
+      {
+       "start": 9.98,
+       "end": 17.88,
+       "text": "This idea is then supported and expanded upon when the caregiver provides language"
+      },
+      {
+       "start": 18.22,
+       "end": 22.69,
+       "text": "to the interaction, “Oh, do you want more milk?” or “Are you all done?” Even very"
+      },
+      {
+       "start": 22.69,
+       "end": 29.29,
+       "text": "young infants are developing an understanding that there is “some” and “none”."
+      },
+      {
+       "start": 29.57,
+       "end": 31.39,
+       "text": "Watch the short video and see how this baby"
+      },
+      {
+       "start": 31.89,
+       "end": 35.34,
+       "text": "indicates that he wants his friend to come back."
+      },
+      {
+       "start": 35.63,
+       "end": 39.31,
+       "text": "He sees that he is there and then he is gone."
+      },
+      {
+       "start": 39.85,
+       "end": 43.79,
+       "text": "Even with people, babies know when someone is there and then they are gone."
+      },
+      {
+       "start": 44.12,
+       "end": 48.96,
+       "text": "Just like cereal in a bowl, his friend is there some and then there is none."
+      },
+      {
+       "start": 49.38,
+       "end": 52.33,
+       "text": "These early understandings of there and gone are"
+      },
+      {
+       "start": 52.73,
+       "end": 56.83,
+       "text": "directly related to the development of number sense."
+      }
+     ],
+     "orig": "media/R6ASvZr1gfB0.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -649,8 +1398,95 @@
    "audio": [
     {
      "src": "hd/R6YFBOZigP50.mp3",
-     "captions": [],
-     "orig": "media/R6YFBOZigP50.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.71,
+       "text": "During the toddler and preschool years, opportunities to"
+      },
+      {
+       "start": 3.0,
+       "end": 7.75,
+       "text": "compare quantity are abundant in the early childhood classroom."
+      },
+      {
+       "start": 8.33,
+       "end": 12.38,
+       "text": "Since young children are very interested in their own experiences and have their own"
+      },
+      {
+       "start": 12.38,
+       "end": 17.33,
+       "text": "notions of fairness, they will compare what they have against what other children have."
+      },
+      {
+       "start": 17.96,
+       "end": 21.22,
+       "text": "They may become worried when another child has “more” toys"
+      },
+      {
+       "start": 21.5,
+       "end": 24.87,
+       "text": "and try to figure out ways to make the amounts more equal."
+      },
+      {
+       "start": 25.14,
+       "end": 29.03,
+       "text": "Teachers can support children with mathematical development by further"
+      },
+      {
+       "start": 29.03,
+       "end": 32.42,
+       "text": "examining the quantities, counting them out, and splitting them evenly."
+      },
+      {
+       "start": 33.33,
+       "end": 36.24,
+       "text": "This short video shows a young child comparing quantity."
+      },
+      {
+       "start": 36.84,
+       "end": 41.13,
+       "text": "Watch how his thinking changes as the teacher asks scaffolding questions."
+      },
+      {
+       "start": 41.64,
+       "end": 46.85,
+       "text": "Piaget’s tests of Conservation ask children to make judgments about two sets of objects."
+      },
+      {
+       "start": 47.26,
+       "end": 51.23,
+       "text": "When the size of the objects looks the same, the child will report that they"
+      },
+      {
+       "start": 51.23,
+       "end": 54.92,
+       "text": "are the same, even if counting the objects reveals that this is not true."
+      },
+      {
+       "start": 55.38,
+       "end": 60.69,
+       "text": "When you take away the one-to-one match positions of the items, they are no longer"
+      },
+      {
+       "start": 60.69,
+       "end": 65.62,
+       "text": "able to ascertain that the sameness exists because it no longer looks like it does."
+      },
+      {
+       "start": 65.93,
+       "end": 68.31,
+       "text": "Once you have finished watching the video,"
+      },
+      {
+       "start": 68.31,
+       "end": 71.42,
+       "text": "exit out of the website and return to this program."
+      }
+     ],
+     "orig": "media/R6YFBOZigP50.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": [],
@@ -783,8 +1619,70 @@
    "audio": [
     {
      "src": "hd/R5vSnidYe1ny.mp3",
-     "captions": [],
-     "orig": "media/R5vSnidYe1ny.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.85,
+       "text": "On the Internet, you can find wonderful resources to help support your work."
+      },
+      {
+       "start": 5.5,
+       "end": 7.37,
+       "text": "Opportunities for teachers to talk to teachers"
+      },
+      {
+       "start": 7.37,
+       "end": 10.64,
+       "text": "is a one way to explore ideas and get feedback."
+      },
+      {
+       "start": 11.34,
+       "end": 15.25,
+       "text": "Math at Home also hosts a blog that focuses on math and young children."
+      },
+      {
+       "start": 15.89,
+       "end": 18.06,
+       "text": "Click on the link to visit the Math at Home blog."
+      },
+      {
+       "start": 18.78,
+       "end": 22.52,
+       "text": "In the search box, type in one of the concepts we have explored in this course."
+      },
+      {
+       "start": 22.96,
+       "end": 25.15,
+       "text": "You can choose “Number Sense” or “Counting”."
+      },
+      {
+       "start": 25.5,
+       "end": 28.23,
+       "text": "You might try “adding” or “One-to-One Correspondence”."
+      },
+      {
+       "start": 28.74,
+       "end": 31.9,
+       "text": "Scroll through the blog posts and choose one that speaks to you."
+      },
+      {
+       "start": 32.25,
+       "end": 35.8,
+       "text": "Read through the conversation and add a question or a response."
+      },
+      {
+       "start": 36.29,
+       "end": 39.01,
+       "text": "You can subscribe to the Math Blog at the bottom of the page."
+      },
+      {
+       "start": 39.53,
+       "end": 43.99,
+       "text": "Once you have finished, exit out of the website and return to this course."
+      }
+     ],
+     "orig": "media/R5vSnidYe1ny.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -851,8 +1749,130 @@
    "audio": [
     {
      "src": "hd/R6ecXS3Dq04b.mp3",
-     "captions": [],
-     "orig": "media/R6ecXS3Dq04b.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.32,
+       "text": "Simple computation begins once children have a solid"
+      },
+      {
+       "start": 3.32,
+       "end": 6.65,
+       "text": "grasp on counting and a secure sense of number."
+      },
+      {
+       "start": 6.94,
+       "end": 10.03,
+       "text": "Joining and separating groups and understanding part-whole"
+      },
+      {
+       "start": 10.03,
+       "end": 13.48,
+       "text": "relationships is the foundation of simple computation."
+      },
+      {
+       "start": 13.48,
+       "end": 17.25,
+       "text": "It is wise to start small, playing with 1s and 2s providing"
+      },
+      {
+       "start": 17.25,
+       "end": 20.88,
+       "text": "opportunities for children to think about addition."
+      },
+      {
+       "start": 21.38,
+       "end": 23.37,
+       "text": "If 2 children want the same toy, you may want to say,"
+      },
+      {
+       "start": 23.7,
+       "end": 26.9,
+       "text": "“There is only 1 truck, but there are 2 of you."
+      },
+      {
+       "start": 26.9,
+       "end": 32.4,
+       "text": "How many more trucks do we need if you both want one?” When children begin putting two"
+      },
+      {
+       "start": 32.4,
+       "end": 37.29,
+       "text": "numbers together in order to add them, one strategy that works well is “counting on."
+      },
+      {
+       "start": 37.6,
+       "end": 41.22,
+       "text": "It is is a system that asks children to begin with the"
+      },
+      {
+       "start": 41.22,
+       "end": 43.54,
+       "text": "first number and then “count on” to add the second number."
+      },
+      {
+       "start": 44.07,
+       "end": 48.69,
+       "text": "This begins with children counting out the first number one"
+      },
+      {
+       "start": 48.69,
+       "end": 52.47,
+       "text": "by one and then continuing by counting out the next number."
+      },
+      {
+       "start": 52.47,
+       "end": 57.19,
+       "text": "For example, if there are 3 apples in one basket and 4 apples in the other"
+      },
+      {
+       "start": 57.19,
+       "end": 62.05,
+       "text": "basket the child may count, “one, two, three,” in the first basket, and then"
+      },
+      {
+       "start": 62.05,
+       "end": 67.23,
+       "text": "move over to the other basket and count,” four, five, six, seven.” Older children"
+      },
+      {
+       "start": 67.23,
+       "end": 72.28,
+       "text": "will begin with the “3” from the first basket and simply count on by saying,"
+      },
+      {
+       "start": 72.78,
+       "end": 77.0,
+       "text": "“four, five, six, seven.” Remember, the being able to look at the 3 apples in"
+      },
+      {
+       "start": 77.0,
+       "end": 81.64,
+       "text": "the basket and know that there are 3, without counting is called subitizing."
+      },
+      {
+       "start": 81.9,
+       "end": 86.16,
+       "text": "Counting back is much more difficult since it is"
+      },
+      {
+       "start": 86.53,
+       "end": 87.87,
+       "text": "not as natural for children to count backward."
+      },
+      {
+       "start": 87.87,
+       "end": 92.85,
+       "text": "However, using items to decompose number allows children to “take away” items."
+      },
+      {
+       "start": 92.85,
+       "end": 98.54,
+       "text": "This strategy works very well with concrete objects that are easily seen and manipulated."
+      }
+     ],
+     "orig": "media/R6ecXS3Dq04b.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -884,8 +1904,130 @@
    "audio": [
     {
      "src": "hd/R5gdU80BGeyx.mp3",
-     "captions": [],
-     "orig": "media/R5gdU80BGeyx.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.11,
+       "text": "Just as the early childhood teacher considers a multitude of ways"
+      },
+      {
+       "start": 4.11,
+       "end": 8.54,
+       "text": "to incorporate language and literacy opportunities into the classroom,"
+      },
+      {
+       "start": 8.54,
+       "end": 12.24,
+       "text": "so too must she consider foundational mathematics experiences."
+      },
+      {
+       "start": 12.62,
+       "end": 15.88,
+       "text": "Preparing a “math-rich” environment will set the stage"
+      },
+      {
+       "start": 15.88,
+       "end": 19.17,
+       "text": "for math exploration in meaningful and organic ways."
+      },
+      {
+       "start": 19.72,
+       "end": 21.89,
+       "text": "Ensuring that there are numbers everywhere,"
+      },
+      {
+       "start": 21.89,
+       "end": 24.99,
+       "text": "just as there are letters, is one small way to begin."
+      },
+      {
+       "start": 25.52,
+       "end": 30.81,
+       "text": "Find ways to encourage children to count, sort, group, and compose and decompose number,"
+      },
+      {
+       "start": 30.81,
+       "end": 36.56,
+       "text": "throughout the day as they go about their play as well as during the more structured times."
+      },
+      {
+       "start": 36.56,
+       "end": 40.61,
+       "text": "Play games with spinners and dice, line up by number, count off,"
+      },
+      {
+       "start": 40.61,
+       "end": 43.66,
+       "text": "sort the toys, and vote whenever opportunities arise."
+      },
+      {
+       "start": 44.38,
+       "end": 46.18,
+       "text": "Children are natural investigators."
+      },
+      {
+       "start": 46.18,
+       "end": 49.34,
+       "text": "They begin their exploration of mathematics with a"
+      },
+      {
+       "start": 49.34,
+       "end": 52.51,
+       "text": "internal desire to discover the world around them."
+      },
+      {
+       "start": 52.51,
+       "end": 57.25,
+       "text": "They are curious, creative, and inquisitive risk-takers who use mathematics"
+      },
+      {
+       "start": 57.25,
+       "end": 60.53,
+       "text": "as a way to understand themselves, others, and their environment."
+      },
+      {
+       "start": 61.1,
+       "end": 63.85,
+       "text": "Early opportunities for math exploration matter."
+      },
+      {
+       "start": 64.26,
+       "end": 68.13,
+       "text": "Later, in grade school, what children are ready to learn in"
+      },
+      {
+       "start": 68.13,
+       "end": 71.21,
+       "text": "mathematics depends largely on their previous opportunities."
+      },
+      {
+       "start": 71.6,
+       "end": 76.25,
+       "text": "In general, children learn by constructing knowledge and building on prior knowledge."
+      },
+      {
+       "start": 76.71,
+       "end": 82.68,
+       "text": "Mathematical concepts build on one another, so that strong and frequent exposure will"
+      },
+      {
+       "start": 82.68,
+       "end": 86.48,
+       "text": "strengthen later math learning and early misunderstandings will impede further learning."
+      },
+      {
+       "start": 87.15,
+       "end": 91.85,
+       "text": "You play a key role in ensuring that the children in your"
+      },
+      {
+       "start": 91.85,
+       "end": 95.27,
+       "text": "care receive the best early math experiences possible."
+      }
+     ],
+     "orig": "media/R5gdU80BGeyx.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -936,8 +2078,40 @@
    "audio": [
     {
      "src": "hd/R6nR5GbksNFx.mp3",
-     "captions": [],
-     "orig": "media/R6nR5GbksNFx.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 0.9,
+       "text": "Congratulations."
+      },
+      {
+       "start": 0.9,
+       "end": 1.83,
+       "text": "You have almost completed this course."
+      },
+      {
+       "start": 2.09,
+       "end": 8.22,
+       "text": "In order to receive your certificate you will need to complete the final quiz."
+      },
+      {
+       "start": 8.77,
+       "end": 12.9,
+       "text": "The final quiz consists of questions related to the topics discussed in this course."
+      },
+      {
+       "start": 13.18,
+       "end": 16.41,
+       "text": "When you finish the quiz, complete the course evaluation"
+      },
+      {
+       "start": 16.81,
+       "end": 18.54,
+       "text": "We hope you have enjoyed this course about Number Sense."
+      }
+     ],
+     "orig": "media/R6nR5GbksNFx.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []

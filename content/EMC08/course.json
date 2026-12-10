@@ -26,8 +26,25 @@
    "audio": [
     {
      "src": "hd/R5Xj7pLOeloi.mp3",
-     "captions": [],
-     "orig": "media/R5Xj7pLOeloi.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.33,
+       "text": "May I have your attention please."
+      },
+      {
+       "start": 2.33,
+       "end": 7.09,
+       "text": "Before you begin, make sure your sound is ON and your volume is Up."
+      },
+      {
+       "start": 7.42,
+       "end": 10.86,
+       "text": "Click on Next or Previous to move through the program."
+      }
+     ],
+     "orig": "media/R5Xj7pLOeloi.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -56,8 +73,20 @@
    "audio": [
     {
      "src": "hd/R6IROEG0afSB.mp3",
-     "captions": [],
-     "orig": "media/R6IROEG0afSB.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.38,
+       "text": "Math at Home is brought to you by a generous donation from the Chicago Mercantile"
+      },
+      {
+       "start": 5.38,
+       "end": 10.77,
+       "text": "Exchange Group Foundation and support from the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/R6IROEG0afSB.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -105,8 +134,70 @@
    "audio": [
     {
      "src": "hd/R5ee6ZqPhZSo.mp3",
-     "captions": [],
-     "orig": "media/R5ee6ZqPhZSo.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.59,
+       "text": "Welcome to Math at Home’s early childhood professional development program."
+      },
+      {
+       "start": 4.59,
+       "end": 9.23,
+       "text": "My name is Jennifer Asimow and I will be your facilitator for this course."
+      },
+      {
+       "start": 9.72,
+       "end": 12.84,
+       "text": "Math environments is the final course in an eight-part series"
+      },
+      {
+       "start": 12.84,
+       "end": 17.38,
+       "text": "designed to support math competencies in teachers of young children."
+      },
+      {
+       "start": 18.01,
+       "end": 20.02,
+       "text": "This module is divided into sections with opportunities"
+      },
+      {
+       "start": 20.29,
+       "end": 24.25,
+       "text": "for you to review the material and check for understanding."
+      },
+      {
+       "start": 24.8,
+       "end": 27.66,
+       "text": "At the end, there is a short, self-correcting quiz."
+      },
+      {
+       "start": 28.07,
+       "end": 30.76,
+       "text": "Once you pass the quiz, you will receive your certificate of"
+      },
+      {
+       "start": 30.76,
+       "end": 34.33,
+       "text": "completion and you will be invited to complete a final survey."
+      },
+      {
+       "start": 35.05,
+       "end": 38.47,
+       "text": "Take moment now to get some paper and something to write with as"
+      },
+      {
+       "start": 38.47,
+       "end": 41.43,
+       "text": "you might want to take notes as you move through the program."
+      },
+      {
+       "start": 41.83,
+       "end": 45.5,
+       "text": "These will also help you complete the quiz at the end."
+      }
+     ],
+     "orig": "media/R5ee6ZqPhZSo.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -145,8 +236,60 @@
    "audio": [
     {
      "src": "hd/R5ZEqzpQPK5m.mp3",
-     "captions": [],
-     "orig": "media/R5ZEqzpQPK5m.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.19,
+       "text": "If you completed the previous modules you are now familiar with"
+      },
+      {
+       "start": 4.19,
+       "end": 7.79,
+       "text": "early math content areas, such as, number, patterns, geometry,"
+      },
+      {
+       "start": 8.06,
+       "end": 13.4,
+       "text": "measurement, and data analysis as well as early math processes."
+      },
+      {
+       "start": 14.0,
+       "end": 16.62,
+       "text": "Creating a math environment in your home or classroom requires"
+      },
+      {
+       "start": 16.62,
+       "end": 21.61,
+       "text": "that attention is paid to those early math concepts and processes."
+      },
+      {
+       "start": 21.89,
+       "end": 26.37,
+       "text": "Often in early childhood education, the environment is considered another teacher."
+      },
+      {
+       "start": 26.78,
+       "end": 30.24,
+       "text": "In this course, we describe the environment broadly so to"
+      },
+      {
+       "start": 30.24,
+       "end": 33.96,
+       "text": "include the physical space, the materials, and the routines."
+      },
+      {
+       "start": 34.35,
+       "end": 37.82,
+       "text": "Like the actual teacher, the environment should be warm and inviting,"
+      },
+      {
+       "start": 38.15,
+       "end": 44.2,
+       "text": "supportive of children’s needs and interests, and open to children’s exploration."
+      }
+     ],
+     "orig": "media/R5ZEqzpQPK5m.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R6OWY9CgTGD4.mp3",
@@ -181,8 +324,55 @@
    "audio": [
     {
      "src": "hd/R6WrmMjOX8DQ.mp3",
-     "captions": [],
-     "orig": "media/R6WrmMjOX8DQ.mp3"
+     "captions": [
+      {
+       "start": 1.07,
+       "end": 6.84,
+       "text": "In the Institute of Educational Sciences 2013 report on teaching math to young"
+      },
+      {
+       "start": 7.27,
+       "end": 11.32,
+       "text": "children, researchers identified a math rich environment and embedding math"
+      },
+      {
+       "start": 11.32,
+       "end": 16.46,
+       "text": "related routines as important implementation strategies for teaching early math."
+      },
+      {
+       "start": 16.91,
+       "end": 22.1,
+       "text": "A math- rich environment allows teachers to integrate math throughout the day and"
+      },
+      {
+       "start": 22.1,
+       "end": 26.51,
+       "text": "helps children to recognize the math around them and use math in meaningful ways."
+      },
+      {
+       "start": 26.89,
+       "end": 33.15,
+       "text": "Consider how a well organized space, open-ended materials or how daily routines such"
+      },
+      {
+       "start": 33.15,
+       "end": 38.66,
+       "text": "as counting who is ‘here’ and setting the table support children’s math development."
+      },
+      {
+       "start": 39.01,
+       "end": 42.39,
+       "text": "Take a look at the picture, think about where the math"
+      },
+      {
+       "start": 42.39,
+       "end": 45.67,
+       "text": "is in the daily routine of “Question of the Day.”"
+      }
+     ],
+     "orig": "media/R6WrmMjOX8DQ.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -201,8 +391,45 @@
    "audio": [
     {
      "src": "hd/R5pWlbthHQw0.mp3",
-     "captions": [],
-     "orig": "media/R5pWlbthHQw0.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 8.24,
+       "text": "Once you have completed course #8 – Math Environments, you will be"
+      },
+      {
+       "start": 8.83,
+       "end": 15.67,
+       "text": "able to: Describe the different components of the math environment."
+      },
+      {
+       "start": 16.04,
+       "end": 21.71,
+       "text": "Identify key materials and features of materials that"
+      },
+      {
+       "start": 22.08,
+       "end": 30.37,
+       "text": "support children’s development of mathematical concepts."
+      },
+      {
+       "start": 30.37,
+       "end": 40.16,
+       "text": "Describe how routines can be used to support children’s mathematical learning."
+      },
+      {
+       "start": 40.16,
+       "end": 40.46,
+       "text": "4."
+      },
+      {
+       "start": 40.41,
+       "end": 45.93,
+       "text": "Plan for setting up a math rich environment."
+      }
+     ],
+     "orig": "media/R5pWlbthHQw0.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -232,8 +459,50 @@
    "audio": [
     {
      "src": "hd/R5wRw8auA7yi.mp3",
-     "captions": [],
-     "orig": "media/R5wRw8auA7yi.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.01,
+       "text": "In this overview about setting up your environment from the Math at Home site,"
+      },
+      {
+       "start": 5.44,
+       "end": 9.59,
+       "text": "the narrator connects how the learning environment, specifically materials,"
+      },
+      {
+       "start": 9.94,
+       "end": 15.79,
+       "text": "can support children’s development of the early math concepts such as counting,"
+      },
+      {
+       "start": 16.04,
+       "end": 21.31,
+       "text": "sorting, patterning, measuring, spatial awareness, and data collection."
+      },
+      {
+       "start": 21.31,
+       "end": 25.93,
+       "text": "All of these concepts were discussed in depth in earlier"
+      },
+      {
+       "start": 26.44,
+       "end": 29.54,
+       "text": "courses in the Math at Home professional development program."
+      },
+      {
+       "start": 29.54,
+       "end": 34.3,
+       "text": "Click on the icon to watch a short video about setting up your math"
+      },
+      {
+       "start": 34.79,
+       "end": 39.74,
+       "text": "environment and think about how the environment “teaches” early math concepts."
+      }
+     ],
+     "orig": "media/R5wRw8auA7yi.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -263,8 +532,85 @@
    "audio": [
     {
      "src": "hd/R5VuH5dZ2XtV.mp3",
-     "captions": [],
-     "orig": "media/R5VuH5dZ2XtV.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.55,
+       "text": "Lets take a look at each of elements of the environment beginning with physical space."
+      },
+      {
+       "start": 6.22,
+       "end": 8.62,
+       "text": "Physical space can be the most challenging because it is often"
+      },
+      {
+       "start": 8.62,
+       "end": 12.38,
+       "text": "the element teachers have the least amount of control over."
+      },
+      {
+       "start": 12.85,
+       "end": 15.41,
+       "text": "The key is to focus on what you can control"
+      },
+      {
+       "start": 15.69,
+       "end": 17.81,
+       "text": "and take advantage of what is available to you."
+      },
+      {
+       "start": 18.61,
+       "end": 21.61,
+       "text": "Use your physical space to create a math-rich environment by both creating"
+      },
+      {
+       "start": 21.61,
+       "end": 25.13,
+       "text": "an intentional space for math, such as a math center and by finding the"
+      },
+      {
+       "start": 25.45,
+       "end": 29.68,
+       "text": "math in your natural environment, such as your backyard or playground."
+      },
+      {
+       "start": 30.41,
+       "end": 32.23,
+       "text": "Take a look at the fence from my backyard."
+      },
+      {
+       "start": 32.71,
+       "end": 35.47,
+       "text": "How might you use this space to teach an early math concept?"
+      },
+      {
+       "start": 36.13,
+       "end": 39.97,
+       "text": "You may have immediately noticed the squares on the fence or thought about counting."
+      },
+      {
+       "start": 40.35,
+       "end": 44.33,
+       "text": "For very young children you may have even thought about spatial"
+      },
+      {
+       "start": 44.33,
+       "end": 48.41,
+       "text": "awareness language, such as reaching fingers in and out of the spaces."
+      },
+      {
+       "start": 48.41,
+       "end": 51.67,
+       "text": "For older children, perhaps they might see how different"
+      },
+      {
+       "start": 51.67,
+       "end": 55.4,
+       "text": "combinations of the squares create new shapes or larger squares."
+      }
+     ],
+     "orig": "media/R5VuH5dZ2XtV.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -295,8 +641,30 @@
    "audio": [
     {
      "src": "hd/R6cPQDe6RB1G.mp3",
-     "captions": [],
-     "orig": "media/R6cPQDe6RB1G.mp3"
+     "captions": [
+      {
+       "start": 0.43,
+       "end": 4.79,
+       "text": "In this video, the narrator describes how furniture"
+      },
+      {
+       "start": 4.79,
+       "end": 10.14,
+       "text": "in the physical space can be used as a classroom."
+      },
+      {
+       "start": 10.39,
+       "end": 15.45,
+       "text": "She says “Sometimes the things we take for granted can be the best math tools to"
+      },
+      {
+       "start": 15.72,
+       "end": 22.76,
+       "text": "help a child learn math concepts.” Look around your space, where do you see math?"
+      }
+     ],
+     "orig": "media/R6cPQDe6RB1G.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -327,8 +695,60 @@
    "audio": [
     {
      "src": "hd/R5mcCykdZocq.mp3",
-     "captions": [],
-     "orig": "media/R5mcCykdZocq.mp3"
+     "captions": [
+      {
+       "start": 0.91,
+       "end": 4.39,
+       "text": "In addition to finding the math in the natural environment and spaces,"
+      },
+      {
+       "start": 4.71,
+       "end": 7.69,
+       "text": "teachers should also be intentional about the spaces they set up."
+      },
+      {
+       "start": 8.2,
+       "end": 10.6,
+       "text": "A good example of this is the math center."
+      },
+      {
+       "start": 11.14,
+       "end": 15.99,
+       "text": "A math center is a space in the classroom devoted to math concepts and may"
+      },
+      {
+       "start": 15.99,
+       "end": 21.76,
+       "text": "include a variety of math manipulatives for counting and sorting, math games,"
+      },
+      {
+       "start": 22.06,
+       "end": 24.45,
+       "text": "math books, and math tools, such as balance scales, graphs and charts."
+      },
+      {
+       "start": 24.81,
+       "end": 29.32,
+       "text": "By setting up a math center, you’re telling children that you think math is"
+      },
+      {
+       "start": 29.32,
+       "end": 32.98,
+       "text": "important and you’re providing a designated space for specialized math materials."
+      },
+      {
+       "start": 33.57,
+       "end": 38.45,
+       "text": "It’s important to note, however, that a math center is in additional to"
+      },
+      {
+       "start": 38.45,
+       "end": 42.96,
+       "text": "multiple math learning opportunities throughout the room not a replacement."
+      }
+     ],
+     "orig": "media/R5mcCykdZocq.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -468,8 +888,70 @@
    "audio": [
     {
      "src": "hd/R6N45y5q1wgW.mp3",
-     "captions": [],
-     "orig": "media/R6N45y5q1wgW.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.18,
+       "text": "Let’s now draw our attention to the second feature of environment– the materials."
+      },
+      {
+       "start": 5.72,
+       "end": 10.27,
+       "text": "The variety, quality, type, and amount of materials you provide for children contribute"
+      },
+      {
+       "start": 10.27,
+       "end": 15.71,
+       "text": "directly to their engagement, exploration, and understandings of early math concepts."
+      },
+      {
+       "start": 16.28,
+       "end": 20.24,
+       "text": "More materials, however, do not necessarily mean more learning."
+      },
+      {
+       "start": 20.73,
+       "end": 25.28,
+       "text": "Selecting and providing classroom materials requires knowledge of how children learn,"
+      },
+      {
+       "start": 25.59,
+       "end": 28.67,
+       "text": "knowledge of and about different uses of materials, and planning for"
+      },
+      {
+       "start": 28.67,
+       "end": 32.73,
+       "text": "how the materials can support your math learning goals for children."
+      },
+      {
+       "start": 33.38,
+       "end": 36.31,
+       "text": "Click on the Math at Home Materials video for an overview"
+      },
+      {
+       "start": 36.31,
+       "end": 39.19,
+       "text": "of how materials can support children’s learning."
+      },
+      {
+       "start": 39.8,
+       "end": 41.81,
+       "text": "Pay attention to the suggestions for math"
+      },
+      {
+       "start": 41.81,
+       "end": 44.97,
+       "text": "materials you already have or can make on your own."
+      },
+      {
+       "start": 45.63,
+       "end": 50.0,
+       "text": "Once you have finished watching the video, exit the site and return to this course."
+      }
+     ],
+     "orig": "media/R6N45y5q1wgW.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -499,8 +981,75 @@
    "audio": [
     {
      "src": "hd/R6SS1DJSV3Ja.mp3",
-     "captions": [],
-     "orig": "media/R6SS1DJSV3Ja.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.67,
+       "text": "Math materials don’t need to be formal."
+      },
+      {
+       "start": 3.08,
+       "end": 6.49,
+       "text": "They can be household items that you re-purpose for teaching math."
+      },
+      {
+       "start": 7.15,
+       "end": 12.87,
+       "text": "When creating materials consider the following: Can children hold, use and manipulate?"
+      },
+      {
+       "start": 13.21,
+       "end": 16.67,
+       "text": "Do they have some meaning and real-world application to children?"
+      },
+      {
+       "start": 17.4,
+       "end": 20.73,
+       "text": "The Kindergartener in the picture is thinking hard"
+      },
+      {
+       "start": 21.0,
+       "end": 23.98,
+       "text": "about fractions, specifically how two halves make whole."
+      },
+      {
+       "start": 24.62,
+       "end": 28.47,
+       "text": "The paper plates make sense to her, she can see how one plate was"
+      },
+      {
+       "start": 28.77,
+       "end": 31.51,
+       "text": "cut in half and she can manipulate the two halves and create a whole."
+      },
+      {
+       "start": 32.1,
+       "end": 34.14,
+       "text": "In addition to creating your own materials think"
+      },
+      {
+       "start": 34.39,
+       "end": 38.09,
+       "text": "about using “found objects” as math materials."
+      },
+      {
+       "start": 38.09,
+       "end": 42.3,
+       "text": "These “found objects” can be rocks, sticks, bottle caps etcetera."
+      },
+      {
+       "start": 42.78,
+       "end": 45.78,
+       "text": "Found objects are wonderful math materials because the"
+      },
+      {
+       "start": 45.78,
+       "end": 49.07,
+       "text": "are often familiar and of interest to the children."
+      }
+     ],
+     "orig": "media/R6SS1DJSV3Ja.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -530,8 +1079,60 @@
    "audio": [
     {
      "src": "hd/R6RN9AS8uDIh.mp3",
-     "captions": [],
-     "orig": "media/R6RN9AS8uDIh.mp3"
+     "captions": [
+      {
+       "start": 0.36,
+       "end": 4.08,
+       "text": "Store purchased materials can also be wonderful math materials."
+      },
+      {
+       "start": 4.62,
+       "end": 10.0,
+       "text": "The best way to evaluate the usefulness and effectiveness of a purchased material is to"
+      },
+      {
+       "start": 10.0,
+       "end": 15.23,
+       "text": "consider how “open-ended” or flexible it is, that is how many different ways can it be used."
+      },
+      {
+       "start": 15.79,
+       "end": 17.85,
+       "text": "Consider the large Duplos in the picture."
+      },
+      {
+       "start": 18.56,
+       "end": 22.01,
+       "text": "They can be used for counting, sorting, building, and so on."
+      },
+      {
+       "start": 22.55,
+       "end": 25.86,
+       "text": "All children can assess the material and enter into the play."
+      },
+      {
+       "start": 26.48,
+       "end": 29.84,
+       "text": "In the picture a toddler is engaged with his much older brother."
+      },
+      {
+       "start": 30.41,
+       "end": 35.14,
+       "text": "The Duplos allow for differentiation, the use can be as simple as dumping"
+      },
+      {
+       "start": 35.14,
+       "end": 39.45,
+       "text": "them out of basket and putting them back in or more complex such as"
+      },
+      {
+       "start": 39.45,
+       "end": 44.27,
+       "text": "building structures that follow patterns or include bridges and enclosures."
+      }
+     ],
+     "orig": "media/R6RN9AS8uDIh.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -560,8 +1161,55 @@
    "audio": [
     {
      "src": "hd/R5x8wcBPScZb.mp3",
-     "captions": [],
-     "orig": "media/R5x8wcBPScZb.mp3"
+     "captions": [
+      {
+       "start": 0.82,
+       "end": 5.43,
+       "text": "The chart above provides a list of recommended materials organized by concept."
+      },
+      {
+       "start": 6.11,
+       "end": 10.75,
+       "text": "This list was adapted from The HighScope Preschool Mathematics curriculum and"
+      },
+      {
+       "start": 10.75,
+       "end": 14.01,
+       "text": "is not at all inclusive of all the materials you may need, but it may help"
+      },
+      {
+       "start": 14.36,
+       "end": 19.16,
+       "text": "you ensure that you have materials to support each of the early math concept."
+      },
+      {
+       "start": 19.74,
+       "end": 23.58,
+       "text": "Notice that some materials support multiple concepts."
+      },
+      {
+       "start": 23.89,
+       "end": 27.41,
+       "text": "For example, small items that children can handle can be"
+      },
+      {
+       "start": 27.41,
+       "end": 30.0,
+       "text": "used for counting, sorting, creating patterns and graphing."
+      },
+      {
+       "start": 30.58,
+       "end": 34.64,
+       "text": "Think how you might use a kitchen timer to teach about"
+      },
+      {
+       "start": 34.64,
+       "end": 37.91,
+       "text": "number versus how it might be used to measure time."
+      }
+     ],
+     "orig": "media/R5x8wcBPScZb.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -591,8 +1239,40 @@
    "audio": [
     {
      "src": "hd/R68zJYK8IP79.mp3",
-     "captions": [],
-     "orig": "media/R68zJYK8IP79.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.66,
+       "text": "The Math at Home BLOG has an entire section devoted to Materials"
+      },
+      {
+       "start": 4.66,
+       "end": 7.13,
+       "text": "and Environments in early childhood education classrooms."
+      },
+      {
+       "start": 7.5,
+       "end": 13.11,
+       "text": "BLOG entries focus on recommended materials, different ways"
+      },
+      {
+       "start": 13.11,
+       "end": 17.69,
+       "text": "use materials, and connecting materials to early math concepts."
+      },
+      {
+       "start": 17.69,
+       "end": 23.75,
+       "text": "Visit the Math at Home BLOG and go to the section on materials and environment."
+      },
+      {
+       "start": 24.29,
+       "end": 28.76,
+       "text": "Search the BLOG for your favorite material and join in on the discussion."
+      }
+     ],
+     "orig": "media/R68zJYK8IP79.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -611,8 +1291,15 @@
    "audio": [
     {
      "src": "hd/R6Bq50LZ2TGq.mp3",
-     "captions": [],
-     "orig": "media/R6Bq50LZ2TGq.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 9.62,
+       "text": "Click on your answer and submit to see if you are correct for question #2."
+      }
+     ],
+     "orig": "media/R6Bq50LZ2TGq.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5maod3yR211.mp3",
@@ -647,8 +1334,15 @@
    "audio": [
     {
      "src": "hd/R6qtF9GduGJc.mp3",
-     "captions": [],
-     "orig": "media/R6qtF9GduGJc.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.36,
+       "text": "Click on your answer and submit to see if you are correct for question #2."
+      }
+     ],
+     "orig": "media/R6qtF9GduGJc.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5maod3yR211.mp3",
@@ -696,8 +1390,100 @@
    "audio": [
     {
      "src": "hd/R6GQ05mlmiPv.mp3",
-     "captions": [],
-     "orig": "media/R6GQ05mlmiPv.mp3"
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 5.23,
+       "text": "Routines are a critical component of high quality early childhood classrooms."
+      },
+      {
+       "start": 5.85,
+       "end": 7.97,
+       "text": "They provide children with emotional stability and"
+      },
+      {
+       "start": 7.97,
+       "end": 11.4,
+       "text": "security and help them to understand expectations."
+      },
+      {
+       "start": 12.05,
+       "end": 14.3,
+       "text": "A sense of security and clear expectations lead to fewer"
+      },
+      {
+       "start": 14.3,
+       "end": 18.51,
+       "text": "behavioral problems and increased rates of child engagement."
+      },
+      {
+       "start": 19.27,
+       "end": 19.96,
+       "text": "In addition, the consistency of the routines sets"
+      },
+      {
+       "start": 20.25,
+       "end": 24.62,
+       "text": "up a predictable sequence of events and order."
+      },
+      {
+       "start": 25.28,
+       "end": 28.35,
+       "text": "The sequence and order you set up through your routines is mathematical."
+      },
+      {
+       "start": 28.84,
+       "end": 32.27,
+       "text": "As children learn the routine, they can predict what will happen next,"
+      },
+      {
+       "start": 32.57,
+       "end": 35.76,
+       "text": "they can tell you the order of the events of the day, and they"
+      },
+      {
+       "start": 35.76,
+       "end": 38.77,
+       "text": "can describe the time of day that certain events will take place."
+      },
+      {
+       "start": 39.57,
+       "end": 42.57,
+       "text": "Even the youngest children can predict a sequence"
+      },
+      {
+       "start": 42.57,
+       "end": 44.33,
+       "text": "of events when they are a part of a daily routine."
+      },
+      {
+       "start": 44.99,
+       "end": 49.01,
+       "text": "Reassuring children about the daily schedule will support these concepts."
+      },
+      {
+       "start": 49.55,
+       "end": 53.47,
+       "text": "Although it seems repetitive to an adult’s ears, saying things like,"
+      },
+      {
+       "start": 53.86,
+       "end": 59.21,
+       "text": "“After we eat, we are going to get ready for our naps, and after our naps,"
+      },
+      {
+       "start": 59.72,
+       "end": 62.23,
+       "text": "we are going to go outside,” is reassuring to young children and"
+      },
+      {
+       "start": 62.23,
+       "end": 66.17,
+       "text": "helps them understand sequencing, an important early math concept."
+      }
+     ],
+     "orig": "media/R6GQ05mlmiPv.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -729,8 +1515,45 @@
    "audio": [
     {
      "src": "hd/R6jbAVYcTLxo.mp3",
-     "captions": [],
-     "orig": "media/R6jbAVYcTLxo.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.32,
+       "text": "Routines are also one of the most authentic ways to directly teach any concept."
+      },
+      {
+       "start": 2.7,
+       "end": 8.04,
+       "text": "Children can often easily see the meaning and application of the math in the routine."
+      },
+      {
+       "start": 8.45,
+       "end": 10.66,
+       "text": "In the routines video from the Math at Home site, the narrator provides several"
+      },
+      {
+       "start": 10.66,
+       "end": 14.08,
+       "text": "specific examples of how you can teach specific math concepts within the daily"
+      },
+      {
+       "start": 14.08,
+       "end": 17.67,
+       "text": "routines of entry and exit from the classroom, snack time, choice time and others."
+      },
+      {
+       "start": 17.67,
+       "end": 20.04,
+       "text": "She also provides examples for using math tools in the"
+      },
+      {
+       "start": 20.04,
+       "end": 22.85,
+       "text": "classroom such as clock timers and calendars in daily routines ."
+      }
+     ],
+     "orig": "media/R6jbAVYcTLxo.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5XXjzdSErzC.mp3",
@@ -765,8 +1588,65 @@
    "audio": [
     {
      "src": "hd/R6XiYyOAfHRG.mp3",
-     "captions": [],
-     "orig": "media/R6XiYyOAfHRG.mp3"
+     "captions": [
+      {
+       "start": 1.18,
+       "end": 4.63,
+       "text": "Almost any part of the day can become routinized for young children and"
+      },
+      {
+       "start": 4.93,
+       "end": 9.02,
+       "text": "then any routine can include the teaching of specific math concepts."
+      },
+      {
+       "start": 9.52,
+       "end": 11.04,
+       "text": "Consider clean-up time."
+      },
+      {
+       "start": 11.37,
+       "end": 13.64,
+       "text": "Where and how children put away materials"
+      },
+      {
+       "start": 13.64,
+       "end": 16.31,
+       "text": "includes activities such as sorting and matching."
+      },
+      {
+       "start": 16.88,
+       "end": 20.88,
+       "text": "Or a routine at rest time could include counting, perhaps the teacher"
+      },
+      {
+       "start": 20.88,
+       "end": 24.84,
+       "text": "might quietly count backwards from 100 to calm children down each day."
+      },
+      {
+       "start": 25.29,
+       "end": 29.17,
+       "text": "Snack and mealtimes provide endless opportunities for math routines."
+      },
+      {
+       "start": 29.65,
+       "end": 33.64,
+       "text": "Consider the routine in the picture where children select what kind of"
+      },
+      {
+       "start": 33.64,
+       "end": 38.93,
+       "text": "milk they want at lunch or whether or not they brought a lunch from home."
+      },
+      {
+       "start": 39.22,
+       "end": 41.13,
+       "text": "From this routine children can count and compare."
+      }
+     ],
+     "orig": "media/R6XiYyOAfHRG.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -795,8 +1675,35 @@
    "audio": [
     {
      "src": "hd/R5bZiN30Mr2v.mp3",
-     "captions": [],
-     "orig": "media/R5bZiN30Mr2v.mp3"
+     "captions": [
+      {
+       "start": 1.15,
+       "end": 3.42,
+       "text": "In this video, a child is our expert."
+      },
+      {
+       "start": 4.03,
+       "end": 6.99,
+       "text": "Listen to how he explains the “math” in taking attendance."
+      },
+      {
+       "start": 7.58,
+       "end": 14.15,
+       "text": "How does this routine exemplify the idea of making math meaningful to children?"
+      },
+      {
+       "start": 14.4,
+       "end": 20.02,
+       "text": "What additional math related questions might you add to this conversation?"
+      },
+      {
+       "start": 20.36,
+       "end": 23.66,
+       "text": "Click on the link to view the video."
+      }
+     ],
+     "orig": "media/R5bZiN30Mr2v.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -825,8 +1732,100 @@
    "audio": [
     {
      "src": "hd/R6fM1Tk9ZeaD.mp3",
-     "captions": [],
-     "orig": "media/R6fM1Tk9ZeaD.mp3"
+     "captions": [
+      {
+       "start": 1.14,
+       "end": 2.74,
+       "text": "Lets visit the Math at Home site."
+      },
+      {
+       "start": 3.32,
+       "end": 4.67,
+       "text": "In the previous courses you may have reviewed"
+      },
+      {
+       "start": 5.17,
+       "end": 8.26,
+       "text": "several math lessons focusing on different concepts."
+      },
+      {
+       "start": 8.93,
+       "end": 13.03,
+       "text": "In the Math Processes course, you looked through the infant"
+      },
+      {
+       "start": 13.03,
+       "end": 15.18,
+       "text": "lessons that focus on routines such as mealtime and diapering."
+      },
+      {
+       "start": 15.79,
+       "end": 20.98,
+       "text": "The purpose of that activity was to consider how the lesson may make an"
+      },
+      {
+       "start": 21.26,
+       "end": 26.81,
+       "text": "explicit connection for babies between typical routines and math concepts."
+      },
+      {
+       "start": 27.13,
+       "end": 30.16,
+       "text": "This time review the routine based lesson plans to"
+      },
+      {
+       "start": 30.62,
+       "end": 31.36,
+       "text": "create your own lessons based on your daily routines."
+      },
+      {
+       "start": 31.69,
+       "end": 36.13,
+       "text": "For example, using the math at home lesson plan template,"
+      },
+      {
+       "start": 36.65,
+       "end": 37.42,
+       "text": "what would be your lesson for snack time?"
+      },
+      {
+       "start": 37.74,
+       "end": 43.4,
+       "text": "Specifically, what math concepts might be addressed at snack time (for example,"
+      },
+      {
+       "start": 43.89,
+       "end": 48.44,
+       "text": "more or less), how will you engage the children, that is what questions"
+      },
+      {
+       "start": 48.79,
+       "end": 51.8,
+       "text": "might you ask to help children understand concept of more and less?"
+      },
+      {
+       "start": 52.35,
+       "end": 53.66,
+       "text": "What materials might you need?"
+      },
+      {
+       "start": 54.13,
+       "end": 56.4,
+       "text": "Make your own lesson plan template for routines."
+      },
+      {
+       "start": 56.97,
+       "end": 60.23,
+       "text": "Keep the same daily routine, for example snack,"
+      },
+      {
+       "start": 60.23,
+       "end": 64.26,
+       "text": "but see how you might vary the concept taught from week to week."
+      }
+     ],
+     "orig": "media/R6fM1Tk9ZeaD.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -847,8 +1846,40 @@
    "audio": [
     {
      "src": "hd/R6bpqdbg9dKg.mp3",
-     "captions": [],
-     "orig": "media/R6bpqdbg9dKg.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 1.67,
+       "text": "Congratulations."
+      },
+      {
+       "start": 1.94,
+       "end": 3.99,
+       "text": "You have almost completed this module."
+      },
+      {
+       "start": 4.25,
+       "end": 8.17,
+       "text": "In order to receive your certificate you will need to complete the final quiz."
+      },
+      {
+       "start": 8.73,
+       "end": 14.65,
+       "text": "The final quiz consists of questions related to the topics discussed in this module."
+      },
+      {
+       "start": 14.92,
+       "end": 16.62,
+       "text": "When you finish the quiz, complete the course evaluation"
+      },
+      {
+       "start": 16.91,
+       "end": 21.42,
+       "text": "We hope you have enjoyed this module about Patterns."
+      }
+     ],
+     "orig": "media/R6bpqdbg9dKg.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []

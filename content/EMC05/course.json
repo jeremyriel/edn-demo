@@ -27,8 +27,20 @@
    "audio": [
     {
      "src": "hd/R6RIEUSftPJK.mp3",
-     "captions": [],
-     "orig": "media/R6RIEUSftPJK.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.37,
+       "text": "May I have your attention please."
+      },
+      {
+       "start": 2.7,
+       "end": 10.6,
+       "text": "Before you begin, make sure your sound is ON and your volume is Up."
+      }
+     ],
+     "orig": "media/R6RIEUSftPJK.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -57,8 +69,20 @@
    "audio": [
     {
      "src": "hd/R5hyBOORs5WO.mp3",
-     "captions": [],
-     "orig": "media/R5hyBOORs5WO.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.53,
+       "text": "Math at Home is brought to you by a generous donation from the Chicago Mercantile"
+      },
+      {
+       "start": 5.53,
+       "end": 11.05,
+       "text": "Exchange Group Foundation and support from the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/R5hyBOORs5WO.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -106,8 +130,70 @@
    "audio": [
     {
      "src": "hd/R6clNMVKJguq.mp3",
-     "captions": [],
-     "orig": "media/R6clNMVKJguq.mp3"
+     "captions": [
+      {
+       "start": 0.36,
+       "end": 4.74,
+       "text": "Welcome to Math at Home’s early childhood professional development program."
+      },
+      {
+       "start": 4.74,
+       "end": 8.59,
+       "text": "My name is Jennifer Asimow, and I will be your facilitator for this course."
+      },
+      {
+       "start": 9.22,
+       "end": 12.78,
+       "text": "Measure for Measure is the fifth course in an eight-part series"
+      },
+      {
+       "start": 12.78,
+       "end": 16.48,
+       "text": "designed to support math competencies in teachers of young children."
+      },
+      {
+       "start": 17.15,
+       "end": 19.96,
+       "text": "This course is divided into sections with opportunities"
+      },
+      {
+       "start": 19.96,
+       "end": 22.92,
+       "text": "for you to review the material and check for understanding."
+      },
+      {
+       "start": 23.38,
+       "end": 26.16,
+       "text": "At the end, there is a short, self-correcting quiz."
+      },
+      {
+       "start": 26.63,
+       "end": 29.7,
+       "text": "Once you pass the quiz, you will receive your certificate"
+      },
+      {
+       "start": 29.7,
+       "end": 32.7,
+       "text": "of completion and you can move on to Course #6."
+      },
+      {
+       "start": 33.04,
+       "end": 36.17,
+       "text": "Take moment now to get some paper and something to write with as"
+      },
+      {
+       "start": 36.17,
+       "end": 38.98,
+       "text": "you might want to take notes as you move through the program."
+      },
+      {
+       "start": 39.41,
+       "end": 42.88,
+       "text": "These will also help you complete the quiz at the end."
+      }
+     ],
+     "orig": "media/R6clNMVKJguq.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -137,8 +223,65 @@
    "audio": [
     {
      "src": "hd/R6ZBlBKJesT6.mp3",
-     "captions": [],
-     "orig": "media/R6ZBlBKJesT6.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 6.63,
+       "text": "Measurement is defined as finding a number that shows the size or quantity of something."
+      },
+      {
+       "start": 6.95,
+       "end": 10.29,
+       "text": "In most real – world circumstances, we measure things to find the"
+      },
+      {
+       "start": 10.29,
+       "end": 14.46,
+       "text": "length, area, volume, mass, temperature, or time of something."
+      },
+      {
+       "start": 14.46,
+       "end": 16.49,
+       "text": "Remember, these are called attributes."
+      },
+      {
+       "start": 16.83,
+       "end": 21.86,
+       "text": "We have chosen Measurement as the focus of this course because this is a"
+      },
+      {
+       "start": 21.86,
+       "end": 27.96,
+       "text": "mathematical skill that children will use nearly everyday of their lives."
+      },
+      {
+       "start": 28.26,
+       "end": 31.62,
+       "text": "They will learn to tell time, have their feet measured to buy new shoes,"
+      },
+      {
+       "start": 31.62,
+       "end": 36.73,
+       "text": "calculate the size of their bedroom to see if they have room for a new desk,"
+      },
+      {
+       "start": 36.73,
+       "end": 40.62,
+       "text": "and check out the thermometer to determine if they need to wear a warm coat."
+      },
+      {
+       "start": 41.11,
+       "end": 46.15,
+       "text": "The study of measurement is a natural fit in any early childhood"
+      },
+      {
+       "start": 46.15,
+       "end": 49.85,
+       "text": "environment as young children love to make comparisons."
+      }
+     ],
+     "orig": "media/R6ZBlBKJesT6.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -157,8 +300,95 @@
    "audio": [
     {
      "src": "hd/R6QmfGcIFVD5.mp3",
-     "captions": [],
-     "orig": "media/R6QmfGcIFVD5.mp3"
+     "captions": [
+      {
+       "start": 0.77,
+       "end": 5.45,
+       "text": "Once you have completed the course, Measure by Measure, you will be able to."
+      },
+      {
+       "start": 5.45,
+       "end": 5.75,
+       "text": "1."
+      },
+      {
+       "start": 5.57,
+       "end": 9.21,
+       "text": "Define measurement and how it fits into the early childhood curriculum."
+      },
+      {
+       "start": 9.52,
+       "end": 10.06,
+       "text": "2."
+      },
+      {
+       "start": 10.06,
+       "end": 13.44,
+       "text": "Differentiate between standard and nonstandard units of"
+      },
+      {
+       "start": 13.44,
+       "end": 16.7,
+       "text": "measure and how they can be used with young children."
+      },
+      {
+       "start": 16.7,
+       "end": 17.0,
+       "text": "3."
+      },
+      {
+       "start": 16.82,
+       "end": 21.61,
+       "text": "Describe the developmental trajectory of measurement skills in young children."
+      },
+      {
+       "start": 21.61,
+       "end": 21.91,
+       "text": "4."
+      },
+      {
+       "start": 21.74,
+       "end": 24.91,
+       "text": "Choose and use appropriate tools for measurement."
+      },
+      {
+       "start": 25.3,
+       "end": 25.6,
+       "text": "5."
+      },
+      {
+       "start": 24.87,
+       "end": 29.67,
+       "text": "Plan for supporting measurement activities in the classroom."
+      },
+      {
+       "start": 30.32,
+       "end": 33.29,
+       "text": "At certain points in this course, you will have an opportunity to Check Yo ur"
+      },
+      {
+       "start": 33.29,
+       "end": 38.54,
+       "text": "Understandings by answering a few questions based on the content that has been covered."
+      },
+      {
+       "start": 39.2,
+       "end": 42.33,
+       "text": "If you struggle with any of these questions, you can go back"
+      },
+      {
+       "start": 42.33,
+       "end": 46.33,
+       "text": "over the content as many times as needed until you feel confident"
+      },
+      {
+       "start": 46.33,
+       "end": 49.77,
+       "text": "that you have met the learning outcomes for this course."
+      }
+     ],
+     "orig": "media/R6QmfGcIFVD5.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -189,8 +419,55 @@
    "audio": [
     {
      "src": "hd/R5WdiPXab8HP.mp3",
-     "captions": [],
-     "orig": "media/R5WdiPXab8HP.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.94,
+       "text": "The early childhood classroom is the perfect place for"
+      },
+      {
+       "start": 3.94,
+       "end": 8.09,
+       "text": "young children to explore measurement in meaningful ways."
+      },
+      {
+       "start": 8.09,
+       "end": 10.9,
+       "text": "They learn to measure when given actual objects to explore."
+      },
+      {
+       "start": 11.34,
+       "end": 17.93,
+       "text": "They then compare those objects to standard or nonstandard units of measure."
+      },
+      {
+       "start": 17.93,
+       "end": 22.23,
+       "text": "Appropriate measurement activities are found naturally when"
+      },
+      {
+       "start": 23.0,
+       "end": 26.22,
+       "text": "children are problem-solving and using other mathematical skills."
+      },
+      {
+       "start": 26.53,
+       "end": 31.7,
+       "text": "Click on the video link to watch a short video about Measurement."
+      },
+      {
+       "start": 31.7,
+       "end": 35.71,
+       "text": "Notice the examples the narrator provides about ways to"
+      },
+      {
+       "start": 35.71,
+       "end": 39.57,
+       "text": "introduce the measurement of length, time and weight."
+      }
+     ],
+     "orig": "media/R5WdiPXab8HP.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -235,8 +512,65 @@
    "audio": [
     {
      "src": "hd/R5baaaNI8a9V.mp3",
-     "captions": [],
-     "orig": "media/R5baaaNI8a9V.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.18,
+       "text": "Adults nearly always use standard units of measurement to describe attributes."
+      },
+      {
+       "start": 5.18,
+       "end": 10.57,
+       "text": "Imagine if gas stations used variable ways of measuring gasoline and one customer"
+      },
+      {
+       "start": 10.57,
+       "end": 15.62,
+       "text": "received a bucketful of gasoline for a dollar and another received a mugful."
+      },
+      {
+       "start": 15.62,
+       "end": 17.36,
+       "text": "That wouldn’t be fair at all."
+      },
+      {
+       "start": 17.76,
+       "end": 23.07,
+       "text": "Standard units of measurement are agreed upon units and are universally understood."
+      },
+      {
+       "start": 23.07,
+       "end": 26.96,
+       "text": "A mile is a mile is a mile no matter where you are in the world."
+      },
+      {
+       "start": 27.4,
+       "end": 31.91,
+       "text": "Non-standard units are informal and vary from situation to situation."
+      },
+      {
+       "start": 31.91,
+       "end": 35.43,
+       "text": "For example, you can measure the width of a card with"
+      },
+      {
+       "start": 35.43,
+       "end": 39.09,
+       "text": "paper clips, but the length of paper clips is variable."
+      },
+      {
+       "start": 39.09,
+       "end": 43.34,
+       "text": "So one paper clip is not necessarily the same length as another."
+      },
+      {
+       "start": 43.34,
+       "end": 47.06,
+       "text": "Therefore, as a unit of measure, it is not standardized."
+      }
+     ],
+     "orig": "media/R5baaaNI8a9V.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -275,8 +609,20 @@
    "audio": [
     {
      "src": "hd/R5jBbVvupeza.mp3",
-     "captions": [],
-     "orig": "media/R5jBbVvupeza.mp3"
+     "captions": [
+      {
+       "start": 0.28,
+       "end": 9.6,
+       "text": "Click on the second video to watch two early childhood professionals discuss Standard vs."
+      },
+      {
+       "start": 9.6,
+       "end": 13.16,
+       "text": "Non Standard Units of Measurement."
+      }
+     ],
+     "orig": "media/R5jBbVvupeza.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -295,8 +641,30 @@
    "audio": [
     {
      "src": "hd/R6rI5zk41Mlm.mp3",
-     "captions": [],
-     "orig": "media/R6rI5zk41Mlm.mp3"
+     "captions": [
+      {
+       "start": 0.91,
+       "end": 3.42,
+       "text": "Here is our first Check for Understanding."
+      },
+      {
+       "start": 3.83,
+       "end": 7.07,
+       "text": "There are 3 multiple choice questions that make up this check."
+      },
+      {
+       "start": 7.63,
+       "end": 12.16,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      },
+      {
+       "start": 12.16,
+       "end": 16.11,
+       "text": "Once you have answered all 3 questions correctly, you can move on."
+      }
+     ],
+     "orig": "media/R6rI5zk41Mlm.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5X4whS2z0hK.mp3",
@@ -357,8 +725,15 @@
    "audio": [
     {
      "src": "hd/R5lFCyIMEkxb.mp3",
-     "captions": [],
-     "orig": "media/R5lFCyIMEkxb.mp3"
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 7.4,
+       "text": "Here is the third question in our first Check for Understanding."
+      }
+     ],
+     "orig": "media/R5lFCyIMEkxb.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R64rvULcSdAq.mp3",
@@ -399,8 +774,45 @@
    "audio": [
     {
      "src": "hd/R5ZXMRT8qqm8.mp3",
-     "captions": [],
-     "orig": "media/R5ZXMRT8qqm8.mp3"
+     "captions": [
+      {
+       "start": 0.55,
+       "end": 5.04,
+       "text": "In this video, two teachers are exploring quantity with two sets of children."
+      },
+      {
+       "start": 5.6,
+       "end": 8.52,
+       "text": "Both are trying to answer the question, “Which holds more?” See how the teachers"
+      },
+      {
+       "start": 8.99,
+       "end": 14.06,
+       "text": "encourage the children to play with the measuring tools before they discuss them."
+      },
+      {
+       "start": 14.63,
+       "end": 18.02,
+       "text": "Rather than trying to determine how much liquid each one hold, the children are"
+      },
+      {
+       "start": 18.29,
+       "end": 22.85,
+       "text": "investigating the measurement through comparisons; such as which one is bigger."
+      },
+      {
+       "start": 23.54,
+       "end": 28.47,
+       "text": "Watch how the teacher in the second classroom also uses hand gestures to"
+      },
+      {
+       "start": 28.47,
+       "end": 32.83,
+       "text": "reinforce the mathematical vocabulary with her English language learners."
+      }
+     ],
+     "orig": "media/R5ZXMRT8qqm8.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": [],
@@ -442,8 +854,45 @@
    "audio": [
     {
      "src": "hd/R5Xn6AiMN5yo.mp3",
-     "captions": [],
-     "orig": "media/R5Xn6AiMN5yo.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.9,
+       "text": "In the early years, most linear measurement takes place in 1-dimension."
+      },
+      {
+       "start": 4.9,
+       "end": 10.97,
+       "text": "That means that children are not thinking about the length and the width of an object so"
+      },
+      {
+       "start": 10.97,
+       "end": 17.26,
+       "text": "they can calculate the area, they are primarily measuring just the length or one dimension."
+      },
+      {
+       "start": 17.26,
+       "end": 20.57,
+       "text": "This begins with simple comparisons of 2 objects"
+      },
+      {
+       "start": 20.57,
+       "end": 24.02,
+       "text": "to determine which is longer and which is shorter."
+      },
+      {
+       "start": 24.02,
+       "end": 28.44,
+       "text": "Eventually, children will use a third object to measure by lying"
+      },
+      {
+       "start": 28.44,
+       "end": 33.13,
+       "text": "units end to end, or repeatedly using the same object over and over."
+      }
+     ],
+     "orig": "media/R5Xn6AiMN5yo.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -468,8 +917,50 @@
    "audio": [
     {
      "src": "hd/R5okPBScleyi.mp3",
-     "captions": [],
-     "orig": "media/R5okPBScleyi.mp3"
+     "captions": [
+      {
+       "start": 0.5,
+       "end": 4.11,
+       "text": "This method describes one approach to use with children"
+      },
+      {
+       "start": 4.11,
+       "end": 6.68,
+       "text": "when they are faced with a measurement problem."
+      },
+      {
+       "start": 7.0,
+       "end": 9.75,
+       "text": "First they need to choose an appropriate unit of measure."
+      },
+      {
+       "start": 10.11,
+       "end": 15.4,
+       "text": "For example, you wouldn’t use paper clips to measure the length"
+      },
+      {
+       "start": 15.66,
+       "end": 18.04,
+       "text": "of a classroom but you might to measure the width of a table."
+      },
+      {
+       "start": 18.44,
+       "end": 24.89,
+       "text": "Second, have the children use the units to measure without leaving spaces or overlapping."
+      },
+      {
+       "start": 24.89,
+       "end": 28.04,
+       "text": "Third, the children count the units and if there"
+      },
+      {
+       "start": 28.04,
+       "end": 31.25,
+       "text": "is any space leftover, decide what to do with it."
+      }
+     ],
+     "orig": "media/R5okPBScleyi.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -500,8 +991,55 @@
    "audio": [
     {
      "src": "hd/R63YyHvRQfwc.mp3",
-     "captions": [],
-     "orig": "media/R63YyHvRQfwc.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 0.45,
+       "text": "When planning to implement this type of approach (or a similar approach) to help promote"
+      },
+      {
+       "start": 0.92,
+       "end": 2.62,
+       "text": "children’s development of measurement skills, there are several issues to consider."
+      },
+      {
+       "start": 2.95,
+       "end": 6.09,
+       "text": "For example, choosing the appropriate unit requires being aware of whether you are engaging"
+      },
+      {
+       "start": 6.54,
+       "end": 7.1,
+       "text": "the children in physical (direct) measurement or non-physical (indirect) measurement."
+      },
+      {
+       "start": 7.45,
+       "end": 8.23,
+       "text": "It is also important to consider (and plan for) the types of difficulties"
+      },
+      {
+       "start": 8.23,
+       "end": 10.67,
+       "text": "that young children tend to have with specific measurement concepts."
+      },
+      {
+       "start": 11.19,
+       "end": 11.49,
+       "text": "Examples include, difficulties that children may have discerning measures on a continuous scale,"
+      },
+      {
+       "start": 11.45,
+       "end": 13.28,
+       "text": "distinguishing the appearance of objects, and distinguishing between different measurement units,"
+      },
+      {
+       "start": 14.66,
+       "end": 14.96,
+       "text": "including switching from non-standard units of measure to standard units."
+      }
+     ],
+     "orig": "media/R63YyHvRQfwc.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -527,8 +1065,85 @@
    "audio": [
     {
      "src": "hd/R6m08lqq1g3M.mp3",
-     "captions": [],
-     "orig": "media/R6m08lqq1g3M.mp3"
+     "captions": [
+      {
+       "start": 0.37,
+       "end": 3.81,
+       "text": "It is important to note that some measurement is done"
+      },
+      {
+       "start": 3.81,
+       "end": 6.56,
+       "text": "directly as units are applied to the object itself."
+      },
+      {
+       "start": 6.93,
+       "end": 11.01,
+       "text": "This is true when we stand on a scale and the scale measures"
+      },
+      {
+       "start": 11.01,
+       "end": 14.32,
+       "text": "how much we weigh or when we use a measuring cup to bake a cake."
+      },
+      {
+       "start": 14.82,
+       "end": 18.93,
+       "text": "However, other types of measurement are used indirectly as"
+      },
+      {
+       "start": 18.93,
+       "end": 22.02,
+       "text": "the attribute they are measuring is not a physical one."
+      },
+      {
+       "start": 22.27,
+       "end": 26.51,
+       "text": "Cost is not a physical property of an object, there is nothing"
+      },
+      {
+       "start": 26.51,
+       "end": 29.73,
+       "text": "inherent in an item that tells us how to measure its worth."
+      },
+      {
+       "start": 30.17,
+       "end": 34.83,
+       "text": "It is an indirect measure of many factors, including fluctuations in the economy."
+      },
+      {
+       "start": 35.14,
+       "end": 38.64,
+       "text": "We measure the passage of time rather than time"
+      },
+      {
+       "start": 38.64,
+       "end": 41.33,
+       "text": "itself which is another type of indirect measurement."
+      },
+      {
+       "start": 42.01,
+       "end": 46.88,
+       "text": "For these reasons, the measurement of physical properties is more concrete"
+      },
+      {
+       "start": 46.88,
+       "end": 50.3,
+       "text": "and therefore a better choice for young children’s explorations.."
+      },
+      {
+       "start": 50.7,
+       "end": 54.15,
+       "text": "Begin with physical measurement, and attributes"
+      },
+      {
+       "start": 54.15,
+       "end": 57.0,
+       "text": "that can be seen or felt easily by children."
+      }
+     ],
+     "orig": "media/R6m08lqq1g3M.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -560,8 +1175,50 @@
    "audio": [
     {
      "src": "hd/R6XzxBB8yeDa.mp3",
-     "captions": [],
-     "orig": "media/R6XzxBB8yeDa.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.27,
+       "text": "Young children love to solve problems."
+      },
+      {
+       "start": 2.27,
+       "end": 5.64,
+       "text": "They like to answer questions about “how many?” especially if they"
+      },
+      {
+       "start": 5.92,
+       "end": 10.12,
+       "text": "have become competent counters and have a secure sense of number."
+      },
+      {
+       "start": 10.57,
+       "end": 13.49,
+       "text": "If you ask the children, “How many glue sticks are in the"
+      },
+      {
+       "start": 13.49,
+       "end": 16.33,
+       "text": "box?” many children will volunteer their counting skills."
+      },
+      {
+       "start": 16.76,
+       "end": 21.24,
+       "text": "Weighing the box of glue sticks requires children to look at numbers on a"
+      },
+      {
+       "start": 21.24,
+       "end": 26.52,
+       "text": "scale that are continuous and determine which number represents the weight."
+      },
+      {
+       "start": 27.21,
+       "end": 27.51,
+       "text": "This can be very difficult."
+      }
+     ],
+     "orig": "media/R6XzxBB8yeDa.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -593,8 +1250,40 @@
    "audio": [
     {
      "src": "hd/R6Yv01jp8BFg.mp3",
-     "captions": [],
-     "orig": "media/R6Yv01jp8BFg.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.89,
+       "text": "Measurement is also difficult for the young child because of"
+      },
+      {
+       "start": 3.89,
+       "end": 8.78,
+       "text": "an inability to conserve length, size, amount, or quantity."
+      },
+      {
+       "start": 9.1,
+       "end": 13.23,
+       "text": "A tall glass of water looks like more to a child than a short and wide bowl of water."
+      },
+      {
+       "start": 13.23,
+       "end": 17.19,
+       "text": "Since appearances are tricky, measurement can also be tricky."
+      },
+      {
+       "start": 17.19,
+       "end": 22.31,
+       "text": "Think back to the video where the children are exploring “Which Holds More?” It"
+      },
+      {
+       "start": 22.31,
+       "end": 27.37,
+       "text": "is clear that they are confused by the appearance of the cups and the bottles."
+      }
+     ],
+     "orig": "media/R6Yv01jp8BFg.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -626,8 +1315,25 @@
    "audio": [
     {
      "src": "hd/R5x2lWLbWptX.mp3",
-     "captions": [],
-     "orig": "media/R5x2lWLbWptX.mp3"
+     "captions": [
+      {
+       "start": 0.41,
+       "end": 4.42,
+       "text": "In addition to being fooled by the appearance of the objects themselves,"
+      },
+      {
+       "start": 4.68,
+       "end": 10.22,
+       "text": "young children may also be fooled by the look of the units of measure."
+      },
+      {
+       "start": 10.22,
+       "end": 14.23,
+       "text": "Many small units look like “more” than fewer larger units."
+      }
+     ],
+     "orig": "media/R5x2lWLbWptX.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -649,8 +1355,35 @@
    "audio": [
     {
      "src": "hd/R63kDXSjfkoc.mp3",
-     "captions": [],
-     "orig": "media/R63kDXSjfkoc.mp3"
+     "captions": [
+      {
+       "start": 0.36,
+       "end": 4.05,
+       "text": "It is very important for teachers to take their time with"
+      },
+      {
+       "start": 4.05,
+       "end": 8.16,
+       "text": "measurement and not jump in to standard units of measure too quickly."
+      },
+      {
+       "start": 8.41,
+       "end": 13.53,
+       "text": "Using the preschool years to solidify children’s understandings of measurement vocabulary,"
+      },
+      {
+       "start": 13.85,
+       "end": 19.84,
+       "text": "practicing with non standard units of measurement, and playing with measurement tools"
+      },
+      {
+       "start": 19.84,
+       "end": 25.47,
+       "text": "will be far more useful in the long run than jumping in to rulers and scales too early."
+      }
+     ],
+     "orig": "media/R63kDXSjfkoc.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -670,8 +1403,25 @@
    "audio": [
     {
      "src": "hd/R6FSptZdUMRA.mp3",
-     "captions": [],
-     "orig": "media/R6FSptZdUMRA.mp3"
+     "captions": [
+      {
+       "start": 0.43,
+       "end": 2.79,
+       "text": "Here is your fourth Check for Understanding."
+      },
+      {
+       "start": 3.74,
+       "end": 4.67,
+       "text": "Each of these statements is either True or False."
+      },
+      {
+       "start": 4.67,
+       "end": 7.96,
+       "text": "Read each statement and choose your answer by clicking on your response."
+      }
+     ],
+     "orig": "media/R6FSptZdUMRA.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R68ZPL4BGRLo.mp3",
@@ -772,8 +1522,45 @@
    "audio": [
     {
      "src": "hd/R6QG5eoOeUYe.mp3",
-     "captions": [],
-     "orig": "media/R6QG5eoOeUYe.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.39,
+       "text": "This chart provides some basic ways teachers can support the development"
+      },
+      {
+       "start": 4.39,
+       "end": 8.71,
+       "text": "of key concepts and skills in the area of measurement in the classroom."
+      },
+      {
+       "start": 8.71,
+       "end": 13.59,
+       "text": "You can see that one of the best ways to support young children’s understandings"
+      },
+      {
+       "start": 13.59,
+       "end": 18.4,
+       "text": "is through the use of “measurement vocabulary.” Asking questions of comparison,"
+      },
+      {
+       "start": 18.4,
+       "end": 22.73,
+       "text": "providing plentiful opportunities for play in the water and sand table,"
+      },
+      {
+       "start": 22.73,
+       "end": 27.12,
+       "text": "discussing the outside temperature in ways that engage children are just"
+      },
+      {
+       "start": 27.12,
+       "end": 31.56,
+       "text": "a few of they ways that you can provide a “measurement rich” environment."
+      }
+     ],
+     "orig": "media/R6QG5eoOeUYe.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -805,8 +1592,40 @@
    "audio": [
     {
      "src": "hd/R5m0GAXoXZO1.mp3",
-     "captions": [],
-     "orig": "media/R5m0GAXoXZO1.mp3"
+     "captions": [
+      {
+       "start": 0.72,
+       "end": 5.86,
+       "text": "In this classroom, the children were talking about who was tallest and who was shortest."
+      },
+      {
+       "start": 6.2,
+       "end": 8.49,
+       "text": "The teacher suggested they measure one another."
+      },
+      {
+       "start": 8.85,
+       "end": 11.94,
+       "text": "She also suggested they use blocks as their measurement tool."
+      },
+      {
+       "start": 12.33,
+       "end": 16.25,
+       "text": "At first, some of the children struggled with laying the blocks"
+      },
+      {
+       "start": 16.25,
+       "end": 18.65,
+       "text": "end to end as well as where to place the first block, but after"
+      },
+      {
+       "start": 18.98,
+       "end": 23.74,
+       "text": "a few children successfully figured it out, the rest followed."
+      }
+     ],
+     "orig": "media/R5m0GAXoXZO1.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -838,8 +1657,30 @@
    "audio": [
     {
      "src": "hd/R5j55ctQXCL1.mp3",
-     "captions": [],
-     "orig": "media/R5j55ctQXCL1.mp3"
+     "captions": [
+      {
+       "start": 0.61,
+       "end": 4.2,
+       "text": "This activity took place during free choice time,"
+      },
+      {
+       "start": 4.2,
+       "end": 6.2,
+       "text": "after the teacher read The Cat in the Hat."
+      },
+      {
+       "start": 6.64,
+       "end": 12.7,
+       "text": "The teacher recreated the hats from the book in a few sizes and set up the"
+      },
+      {
+       "start": 12.7,
+       "end": 18.13,
+       "text": "math table so the children could measure the hats using small unit blocks."
+      }
+     ],
+     "orig": "media/R5j55ctQXCL1.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -870,8 +1711,45 @@
    "audio": [
     {
      "src": "hd/R5jSpNnZGYR6.mp3",
-     "captions": [],
-     "orig": "media/R5jSpNnZGYR6.mp3"
+     "captions": [
+      {
+       "start": 0.39,
+       "end": 4.21,
+       "text": "The children in this classroom were playing with the Unifix cubes,"
+      },
+      {
+       "start": 4.21,
+       "end": 6.81,
+       "text": "trying to see who could make the longest rod."
+      },
+      {
+       "start": 6.81,
+       "end": 11.6,
+       "text": "Together they decided to see if they had enough Unifix Cubes to span the classroom."
+      },
+      {
+       "start": 11.6,
+       "end": 14.78,
+       "text": "They worked together attaching all of the Unifix Cubes."
+      },
+      {
+       "start": 14.78,
+       "end": 18.48,
+       "text": "Although the connected cubes did not make it all the way across,"
+      },
+      {
+       "start": 18.48,
+       "end": 21.83,
+       "text": "the children were very excited to talk about how many more"
+      },
+      {
+       "start": 21.83,
+       "end": 25.35,
+       "text": "they would need to get an exact measurement of the classroom."
+      }
+     ],
+     "orig": "media/R5jSpNnZGYR6.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -903,8 +1781,60 @@
    "audio": [
     {
      "src": "hd/R6Q8bgT7WHC0.mp3",
-     "captions": [],
-     "orig": "media/R6Q8bgT7WHC0.mp3"
+     "captions": [
+      {
+       "start": 1.09,
+       "end": 6.37,
+       "text": "In this video, the children are playing “shoe store.” The housekeeping area has been"
+      },
+      {
+       "start": 6.37,
+       "end": 10.47,
+       "text": "set up so that children can measure feet and choose shoes that match the correct size."
+      },
+      {
+       "start": 11.07,
+       "end": 16.42,
+       "text": "This fantasy play experience is one that children can readily relate to as"
+      },
+      {
+       "start": 16.42,
+       "end": 21.07,
+       "text": "many children have had their feet measured when they buy new shoes and the"
+      },
+      {
+       "start": 21.07,
+       "end": 25.9,
+       "text": "teacher has created a tool to measure the feet that resembles the real thing."
+      },
+      {
+       "start": 25.9,
+       "end": 31.24,
+       "text": "In addition to measuring, the children use other mathematical skills during the play."
+      },
+      {
+       "start": 31.24,
+       "end": 34.0,
+       "text": "Watch for examples of children using their number sense such as number"
+      },
+      {
+       "start": 34.29,
+       "end": 39.79,
+       "text": "recognition, identifying and matching colors, and money exchanges."
+      },
+      {
+       "start": 39.79,
+       "end": 41.44,
+       "text": "What do you think?"
+      },
+      {
+       "start": 43.28,
+       "end": 44.12,
+       "text": "Is this an idea you would adopt for your classroom?"
+      }
+     ],
+     "orig": "media/R6Q8bgT7WHC0.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -936,8 +1866,40 @@
    "audio": [
     {
      "src": "hd/R6973EUe1bp4.mp3",
-     "captions": [],
-     "orig": "media/R6973EUe1bp4.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.91,
+       "text": "Click on the link to visit the Math at Home blog."
+      },
+      {
+       "start": 2.91,
+       "end": 6.06,
+       "text": "Remember, you can search by age, material or concept."
+      },
+      {
+       "start": 6.06,
+       "end": 11.68,
+       "text": "Scroll through the blog posts and choose one about measurement that speaks to you."
+      },
+      {
+       "start": 12.0,
+       "end": 15.56,
+       "text": "Read through the conversation and add a question or a response."
+      },
+      {
+       "start": 15.92,
+       "end": 18.69,
+       "text": "You can subscribe to the Math Blog at the bottom of the page."
+      },
+      {
+       "start": 19.11,
+       "end": 22.69,
+       "text": "Once you have finished, exit out of the website and return to this course."
+      }
+     ],
+     "orig": "media/R6973EUe1bp4.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -969,8 +1931,35 @@
    "audio": [
     {
      "src": "hd/R5wAxqie02lF.mp3",
-     "captions": [],
-     "orig": "media/R5wAxqie02lF.mp3"
+     "captions": [
+      {
+       "start": 0.89,
+       "end": 4.53,
+       "text": "Click on the link that will take you to the Math at Home lessons."
+      },
+      {
+       "start": 4.82,
+       "end": 7.83,
+       "text": "Use the search engine to explore lessons connected to measurement."
+      },
+      {
+       "start": 8.25,
+       "end": 14.27,
+       "text": "You can try “standard” or “non standard” units of measurement to begin."
+      },
+      {
+       "start": 14.57,
+       "end": 18.27,
+       "text": "Once you find a lesson that speaks to you, write your name in"
+      },
+      {
+       "start": 19.0,
+       "end": 21.99,
+       "text": "the comments box and write a few comments about the lesson."
+      }
+     ],
+     "orig": "media/R5wAxqie02lF.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -991,8 +1980,35 @@
    "audio": [
     {
      "src": "hd/R6lPgbIvFsBP.mp3",
-     "captions": [],
-     "orig": "media/R6lPgbIvFsBP.mp3"
+     "captions": [
+      {
+       "start": 0.37,
+       "end": 3.63,
+       "text": "Congratulations, you have almost completed this module."
+      },
+      {
+       "start": 4.04,
+       "end": 7.78,
+       "text": "In order to receive your certificate you will need to complete the final quiz."
+      },
+      {
+       "start": 8.28,
+       "end": 12.43,
+       "text": "The final quiz consists of questions related to the topics discussed in this module."
+      },
+      {
+       "start": 12.97,
+       "end": 15.88,
+       "text": "When you finish the quiz, complete the course evaluation"
+      },
+      {
+       "start": 16.23,
+       "end": 19.41,
+       "text": "We hope you have enjoyed this module about Measurement."
+      }
+     ],
+     "orig": "media/R6lPgbIvFsBP.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []

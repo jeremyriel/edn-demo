@@ -27,8 +27,20 @@
    "audio": [
     {
      "src": "hd/R6HI6mwhFXmT.mp3",
-     "captions": [],
-     "orig": "media/R6HI6mwhFXmT.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.58,
+       "text": "May I have your attention please."
+      },
+      {
+       "start": 3.58,
+       "end": 10.86,
+       "text": "Before you begin, make sure your sound is ON and your volume is Up."
+      }
+     ],
+     "orig": "media/R6HI6mwhFXmT.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -47,8 +59,20 @@
    "audio": [
     {
      "src": "hd/R5qK7wPSRVEF.mp3",
-     "captions": [],
-     "orig": "media/R5qK7wPSRVEF.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.55,
+       "text": "Early Math Counts is brought to you by a generous donation from the Chicago Mercantile"
+      },
+      {
+       "start": 5.55,
+       "end": 10.77,
+       "text": "Exchange Group Foundation and support from the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/R5qK7wPSRVEF.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -87,8 +111,70 @@
    "audio": [
     {
      "src": "hd/R5mzbFOWrXUz.mp3",
-     "captions": [],
-     "orig": "media/R5mzbFOWrXUz.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.51,
+       "text": "Welcome to Early Math Counts’ early childhood professional development program."
+      },
+      {
+       "start": 4.51,
+       "end": 8.52,
+       "text": "My name is Jennifer Asimow and I will be your facilitator for this course."
+      },
+      {
+       "start": 9.09,
+       "end": 12.83,
+       "text": "Data Collection and Analysis is the sixth course in an eight-part series"
+      },
+      {
+       "start": 12.83,
+       "end": 16.41,
+       "text": "designed to support math competencies in teachers of young children."
+      },
+      {
+       "start": 17.07,
+       "end": 19.85,
+       "text": "This course is divided into sections with opportunities"
+      },
+      {
+       "start": 19.85,
+       "end": 22.76,
+       "text": "for you to review the material and check for understanding."
+      },
+      {
+       "start": 23.34,
+       "end": 26.06,
+       "text": "At the end, there is a short, self-correcting quiz."
+      },
+      {
+       "start": 26.48,
+       "end": 29.37,
+       "text": "Once you pass the quiz, you will receive your certificate"
+      },
+      {
+       "start": 29.37,
+       "end": 31.92,
+       "text": "of completion and you can move on to Course #7."
+      },
+      {
+       "start": 32.58,
+       "end": 35.7,
+       "text": "Take moment now to get some paper and something to write with as"
+      },
+      {
+       "start": 35.7,
+       "end": 38.53,
+       "text": "you might want to take notes as you move through the program."
+      },
+      {
+       "start": 39.03,
+       "end": 42.26,
+       "text": "These will also help you complete the quiz at the end."
+      }
+     ],
+     "orig": "media/R5mzbFOWrXUz.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -110,8 +196,90 @@
    "audio": [
     {
      "src": "hd/R5njUQdWdFn0.mp3",
-     "captions": [],
-     "orig": "media/R5njUQdWdFn0.mp3"
+     "captions": [
+      {
+       "start": 0.66,
+       "end": 5.12,
+       "text": "The National Council of Teachers of Mathematics defines Data Collection"
+      },
+      {
+       "start": 5.12,
+       "end": 9.53,
+       "text": "and Analysis as a system of answering questions by collecting relevant data,"
+      },
+      {
+       "start": 10.01,
+       "end": 13.75,
+       "text": "organizing that data, and interpreting or analyzing the data."
+      },
+      {
+       "start": 14.23,
+       "end": 17.92,
+       "text": "This sounds so sophisticated, with words like “statistical methods”"
+      },
+      {
+       "start": 17.92,
+       "end": 22.35,
+       "text": "and “developing inferences.” It really only sounds that way."
+      },
+      {
+       "start": 22.6,
+       "end": 26.59,
+       "text": "As you move through this course you will see how natural and appropriate it is"
+      },
+      {
+       "start": 26.59,
+       "end": 30.74,
+       "text": "for young children to ask questions that can be answered via data collection."
+      },
+      {
+       "start": 31.19,
+       "end": 36.5,
+       "text": "Once you see all of the possibilities relative to this broad concept, you will be"
+      },
+      {
+       "start": 36.5,
+       "end": 40.17,
+       "text": "amazed at how engaging and thought-provoking this is for even very young children."
+      },
+      {
+       "start": 40.7,
+       "end": 46.61,
+       "text": "We have chosen Data Collection and Analysis as the focus of this course because"
+      },
+      {
+       "start": 46.61,
+       "end": 50.18,
+       "text": "these skills are necessary for becoming a well-informed citizen and consumer."
+      },
+      {
+       "start": 50.57,
+       "end": 54.52,
+       "text": "You can’t buy a cell phone or vote for your local"
+      },
+      {
+       "start": 54.52,
+       "end": 58.25,
+       "text": "representative if you can’t collect data and analyze it."
+      },
+      {
+       "start": 58.5,
+       "end": 62.68,
+       "text": "Comparing and contrasting, grouping and sorting, composing and decomposing"
+      },
+      {
+       "start": 62.68,
+       "end": 67.08,
+       "text": "number, and reading visual representations are all foundational skills"
+      },
+      {
+       "start": 67.08,
+       "end": 71.47,
+       "text": "necessary for successful engagement with data collection and analysis."
+      }
+     ],
+     "orig": "media/R5njUQdWdFn0.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -130,8 +298,80 @@
    "audio": [
     {
      "src": "hd/R6RzfhgY00p1.mp3",
-     "captions": [],
-     "orig": "media/R6RzfhgY00p1.mp3"
+     "captions": [
+      {
+       "start": 0.44,
+       "end": 3.37,
+       "text": "Once you have completed Course: Data Collection"
+      },
+      {
+       "start": 3.37,
+       "end": 6.3,
+       "text": "and Analysis, participants will be able to."
+      },
+      {
+       "start": 6.57,
+       "end": 6.87,
+       "text": "1."
+      },
+      {
+       "start": 6.16,
+       "end": 8.83,
+       "text": "Define data collection and data analysis 2."
+      },
+      {
+       "start": 9.27,
+       "end": 11.95,
+       "text": "Formulate appropriate questions with children that"
+      },
+      {
+       "start": 11.95,
+       "end": 14.75,
+       "text": "can be answered by gathering and analyzing data 3."
+      },
+      {
+       "start": 15.56,
+       "end": 21.1,
+       "text": "Sort, organize and display data in appropriate ways for the early childhood classroom 4."
+      },
+      {
+       "start": 21.36,
+       "end": 24.11,
+       "text": "Use appropriate methods for analyzing data 5."
+      },
+      {
+       "start": 24.88,
+       "end": 28.3,
+       "text": "Plan for supporting data gathering and data analysis in the classroom At certain"
+      },
+      {
+       "start": 28.3,
+       "end": 33.27,
+       "text": "points in this course, you will have an opportunity to Check Your Understandings"
+      },
+      {
+       "start": 33.27,
+       "end": 38.94,
+       "text": "by answering a few questions based on the content that has been covered."
+      },
+      {
+       "start": 39.42,
+       "end": 41.47,
+       "text": "If you struggle with any of these questions, you can go back"
+      },
+      {
+       "start": 41.47,
+       "end": 45.52,
+       "text": "over the content as many times as needed until you feel confident"
+      },
+      {
+       "start": 45.52,
+       "end": 49.0,
+       "text": "that you have met the learning outcomes for this course."
+      }
+     ],
+     "orig": "media/R6RzfhgY00p1.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -161,8 +401,160 @@
    "audio": [
     {
      "src": "hd/R5zqbAPDNkmB.mp3",
-     "captions": [],
-     "orig": "media/R5zqbAPDNkmB.mp3"
+     "captions": [
+      {
+       "start": 0.73,
+       "end": 5.37,
+       "text": "Young children spend a great deal of time trying to make sense of the world around them."
+      },
+      {
+       "start": 6.03,
+       "end": 9.75,
+       "text": "Learning to systematically collect data, organize, analyze,"
+      },
+      {
+       "start": 9.75,
+       "end": 13.75,
+       "text": "and ultimately make sense of it occurs quite naturally with young children."
+      },
+      {
+       "start": 14.21,
+       "end": 18.03,
+       "text": "Each day, as children move through their day, they collect data and process it."
+      },
+      {
+       "start": 18.74,
+       "end": 21.93,
+       "text": "As a child eats his breakfast, he notices who is at the table."
+      },
+      {
+       "start": 22.47,
+       "end": 25.15,
+       "text": "He looks around and discovers that his brother is not there."
+      },
+      {
+       "start": 25.73,
+       "end": 28.02,
+       "text": "He internalizes that data and considers it."
+      },
+      {
+       "start": 28.67,
+       "end": 34.61,
+       "text": "The next day, when his brother is at the breakfast table, he realizes that"
+      },
+      {
+       "start": 34.99,
+       "end": 38.57,
+       "text": "there are days when his brother is there and when his brother is not."
+      },
+      {
+       "start": 39.19,
+       "end": 40.62,
+       "text": "The child is collecting data."
+      },
+      {
+       "start": 40.98,
+       "end": 43.69,
+       "text": "When he asks the question, “Where is my brother?” or “Why is my"
+      },
+      {
+       "start": 44.34,
+       "end": 46.83,
+       "text": "brother gone?” he will refer to his observations of his brother’s"
+      },
+      {
+       "start": 47.3,
+       "end": 51.89,
+       "text": "behavior and his previously collected data to answer his own questions."
+      },
+      {
+       "start": 52.33,
+       "end": 56.22,
+       "text": "A natural result of this question is to create a small calendar,"
+      },
+      {
+       "start": 56.5,
+       "end": 59.29,
+       "text": "where his brother’s attendance at breakfast can be collected."
+      },
+      {
+       "start": 59.95,
+       "end": 62.41,
+       "text": "The child can then look for patterns in the"
+      },
+      {
+       "start": 62.41,
+       "end": 64.9,
+       "text": "behavior and ultimately answer his own questions."
+      },
+      {
+       "start": 65.54,
+       "end": 69.59,
+       "text": "Ideally, the collection of data should begin with a question that is"
+      },
+      {
+       "start": 69.59,
+       "end": 73.76,
+       "text": "both interesting to children and is appropriate for the classroom."
+      },
+      {
+       "start": 74.09,
+       "end": 77.57,
+       "text": "For example, the children in your classroom may be interested in"
+      },
+      {
+       "start": 77.57,
+       "end": 79.85,
+       "text": "finding out how many siblings everyone has and how old they are."
+      },
+      {
+       "start": 80.41,
+       "end": 84.32,
+       "text": "New babies are of particular interest to young"
+      },
+      {
+       "start": 84.32,
+       "end": 85.81,
+       "text": "children as are Big brothers and Big sisters."
+      },
+      {
+       "start": 86.39,
+       "end": 89.89,
+       "text": "Instead of developing questions that are interesting to you as"
+      },
+      {
+       "start": 90.17,
+       "end": 94.63,
+       "text": "an adult, listen to the children and uncover their questions."
+      },
+      {
+       "start": 94.63,
+       "end": 98.97,
+       "text": "They are often good fodder for data collection and analysis."
+      },
+      {
+       "start": 99.24,
+       "end": 101.43,
+       "text": "Once a question is developed, you can begin the process of collecting the data."
+      },
+      {
+       "start": 102.12,
+       "end": 106.43,
+       "text": "Be sure to document the collection process so you have accurate data to analyze."
+      },
+      {
+       "start": 107.41,
+       "end": 113.2,
+       "text": "Click on the link to watch a short video about data analysis and probability."
+      },
+      {
+       "start": 113.47,
+       "end": 117.28,
+       "text": "Once you have finished, exit out of the video and return to this program."
+      }
+     ],
+     "orig": "media/R5zqbAPDNkmB.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -200,8 +592,95 @@
    "audio": [
     {
      "src": "hd/R6D51RhX02N9.mp3",
-     "captions": [],
-     "orig": "media/R6D51RhX02N9.mp3"
+     "captions": [
+      {
+       "start": 1.15,
+       "end": 4.24,
+       "text": "Let’s go back to the question I suggested in the previous slide."
+      },
+      {
+       "start": 4.9,
+       "end": 8.9,
+       "text": "Perhaps the children in your classroom want to know about everyone’s siblings."
+      },
+      {
+       "start": 9.55,
+       "end": 14.19,
+       "text": "Start with a simple question that can be answered by collecting simple data from everyone."
+      },
+      {
+       "start": 14.89,
+       "end": 17.47,
+       "text": "Here, you can see that the teacher created a chart"
+      },
+      {
+       "start": 17.8,
+       "end": 20.44,
+       "text": "that gives visual clues to the data that is collected."
+      },
+      {
+       "start": 21.08,
+       "end": 26.14,
+       "text": "Each child’s name is clearly labeled so they each have their own space on the chart."
+      },
+      {
+       "start": 26.64,
+       "end": 28.96,
+       "text": "This is extremely important for young children."
+      },
+      {
+       "start": 29.56,
+       "end": 34.23,
+       "text": "They need to be able to see the data concretely and connect themselves to the process."
+      },
+      {
+       "start": 34.9,
+       "end": 37.58,
+       "text": "If they do not have a fully developed sense of number,"
+      },
+      {
+       "start": 37.88,
+       "end": 40.42,
+       "text": "they can still see the differences between the quantities."
+      },
+      {
+       "start": 41.1,
+       "end": 46.07,
+       "text": "For children who have a more developed sense of number, they can see the numbers"
+      },
+      {
+       "start": 47.32,
+       "end": 49.5,
+       "text": "on the vertical axis of the chart and they can count the data themselves."
+      },
+      {
+       "start": 50.48,
+       "end": 53.99,
+       "text": "This simple data chart can answer the original question about siblings."
+      },
+      {
+       "start": 54.64,
+       "end": 56.72,
+       "text": "But what happens when children want to know more?"
+      },
+      {
+       "start": 57.34,
+       "end": 60.58,
+       "text": "Perhaps they want to know if the siblings are brothers or"
+      },
+      {
+       "start": 60.9,
+       "end": 64.58,
+       "text": "sisters, or they may want to know what their ages are?"
+      },
+      {
+       "start": 64.58,
+       "end": 67.78,
+       "text": "Do you see ways that data can be added to this chart?"
+      }
+     ],
+     "orig": "media/R6D51RhX02N9.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -222,8 +701,50 @@
    "audio": [
     {
      "src": "hd/R6YxK3n9e8py.mp3",
-     "captions": [],
-     "orig": "media/R6YxK3n9e8py.mp3"
+     "captions": [
+      {
+       "start": 1.19,
+       "end": 6.35,
+       "text": "Here you can see how an additional question such as if the siblings are brothers"
+      },
+      {
+       "start": 6.65,
+       "end": 10.12,
+       "text": "or sisters can be easily added to the chart with small drawings or stickers."
+      },
+      {
+       "start": 10.54,
+       "end": 15.55,
+       "text": "Once this data is added children can analyze much more information and,"
+      },
+      {
+       "start": 15.55,
+       "end": 19.13,
+       "text": "many, many, more questions can be asked and answered."
+      },
+      {
+       "start": 19.42,
+       "end": 23.88,
+       "text": "However, if the children want to go deeper and find out how old each sibling"
+      },
+      {
+       "start": 24.15,
+       "end": 27.16,
+       "text": "is as well, you may need to create a new system for organizing the data."
+      },
+      {
+       "start": 27.7,
+       "end": 32.0,
+       "text": "It is possible to simply add their ages in numbers next to each figure,"
+      },
+      {
+       "start": 32.37,
+       "end": 37.94,
+       "text": "but the data will become very complicated, which is something we don’t want to do."
+      }
+     ],
+     "orig": "media/R6YxK3n9e8py.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -242,8 +763,25 @@
    "audio": [
     {
      "src": "hd/R64nUwBwvsrx.mp3",
-     "captions": [],
-     "orig": "media/R64nUwBwvsrx.mp3"
+     "captions": [
+      {
+       "start": 0.97,
+       "end": 2.78,
+       "text": "Here is our first Check for Understanding."
+      },
+      {
+       "start": 3.39,
+       "end": 8.62,
+       "text": "There are 3 multiple choice questions that make up this check."
+      },
+      {
+       "start": 8.62,
+       "end": 13.69,
+       "text": "Make your choice by clicking on the answer to see if you are correct."
+      }
+     ],
+     "orig": "media/R64nUwBwvsrx.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R66sbQKNljoy.mp3",
@@ -344,8 +882,45 @@
    "audio": [
     {
      "src": "hd/R6ge79RGo1OX.mp3",
-     "captions": [],
-     "orig": "media/R6ge79RGo1OX.mp3"
+     "captions": [
+      {
+       "start": 0.46,
+       "end": 5.42,
+       "text": "In this video, the teacher prepares the children to collect data about their shoes."
+      },
+      {
+       "start": 5.78,
+       "end": 10.53,
+       "text": "The teacher allows the children to group the shoes together with common attributes"
+      },
+      {
+       "start": 10.53,
+       "end": 14.78,
+       "text": "and then encourages them to consider “how” and “why” they grouped them this way."
+      },
+      {
+       "start": 15.46,
+       "end": 19.85,
+       "text": "This strategy encourages the children to think about similarities and differences in the shoes,"
+      },
+      {
+       "start": 20.22,
+       "end": 24.58,
+       "text": "and gives them more control over the activity than if she categorized them herself."
+      },
+      {
+       "start": 25.4,
+       "end": 28.35,
+       "text": "Click on the link to watch the video and when you"
+      },
+      {
+       "start": 28.61,
+       "end": 32.37,
+       "text": "have finished, exit out and return to this program."
+      }
+     ],
+     "orig": "media/R6ge79RGo1OX.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": [],
@@ -388,8 +963,55 @@
    "audio": [
     {
      "src": "hd/R6bguINsIrJt.mp3",
-     "captions": [],
-     "orig": "media/R6bguINsIrJt.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.57,
+       "text": "This video clip continues where the last one left off and delves"
+      },
+      {
+       "start": 4.57,
+       "end": 8.86,
+       "text": "further into the Shoe Data Collection and Analysis activity."
+      },
+      {
+       "start": 8.86,
+       "end": 15.0,
+       "text": "Watch as the teacher uses a large graphing mat to create a physical graph of the data."
+      },
+      {
+       "start": 15.0,
+       "end": 20.08,
+       "text": "She also helps the children to place the shoes in their proper category"
+      },
+      {
+       "start": 20.08,
+       "end": 24.84,
+       "text": "and space on the graph so they can count the shoes and analyze the data."
+      },
+      {
+       "start": 25.21,
+       "end": 31.43,
+       "text": "Once all of the shoes are in their place, it is easy for the children to physically see"
+      },
+      {
+       "start": 31.43,
+       "end": 39.15,
+       "text": "quantity of shoes and answer questions, such as; which has more?, and which has the least."
+      },
+      {
+       "start": 39.44,
+       "end": 41.44,
+       "text": "Click on the link to watch the video, and when you"
+      },
+      {
+       "start": 41.44,
+       "end": 45.08,
+       "text": "have finished, exit out and return to this program."
+      }
+     ],
+     "orig": "media/R6bguINsIrJt.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": [],
@@ -421,8 +1043,35 @@
    "audio": [
     {
      "src": "hd/R6Y4HSdljPMA.mp3",
-     "captions": [],
-     "orig": "media/R6Y4HSdljPMA.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.26,
+       "text": "In the video, the second teacher describes a follow-up activity to the"
+      },
+      {
+       "start": 4.26,
+       "end": 8.65,
+       "text": "physical shoe graph when the children create a “pictograph” of their data."
+      },
+      {
+       "start": 9.29,
+       "end": 12.29,
+       "text": "They each drew a picture of their shoe and placed it on the graph."
+      },
+      {
+       "start": 12.9,
+       "end": 16.54,
+       "text": "This abstract graph can be kept and analyzed more readily than"
+      },
+      {
+       "start": 16.54,
+       "end": 20.25,
+       "text": "the large floor graph with the children’s actual shoes on it."
+      }
+     ],
+     "orig": "media/R6Y4HSdljPMA.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -451,8 +1100,30 @@
    "audio": [
     {
      "src": "hd/R5sQZ2mjTygP.mp3",
-     "captions": [],
-     "orig": "media/R5sQZ2mjTygP.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.33,
+       "text": "In this pictograph, you can see how the children drew pictures of their favorite foods."
+      },
+      {
+       "start": 5.96,
+       "end": 8.72,
+       "text": "These were then sorted into the food groups to"
+      },
+      {
+       "start": 8.72,
+       "end": 10.62,
+       "text": "see which food group had the most favorites."
+      },
+      {
+       "start": 11.02,
+       "end": 15.93,
+       "text": "See how the data is clearly laid out for analysis by the children?"
+      }
+     ],
+     "orig": "media/R5sQZ2mjTygP.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -475,8 +1146,65 @@
    "audio": [
     {
      "src": "hd/R5zdmdYfkeDc.mp3",
-     "captions": [],
-     "orig": "media/R5zdmdYfkeDc.mp3"
+     "captions": [
+      {
+       "start": 1.39,
+       "end": 5.95,
+       "text": "Even though data collection and analysis is a very rich learning activity"
+      },
+      {
+       "start": 6.3,
+       "end": 10.15,
+       "text": "for young children, it is important to remember that children need to have"
+      },
+      {
+       "start": 10.15,
+       "end": 14.5,
+       "text": "a solid sense of number and measurement to make sense of the information."
+      },
+      {
+       "start": 14.5,
+       "end": 17.07,
+       "text": "The data must be organized and presented in a logical and thoughtful"
+      },
+      {
+       "start": 17.67,
+       "end": 22.19,
+       "text": "manner, with as many visual cues as possible so that children"
+      },
+      {
+       "start": 22.19,
+       "end": 25.89,
+       "text": "in different stages of development can access the information."
+      },
+      {
+       "start": 25.89,
+       "end": 27.91,
+       "text": "Usually, the data is presented using number and measurement."
+      },
+      {
+       "start": 28.45,
+       "end": 33.27,
+       "text": "Data points are presented in columns or rows, so those need to be even and stable."
+      },
+      {
+       "start": 33.83,
+       "end": 38.4,
+       "text": "If children are not able to count the data points, you should ensure"
+      },
+      {
+       "start": 38.4,
+       "end": 43.47,
+       "text": "that they can “see” the data points in order to answer simple questions"
+      },
+      {
+       "start": 43.79,
+       "end": 46.81,
+       "text": "about “more and less,” “a lot and a little,” and possibly even “none.”"
+      }
+     ],
+     "orig": "media/R5zdmdYfkeDc.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -496,8 +1224,25 @@
    "audio": [
     {
      "src": "hd/R6I2Yx2Z2GFm.mp3",
-     "captions": [],
-     "orig": "media/R6I2Yx2Z2GFm.mp3"
+     "captions": [
+      {
+       "start": 0.61,
+       "end": 3.1,
+       "text": "Here is your second Check for Understanding."
+      },
+      {
+       "start": 3.64,
+       "end": 6.25,
+       "text": "Each of these statements is either True or False."
+      },
+      {
+       "start": 6.6,
+       "end": 10.7,
+       "text": "Read each statement and choose your answer by clicking on your response."
+      }
+     ],
+     "orig": "media/R6I2Yx2Z2GFm.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5w6XpN50Bgd.mp3",
@@ -578,8 +1323,35 @@
    "audio": [
     {
      "src": "hd/R5qhOegYqJWe.mp3",
-     "captions": [],
-     "orig": "media/R5qhOegYqJWe.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.69,
+       "text": "In this video, the children are voting for their favorite colored cap"
+      },
+      {
+       "start": 4.02,
+       "end": 9.03,
+       "text": "from the choices in the classic tale “Caps for Sale.” The teacher has"
+      },
+      {
+       "start": 9.03,
+       "end": 12.18,
+       "text": "designed the activity so that children can record the data themselves."
+      },
+      {
+       "start": 12.67,
+       "end": 16.82,
+       "text": "Watch how she introduces the activity, encourages"
+      },
+      {
+       "start": 16.82,
+       "end": 20.36,
+       "text": "participation, and reviews the data with the children."
+      }
+     ],
+     "orig": "media/R5qhOegYqJWe.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -611,8 +1383,45 @@
    "audio": [
     {
      "src": "hd/R6NQ8dt4CBpw.mp3",
-     "captions": [],
-     "orig": "media/R6NQ8dt4CBpw.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.11,
+       "text": "Click on the link to visit the Early Math Counts blog."
+      },
+      {
+       "start": 3.55,
+       "end": 7.7,
+       "text": "In the search box, type in one of the concepts we have explored in this course."
+      },
+      {
+       "start": 8.0,
+       "end": 12.4,
+       "text": "You can choose “data collection” or “data analysis” to get started.."
+      },
+      {
+       "start": 12.93,
+       "end": 15.62,
+       "text": "Scroll through the blog posts and choose one that speaks to you."
+      },
+      {
+       "start": 16.18,
+       "end": 19.61,
+       "text": "Read through the conversation and add a question or a response."
+      },
+      {
+       "start": 19.9,
+       "end": 22.84,
+       "text": "You can subscribe to the Math Blog at the bottom of the page."
+      },
+      {
+       "start": 23.38,
+       "end": 27.96,
+       "text": "Once you have finished, exit out of the website and return to this course."
+      }
+     ],
+     "orig": "media/R6NQ8dt4CBpw.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -652,8 +1461,50 @@
    "audio": [
     {
      "src": "hd/R5XyxpMRp6Or.mp3",
-     "captions": [],
-     "orig": "media/R5XyxpMRp6Or.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 0.37,
+       "text": "We’ve asked 2 early childhood experts to join us today to look at some"
+      },
+      {
+       "start": 0.93,
+       "end": 3.74,
+       "text": "example data collection and analysis activity examples to see what they think."
+      },
+      {
+       "start": 3.74,
+       "end": 5.92,
+       "text": "The data was organized and presented to the children for analysis by creating a chart."
+      },
+      {
+       "start": 5.92,
+       "end": 6.6,
+       "text": "You can see the chart here."
+      },
+      {
+       "start": 6.6,
+       "end": 9.83,
+       "text": "In this first example, the children have answered the question, “Which bear is your favorite"
+      },
+      {
+       "start": 10.18,
+       "end": 11.08,
+       "text": "bear?” They then voted for their favorites by writing their names above their choice."
+      },
+      {
+       "start": 11.08,
+       "end": 13.06,
+       "text": "The teacher created images from the Bear Books as a referent for the children."
+      },
+      {
+       "start": 13.06,
+       "end": 15.08,
+       "text": "At the top of the graph, they counted up the votes and the numerals were posted."
+      }
+     ],
+     "orig": "media/R5XyxpMRp6Or.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -754,8 +1605,40 @@
    "audio": [
     {
      "src": "hd/R6oErwlUNk7L.mp3",
-     "captions": [],
-     "orig": "media/R6oErwlUNk7L.mp3"
+     "captions": [
+      {
+       "start": 0.67,
+       "end": 4.69,
+       "text": "There are dozens of lesson plans available on the Early Math Counts site as well."
+      },
+      {
+       "start": 5.15,
+       "end": 7.25,
+       "text": "Click on the link to visit the Math Lessons."
+      },
+      {
+       "start": 7.65,
+       "end": 10.73,
+       "text": "Put in your search criteria, and find a math"
+      },
+      {
+       "start": 10.73,
+       "end": 12.88,
+       "text": "lesson that supports data collection and analysis."
+      },
+      {
+       "start": 13.59,
+       "end": 17.16,
+       "text": "Once you find one that speaks to you, add your name in the"
+      },
+      {
+       "start": 17.16,
+       "end": 20.43,
+       "text": "Comments box and write a few comments about the lesson."
+      }
+     ],
+     "orig": "media/R6oErwlUNk7L.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -776,8 +1659,45 @@
    "audio": [
     {
      "src": "hd/R68dju17HfQM.mp3",
-     "captions": [],
-     "orig": "media/R68dju17HfQM.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 0.6,
+       "text": "Congratulations."
+      },
+      {
+       "start": 0.86,
+       "end": 3.86,
+       "text": "You have almost completed this course."
+      },
+      {
+       "start": 4.21,
+       "end": 8.05,
+       "text": "In order to receive your certificate you will need to complete the final quiz."
+      },
+      {
+       "start": 8.57,
+       "end": 12.62,
+       "text": "The final quiz consists of questions related to the topics discussed in this course."
+      },
+      {
+       "start": 13.16,
+       "end": 16.16,
+       "text": "When you finish the quiz, complete the course evaluation."
+      },
+      {
+       "start": 16.53,
+       "end": 19.64,
+       "text": "You can then view your certificate of completion."
+      },
+      {
+       "start": 20.13,
+       "end": 20.48,
+       "text": "We hope you have enjoyed the course."
+      }
+     ],
+     "orig": "media/R68dju17HfQM.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []

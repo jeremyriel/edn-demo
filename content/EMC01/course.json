@@ -27,8 +27,20 @@
    "audio": [
     {
      "src": "hd/R5fAWIyQYUKq.mp3",
-     "captions": [],
-     "orig": "media/R5fAWIyQYUKq.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.67,
+       "text": "May I have your attention please."
+      },
+      {
+       "start": 3.67,
+       "end": 11.11,
+       "text": "Before you begin, make sure your sound is ON and your volume is Up."
+      }
+     ],
+     "orig": "media/R5fAWIyQYUKq.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -47,8 +59,25 @@
    "audio": [
     {
      "src": "hd/R6ADKe4AHi3R.mp3",
-     "captions": [],
-     "orig": "media/R6ADKe4AHi3R.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 10.11,
+       "text": "The Early Math Counts site and the companion Early Math Counts courses are funded by"
+      },
+      {
+       "start": 10.5,
+       "end": 18.21,
+       "text": "the Early math Education Initiative at Chicago Mercantile Exchange Group Foundation"
+      },
+      {
+       "start": 18.21,
+       "end": 27.26,
+       "text": "and supported by the College of Education at the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/R6ADKe4AHi3R.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -87,8 +116,120 @@
    "audio": [
     {
      "src": "hd/R6UgJQYULMrw.mp3",
-     "captions": [],
-     "orig": "media/R6UgJQYULMrw.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.29,
+       "text": "Welcome to the introductory training course for the Early Math Counts Training program."
+      },
+      {
+       "start": 3.57,
+       "end": 5.46,
+       "text": "The Early Math Counts training program is a series of eight courses focusing on early math"
+      },
+      {
+       "start": 5.93,
+       "end": 8.02,
+       "text": "content and application in settings that provide care and education for young children."
+      },
+      {
+       "start": 8.02,
+       "end": 10.54,
+       "text": "This introductory course will provide you with information regarding the importance"
+      },
+      {
+       "start": 10.54,
+       "end": 13.1,
+       "text": "early math skills and knowledge for young children, an overview of the major content"
+      },
+      {
+       "start": 13.1,
+       "end": 15.79,
+       "text": "areas in early math and an orientation to the Early Math Counts Professional Development"
+      },
+      {
+       "start": 16.26,
+       "end": 18.44,
+       "text": "series, as well as a tour of the many resources available on the Early Math Counts site."
+      },
+      {
+       "start": 18.44,
+       "end": 21.06,
+       "text": "This first course will about 1 hour and upon completion participants will earn 1 point"
+      },
+      {
+       "start": 21.06,
+       "end": 24.2,
+       "text": "professional development credit from Illinois gateways professional development system."
+      },
+      {
+       "start": 24.58,
+       "end": 25.67,
+       "text": "It is strongly recommended that participants complete this course"
+      },
+      {
+       "start": 25.67,
+       "end": 27.47,
+       "text": "prior any of the other seven courses in the Early Math Counts series."
+      },
+      {
+       "start": 27.74,
+       "end": 31.38,
+       "text": "Welcome to the introductory training course for the Early Math Counts Training program."
+      },
+      {
+       "start": 31.68,
+       "end": 33.15,
+       "text": "The Early Math Counts training program is a series of eight courses focusing on early math"
+      },
+      {
+       "start": 33.15,
+       "end": 35.39,
+       "text": "content and application in settings that provide care and education for young children."
+      },
+      {
+       "start": 35.83,
+       "end": 38.66,
+       "text": "This introductory course will provide you with information regarding the importance"
+      },
+      {
+       "start": 38.91,
+       "end": 41.86,
+       "text": "early math skills and knowledge for young children, an overview of the major content"
+      },
+      {
+       "start": 42.15,
+       "end": 43.54,
+       "text": "areas in early math and an orientation to the Early Math Counts Professional Development"
+      },
+      {
+       "start": 43.54,
+       "end": 46.65,
+       "text": "series, as well as a tour of the many resources available on the Early Math Counts site."
+      },
+      {
+       "start": 47.01,
+       "end": 48.83,
+       "text": "This first course will about 1 hour and upon completion participants will earn 1 point"
+      },
+      {
+       "start": 48.83,
+       "end": 51.47,
+       "text": "professional development credit from Illinois gateways professional development system."
+      },
+      {
+       "start": 51.47,
+       "end": 53.44,
+       "text": "It is strongly recommended that participants complete this course"
+      },
+      {
+       "start": 53.44,
+       "end": 55.54,
+       "text": "prior any of the other seven courses in the Early Math Counts series."
+      }
+     ],
+     "orig": "media/R6UgJQYULMrw.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -110,8 +251,45 @@
    "audio": [
     {
      "src": "hd/R6T7ywvbG1uC.mp3",
-     "captions": [],
-     "orig": "media/R6T7ywvbG1uC.mp3"
+     "captions": [
+      {
+       "start": 1.0,
+       "end": 5.11,
+       "text": "The purpose of this introductory course is to provide participants with"
+      },
+      {
+       "start": 5.11,
+       "end": 8.94,
+       "text": "an overview of why early math skills and knowledge are critical to"
+      },
+      {
+       "start": 8.94,
+       "end": 13.06,
+       "text": "young children’s development and learning and how and why early math is"
+      },
+      {
+       "start": 13.06,
+       "end": 15.98,
+       "text": "a developmentally appropriate part of an early curriculum and program."
+      },
+      {
+       "start": 16.47,
+       "end": 21.67,
+       "text": "In addition, the five major content areas in early math will be introduced and explained."
+      },
+      {
+       "start": 22.19,
+       "end": 26.01,
+       "text": "Lastly, you will have the opportunity to explore the Early Math Counts site,"
+      },
+      {
+       "start": 26.43,
+       "end": 32.13,
+       "text": "locate helpful resources for teaching math to young children and supporting your own learning."
+      }
+     ],
+     "orig": "media/R6T7ywvbG1uC.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -141,8 +319,75 @@
    "audio": [
     {
      "src": "hd/R5aq1osOcpDR.mp3",
-     "captions": [],
-     "orig": "media/R5aq1osOcpDR.mp3"
+     "captions": [
+      {
+       "start": 0.62,
+       "end": 4.74,
+       "text": "If you’re participating in this course, you most likely already have"
+      },
+      {
+       "start": 4.74,
+       "end": 8.0,
+       "text": "an interest in learning more about teaching math to young children."
+      },
+      {
+       "start": 8.64,
+       "end": 12.6,
+       "text": "But you may be wondering how intentional teaching of early math"
+      },
+      {
+       "start": 12.6,
+       "end": 15.47,
+       "text": "concepts fits into a developmentally appropriate curriculum or how"
+      },
+      {
+       "start": 15.79,
+       "end": 19.7,
+       "text": "math concepts contribute to the development of the whole child."
+      },
+      {
+       "start": 20.47,
+       "end": 24.89,
+       "text": "Researchers and early math experts are continually learning more about how"
+      },
+      {
+       "start": 24.89,
+       "end": 29.31,
+       "text": "children’s mathematical thinking develops during early childhood and what"
+      },
+      {
+       "start": 29.31,
+       "end": 33.13,
+       "text": "teachers can care givers need to do to support children’s mathematical thinking."
+      },
+      {
+       "start": 33.53,
+       "end": 37.17,
+       "text": "We’re also learning more about how much early math"
+      },
+      {
+       "start": 37.17,
+       "end": 39.46,
+       "text": "skills and knowledge matters for future learning."
+      },
+      {
+       "start": 39.88,
+       "end": 44.38,
+       "text": "There are several critical reasons for why teachers of young children,"
+      },
+      {
+       "start": 44.38,
+       "end": 47.33,
+       "text": "even our very youngest children, should be learning about early math and"
+      },
+      {
+       "start": 47.59,
+       "end": 53.03,
+       "text": "including math in intentional and thoughtful ways in their programming."
+      }
+     ],
+     "orig": "media/R5aq1osOcpDR.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -175,8 +420,30 @@
    "audio": [
     {
      "src": "hd/R64xaiPomCcq.mp3",
-     "captions": [],
-     "orig": "media/R64xaiPomCcq.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.28,
+       "text": "First, Mathematics is a language."
+      },
+      {
+       "start": 2.28,
+       "end": 8.06,
+       "text": "And we know that language acquisition is at its peak during early childhood years."
+      },
+      {
+       "start": 8.61,
+       "end": 11.2,
+       "text": "It makes sense to begin teaching young children"
+      },
+      {
+       "start": 11.2,
+       "end": 14.38,
+       "text": "the language of math as they develop language."
+      }
+     ],
+     "orig": "media/R64xaiPomCcq.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -200,8 +467,35 @@
    "audio": [
     {
      "src": "hd/R5z8RJmHUEAP.mp3",
-     "captions": [],
-     "orig": "media/R5z8RJmHUEAP.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.86,
+       "text": "Secondly, Like literacy, mathematical knowledge begins during infancy,"
+      },
+      {
+       "start": 4.86,
+       "end": 10.94,
+       "text": "and undergoes extensive, qualitative development over the first 5 years."
+      },
+      {
+       "start": 11.56,
+       "end": 14.85,
+       "text": "In the picture, what mathematical understandings might the infants have?"
+      },
+      {
+       "start": 14.85,
+       "end": 18.39,
+       "text": "Compare that to the kinds of mathematical knowledge"
+      },
+      {
+       "start": 18.39,
+       "end": 21.65,
+       "text": "a five year has – the differences are profound."
+      }
+     ],
+     "orig": "media/R5z8RJmHUEAP.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -236,8 +530,30 @@
    "audio": [
     {
      "src": "hd/R5a3jBgY1lkA.mp3",
-     "captions": [],
-     "orig": "media/R5a3jBgY1lkA.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.54,
+       "text": "Thirdly, Young children are natural mathematicians, they are fascinated"
+      },
+      {
+       "start": 4.54,
+       "end": 8.89,
+       "text": "by what is “bigger,” which has more, and very concerned with whether"
+      },
+      {
+       "start": 8.89,
+       "end": 13.18,
+       "text": "the distribution of those things is “fair.” It makes sense to build"
+      },
+      {
+       "start": 13.18,
+       "end": 17.53,
+       "text": "on children’s natural and genuine interest in mathematical concepts."
+      }
+     ],
+     "orig": "media/R5a3jBgY1lkA.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -267,8 +583,35 @@
    "audio": [
     {
      "src": "hd/R6fOT2odl9Fw.mp3",
-     "captions": [],
-     "orig": "media/R6fOT2odl9Fw.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 7.47,
+       "text": "In this video, Doug Clements, early math expert and creator of Building Blocks curriculum,"
+      },
+      {
+       "start": 7.47,
+       "end": 13.69,
+       "text": "provides an important historical perspective about math for young children."
+      },
+      {
+       "start": 13.69,
+       "end": 16.93,
+       "text": "As you listen to the video consider Dr."
+      },
+      {
+       "start": 16.93,
+       "end": 21.9,
+       "text": "Clements final statement that “play and mathematics are not on"
+      },
+      {
+       "start": 22.21,
+       "end": 27.88,
+       "text": "opposite sides of the stage, but should be considered in combination.”"
+      }
+     ],
+     "orig": "media/R6fOT2odl9Fw.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -288,8 +631,70 @@
    "audio": [
     {
      "src": "hd/R6CnECgeO9lG.mp3",
-     "captions": [],
-     "orig": "media/R6CnECgeO9lG.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.04,
+       "text": "Early Math is about: Noticing the relationships"
+      },
+      {
+       "start": 5.04,
+       "end": 9.6,
+       "text": "among things, for example which one is bigger?"
+      },
+      {
+       "start": 9.86,
+       "end": 17.42,
+       "text": "Making comparisons among things, for example which group has more?"
+      },
+      {
+       "start": 17.8,
+       "end": 22.7,
+       "text": "Knowing when a set of objects changes in quantity."
+      },
+      {
+       "start": 23.12,
+       "end": 31.02,
+       "text": "Seeing patterns in daily routines, for example when spoon feeding children the spoon"
+      },
+      {
+       "start": 31.4,
+       "end": 39.37,
+       "text": "is going in and out Learning number words in simple songs and fingerplays,"
+      },
+      {
+       "start": 39.37,
+       "end": 48.43,
+       "text": "such as one-two buckle my shoe or my favorite Ella Jenkin’s one potato, two potato The key"
+      },
+      {
+       "start": 48.7,
+       "end": 56.67,
+       "text": "point is that through warm and safe interactions with very young children, teachers,"
+      },
+      {
+       "start": 56.93,
+       "end": 68.02,
+       "text": "care givers and parents are supporting children’s early development of mathematical concepts."
+      },
+      {
+       "start": 68.02,
+       "end": 74.89,
+       "text": "Through stimulating environments and the quality and quantity of"
+      },
+      {
+       "start": 74.89,
+       "end": 81.43,
+       "text": "our “math talk” with babies and young children we support the"
+      },
+      {
+       "start": 81.43,
+       "end": 88.94,
+       "text": "foundation and framework for the development of mathematical concepts."
+      }
+     ],
+     "orig": "media/R6CnECgeO9lG.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -319,8 +724,45 @@
    "audio": [
     {
      "src": "hd/R5bKR1hkGIuh.mp3",
-     "captions": [],
-     "orig": "media/R5bKR1hkGIuh.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.19,
+       "text": "Take a look at this video of children playing and cleaning up."
+      },
+      {
+       "start": 4.19,
+       "end": 5.34,
+       "text": "Think back to Dr."
+      },
+      {
+       "start": 5.34,
+       "end": 10.08,
+       "text": "Clements statement about how early math concepts and play go together."
+      },
+      {
+       "start": 10.08,
+       "end": 14.21,
+       "text": "Where do you see engaging in early math concepts?"
+      },
+      {
+       "start": 14.72,
+       "end": 17.86,
+       "text": "Notice where children are comparing, matching, and ordering items."
+      },
+      {
+       "start": 17.86,
+       "end": 21.31,
+       "text": "Are they considering the size and shape of objects?"
+      },
+      {
+       "start": 21.31,
+       "end": 25.71,
+       "text": "Do you think they might recognize some patterns as they clean up?"
+      }
+     ],
+     "orig": "media/R5bKR1hkGIuh.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -339,8 +781,25 @@
    "audio": [
     {
      "src": "hd/R5gVHs3Bl0rG.mp3",
-     "captions": [],
-     "orig": "media/R5gVHs3Bl0rG.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.5,
+       "text": "Here is our first Check for Understanding.."
+      },
+      {
+       "start": 2.5,
+       "end": 6.96,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      },
+      {
+       "start": 7.31,
+       "end": 11.03,
+       "text": "Once you have answered the question correctly, you can move on."
+      }
+     ],
+     "orig": "media/R5gVHs3Bl0rG.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5oyIWt78oK7.mp3",
@@ -372,8 +831,40 @@
    "audio": [
     {
      "src": "hd/R5fPmSZQWGbY.mp3",
-     "captions": [],
-     "orig": "media/R5fPmSZQWGbY.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 5.0,
+       "text": "Early math concepts can be organized into major content areas."
+      },
+      {
+       "start": 5.4,
+       "end": 10.27,
+       "text": "The National Council of Teachers of Mathematics (NCTM) identified these content"
+      },
+      {
+       "start": 10.55,
+       "end": 16.77,
+       "text": "areas and provides guidance on what each content area looks like for young children."
+      },
+      {
+       "start": 16.77,
+       "end": 22.31,
+       "text": "The Early Math Counts course series is organized around the following"
+      },
+      {
+       "start": 22.96,
+       "end": 27.3,
+       "text": "content areas: Number and Operations Patterns, Functions and Algebra"
+      },
+      {
+       "start": 27.66,
+       "end": 32.04,
+       "text": "Geometry and Spatial Sense Measurement Data Analysis and Probability"
+      }
+     ],
+     "orig": "media/R5fPmSZQWGbY.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -405,8 +896,30 @@
    "audio": [
     {
      "src": "hd/R6AFroEGhoeV.mp3",
-     "captions": [],
-     "orig": "media/R6AFroEGhoeV.mp3"
+     "captions": [
+      {
+       "start": 1.04,
+       "end": 4.03,
+       "text": "The first content area is number and operations."
+      },
+      {
+       "start": 4.45,
+       "end": 8.46,
+       "text": "For young children this content area focuses on number sense,"
+      },
+      {
+       "start": 8.98,
+       "end": 12.45,
+       "text": "that is concepts related to counting and quantity."
+      },
+      {
+       "start": 12.83,
+       "end": 17.51,
+       "text": "Course # 2 of the Early Math Counts series is all about Number Sense."
+      }
+     ],
+     "orig": "media/R6AFroEGhoeV.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -437,8 +950,35 @@
    "audio": [
     {
      "src": "hd/R69yMIrBqFaJ.mp3",
-     "captions": [],
-     "orig": "media/R69yMIrBqFaJ.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.28,
+       "text": "The second content area is Patterns, Functions and Algebra."
+      },
+      {
+       "start": 4.78,
+       "end": 8.21,
+       "text": "The early math component of this content area is Patterns."
+      },
+      {
+       "start": 8.72,
+       "end": 14.01,
+       "text": "The primary objective with respect to patterns is for young children to be able to"
+      },
+      {
+       "start": 14.01,
+       "end": 18.83,
+       "text": "identify and analyze simple patterns, extend them and make predictions about them."
+      },
+      {
+       "start": 19.21,
+       "end": 24.22,
+       "text": "Course # 3 of the Early Math Counts series focuses on Patterns."
+      }
+     ],
+     "orig": "media/R69yMIrBqFaJ.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -471,8 +1011,45 @@
    "audio": [
     {
      "src": "hd/R6BDU07NjhdB.mp3",
-     "captions": [],
-     "orig": "media/R6BDU07NjhdB.mp3"
+     "captions": [
+      {
+       "start": 0.28,
+       "end": 3.78,
+       "text": "The third content area is Geometry and Spatial Sense."
+      },
+      {
+       "start": 4.23,
+       "end": 8.63,
+       "text": "Geometry involves shape, size, position, direction, and movement."
+      },
+      {
+       "start": 9.24,
+       "end": 11.15,
+       "text": "It is how we describe our physical world."
+      },
+      {
+       "start": 11.71,
+       "end": 14.48,
+       "text": "Children’s spatial sense is their awareness of themselves"
+      },
+      {
+       "start": 14.48,
+       "end": 17.03,
+       "text": "in relation to the people and objects around them."
+      },
+      {
+       "start": 17.71,
+       "end": 20.85,
+       "text": "Both these concepts are critical components of early math."
+      },
+      {
+       "start": 21.5,
+       "end": 27.03,
+       "text": "Course # 4 of the Early Math Counts series is all about Geometry and Spatial Sense."
+      }
+     ],
+     "orig": "media/R6BDU07NjhdB.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -494,8 +1071,45 @@
    "audio": [
     {
      "src": "hd/R6X6EKBYGPF4.mp3",
-     "captions": [],
-     "orig": "media/R6X6EKBYGPF4.mp3"
+     "captions": [
+      {
+       "start": 0.33,
+       "end": 3.03,
+       "text": "Measurement is the 4th content area."
+      },
+      {
+       "start": 3.42,
+       "end": 8.26,
+       "text": "For young children, measurement involves recognizing that objects have measurable"
+      },
+      {
+       "start": 8.73,
+       "end": 12.74,
+       "text": "properties, that is they ask questions about how big, how much, how heavy, etcetera."
+      },
+      {
+       "start": 12.99,
+       "end": 17.03,
+       "text": "It also includes making comparisons such as shorter and longer"
+      },
+      {
+       "start": 17.03,
+       "end": 21.01,
+       "text": "and eventually understanding units and processes for measurement."
+      },
+      {
+       "start": 21.44,
+       "end": 23.45,
+       "text": "Course # 5 of the Early Math Counts series focuses"
+      },
+      {
+       "start": 23.76,
+       "end": 27.26,
+       "text": "on these foundational concepts of measurement."
+      }
+     ],
+     "orig": "media/R6X6EKBYGPF4.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -517,8 +1131,40 @@
    "audio": [
     {
      "src": "hd/R5soqnqS6BU3.mp3",
-     "captions": [],
-     "orig": "media/R5soqnqS6BU3.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.46,
+       "text": "The last content area is Data Analysis and Probability."
+      },
+      {
+       "start": 5.06,
+       "end": 8.73,
+       "text": "The early math focus in this area is on helping children collect, organize and"
+      },
+      {
+       "start": 9.08,
+       "end": 14.53,
+       "text": "display data, such as number of siblings at home or types of shoes they’re wearing."
+      },
+      {
+       "start": 15.11,
+       "end": 18.11,
+       "text": "Creating charts and graphs is a common way teachers"
+      },
+      {
+       "start": 18.11,
+       "end": 20.61,
+       "text": "can support young children’s data analysis skills."
+      },
+      {
+       "start": 21.18,
+       "end": 27.0,
+       "text": "Course # 6 of the Early Math Counts series focus on Data Collection and Analysis."
+      }
+     ],
+     "orig": "media/R5soqnqS6BU3.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -552,8 +1198,140 @@
    "audio": [
     {
      "src": "hd/R6mpqBFOMmWn.mp3",
-     "captions": [],
-     "orig": "media/R6mpqBFOMmWn.mp3"
+     "captions": [
+      {
+       "start": 1.17,
+       "end": 4.77,
+       "text": "Course # 7 and # 8 of the Early Math Counts Series focus"
+      },
+      {
+       "start": 4.77,
+       "end": 8.24,
+       "text": "on Math Processes and Creating math rich environments."
+      },
+      {
+       "start": 8.24,
+       "end": 13.7,
+       "text": "For math processes, we turn again to the framework created by the National Council of"
+      },
+      {
+       "start": 13.7,
+       "end": 17.85,
+       "text": "Teachers of Mathematics and consider how they framework applies to young children."
+      },
+      {
+       "start": 18.28,
+       "end": 23.15,
+       "text": "These processes are: Problem solving, which for young children is"
+      },
+      {
+       "start": 23.15,
+       "end": 26.75,
+       "text": "often also defined as “approaches to learning.” That is,"
+      },
+      {
+       "start": 26.75,
+       "end": 30.79,
+       "text": "children’s persistence, perseverance and attitude towards challenges."
+      },
+      {
+       "start": 31.2,
+       "end": 35.62,
+       "text": "Anyone who spends time with very young children quickly realizes that"
+      },
+      {
+       "start": 35.62,
+       "end": 39.86,
+       "text": "“reasoning” in the adult sense is not something young children do."
+      },
+      {
+       "start": 39.86,
+       "end": 44.04,
+       "text": "They have not yet developed the ability to think logically about,"
+      },
+      {
+       "start": 44.04,
+       "end": 47.32,
+       "text": "reflect upon or explain and justify their thinking."
+      },
+      {
+       "start": 47.32,
+       "end": 52.84,
+       "text": "But that doesn’t mean teachers and caregivers should not “reason” with young children."
+      },
+      {
+       "start": 52.84,
+       "end": 58.24,
+       "text": "Reasoning skills can and should be modeled by the adults by providing rationales and"
+      },
+      {
+       "start": 58.24,
+       "end": 62.54,
+       "text": "using words such as “because” and phrases such as “if…..then” in authentic situation."
+      },
+      {
+       "start": 62.95,
+       "end": 64.82,
+       "text": "Next we think about communication."
+      },
+      {
+       "start": 65.37,
+       "end": 71.36,
+       "text": "Teachers and caregivers can foster children’s mathematical communication the same way"
+      },
+      {
+       "start": 71.36,
+       "end": 76.24,
+       "text": "they support any communication with children by asking open ended questions,"
+      },
+      {
+       "start": 76.24,
+       "end": 82.15,
+       "text": "describing what they see a child doing, and listening carefully to what children are saying."
+      },
+      {
+       "start": 82.15,
+       "end": 86.67,
+       "text": "Next, helping children make connections between informal, intuitive math skills,"
+      },
+      {
+       "start": 87.02,
+       "end": 91.43,
+       "text": "such as “she has more” to more formal, school math “lets count and see"
+      },
+      {
+       "start": 91.91,
+       "end": 96.54,
+       "text": "how many each of you have” is one way children can learn to see the"
+      },
+      {
+       "start": 96.8,
+       "end": 101.11,
+       "text": "connections between math and other subjects and math and their everyday world."
+      },
+      {
+       "start": 101.11,
+       "end": 102.74,
+       "text": "Lastly, representation is a key math process."
+      },
+      {
+       "start": 103.15,
+       "end": 106.09,
+       "text": "It helps to make mathematical relationships more obvious."
+      },
+      {
+       "start": 106.6,
+       "end": 112.23,
+       "text": "Consider how tallies represent different quantities and how the picture"
+      },
+      {
+       "start": 112.23,
+       "end": 116.54,
+       "text": "of tallies helps us see more easily which quantity is more or less."
+      }
+     ],
+     "orig": "media/R6mpqBFOMmWn.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -582,8 +1360,75 @@
    "audio": [
     {
      "src": "hd/R62OeKQThTYC.mp3",
-     "captions": [],
-     "orig": "media/R62OeKQThTYC.mp3"
+     "captions": [
+      {
+       "start": 0.95,
+       "end": 6.38,
+       "text": "When working with young children, we often refer to the environment as another teacher."
+      },
+      {
+       "start": 6.64,
+       "end": 9.98,
+       "text": "We say this because we know children learn much from exploring"
+      },
+      {
+       "start": 9.98,
+       "end": 11.92,
+       "text": "and interacting with physical space and the materials."
+      },
+      {
+       "start": 12.51,
+       "end": 14.82,
+       "text": "How you organize the space in your classroom or home"
+      },
+      {
+       "start": 15.13,
+       "end": 19.67,
+       "text": "matters when it comes to children mathematical thinking."
+      },
+      {
+       "start": 19.96,
+       "end": 22.41,
+       "text": "Also critically important are the materials"
+      },
+      {
+       "start": 22.41,
+       "end": 24.14,
+       "text": "available to the children for play and exploration."
+      },
+      {
+       "start": 24.77,
+       "end": 28.1,
+       "text": "These materials don’t need to be expensive,"
+      },
+      {
+       "start": 28.1,
+       "end": 31.45,
+       "text": "but they should be interesting, open-ended and plentiful."
+      },
+      {
+       "start": 31.83,
+       "end": 36.77,
+       "text": "Lastly, how the daily routine, such as diapering and snack, are set-up and carried out"
+      },
+      {
+       "start": 36.77,
+       "end": 40.77,
+       "text": "are also important components of the math environment we need to create for children."
+      },
+      {
+       "start": 41.28,
+       "end": 45.86,
+       "text": "The final course, Course #8, of the Early Math Counts series will"
+      },
+      {
+       "start": 45.86,
+       "end": 49.92,
+       "text": "focus on creating math environments for infants and young children."
+      }
+     ],
+     "orig": "media/R62OeKQThTYC.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -613,8 +1458,25 @@
    "audio": [
     {
      "src": "hd/R6NQy4RcbHiv.mp3",
-     "captions": [],
-     "orig": "media/R6NQy4RcbHiv.mp3"
+     "captions": [
+      {
+       "start": 1.26,
+       "end": 3.13,
+       "text": "Here is your second check for understanding."
+      },
+      {
+       "start": 3.48,
+       "end": 6.64,
+       "text": "As you can see, there are the 5 Math Concept areas listed and you"
+      },
+      {
+       "start": 7.03,
+       "end": 12.31,
+       "text": "need to match the activity correctly to each of the content areas."
+      }
+     ],
+     "orig": "media/R6NQy4RcbHiv.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5hHBNFOZbIi.mp3",
@@ -664,8 +1526,90 @@
    "audio": [
     {
      "src": "hd/R5mUuRX6HLU0.mp3",
-     "captions": [],
-     "orig": "media/R5mUuRX6HLU0.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.58,
+       "text": "Hopefully by now you have some understanding of why early math is important,"
+      },
+      {
+       "start": 4.58,
+       "end": 8.98,
+       "text": "what early math is, and what the Early Math Counts courses are all about."
+      },
+      {
+       "start": 8.98,
+       "end": 12.48,
+       "text": "Now, we’d like you to visit the Early Math Counts site and"
+      },
+      {
+       "start": 12.48,
+       "end": 16.03,
+       "text": "learn about all the resources available to you on the site."
+      },
+      {
+       "start": 16.03,
+       "end": 20.31,
+       "text": "The increase your knowledge section of the site has seven short videos."
+      },
+      {
+       "start": 20.31,
+       "end": 25.07,
+       "text": "The first five videos correspond to the major math content areas, Number sense,"
+      },
+      {
+       "start": 25.07,
+       "end": 30.44,
+       "text": "patterns, Geometry, Measurement and data analysis, discussed earlier."
+      },
+      {
+       "start": 30.74,
+       "end": 31.94,
+       "text": "There are two additional videos, one focusing"
+      },
+      {
+       "start": 31.94,
+       "end": 34.66,
+       "text": "on math processes and one on math vocabulary."
+      },
+      {
+       "start": 34.66,
+       "end": 36.46,
+       "text": "Data Analysis and Probability."
+      },
+      {
+       "start": 36.46,
+       "end": 41.89,
+       "text": "Set up your environment has four short video related to creating a math rich environments."
+      },
+      {
+       "start": 41.89,
+       "end": 45.93,
+       "text": "Two videos provide an overview of setting up math rich environments"
+      },
+      {
+       "start": 45.93,
+       "end": 49.3,
+       "text": "for preschool age children and for infants and toddlers."
+      },
+      {
+       "start": 49.3,
+       "end": 53.69,
+       "text": "Two additional videos focusing on materials and daily routines are also available."
+      },
+      {
+       "start": 54.17,
+       "end": 59.37,
+       "text": "All of the videos in both increase knowledge and set up your environments are part of"
+      },
+      {
+       "start": 59.37,
+       "end": 64.49,
+       "text": "the related Early Math Counts courses, but take a look now at one that interests you."
+      }
+     ],
+     "orig": "media/R5mUuRX6HLU0.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -697,8 +1641,40 @@
    "audio": [
     {
      "src": "hd/R6a9cjtaqUI4.mp3",
-     "captions": [],
-     "orig": "media/R6a9cjtaqUI4.mp3"
+     "captions": [
+      {
+       "start": 0.64,
+       "end": 5.52,
+       "text": "The main feature of the Early Math Counts site are the Early Math Counts Lessons."
+      },
+      {
+       "start": 5.98,
+       "end": 9.25,
+       "text": "There are more than 100 lessons on the site."
+      },
+      {
+       "start": 9.88,
+       "end": 13.3,
+       "text": "The lessons are organized and searchable according to age,"
+      },
+      {
+       "start": 13.78,
+       "end": 17.63,
+       "text": "infants, toddlers and preschoolers, topics, and materials."
+      },
+      {
+       "start": 18.24,
+       "end": 22.83,
+       "text": "CLICK on the icon to search math lessons and search for lessons related to patterns."
+      },
+      {
+       "start": 23.38,
+       "end": 27.79,
+       "text": "How many lessons related to the topic of patterns can you find?"
+      }
+     ],
+     "orig": "media/R6a9cjtaqUI4.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -729,8 +1705,20 @@
    "audio": [
     {
      "src": "hd/R68txhVHL6Sh.mp3",
-     "captions": [],
-     "orig": "media/R68txhVHL6Sh.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.42,
+       "text": "Here is page 1 of a sample MATH lesson."
+      },
+      {
+       "start": 4.08,
+       "end": 10.03,
+       "text": "Click each numbered marker for an overview of that section of the lesson."
+      }
+     ],
+     "orig": "media/R68txhVHL6Sh.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5oGOLP5Sjiv.mp3",
@@ -781,8 +1769,20 @@
    "audio": [
     {
      "src": "hd/R6H9TafLEFn7.mp3",
-     "captions": [],
-     "orig": "media/R6H9TafLEFn7.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 3.17,
+       "text": "Here is page 2 of a sample MATH lesson."
+      },
+      {
+       "start": 3.17,
+       "end": 9.09,
+       "text": "Click each numbered marker for an overview of that section of the lesson."
+      }
+     ],
+     "orig": "media/R6H9TafLEFn7.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R5W4uAXOkuFl.mp3",
@@ -828,8 +1828,20 @@
    "audio": [
     {
      "src": "hd/R6OR78mlcHdb.mp3",
-     "captions": [],
-     "orig": "media/R6OR78mlcHdb.mp3"
+     "captions": [
+      {
+       "start": 0.49,
+       "end": 3.22,
+       "text": "Here is page 3 of a sample MATH lesson."
+      },
+      {
+       "start": 3.84,
+       "end": 8.61,
+       "text": "Click each numbered marker for an overview of that section of the lesson."
+      }
+     ],
+     "orig": "media/R6OR78mlcHdb.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R6YRUt0L4xOF.mp3",
@@ -870,8 +1882,25 @@
    "audio": [
     {
      "src": "hd/R69zmK1D9fpM.mp3",
-     "captions": [],
-     "orig": "media/R69zmK1D9fpM.mp3"
+     "captions": [
+      {
+       "start": 0.34,
+       "end": 2.3,
+       "text": "Each lesson also has four special features."
+      },
+      {
+       "start": 2.3,
+       "end": 3.76,
+       "text": "These features are located on right hand side of the screen."
+      },
+      {
+       "start": 4.07,
+       "end": 7.53,
+       "text": "Click buttons 9 through 12 to learn about each feature."
+      }
+     ],
+     "orig": "media/R69zmK1D9fpM.mp3",
+     "captionsSource": "notes"
     },
     {
      "src": "hd/R6hN8t6U5YvS.mp3",
@@ -922,8 +1951,65 @@
    "audio": [
     {
      "src": "hd/R60axSzpgRHK.mp3",
-     "captions": [],
-     "orig": "media/R60axSzpgRHK.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 4.72,
+       "text": "The math BLOG is about creating a network of teachers, caregivers and parents"
+      },
+      {
+       "start": 4.72,
+       "end": 9.27,
+       "text": "interested in supporting young children’s development of math knowledge and skills."
+      },
+      {
+       "start": 9.89,
+       "end": 13.92,
+       "text": "The BLOG entries provide teaching tips and ideas, recommended links"
+      },
+      {
+       "start": 13.92,
+       "end": 18.03,
+       "text": "to articles and math-related activities, suggestions for materials,"
+      },
+      {
+       "start": 18.03,
+       "end": 22.02,
+       "text": "and wonderful explanations of early math concepts and content areas."
+      },
+      {
+       "start": 22.4,
+       "end": 26.38,
+       "text": "It is easily searchable based on your topic of interest and provides"
+      },
+      {
+       "start": 26.38,
+       "end": 29.99,
+       "text": "an opportunity for you to engage in a conversation with others."
+      },
+      {
+       "start": 30.32,
+       "end": 33.57,
+       "text": "Scroll through the blog posts and choose one that speaks to you."
+      },
+      {
+       "start": 33.98,
+       "end": 38.03,
+       "text": "Read through the conversation and add a question or a response."
+      },
+      {
+       "start": 38.03,
+       "end": 41.77,
+       "text": "You can subscribe to the Math Blog at the bottom of the page."
+      },
+      {
+       "start": 41.77,
+       "end": 46.31,
+       "text": "Once you have finished, exit out of the website and return to this course."
+      }
+     ],
+     "orig": "media/R60axSzpgRHK.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -954,8 +2040,60 @@
    "audio": [
     {
      "src": "hd/R6AIMYO3xLGC.mp3",
-     "captions": [],
-     "orig": "media/R6AIMYO3xLGC.mp3"
+     "captions": [
+      {
+       "start": 0.77,
+       "end": 4.34,
+       "text": "The Early Math Counts resources page provides links to"
+      },
+      {
+       "start": 4.34,
+       "end": 7.34,
+       "text": "useful math related resources organized by age and topic."
+      },
+      {
+       "start": 8.05,
+       "end": 12.16,
+       "text": "These resource links include information teachers and"
+      },
+      {
+       "start": 12.46,
+       "end": 15.1,
+       "text": "providers as well as math computer games and apps for children."
+      },
+      {
+       "start": 15.71,
+       "end": 20.73,
+       "text": "The Math resources page also links to math learning standards for children."
+      },
+      {
+       "start": 20.73,
+       "end": 24.5,
+       "text": "This is a critical feature of the Early Math Counts site."
+      },
+      {
+       "start": 24.5,
+       "end": 29.11,
+       "text": "Thinking about our teaching in terms of standards for"
+      },
+      {
+       "start": 29.46,
+       "end": 31.63,
+       "text": "children’s learning is key to improving child outcomes."
+      },
+      {
+       "start": 31.63,
+       "end": 36.06,
+       "text": "The NCTM and Illinois Early Learning standards provide a roadmap of"
+      },
+      {
+       "start": 36.06,
+       "end": 40.49,
+       "text": "common expectations for children’s learning across different areas."
+      }
+     ],
+     "orig": "media/R6AIMYO3xLGC.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -984,8 +2122,95 @@
    "audio": [
     {
      "src": "hd/R65Z2tVvqnzE.mp3",
-     "captions": [],
-     "orig": "media/R65Z2tVvqnzE.mp3"
+     "captions": [
+      {
+       "start": 1.33,
+       "end": 4.82,
+       "text": "Aligning your lessons and activities to learning standards for young"
+      },
+      {
+       "start": 5.13,
+       "end": 9.33,
+       "text": "children provides additional guidance for ensuring developmentally"
+      },
+      {
+       "start": 9.33,
+       "end": 13.0,
+       "text": "appropriateness and ensures that teachers address all early math content areas."
+      },
+      {
+       "start": 13.54,
+       "end": 18.06,
+       "text": "The picture on the slide is a screenshot for the"
+      },
+      {
+       "start": 18.4,
+       "end": 19.93,
+       "text": "standards page of the Early Math Counts site."
+      },
+      {
+       "start": 20.23,
+       "end": 24.67,
+       "text": "It shows how each lesson, listed along the left hand side, is aligned to a content area"
+      },
+      {
+       "start": 25.21,
+       "end": 28.34,
+       "text": "and standard development by the National Council of Teachers of Mathematics (NCTM)."
+      },
+      {
+       "start": 28.82,
+       "end": 33.4,
+       "text": "Notice that cereal sorting lesson featured earlier is aligned"
+      },
+      {
+       "start": 33.4,
+       "end": 35.44,
+       "text": "with the content areas of number and operations and algebra."
+      },
+      {
+       "start": 36.0,
+       "end": 40.98,
+       "text": "Specifically Numbers and Operations standard 1: Understand numbers,"
+      },
+      {
+       "start": 40.98,
+       "end": 45.08,
+       "text": "ways of representing numbers, relationships among numbers, and number"
+      },
+      {
+       "start": 45.36,
+       "end": 48.78,
+       "text": "systems and Algebra standard 1 : Understand patterns and relations."
+      },
+      {
+       "start": 49.37,
+       "end": 51.73,
+       "text": "Do see the connection between the activities"
+      },
+      {
+       "start": 51.73,
+       "end": 54.31,
+       "text": "children may do during the lesson and the standards?"
+      },
+      {
+       "start": 54.79,
+       "end": 58.78,
+       "text": "We think this chart that organizes the lesson by standards will be"
+      },
+      {
+       "start": 58.78,
+       "end": 62.72,
+       "text": "very helpful to you in your planning and when sharing with parents"
+      },
+      {
+       "start": 62.72,
+       "end": 66.78,
+       "text": "how the activities you do meet national standards for math learning."
+      }
+     ],
+     "orig": "media/R65Z2tVvqnzE.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
@@ -1019,8 +2244,85 @@
    "audio": [
     {
      "src": "hd/R6NKlm9FMhW7.mp3",
-     "captions": [],
-     "orig": "media/R6NKlm9FMhW7.mp3"
+     "captions": [
+      {
+       "start": 0.0,
+       "end": 2.9,
+       "text": "Early Math Counts invites you to participate in a research project titled “An"
+      },
+      {
+       "start": 2.9,
+       "end": 6.18,
+       "text": "Evaluation of an Early Math Professional Development Program for Child Care Providers”."
+      },
+      {
+       "start": 6.18,
+       "end": 9.16,
+       "text": "The research project aims to examine early care providers’ perceptions of math,"
+      },
+      {
+       "start": 9.16,
+       "end": 12.63,
+       "text": "as well as perceptions about the use and value of the professional development MATH courses."
+      },
+      {
+       "start": 12.63,
+       "end": 15.54,
+       "text": "Participation is totally voluntary and will have no impact on your completion"
+      },
+      {
+       "start": 15.54,
+       "end": 18.51,
+       "text": "of the MATH courses or the awarding of your professional development hours."
+      },
+      {
+       "start": 18.78,
+       "end": 20.74,
+       "text": "If you are interested in participating in our research project,"
+      },
+      {
+       "start": 20.74,
+       "end": 23.04,
+       "text": "please click on the link at the end of the course evaluation."
+      },
+      {
+       "start": 23.04,
+       "end": 26.28,
+       "text": "There, you will receive more information about the project, including confidentiality."
+      },
+      {
+       "start": 26.28,
+       "end": 28.58,
+       "text": "If you decide to participate after reading about the project,"
+      },
+      {
+       "start": 28.58,
+       "end": 31.07,
+       "text": "you will be asked to complete one questionnaire after you consent."
+      },
+      {
+       "start": 31.07,
+       "end": 33.6,
+       "text": "The questionnaire will take you about 15 to 20 minutes to complete."
+      },
+      {
+       "start": 33.6,
+       "end": 35.94,
+       "text": "You will be asked to complete a final questionnaire at the end"
+      },
+      {
+       "start": 35.94,
+       "end": 38.27,
+       "text": "of the professional development MATH series (course number 8)."
+      },
+      {
+       "start": 38.27,
+       "end": 40.46,
+       "text": "We thank you for assisting us with this valuable research."
+      }
+     ],
+     "orig": "media/R6NKlm9FMhW7.mp3",
+     "captionsSource": "notes"
     }
    ],
    "video": []
