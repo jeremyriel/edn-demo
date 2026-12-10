@@ -28,7 +28,10 @@
     r.setProperty("--on-primary", on(p.primary)); r.setProperty("--on-secondary", on(p.secondary));
     r.setProperty("--hf", `"${f.head}"`); r.setProperty("--bf", `"${f.body}"`); r.setProperty("--hw", f.weight);
     const link = document.createElement("link"); link.rel = "stylesheet";
-    link.href = "https://fonts.googleapis.com/css2?family=" + f.gf + "&display=swap"; document.head.appendChild(link);
+    // The chosen EDN pair (Poppins + Open Sans) is self-hosted. Other brand-browser pairs still load from Google Fonts.
+    link.href = (f.head === "Poppins" && f.body === "Open Sans") ? "../packages/player/fonts/fonts.css"
+      : "https://fonts.googleapis.com/css2?family=" + f.gf + "&display=swap";
+    document.head.appendChild(link);
     return { c, p, f, l };
   }
   const brand = applyBrand();
@@ -127,8 +130,9 @@
     document.body.classList.toggle("guide", prefs.guide);
     store.set("prefs", prefs);
   }
-  if (prefs.dyslexia || true) {
-    const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://fonts.cdnfonts.com/css/opendyslexic"; document.head.appendChild(l);
+  {
+    // Self-hosted OpenDyslexic for the dyslexia-friendly font option.
+    const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "assets/fonts/opendyslexic.css"; document.head.appendChild(l);
   }
   const guide = document.createElement("div"); guide.className = "reading-guide"; guide.setAttribute("aria-hidden", "true"); document.body.appendChild(guide);
   document.addEventListener("mousemove", e => { if (prefs.guide) guide.style.top = (e.clientY - 18) + "px"; });

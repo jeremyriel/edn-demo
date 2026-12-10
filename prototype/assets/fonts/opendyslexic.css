@@ -1,0 +1,3 @@
+/* OpenDyslexic by Abbie Gonzalez (SIL Open Font License 1.1, https://opendyslexic.org). Self-hosted. */
+@font-face { font-family: "OpenDyslexic"; font-style: normal; font-weight: 400; font-display: swap; src: url("OpenDyslexic-Regular.woff") format("woff"); }
+@font-face { font-family: "OpenDyslexic"; font-style: normal; font-weight: 700; font-display: swap; src: url("OpenDyslexic-Bold.woff") format("woff"); }
