@@ -68,7 +68,7 @@
   const header = document.createElement("header");
   header.className = "site-header";
   header.innerHTML = `
-    <div class="notice-proto">Prototype preview with sample data. <a href="admin.html">Admin mock</a> &middot; <a href="research.html">Research mock</a> &middot; <a href="../branding/">Brand browser</a></div>
+    <div class="notice-proto">Prototype preview with sample data. <a href="admin.html">Admin mock</a> &middot; <a href="research.html">Research mock</a> &middot; <a href="../branding/">Brand browser</a> <a class="review-btn" href="../review/index.html">Course review</a></div>
     <div class="wrap">
       <a class="brand-lockup" href="index.html" id="tour-logo">${logoSvg("")}<span>Early Discovery<em>Network</em></span><span class="sr-only">Home</span></a>
       <nav class="main-nav" id="main-nav" aria-label="Main">
