@@ -45,6 +45,7 @@
     <label class="btn">Import<input id="imp" type="file" accept=".json,.md" hidden></label>
     <button id="help" type="button">Instructions</button>
     <a href="index.html" style="color:#fff;font-size:14px">All courses</a>
+    <a href="../prototype/" style="color:#fbe3a1;font-size:14px;font-weight:700" title="https://jeremyriel.github.io/edn-demo/prototype/">Demo site</a>
     <select id="flt" aria-label="Show pages">
       <option value="all">All pages</option><option value="attn">Needs my attention</option>
       <option value="flags">Claude flags open</option><option value="todo">Not reviewed yet</option>
