@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Certificates | Early Discovery Network</title>
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="assets/pdf.js"></script>
+</head>
+<body data-page="certificates">
+<main id="main">
+  <div class="page-head"><div class="wrap"><h1>My certificates</h1><p>Download any certificate as a PDF. Hours also go to your Illinois records.</p></div></div>
+  <section class="block"><div class="wrap dash">
+    <div>
+      <div id="preview"></div>
+    </div>
+    <aside>
+      <div class="panel" id="certList">
+        <h2 style="font-size:1.2rem">Earned</h2>
+        <ul id="list" style="list-style:none;padding:0;margin:0"></ul>
+      </div>
+      <div class="panel" style="margin-top:18px">
+        <h2 style="font-size:1.2rem">Transcript</h2>
+        <p>Get one PDF with every course and hour.</p>
+        <button type="button" class="btn btn-ghost btn-sm" onclick="EDN.toast('The live site builds a full transcript PDF.')">Download transcript</button>
+      </div>
+    </aside>
+  </div></section>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+(function () {
+  const $ = s => document.querySelector(s);
+  const user = EDN.store.get("user", { first: "Jordan", last: "Rivera" });
+  const progress = EDN.store.get("progress", { ESM01: 100, ESM05: 62 });
+  const done = Object.keys(progress).filter(id => progress[id] >= 100).map(id => EDN_COURSES.find(c => c.id === id));
+  const today = new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  function meta(c) {
+    return { name: user.first + " " + user.last, course: c.title, discipline: c.d === "science" ? "Early Science Matters" : "Early Math Counts",
+      hours: c.hours, date: today, certId: "EDN-" + c.id + "-" + String(1000 + c.title.length * 7).padStart(5, "0"), year: c.year };
+  }
+  function show(c) {
+    const m = meta(c);
+    $("#preview").innerHTML = `<div class="cert" role="img" aria-label="Certificate for ${EDN.esc(m.name)}, ${m.course}, ${m.hours} hours">
+      <div class="t">Certificate of Completion</div><p>Early Discovery Network certifies that</p><div class="n">${EDN.esc(m.name)}</div>
+      <p>completed ${m.discipline}: ${m.course}</p><p>Approved for Gateways to Opportunity and ISBE professional development hours</p>
+      <p>Completed ${m.date} &middot; Certificate ID ${m.certId}</p><div class="sigline">Director, Early Discovery Network LLC</div>
+      <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">${EDN.logoSvg ? EDN.logoSvg("").replace(/^<svg[^>]*>|<\/svg>$/g, "") : ""}</svg>
+      <div class="hrs"><span><b>${m.hours.toFixed(1)}</b>PD hours</span></div></div>
+      <p style="margin-top:16px"><button class="btn btn-primary" type="button" id="dl">Download PDF</button></p>`;
+    $("#dl").onclick = () => EDN.savePdf(EDN_PDF.certificate(m), `${user.last},${user.first},${c.id}Certificate.pdf`);
+  }
+  $("#list").innerHTML = done.map(c => `<li style="padding:10px 0;border-bottom:1px solid #e3e5ea"><button class="btn btn-ghost btn-sm" type="button" data-id="${c.id}" style="width:100%;justify-content:space-between">${c.title}<span>${c.hours} hr</span></button></li>`).join("")
+    || "<li>Finish a course to earn your first certificate.</li>";
+  document.querySelectorAll("#list button").forEach(b => b.onclick = () => show(EDN_COURSES.find(c => c.id === b.dataset.id)));
+  if (done[0]) show(done[0]); else $("#preview").innerHTML = '<div class="callout"><p>No certificates yet. Your first one appears here after you finish a course.</p></div>';
+})();
+</script>
+</body>
+</html>

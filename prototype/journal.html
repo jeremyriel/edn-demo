@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Learning Journal | Early Discovery Network</title>
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="assets/pdf.js"></script>
+</head>
+<body data-page="journal">
+<main id="main">
+  <div class="page-head"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="dashboard.html">My Learning</a> / <span id="crumb"></span></nav>
+    <h1>My Learning Journal</h1><p id="lead"></p></div></div>
+  <section class="block"><div class="wrap" style="max-width:860px">
+    <p><button class="btn btn-primary" type="button" id="dl">Download my journal (PDF)</button> <a class="btn btn-ghost" id="back" href="#">Back to the course</a></p>
+    <div id="entries"></div>
+  </div></section>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+(async function () {
+  const id = new URLSearchParams(location.search).get("id") || "ESM02";
+  const c = EDN_COURSES.find(x => x.id === id) || EDN_COURSES[0];
+  const course = await fetch("../content/" + c.id + "/course.json").then(r => r.json());
+  const saved = JSON.parse(localStorage.getItem("edn.journal." + course.code) || "{}");
+  const order = [], seen = new Set();
+  course.slides.forEach(s => (s.prompts || []).forEach(p => { if (!seen.has(p.id)) { seen.add(p.id); order.push({ id: p.id, label: p.label, starter: p.starter || "", context: s.title }); } }));
+  ((course.journal || {}).closing || []).forEach(p => order.push({ id: p.id, label: p.label, starter: p.starter || "", context: "My classroom plan" }));
+  const entries = order.map(o => { const t = ((saved[o.id] || {}).text || "").trim(); return { ...o, text: t && t !== o.starter.trim() ? t : "" }; });
+  document.getElementById("crumb").textContent = c.title;
+  document.getElementById("back").href = "player.html?id=" + c.id;
+  document.getElementById("lead").textContent = `${c.title}. ${entries.filter(e => e.text.trim()).length} of ${entries.length} prompts answered.`;
+  let last = "";
+  document.getElementById("entries").innerHTML = entries.map(e => {
+    const head = e.context !== last ? `<h2 style="margin-top:28px">${EDN.esc(e.context)}</h2>` : ""; last = e.context;
+    return head + `<article class="panel" style="margin:10px 0"><h3 style="font-size:1.05rem">${EDN.esc(e.label)}</h3>${(e.hint || []).length ? `<ul class="hint">${e.hint.map(h => `<li>${EDN.esc(h)}</li>`).join("")}</ul>` : ""}
+      <p>${e.text ? EDN.esc(e.text).replace(/\n/g, "<br>") : "<em>No answer yet.</em>"}</p></article>`;
+  }).join("");
+  const u = EDN.store.get("user", { first: "Jordan", last: "Rivera" });
+  document.getElementById("dl").onclick = () => EDN.savePdf(EDN_PDF.journal({
+    name: u.first + " " + u.last, course: c.title, discipline: c.d === "science" ? "Early Science Matters" : "Early Math Counts",
+    year: c.year, date: new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" }), entries
+  }), `${u.last},${u.first},${c.id}Journal.pdf`);
+})();
+</script>
+</body>
+</html>

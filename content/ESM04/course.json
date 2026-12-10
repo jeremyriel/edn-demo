@@ -1,0 +1,3772 @@
+{
+ "code": "ESM04",
+ "title": "Beginning Skills, Processes and Tools",
+ "discipline": "science",
+ "brand": "Early Science Matters",
+ "source": {
+  "tool": "Articulate Storyline",
+  "version": "3.62.27443.0",
+  "path": "ESM04 Beginning Skills, Processes and Tools NAVLOCK"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2022,
+ "license": "All rights reserved",
+ "duration": "About 24 minutes",
+ "slides": [
+  {
+   "id": "5giAWIUNtdt",
+   "title": "Title Page/Sponsors",
+   "lmsId": "Slide1",
+   "text": [
+    "PROFESSIONAL DEVELOPMENT SERIES",
+    "This module contains audio.\rClosed Captions are available at bottom right\rA pause button is in the player below.",
+    "Marjorie Pelino"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/61Oti4Forg9_44100_160_0.mp3",
+     "duration": 13402,
+     "captions": [],
+     "orig": "media/61Oti4Forg9_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6PvUHTehlZG",
+   "title": "Welcome",
+   "lmsId": "Slide2",
+   "text": [
+    "Early Science Matters Professional Development Series",
+    "2. Curiosity and Wonder",
+    "3. Engineering",
+    "4. Beginning Skills, \n\n    Processes and Tools",
+    "5. Force and Motion",
+    "6. Weather and Seasons",
+    "7. Growth and Change",
+    "8. Physical Properties",
+    "9. Earth, Water and Air",
+    "BEGINNING SKILLS, PROCESSES, AND TOOLS",
+    "AND TOOLS",
+    "Review\n\nMaterial",
+    "Engage &\n\nReflect",
+    "Complete Checks\n\n for Understanding",
+    "At the end of this course there is a short quiz.",
+    "Once you have completed the quiz, you will receive\n\nyour certificate of completion.",
+    "Certificate"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6nH5Uo2Zg6P_90_P_0_544_1919_710_DX832_DY832_CX654_CY242.webp",
+     "srcset": "hd/6nH5Uo2Zg6P_90_P_0_544_1919_710_DX832_DY832_CX654_CY242.webp 1x, hd/6nH5Uo2Zg6P_90_P_0_544_1919_710_DX832_DY832_CX654_CY242@2x.webp 2x",
+     "width": 1024,
+     "height": 377,
+     "kind": "photo",
+     "orig": "media/6nH5Uo2Zg6P_90_P_0_544_1919_710_DX832_DY832_CX654_CY242.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6LmMt0RGiVY_90_DX704_DY704_CX420_CY553.webp",
+     "srcset": "hd/6LmMt0RGiVY_90_DX704_DY704_CX420_CY553.webp 1x, hd/6LmMt0RGiVY_90_DX704_DY704_CX420_CY553@2x.webp 2x",
+     "width": 840,
+     "height": 1106,
+     "kind": "photo",
+     "orig": "media/6LmMt0RGiVY_90_DX704_DY704_CX420_CY553.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6IZs5xaJGir_44100_160_0.mp3",
+     "duration": 43131,
+     "captions": [],
+     "orig": "media/6IZs5xaJGir_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5rcNqp0Ey2o",
+   "title": "Connections",
+   "lmsId": "Slide3",
+   "text": [
+    "CONNECTIONS TO OTHER MODULES",
+    "Beginning Skills, Processes and Tools",
+    "Force and Motion",
+    "Growth and Change",
+    "Physical Properties",
+    "Early science is an active content area for young children",
+    "The skills, processes and tools needed to “do” science are essential to children’s active engagement."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5i3f45nYkZ7_90_P_154_0_1282_1365_DX690_DY690_CX339_CY361.webp",
+     "srcset": "hd/5i3f45nYkZ7_90_P_154_0_1282_1365_DX690_DY690_CX339_CY361.webp 1x, hd/5i3f45nYkZ7_90_P_154_0_1282_1365_DX690_DY690_CX339_CY361@2x.webp 2x",
+     "width": 678,
+     "height": 720,
+     "kind": "photo",
+     "orig": "media/5i3f45nYkZ7_90_P_154_0_1282_1365_DX690_DY690_CX339_CY361.jpg",
+     "alt": "A toddler looks at a butterfly inside a glass jar."
+    },
+    {
+     "src": "hd/5cIXmAPvdO8_90_P_607_0_1163_1432_DX658_DY658_CX294_CY362.webp",
+     "srcset": "hd/5cIXmAPvdO8_90_P_607_0_1163_1432_DX658_DY658_CX294_CY362.webp 1x, hd/5cIXmAPvdO8_90_P_607_0_1163_1432_DX658_DY658_CX294_CY362@2x.webp 2x",
+     "width": 588,
+     "height": 722,
+     "kind": "photo",
+     "orig": "media/5cIXmAPvdO8_90_P_607_0_1163_1432_DX658_DY658_CX294_CY362.jpg",
+     "alt": "A boy draws with chalk on a chalkboard table."
+    },
+    {
+     "src": "hd/69JCkPao713_90_P_385_0_1112_1367_DX688_DY688_CX294_CY361.webp",
+     "srcset": "hd/69JCkPao713_90_P_385_0_1112_1367_DX688_DY688_CX294_CY361.webp 1x, hd/69JCkPao713_90_P_385_0_1112_1367_DX688_DY688_CX294_CY361@2x.webp 2x",
+     "width": 588,
+     "height": 722,
+     "kind": "photo",
+     "orig": "media/69JCkPao713_90_P_385_0_1112_1367_DX688_DY688_CX294_CY361.jpg",
+     "alt": "A teacher and children build a structure with sticks and connectors."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5bMaBL3Vqmx_44100_160_0.mp3",
+     "duration": 46111,
+     "captions": [
+      {
+       "start": 0.86,
+       "end": 6.88,
+       "text": "As you explore this module, consider how beginning skills, processes, and tools for early science learning"
+      },
+      {
+       "start": 6.91,
+       "end": 10.61,
+       "text": "are connected to concepts that will be covered in other modules."
+      },
+      {
+       "start": 10.88,
+       "end": 16.26,
+       "text": "Consider how these skills, processes, and tools support specific science content learning"
+      },
+      {
+       "start": 16.29,
+       "end": 18.43,
+       "text": "in modules such as Force and Motion,"
+      },
+      {
+       "start": 18.69,
+       "end": 23.98,
+       "text": "Growth and Change, Physical Properties and other Early Science Matters modules."
+      },
+      {
+       "start": 24.19,
+       "end": 31.68,
+       "text": "Early science is an active content area for young children as children engage and ‘do’ science in early childhood settings."
+      },
+      {
+       "start": 31.81,
+       "end": 39.22,
+       "text": "The skills, processes, and tools needed to ‘do’ science are essential to children’s active engagement in science learning."
+      },
+      {
+       "start": 39.58,
+       "end": 44.7,
+       "text": "These also connect to developmentally appropriate forms of early childhood instructional practice."
+      }
+     ],
+     "orig": "media/5bMaBL3Vqmx_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6YUDfG47jSX",
+   "title": "Green Leaves",
+   "lmsId": "Slide4",
+   "text": [
+    "IN AN EARLY CHILDHOOD CLASSROOM…",
+    "Look there’s \rleaves outside!",
+    "How many leaves\rdo you see?",
+    "There are seven!",
+    "That’s right, there \rare seven leaves!",
+    "There are new green leaves \rbeginning to sprout. I wonder \n\nwhen they started sprouting?",
+    "Do you remember what the \rtree looked like yesterday?",
+    "IN THIS MODULE…",
+    "SKILLS",
+    "PROCESSES",
+    "TOOLS",
+    "Which teacher do you think prompted the child’s \rearly science skills, processes, and tools?",
+    "The first teacher briefly guided the child to some math thinking",
+    "The second teacher incorporated early \rscience skills, processes\rand tools",
+    "This conversation could become the start of an extended science exploration"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5UsdVtsEjiF_90_P_0_0_2048_1689_DX1760_DY1760_CX522_CY431.webp",
+     "srcset": "hd/5UsdVtsEjiF_90_P_0_0_2048_1689_DX1760_DY1760_CX522_CY431.webp 1x, hd/5UsdVtsEjiF_90_P_0_0_2048_1689_DX1760_DY1760_CX522_CY431@2x.webp 2x",
+     "width": 1024,
+     "height": 843,
+     "kind": "photo",
+     "orig": "media/5UsdVtsEjiF_90_P_0_0_2048_1689_DX1760_DY1760_CX522_CY431.png",
+     "alt": "Illustrated bare tree with spreading branches."
+    },
+    {
+     "src": "hd/5UsdVtsEjiF_90_P_0_0_2048_1689_DX1760_DY1760_CX232_CY191.webp",
+     "srcset": "hd/5UsdVtsEjiF_90_P_0_0_2048_1689_DX1760_DY1760_CX232_CY191.webp 1x, hd/5UsdVtsEjiF_90_P_0_0_2048_1689_DX1760_DY1760_CX232_CY191@2x.webp 2x",
+     "width": 464,
+     "height": 382,
+     "kind": "photo",
+     "orig": "media/5UsdVtsEjiF_90_P_0_0_2048_1689_DX1760_DY1760_CX232_CY191.png",
+     "alt": "Illustrated bare tree with spreading branches."
+    },
+    {
+     "src": "hd/5UsdVtsEjiF_90_C-40_RG_P_0_0_2048_1654_DX1760_DY1760_CX127_CY103.webp",
+     "srcset": "hd/5UsdVtsEjiF_90_C-40_RG_P_0_0_2048_1654_DX1760_DY1760_CX127_CY103.webp 1x, hd/5UsdVtsEjiF_90_C-40_RG_P_0_0_2048_1654_DX1760_DY1760_CX127_CY103@2x.webp 2x",
+     "width": 254,
+     "height": 204,
+     "kind": "graphic",
+     "orig": "media/5UsdVtsEjiF_90_C-40_RG_P_0_0_2048_1654_DX1760_DY1760_CX127_CY103.png",
+     "alt": "Illustrated bare tree with spreading branches."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/62aKui8fxrk_44100_160_0.mp3",
+     "duration": 96632,
+     "captions": [
+      {
+       "start": 0.61,
+       "end": 3.26,
+       "text": "In an early childhood classroom during early spring,"
+      },
+      {
+       "start": 3.42,
+       "end": 8.89,
+       "text": "a young child looks out the window and notices green leaves beginning to sprout on a tree outside."
+      },
+      {
+       "start": 9.12,
+       "end": 14.01,
+       "text": "With excitement, she gets her teacher’s attention and says, “Look! There’s leaves outside!”"
+      },
+      {
+       "start": 14.46,
+       "end": 19.1,
+       "text": "Her teacher responds with enthusiasm asking her how many leaves she sees."
+      },
+      {
+       "start": 19.42,
+       "end": 22.59,
+       "text": "The child counts and tells her teacher that there are 7 leaves."
+      },
+      {
+       "start": 23.01,
+       "end": 28.15,
+       "text": "Her teacher says, “That’s right, there are 7 leaves” and then walks away."
+      },
+      {
+       "start": 28.61,
+       "end": 31.74,
+       "text": "In a different classroom, a similar situation occurs."
+      },
+      {
+       "start": 32.06,
+       "end": 37.02,
+       "text": "A child notices new green leaves, gets a teacher’s attention and shares her observation."
+      },
+      {
+       "start": 37.73,
+       "end": 41.76,
+       "text": "This time, the teacher says, “There are new green leaves beginning to sprout."
+      },
+      {
+       "start": 42.34,
+       "end": 46.98,
+       "text": "I wonder when they started sprouting. Do you remember what the tree looked like yesterday?”"
+      },
+      {
+       "start": 47.36,
+       "end": 52,
+       "text": "The child and the teacher then continue a conversation about how the tree had changed,"
+      },
+      {
+       "start": 52.13,
+       "end": 57.92,
+       "text": "what might happen to the leaves next, and how they might document this change over time by drawing pictures"
+      },
+      {
+       "start": 58.05,
+       "end": 60.97,
+       "text": "and taking photographs over the next few weeks."
+      },
+      {
+       "start": 61.5,
+       "end": 66.78,
+       "text": "Which teacher do you think prompted the child’s early science skills, processes, and tools?"
+      },
+      {
+       "start": 67.33,
+       "end": 70.59,
+       "text": "While the first teacher briefly guided the child to some math thinking,"
+      },
+      {
+       "start": 70.98,
+       "end": 74.4,
+       "text": "the second teacher’s response of the child’s observation of leaves"
+      },
+      {
+       "start": 74.53,
+       "end": 78.62,
+       "text": "incorporated early science skills, processes, and tools"
+      },
+      {
+       "start": 78.82,
+       "end": 84.34,
+       "text": "As this conversation could become the start of an extended science exploration."
+      },
+      {
+       "start": 84.78,
+       "end": 90.75,
+       "text": "In this module, we’ll examine what these early science skills, processes, and tools are"
+      },
+      {
+       "start": 90.88,
+       "end": 94.62,
+       "text": "and how they can be used to support young children’s early science learning."
+      }
+     ],
+     "orig": "media/62aKui8fxrk_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6mnn9Ybw18i",
+   "title": "Learning Outcomes",
+   "lmsId": "Slide5",
+   "text": [
+    "Identify early science skills, processes \n\nand tools",
+    "LEARNING OUTCOMES",
+    "Explore how early science tools can be used to strengthen early science understanding",
+    "Examine how young children can use beginning early science skills, processes, \n\nand tools to support their learning",
+    "Plan meaningful science activities that address science processes"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6dljRtyj1oa_90_DX464_DY464_CX365_CY365.webp",
+     "srcset": "hd/6dljRtyj1oa_90_DX464_DY464_CX365_CY365.webp 1x, hd/6dljRtyj1oa_90_DX464_DY464_CX365_CY365@2x.webp 2x",
+     "width": 730,
+     "height": 730,
+     "kind": "graphic",
+     "orig": "media/6dljRtyj1oa_90_DX464_DY464_CX365_CY365.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5f5ZRrteAWT_44100_160_0.mp3",
+     "duration": 26672,
+     "captions": [
+      {
+       "start": 0.45,
+       "end": 4.16,
+       "text": "Upon completion of this course, participants should be able to:"
+      },
+      {
+       "start": 4.7,
+       "end": 8.67,
+       "text": "Identify early science skills, processes, and tools."
+      },
+      {
+       "start": 9.57,
+       "end": 16.61,
+       "text": "Examine how young children can use beginning early science skills, processes, and tools to support their learning."
+      },
+      {
+       "start": 16.64,
+       "end": 21.75,
+       "text": "Explore how early science tools can be used to strengthen early science understanding."
+      },
+      {
+       "start": 22.25,
+       "end": 26.25,
+       "text": "Plan meaningful science activities that address science processes."
+      }
+     ],
+     "orig": "media/5f5ZRrteAWT_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6ONteGoF5zb",
+   "title": "Let’s Think!",
+   "lmsId": "Slide1",
+   "text": [
+    "LET’S THINK!",
+    "What do you think early science skills might include?",
+    "What skills might a young child need to engage in early\n\nscience learning?",
+    "What about early science processes?",
+    "How might \n\nthe processes within early science explorations align with typical early childhood instructional practices?",
+    "What tools might assist teachers and young children in \n\nearly science learning?",
+    "SKILLS",
+    "PROCESSES",
+    "TOOLS",
+    "What do you think early science skills might include? \n\nWhat skills might a young child need to engage in early science learning? \n\nWhat about early science processes? \n\nHow might the processes within early science explorations align with typical \rearly childhood instructional practices?\n\nWhat tools might assist teachers and young children in early science learning?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/62EUlbLdLCv_90_DX380_DY380_CX125_CY125.webp",
+     "srcset": "hd/62EUlbLdLCv_90_DX380_DY380_CX125_CY125.webp 1x, hd/62EUlbLdLCv_90_DX380_DY380_CX125_CY125@2x.webp 2x",
+     "width": 248,
+     "height": 248,
+     "kind": "graphic",
+     "orig": "media/62EUlbLdLCv_90_DX380_DY380_CX125_CY125.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5eTiBZbSla4_44100_160_0.mp3",
+     "duration": 41641,
+     "captions": [
+      {
+       "start": 0.68,
+       "end": 7.42,
+       "text": "Before we begin, let’s think about each of the early science ideas we will explore within this module."
+      },
+      {
+       "start": 7.97,
+       "end": 11.01,
+       "text": "What do you think early science skills might include?"
+      },
+      {
+       "start": 11.71,
+       "end": 16.7,
+       "text": "What skills might a young child need to engage in early science learning?"
+      },
+      {
+       "start": 17.31,
+       "end": 19.53,
+       "text": "What about early science processes?"
+      },
+      {
+       "start": 19.81,
+       "end": 27.34,
+       "text": "How might the processes within early science explorations align with typical early childhood instructional practices?"
+      },
+      {
+       "start": 27.84,
+       "end": 34.28,
+       "text": "And finally, what tools might assist teachers and young children in early science learning?"
+      },
+      {
+       "start": 34.76,
+       "end": 40.32,
+       "text": "In the box below, write your ideas of these early science skills, processes, and tools."
+      }
+     ],
+     "orig": "media/5eTiBZbSla4_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:LetsThinkAnswer.1",
+     "label": "What do you think early science skills might include?",
+     "anchor": "What do you think early science skills might include?",
+     "starter": "What do you think early science skills might include? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkAnswer.2",
+     "label": "What about early science processes?",
+     "anchor": "What about early science processes?",
+     "starter": "What about early science processes? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkAnswer.3",
+     "label": "What skills might a young child need to engage in early science learning?",
+     "anchor": "What skills might a young child need to engage in early science learning?",
+     "starter": "What skills might a young child need to engage in early science learning? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkAnswer.4",
+     "label": "How might the processes within early science explorations align with typical early childhood instructional practices?",
+     "anchor": "How might the processes within early science explorations align with typical early childhood instructional practices?",
+     "starter": "How might the processes within early science explorations align with typical early childhood instructional practices? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkAnswer.5",
+     "label": "What tools might assist teachers and young children in early science learning?",
+     "anchor": "What tools might assist teachers and young children in early science learning?",
+     "starter": "What tools might assist teachers and young children in early science learning? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6ZQEVv0spgj",
+   "title": "What are Beginning Skills, Processes, and Tools?",
+   "lmsId": "Slide2",
+   "text": [
+    "WHAT ARE BEGINNING SKILLS, PROCESSES AND TOOLS?",
+    "TOOLS",
+    "PROCESSES",
+    "SKILLS",
+    "Click on each icon to find out!"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "TOOLS"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "PROCESSES",
+      "3",
+      "1",
+      "2",
+      "Beginning Idea",
+      "Testing Idea",
+      "Making Conclusions"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "SCIENCE SKILLS"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/6S6meOjwjzm_90_P_390_0_1366_1367_DX690_DY690_CX363_CY363.webp",
+     "srcset": "hd/6S6meOjwjzm_90_P_390_0_1366_1367_DX690_DY690_CX363_CY363.webp 1x, hd/6S6meOjwjzm_90_P_390_0_1366_1367_DX690_DY690_CX363_CY363@2x.webp 2x",
+     "width": 724,
+     "height": 726,
+     "kind": "photo",
+     "orig": "media/6S6meOjwjzm_90_P_390_0_1366_1367_DX690_DY690_CX363_CY363.jpg",
+     "alt": "A smiling boy with curly hair looks up."
+    },
+    {
+     "src": "hd/5fz3U0vHagv_90_P_245_0_1368_1365_DX670_DY670_CX352_CY351.webp",
+     "srcset": "hd/5fz3U0vHagv_90_P_245_0_1368_1365_DX670_DY670_CX352_CY351.webp 1x, hd/5fz3U0vHagv_90_P_245_0_1368_1365_DX670_DY670_CX352_CY351@2x.webp 2x",
+     "width": 702,
+     "height": 702,
+     "kind": "photo",
+     "orig": "media/5fz3U0vHagv_90_P_245_0_1368_1365_DX670_DY670_CX352_CY351.jpg",
+     "alt": "A girl looks at a small globe through a magnifying glass."
+    },
+    {
+     "src": "hd/6mYgYm4Mpvm_90_P_612_0_1061_1365_DX802_DY802_CX327_CY420.webp",
+     "srcset": "hd/6mYgYm4Mpvm_90_P_612_0_1061_1365_DX802_DY802_CX327_CY420.webp 1x, hd/6mYgYm4Mpvm_90_P_612_0_1061_1365_DX802_DY802_CX327_CY420@2x.webp 2x",
+     "width": 652,
+     "height": 840,
+     "kind": "photo",
+     "orig": "media/6mYgYm4Mpvm_90_P_612_0_1061_1365_DX802_DY802_CX327_CY420.jpg",
+     "alt": "Two children study a rock with a magnifying glass."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6albJEmoofF_44100_160_0.mp3",
+     "duration": 24742,
+     "captions": [
+      {
+       "start": 0.9,
+       "end": 8.76,
+       "text": "Beginning early science skills, processes, and tools are necessary in order to actively engage in scientific explorations"
+      },
+      {
+       "start": 8.9,
+       "end": 12.32,
+       "text": "in order to learn science concepts and generate ideas."
+      },
+      {
+       "start": 13.06,
+       "end": 15.07,
+       "text": "Each of these can be seen individually,"
+      },
+      {
+       "start": 15.14,
+       "end": 20,
+       "text": "but in practice are used in tandem with each other to support science learning."
+      },
+      {
+       "start": 20.43,
+       "end": 24.69,
+       "text": "What then are skills, processes, and tools?"
+      }
+     ],
+     "orig": "media/6albJEmoofF_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6eOIXvITqHk_44100_160_0.mp3",
+     "duration": 33622,
+     "captions": [
+      {
+       "start": 0.45,
+       "end": 4.26,
+       "text": "Early science tools are tools that aid in science learning."
+      },
+      {
+       "start": 4.74,
+       "end": 9.38,
+       "text": "Tools, in general, are anything that are used by people to make a task easier."
+      },
+      {
+       "start": 9.76,
+       "end": 13.95,
+       "text": "In science, we might think of a magnifying glass or microscope,"
+      },
+      {
+       "start": 14.5,
+       "end": 17.02,
+       "text": "and while these definitely are science tools,"
+      },
+      {
+       "start": 17.22,
+       "end": 23.2,
+       "text": "within an early childhood classroom there are many tools that assist in early science activities and explorations."
+      },
+      {
+       "start": 24.54,
+       "end": 27.97,
+       "text": "We’ll examine skills, processes, and tools further,"
+      },
+      {
+       "start": 28.16,
+       "end": 33.25,
+       "text": "but first let’s examine what it means to ‘do’ science in an early childhood classroom."
+      }
+     ],
+     "orig": "media/6eOIXvITqHk_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5Z6fMMetZWD_44100_160_0.mp3",
+     "duration": 17822,
+     "captions": [
+      {
+       "start": 0.96,
+       "end": 7.89,
+       "text": "Early science processes are the overall steps that occur within a scientific exploration or experiment"
+      },
+      {
+       "start": 8.13,
+       "end": 12.74,
+       "text": "and include what occurs over the course of a science exploration from a beginning idea,"
+      },
+      {
+       "start": 13.06,
+       "end": 17.6,
+       "text": "to testing out these ideas, and making conclusions about science concepts."
+      }
+     ],
+     "orig": "media/5Z6fMMetZWD_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5sU7L4esfwt_44100_160_0.mp3",
+     "duration": 14131,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 4.29,
+       "text": "Early science skills are the basic skills that young children need"
+      },
+      {
+       "start": 4.54,
+       "end": 7.66,
+       "text": "in order to participate in science activities."
+      },
+      {
+       "start": 7.9,
+       "end": 11.23,
+       "text": "These include noticing things about the world through observation"
+      },
+      {
+       "start": 11.33,
+       "end": 13.44,
+       "text": "and generating ideas to test out."
+      }
+     ],
+     "orig": "media/5sU7L4esfwt_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6PTzGSaHSsI",
+   "title": "How Young Children \"Do\" Science",
+   "lmsId": "Slide3",
+   "text": [
+    "HOW YOUNG CHILDREN “DO” SCIENCE",
+    "Early science activities and & \n\nexplorations should involve & \n\nchildren thinking deeply about \n\nscience concepts.",
+    "SKILLS",
+    "PROCESSES",
+    "TOOLS"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6HmIkC9UCGx_90_P_438_420_1609_1627_DX366_DY366_CX224_CY226.webp",
+     "srcset": "hd/6HmIkC9UCGx_90_P_438_420_1609_1627_DX366_DY366_CX224_CY226.webp 1x, hd/6HmIkC9UCGx_90_P_438_420_1609_1627_DX366_DY366_CX224_CY226@2x.webp 2x",
+     "width": 446,
+     "height": 452,
+     "kind": "photo",
+     "orig": "media/6HmIkC9UCGx_90_P_438_420_1609_1627_DX366_DY366_CX224_CY226.png",
+     "alt": "Illustrated head filled with colorful gears."
+    },
+    {
+     "src": "hd/5jWEsh7AQmk_90_P_0_155_1536_1529_DX464_DY464_CX273_CY272.webp",
+     "srcset": "hd/5jWEsh7AQmk_90_P_0_155_1536_1529_DX464_DY464_CX273_CY272.webp 1x, hd/5jWEsh7AQmk_90_P_0_155_1536_1529_DX464_DY464_CX273_CY272@2x.webp 2x",
+     "width": 546,
+     "height": 542,
+     "kind": "photo",
+     "orig": "media/5jWEsh7AQmk_90_P_0_155_1536_1529_DX464_DY464_CX273_CY272.jpg",
+     "alt": "A child builds a toy car from plastic bricks."
+    },
+    {
+     "src": "hd/5xba85n9NRV_90_P_681_0_1366_1365_DX236_DY236_CX124_CY124.webp",
+     "srcset": "hd/5xba85n9NRV_90_P_681_0_1366_1365_DX236_DY236_CX124_CY124.webp 1x, hd/5xba85n9NRV_90_P_681_0_1366_1365_DX236_DY236_CX124_CY124@2x.webp 2x",
+     "width": 248,
+     "height": 246,
+     "kind": "photo",
+     "orig": "media/5xba85n9NRV_90_P_681_0_1366_1365_DX236_DY236_CX124_CY124.jpg",
+     "alt": "A boy looks out a window."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5cl5KND6Ou1_44100_160_0.mp3",
+     "duration": 60972,
+     "captions": [
+      {
+       "start": 0.51,
+       "end": 4.86,
+       "text": "In an early childhood classroom, science is very much an active endeavor."
+      },
+      {
+       "start": 5.22,
+       "end": 9.34,
+       "text": "It is not a passive activity where facts are learned through rote instruction."
+      },
+      {
+       "start": 10.08,
+       "end": 16.92,
+       "text": "Science is active not only in hands-on learning experiences, but also active in a cognitive sense."
+      },
+      {
+       "start": 17.34,
+       "end": 19.36,
+       "text": "Young children should be thinking,"
+      },
+      {
+       "start": 19.39,
+       "end": 27.99,
+       "text": "generating ideas, solving problems, and gathering information that helps them understand their world in a deeper sense."
+      },
+      {
+       "start": 28.35,
+       "end": 33.92,
+       "text": "As early science involves so much in a young child’s ongoing understanding of the world they live in,"
+      },
+      {
+       "start": 34.37,
+       "end": 41.36,
+       "text": "early science activities and explorations should involve children thinking deeply about science concepts."
+      },
+      {
+       "start": 41.72,
+       "end": 51.6,
+       "text": "Therefore, early science skills, processes, and tools should follow and support children’s deep thinking of science concepts."
+      },
+      {
+       "start": 52.1,
+       "end": 56.64,
+       "text": "With this in mind, let’s dive in to what these skills, processes, and tools are"
+      },
+      {
+       "start": 56.83,
+       "end": 60.28,
+       "text": "and how they can deepen a young child’s science learning."
+      }
+     ],
+     "orig": "media/5cl5KND6Ou1_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6gOCJkVWsCY",
+   "title": "Early Science Skills",
+   "lmsId": "Slide1",
+   "text": [
+    "Early science skills are the skills children are supported in learning in order to make connections to…",
+    "Observation\n\nSkills Involve:",
+    "1",
+    "Making observations…",
+    "…through their senses",
+    "Documentation\n\nSkills Involve:",
+    "2",
+    "Documenting the information…",
+    "…through scientific activities and explorations",
+    "3",
+    "Science Thinking\n\nSkills Involve:",
+    "Generating testable science ideas and\rdrawing conclusions…",
+    "…through analysis",
+    "Let’s take a closer look at each of these skills. \n\nClick on each to learn more.",
+    "%_player.skill01Complete%",
+    "%_player.skill02Complete%",
+    "%_player.skill03Complete%"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aOt53g8ibN_90_P_575_0_1104_1373_DX582_DY582_CX247_CY307.webp",
+     "srcset": "hd/5aOt53g8ibN_90_P_575_0_1104_1373_DX582_DY582_CX247_CY307.webp 1x, hd/5aOt53g8ibN_90_P_575_0_1104_1373_DX582_DY582_CX247_CY307@2x.webp 2x",
+     "width": 494,
+     "height": 614,
+     "kind": "photo",
+     "orig": "media/5aOt53g8ibN_90_P_575_0_1104_1373_DX582_DY582_CX247_CY307.jpg",
+     "alt": "A child sits in a cardboard box and draws with a teacher."
+    },
+    {
+     "src": "hd/5fz3U0vHagv_90_P_327_0_1102_1365_DX670_DY670_CX247_CY306.webp",
+     "srcset": "hd/5fz3U0vHagv_90_P_327_0_1102_1365_DX670_DY670_CX247_CY306.webp 1x, hd/5fz3U0vHagv_90_P_327_0_1102_1365_DX670_DY670_CX247_CY306@2x.webp 2x",
+     "width": 492,
+     "height": 610,
+     "kind": "photo",
+     "orig": "media/5fz3U0vHagv_90_P_327_0_1102_1365_DX670_DY670_CX247_CY306.jpg",
+     "alt": "A girl looks at a small globe through a magnifying glass."
+    },
+    {
+     "src": "hd/60YTJP9uKtY_90_P_0_356_1364_930_DX544_DY544_CX286_CY195.webp",
+     "srcset": "hd/60YTJP9uKtY_90_P_0_356_1364_930_DX544_DY544_CX286_CY195.webp 1x, hd/60YTJP9uKtY_90_P_0_356_1364_930_DX544_DY544_CX286_CY195@2x.webp 2x",
+     "width": 572,
+     "height": 388,
+     "kind": "photo",
+     "orig": "media/60YTJP9uKtY_90_P_0_356_1364_930_DX544_DY544_CX286_CY195.jpg",
+     "alt": "Children lie on the floor drawing with markers."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6kpbZ7yvem7_44100_160_0.mp3",
+     "duration": 53521,
+     "captions": [
+      {
+       "start": 0.58,
+       "end": 6.59,
+       "text": "Early science skills are the skills children are supported in learning in order to make connections to early science"
+      },
+      {
+       "start": 6.62,
+       "end": 9.86,
+       "text": "activities, explorations, and experiments."
+      },
+      {
+       "start": 9.95,
+       "end": 16.75,
+       "text": "This include observation skills, documentation skills, and science thinking skills."
+      },
+      {
+       "start": 17.57,
+       "end": 24.69,
+       "text": "Observation skills involve young children making observations about science concepts around them through their senses."
+      },
+      {
+       "start": 25.02,
+       "end": 34.42,
+       "text": "Documentation skills involve young children documenting the information about what they learn through scientific activities and explorations."
+      },
+      {
+       "start": 34.74,
+       "end": 42.4,
+       "text": "Science thinking skills involve generating science ideas that can be tested out or explored further,"
+      },
+      {
+       "start": 42.69,
+       "end": 48.7,
+       "text": "as well as drawing conclusions through an analysis of information that was collected through early science activities."
+      },
+      {
+       "start": 48.74,
+       "end": 52.26,
+       "text": "Let’s take a closer look at each of these skills."
+      }
+     ],
+     "orig": "media/6kpbZ7yvem7_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5pNeGqyBVCp",
+   "title": "Skills – Observation",
+   "lmsId": "Slide2",
+   "text": [
+    "OBSERVATION",
+    "Scientific Idea",
+    "He is thinking about the sensory information and then making observations based on this.",
+    "RETURN",
+    "CONTINUE TO\rLEARNING CHECK"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6FqzWIMflUq_X_90_P_0_0_1078_1394_DX430_DY430_CX234_CY303.webp",
+     "srcset": "hd/6FqzWIMflUq_X_90_P_0_0_1078_1394_DX430_DY430_CX234_CY303.webp 1x, hd/6FqzWIMflUq_X_90_P_0_0_1078_1394_DX430_DY430_CX234_CY303@2x.webp 2x",
+     "width": 468,
+     "height": 604,
+     "kind": "photo",
+     "orig": "media/6FqzWIMflUq_X_90_P_0_0_1078_1394_DX430_DY430_CX234_CY303.png",
+     "alt": "Illustrated girl with glasses pointing."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5b316xmwQ3s_44100_160_0.mp3",
+     "duration": 102741,
+     "captions": [
+      {
+       "start": 0.4,
+       "end": 6.62,
+       "text": "During outdoor play, a child notices a butterfly and a honeybee flying near flowers."
+      },
+      {
+       "start": 7.42,
+       "end": 11.87,
+       "text": "The child notices that the honeybee stops on the flower for a bit before flying off"
+      },
+      {
+       "start": 12.45,
+       "end": 13.95,
+       "text": "while the butterfly does not"
+      },
+      {
+       "start": 14.66,
+       "end": 18.5,
+       "text": "and shares what she has observed with other children and her teacher."
+      },
+      {
+       "start": 19.52,
+       "end": 25.78,
+       "text": "In this short instance, this child has used observation skills to observe things in the outdoors,"
+      },
+      {
+       "start": 26.11,
+       "end": 30.02,
+       "text": "and identified some differences between the two insects that she saw"
+      },
+      {
+       "start": 30.45,
+       "end": 34.34,
+       "text": "She has demonstrated early science observation skills."
+      },
+      {
+       "start": 35.52,
+       "end": 41.54,
+       "text": "Observation skills not only include what can be seen, but any information taken in through our senses."
+      },
+      {
+       "start": 42.3,
+       "end": 47.43,
+       "text": "In this example, the child used sight to observe and gather information."
+      },
+      {
+       "start": 47.65,
+       "end": 53.34,
+       "text": "Other times she might hear, smell, taste, or touch something to make an observation."
+      },
+      {
+       "start": 54.18,
+       "end": 57.02,
+       "text": "While we use our senses to make observations,"
+      },
+      {
+       "start": 57.15,
+       "end": 64.06,
+       "text": "observing involves an act of thought based on these sensory inputs that connects to a scientific idea."
+      },
+      {
+       "start": 64.67,
+       "end": 68.67,
+       "text": "For example, during lunch a child may take a bite of apple"
+      },
+      {
+       "start": 69.15,
+       "end": 72.8,
+       "text": "and note that it tastes different than the banana he ate during breakfast."
+      },
+      {
+       "start": 73.6,
+       "end": 76.83,
+       "text": "Or he might note that the apple tastes a little different today"
+      },
+      {
+       "start": 77.09,
+       "end": 79.97,
+       "text": "and might be a bit sweeter than the last apple he ate."
+      },
+      {
+       "start": 80.58,
+       "end": 84.48,
+       "text": "In these instances, he is thinking about the sensory information"
+      },
+      {
+       "start": 84.74,
+       "end": 87.33,
+       "text": "and then making observations based on this."
+      },
+      {
+       "start": 87.74,
+       "end": 91.78,
+       "text": "The child that observed the behavior of the butterfly and honeybee"
+      },
+      {
+       "start": 91.9,
+       "end": 97.22,
+       "text": "also used what she saw to make a scientific observation based on what she saw."
+      },
+      {
+       "start": 97.54,
+       "end": 101.79,
+       "text": "These observation skills are foundational for early science learning."
+      }
+     ],
+     "orig": "media/5b316xmwQ3s_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "64LW0T5Qm4N",
+   "title": "Skills – Documentation",
+   "lmsId": "Slide3",
+   "text": [
+    "DOCUMENTATION",
+    "They can return to information that they observed.",
+    "These guided drawings during early science observations and explorations can serve as documentation of early science information gathered.",
+    "Clipboards and paper can easily be carried outdoors to allow children to document what they observe on neighborhood walks or outdoor science experiences.",
+    "INTENTIONAL",
+    "CONNECTION",
+    "EARLY SCIENCE\n\nCONCEPT",
+    "RETURN",
+    "CONTINUE TO\rLEARNING CHECK",
+    "Additional forms of documentation can include:",
+    "Taking photos",
+    "Videos",
+    "Audio recordings",
+    "Recording measurements",
+    "Children’s dictated observations",
+    "Data collection on graphs or charts"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6A8xexe6pqY_90_P_85_0_1563_2048_DX304_DY304_CX182_CY238.webp",
+     "srcset": "hd/6A8xexe6pqY_90_P_85_0_1563_2048_DX304_DY304_CX182_CY238.webp 1x, hd/6A8xexe6pqY_90_P_85_0_1563_2048_DX304_DY304_CX182_CY238@2x.webp 2x",
+     "width": 364,
+     "height": 476,
+     "kind": "photo",
+     "orig": "media/6A8xexe6pqY_90_P_85_0_1563_2048_DX304_DY304_CX182_CY238.jpg",
+     "alt": "A child draws carrots and vegetables on paper."
+    },
+    {
+     "src": "hd/5vVyn10S4WC_90_P_150_0_1384_1367_DX916_DY916_CX487_CY481.webp",
+     "srcset": "hd/5vVyn10S4WC_90_P_150_0_1384_1367_DX916_DY916_CX487_CY481.webp 1x, hd/5vVyn10S4WC_90_P_150_0_1384_1367_DX916_DY916_CX487_CY481@2x.webp 2x",
+     "width": 974,
+     "height": 960,
+     "kind": "photo",
+     "orig": "media/5vVyn10S4WC_90_P_150_0_1384_1367_DX916_DY916_CX487_CY481.jpg",
+     "alt": "A girl writes with a green pencil."
+    },
+    {
+     "src": "hd/5oeCEoeRWOs_90_P_250_-2_971_1163_DX1436_DY1436_CX536_CY642.webp",
+     "srcset": "hd/5oeCEoeRWOs_90_P_250_-2_971_1163_DX1436_DY1436_CX536_CY642.webp 1x, hd/5oeCEoeRWOs_90_P_250_-2_971_1163_DX1436_DY1436_CX536_CY642@2x.webp 2x",
+     "width": 1024,
+     "height": 1224,
+     "kind": "photo",
+     "orig": "media/5oeCEoeRWOs_90_P_250_-2_971_1163_DX1436_DY1436_CX536_CY642.jpg",
+     "alt": "Two children with backpacks walk hand in hand."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5Va2hMtigjW_44100_160_0.mp3",
+     "duration": 97232,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 5.57,
+       "text": "Following observational skills, young children’s ability to document what they observe"
+      },
+      {
+       "start": 5.6,
+       "end": 12.55,
+       "text": "strengthens opportunities for ongoing early science learning as they can return to information that they observed."
+      },
+      {
+       "start": 12.96,
+       "end": 15.55,
+       "text": "Documentation can take several different forms,"
+      },
+      {
+       "start": 15.78,
+       "end": 19.04,
+       "text": "but the most accessible form would be young children’s drawings."
+      },
+      {
+       "start": 19.65,
+       "end": 24.54,
+       "text": "Children are typically familiar with drawing in different ways within an early childhood classroom."
+      },
+      {
+       "start": 25.38,
+       "end": 29.79,
+       "text": "These guided drawings during early science observations and explorations"
+      },
+      {
+       "start": 29.92,
+       "end": 33.86,
+       "text": "can serve as documentation of early science information gathered."
+      },
+      {
+       "start": 34.82,
+       "end": 44.49,
+       "text": "These drawings can be displayed within the classroom and be used as an informational document to extend and connect early science experiences."
+      },
+      {
+       "start": 45.31,
+       "end": 53.36,
+       "text": "Consider how drawings can be used both inside and outside of the classroom to document children’s early science observations."
+      },
+      {
+       "start": 53.82,
+       "end": 59.84,
+       "text": "Clipboards and paper can easily be carried outdoors to allow children to document what they observe"
+      },
+      {
+       "start": 59.87,
+       "end": 64.58,
+       "text": "on neighborhood walks or outdoor science experiences."
+      },
+      {
+       "start": 65.14,
+       "end": 72.54,
+       "text": "Much like observational skills, documentation skills involve an intentional connection to an early science concept"
+      },
+      {
+       "start": 72.83,
+       "end": 75.36,
+       "text": "and should be connected to other experiences."
+      },
+      {
+       "start": 75.94,
+       "end": 83.49,
+       "text": "In this manner, children learn to document science concepts purposefully, not only for the sake of drawing."
+      },
+      {
+       "start": 83.9,
+       "end": 87.68,
+       "text": "Additional forms of documentation can include taking photos,"
+      },
+      {
+       "start": 87.81,
+       "end": 90.34,
+       "text": "videos, or audio recordings"
+      },
+      {
+       "start": 90.66,
+       "end": 98.18,
+       "text": "as well as recording measurements, children’s dictated observations, or data collection on graphs or charts."
+      }
+     ],
+     "orig": "media/5Va2hMtigjW_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6AVLybvk7qb",
+   "title": "Skills – Scientific Thinking",
+   "lmsId": "Slide4",
+   "text": [
+    "Scientific Thinking",
+    "DRAWING CONCLUSIONS",
+    "GENERATING IDEAS",
+    "DEVELOPING HYPOTHESES",
+    "ANALYZING",
+    "RETURN",
+    "CONTINUE TO\rLEARNING CHECK"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5gFA3dDlJW9_90_P_4_30_2002_1217_DX1398_DY1398_CX1075_CY654.webp",
+     "srcset": "hd/5gFA3dDlJW9_90_P_4_30_2002_1217_DX1398_DY1398_CX1075_CY654.webp 1x, hd/5gFA3dDlJW9_90_P_4_30_2002_1217_DX1398_DY1398_CX1075_CY654@2x.webp 2x",
+     "width": 1024,
+     "height": 622,
+     "kind": "photo",
+     "orig": "media/5gFA3dDlJW9_90_P_4_30_2002_1217_DX1398_DY1398_CX1075_CY654.jpg",
+     "alt": "A teacher reads to children seated on a classroom rug."
+    },
+    {
+     "src": "hd/6LmMt0RGiVY_90_DX702_DY702_CX159_CY210.webp",
+     "srcset": "hd/6LmMt0RGiVY_90_DX702_DY702_CX159_CY210.webp 1x, hd/6LmMt0RGiVY_90_DX702_DY702_CX159_CY210@2x.webp 2x",
+     "width": 318,
+     "height": 418,
+     "kind": "photo",
+     "orig": "media/6LmMt0RGiVY_90_DX702_DY702_CX159_CY210.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5qkktn6gaTr_44100_160_0.mp3",
+     "duration": 43131,
+     "captions": [
+      {
+       "start": 0.54,
+       "end": 6.79,
+       "text": "n addition to observation and documentation skills, scientific thinking is a beginning early science skill"
+      },
+      {
+       "start": 6.84,
+       "end": 10.18,
+       "text": "that is foundational for further science learning."
+      },
+      {
+       "start": 10.69,
+       "end": 16.7,
+       "text": "Scientific thinking involves young children generating ideas about early science concepts,"
+      },
+      {
+       "start": 16.74,
+       "end": 20.7,
+       "text": "developing hypotheses to explain a scientific concept"
+      },
+      {
+       "start": 20.74,
+       "end": 23.17,
+       "text": "or what they think might happen in an experiment,"
+      },
+      {
+       "start": 23.97,
+       "end": 31.86,
+       "text": "and analyzing science information and drawing conclusions about what has been learned during a science experience."
+      },
+      {
+       "start": 32.26,
+       "end": 37.55,
+       "text": "We’ll see that these skills are necessary for young children to engage in early science processes"
+      },
+      {
+       "start": 37.57,
+       "end": 41.73,
+       "text": "within science projects that are connected over several days or weeks."
+      }
+     ],
+     "orig": "media/5qkktn6gaTr_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6AvEVsmTKXG",
+   "title": "Check for Understanding #1",
+   "lmsId": "Slide5",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Early science skills include:",
+    "A. Looking up science facts on the internet.",
+    "B. Conservation, identification, and drawing skills.",
+    "C. Observation, documentation, and scientific thinking.",
+    "D. Listening to a teacher read science books."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct! Observation, documentation, and scientific thinking are beginning early science skills."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6RDaHaQcRkD_44100_160_0.mp3",
+     "duration": 12491,
+     "captions": [
+      {
+       "start": 0.45,
+       "end": 6.46,
+       "text": "Before we examine early science processes and tools, let’s stop here and check for understanding before we move on."
+      },
+      {
+       "start": 6.91,
+       "end": 11.58,
+       "text": "There is one multiple choice questions and two true/false that make up this check."
+      }
+     ],
+     "orig": "media/6RDaHaQcRkD_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6YIw6Cgopdy"
+  },
+  {
+   "id": "5pQDNkRtx4A",
+   "title": "Check for Understanding #2",
+   "lmsId": "Slide6",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "True",
+    "False",
+    "True or False?\n\nThe most accessible form of young children’s science documentation is \n\nthrough drawings."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "Very good. That answer is true. While not the only form of early science documentation, drawings are the most accessible form of documentation as children are typically familiar with creating drawings in an early childhood setting."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6YU9Vc0WBQx"
+  },
+  {
+   "id": "64pSQGcj09R",
+   "title": "Check for Understanding #3",
+   "lmsId": "Slide7",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Young children’s observations are based only on what they can see.",
+    "True",
+    "False",
+    "True or False?"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that answer is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that answer is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct. Observations can be made based on any type of sensory information."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6XkpruzkHbB"
+  },
+  {
+   "id": "66xxrkcWWeZ",
+   "title": "Early Science Processes",
+   "lmsId": "Slide1",
+   "text": [
+    "EARLY SCIENCE PROCESSES",
+    "OBSERVATION",
+    "GENERATING IDEAS",
+    "TESTING IDEAS",
+    "GATHERING INFO",
+    "ANALYZING",
+    "CONCLUSIONS",
+    "MAKING",
+    "BEGINNING",
+    "END",
+    "Early science processes follow the\rscientific method and cycles of inquiry."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5cogIPRMUNg_90_P_594_-6_1088_1106_DX544_DY544_CX224_CY228.webp",
+     "srcset": "hd/5cogIPRMUNg_90_P_594_-6_1088_1106_DX544_DY544_CX224_CY228.webp 1x, hd/5cogIPRMUNg_90_P_594_-6_1088_1106_DX544_DY544_CX224_CY228@2x.webp 2x",
+     "width": 448,
+     "height": 454,
+     "kind": "photo",
+     "orig": "media/5cogIPRMUNg_90_P_594_-6_1088_1106_DX544_DY544_CX224_CY228.jpg",
+     "alt": "Children gather around a globe in a library."
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5eW4olqDkZW_44100_160_0.mp3",
+     "duration": 50571,
+     "captions": [
+      {
+       "start": 0.86,
+       "end": 3.49,
+       "text": "Building up foundational early science skills,"
+      },
+      {
+       "start": 3.78,
+       "end": 11.14,
+       "text": "beginning processes for early science involve connections from the beginning to end of an early science exploration."
+      },
+      {
+       "start": 11.49,
+       "end": 17.09,
+       "text": "The processes are similar to the general scientific processes of what professional scientists follow."
+      },
+      {
+       "start": 17.73,
+       "end": 22.56,
+       "text": "These processes will vary based on what specific science concept is being explored,"
+      },
+      {
+       "start": 22.66,
+       "end": 28.26,
+       "text": "but in general, early science processes follow the scientific method and cycles of inquiry."
+      },
+      {
+       "start": 29.57,
+       "end": 31.94,
+       "text": "These processes begin with an observation,"
+      },
+      {
+       "start": 32.38,
+       "end": 36.96,
+       "text": "with young children identifying a problem or something that they would like to know more about,"
+      },
+      {
+       "start": 37.44,
+       "end": 42.72,
+       "text": "and involve generating ideas, testing out ideas or conducting further observation,"
+      },
+      {
+       "start": 42.98,
+       "end": 44.99,
+       "text": "gathering scientific information,"
+      },
+      {
+       "start": 45.22,
+       "end": 49.31,
+       "text": "analyzing this information, and making conclusions about what they have learned."
+      }
+     ],
+     "orig": "media/5eW4olqDkZW_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5ZRweluAvKF",
+   "title": "Scientific Method",
+   "lmsId": "Slide2",
+   "text": [
+    "SCIENTIFIC METHOD",
+    "Hypothesis",
+    "Testing",
+    "It is important to allow children to test out these possible explanations so that they can learn through experiences while engaging in early science processes.",
+    "“The baseball rolls further because it has different colors on it that make it go faster!”",
+    "We should allow the child \rto test out this idea.",
+    "We should allow them to engage in these science processes to conclude that there is a different explanation for a scientific phenomenon."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6d8ueIAqUtf_90_P_0_468_1920_766_DX258_DY258_CX203_CY81.webp",
+     "srcset": "hd/6d8ueIAqUtf_90_P_0_468_1920_766_DX258_DY258_CX203_CY81.webp 1x, hd/6d8ueIAqUtf_90_P_0_468_1920_766_DX258_DY258_CX203_CY81@2x.webp 2x",
+     "width": 404,
+     "height": 162,
+     "kind": "graphic",
+     "orig": "media/6d8ueIAqUtf_90_P_0_468_1920_766_DX258_DY258_CX203_CY81.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/64cUR9lMnbf_44100_160_0.mp3",
+     "duration": 40152,
+     "captions": [
+      {
+       "start": 0.42,
+       "end": 5.15,
+       "text": "The early science process follows the scientific method of developing a hypothesis,"
+      },
+      {
+       "start": 5.38,
+       "end": 9.25,
+       "text": "an idea for a possible explanation of a scientific phenomenon,"
+      },
+      {
+       "start": 9.43,
+       "end": 12.54,
+       "text": "then testing out the hypothesis."
+      },
+      {
+       "start": 12.96,
+       "end": 19.74,
+       "text": "Within an early childhood classroom, this would involve young children generating a possible explanation for what might happen,"
+      },
+      {
+       "start": 19.82,
+       "end": 23.26,
+       "text": "with the children not knowing whether these explanations are correct or not."
+      },
+      {
+       "start": 24.06,
+       "end": 29.72,
+       "text": "While teachers may understand science concepts and know whether children’s science ideas are accurate or not,"
+      },
+      {
+       "start": 29.79,
+       "end": 34.14,
+       "text": "it is important to allow children to test out these possible explanations"
+      },
+      {
+       "start": 34.27,
+       "end": 39.01,
+       "text": "so they can learn through experiences while engaging in early science processes."
+      }
+     ],
+     "orig": "media/64cUR9lMnbf_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5hbAUGeApUN_44100_160_0.mp3",
+     "duration": 60161,
+     "captions": [
+      {
+       "start": 0.67,
+       "end": 6.27,
+       "text": "For example, a young child creates a ramp and is rolling down different objects."
+      },
+      {
+       "start": 6.43,
+       "end": 11.71,
+       "text": "The child notices that a baseball rolls further than a ping pong ball when rolled down a ramp."
+      },
+      {
+       "start": 12.67,
+       "end": 18.64,
+       "text": "The child shares that the baseball rolls further because it has different colors on it that make it go faster."
+      },
+      {
+       "start": 19.01,
+       "end": 23.01,
+       "text": "As adults, we know that this is not a correct scientific explanation,"
+      },
+      {
+       "start": 23.17,
+       "end": 27.84,
+       "text": "however we should allow the child to test out this idea, or hypothesis,"
+      },
+      {
+       "start": 27.9,
+       "end": 30.37,
+       "text": "that balls with different colors will roll faster."
+      },
+      {
+       "start": 31.39,
+       "end": 35.42,
+       "text": "A teacher could include children in selecting different types of balls"
+      },
+      {
+       "start": 35.46,
+       "end": 41.47,
+       "text": "to test out this hypothesis by conducting experiments, leading children to realize that the color of the ball"
+      },
+      {
+       "start": 41.5,
+       "end": 45.46,
+       "text": "has no connection to the distance it will travel down a ramp."
+      },
+      {
+       "start": 45.95,
+       "end": 49.82,
+       "text": "That is to say, that even though we may know a child is not correct,"
+      },
+      {
+       "start": 50.34,
+       "end": 54.94,
+       "text": "there is clear value in allowing them to engage in these science processes"
+      },
+      {
+       "start": 55.01,
+       "end": 59.1,
+       "text": "o conclude that there is a different explanation for a scientific phenomenon."
+      }
+     ],
+     "orig": "media/5hbAUGeApUN_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6Uus7dblaFB",
+   "title": "Cycles of Inquiry",
+   "lmsId": "Slide3",
+   "text": [
+    "Click to Read Article",
+    "Think about connections to early science and the scientific method as you review this article.",
+    "Please note: The link will open a new tab.\n\nWhen you are finished reading, return here and click Next to continue.",
+    "CYCLES OF INQUIRY"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/61Rng4lw9xO_90_DX698_DY698_CX421_CY549.webp",
+     "srcset": "hd/61Rng4lw9xO_90_DX698_DY698_CX421_CY549.webp 1x, hd/61Rng4lw9xO_90_DX698_DY698_CX421_CY549@2x.webp 2x",
+     "width": 842,
+     "height": 1096,
+     "kind": "graphic",
+     "orig": "media/61Rng4lw9xO_90_DX698_DY698_CX421_CY549.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5Uo8cC6kMcs_44100_160_0.mp3",
+     "duration": 26781,
+     "captions": [
+      {
+       "start": 0.74,
+       "end": 8.56,
+       "text": "You may have noticed that this follows cycles of inquiry that you may occur within a developmentally appropriate early childhood curriculum."
+      },
+      {
+       "start": 8.9,
+       "end": 11.78,
+       "text": "Let’s review a short article on cycles of inquiry"
+      },
+      {
+       "start": 11.81,
+       "end": 15.01,
+       "text": "from the National Association for the Education of Young Children."
+      },
+      {
+       "start": 15.81,
+       "end": 20.77,
+       "text": "Think about connections to early science and the scientific method as you review this article."
+      },
+      {
+       "start": 21.23,
+       "end": 26.51,
+       "text": "When you are finished reading, return to this course and click NEXT to continue."
+      }
+     ],
+     "orig": "media/5Uo8cC6kMcs_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6kPdq7vFXrm",
+   "title": "Let’s Think!",
+   "lmsId": "Slide4",
+   "text": [
+    "What connections to the scientific method did you identify?",
+    "What connections to early science did you notice?",
+    "LET’S THINK!"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6L3f8mNyHwz_44100_160_0.mp3",
+     "duration": 14892,
+     "captions": [
+      {
+       "start": 0.67,
+       "end": 5.09,
+       "text": "Now that you're finished with the reading, what connections to early science did you notice?"
+      },
+      {
+       "start": 5.63,
+       "end": 8.61,
+       "text": "What connections to the scientific method did you identify?"
+      },
+      {
+       "start": 9.28,
+       "end": 13.09,
+       "text": "In the box below, write a few of these connections that you identified."
+      }
+     ],
+     "orig": "media/6L3f8mNyHwz_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:TextEntry1.1",
+     "label": "What connections to the scientific method did you identify?",
+     "anchor": "What connections to the scientific method did you identify?",
+     "starter": "What connections to the scientific method did you identify? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry1.2",
+     "label": "What connections to early science did you notice?",
+     "anchor": "What connections to early science did you notice?",
+     "starter": "What connections to early science did you notice? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6ArtH5Cwf3B",
+   "title": "Early Science Tools",
+   "lmsId": "Slide1",
+   "text": [
+    "EARLY SCIENCE TOOLS",
+    "SCIENTIFIC\n\nOBSERVATION",
+    "1",
+    "SCIENTIFIC\n\nDOCUMENTATION",
+    "2",
+    "SCIENTIFIC\n\nANALYSIS",
+    "3",
+    "CLICK ON EACH BOX TO LEARN MORE",
+    "Tools are anything that are used by people to make a task easier.",
+    "What do you think early science tools might be?",
+    "What tools might aid in children’s development of & early science skills and . processes?"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "SCIENTIFIC ANALYSIS TOOLS",
+      "GATHER INFORMATION",
+      "ANALYZE INFORMATION",
+      "DRAW CONCLUSIONS"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "SCIENTIFIC DOCUMENTATION TOOLS",
+      "This can also include measurement tools:",
+      "Balances",
+      "Measuring sticks",
+      "Measuring cups"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "SCIENTIFIC OBSERVATION TOOLS"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/6easYeWOe7G_90_P_59_57_1780_1269_DX708_DY708_CX484_CY345.webp",
+     "srcset": "hd/6easYeWOe7G_90_P_59_57_1780_1269_DX708_DY708_CX484_CY345.webp 1x, hd/6easYeWOe7G_90_P_59_57_1780_1269_DX708_DY708_CX484_CY345@2x.webp 2x",
+     "width": 968,
+     "height": 688,
+     "kind": "photo",
+     "orig": "media/6easYeWOe7G_90_P_59_57_1780_1269_DX708_DY708_CX484_CY345.jpg",
+     "alt": "A boy holds a camera up to his eye."
+    },
+    {
+     "src": "hd/6HJTuXea7QJ_90_P_349_22_1342_1342_DX762_DY762_CX393_CY393.webp",
+     "srcset": "hd/6HJTuXea7QJ_90_P_349_22_1342_1342_DX762_DY762_CX393_CY393.webp 1x, hd/6HJTuXea7QJ_90_P_349_22_1342_1342_DX762_DY762_CX393_CY393@2x.webp 2x",
+     "width": 786,
+     "height": 784,
+     "kind": "photo",
+     "orig": "media/6HJTuXea7QJ_90_P_349_22_1342_1342_DX762_DY762_CX393_CY393.jpg",
+     "alt": "A smiling boy holds a magnifying glass over his mouth."
+    },
+    {
+     "src": "hd/6fNZRUDoejd_90_P_415_104_1328_1329_DX770_DY770_CX393_CY393.webp",
+     "srcset": "hd/6fNZRUDoejd_90_P_415_104_1328_1329_DX770_DY770_CX393_CY393.webp 1x, hd/6fNZRUDoejd_90_P_415_104_1328_1329_DX770_DY770_CX393_CY393@2x.webp 2x",
+     "width": 784,
+     "height": 786,
+     "kind": "photo",
+     "orig": "media/6fNZRUDoejd_90_P_415_104_1328_1329_DX770_DY770_CX393_CY393.jpg",
+     "alt": "A girl looks into a microscope."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/69N3hnRxtlD_44100_160_0.mp3",
+     "duration": 59481,
+     "captions": [
+      {
+       "start": 0.48,
+       "end": 6.43,
+       "text": "Now that we’ve examined early science skills and processes, let’s discuss early science tools."
+      },
+      {
+       "start": 6.76,
+       "end": 12.38,
+       "text": "As we mentioned earlier in this module, early science tools as tools that aid in science learning,"
+      },
+      {
+       "start": 12.96,
+       "end": 18.43,
+       "text": "and tools are anything that are used by people to make a task easier."
+      },
+      {
+       "start": 18.85,
+       "end": 22.24,
+       "text": "Thinking about the early science skills and processes we’ve covered,"
+      },
+      {
+       "start": 22.4,
+       "end": 24.96,
+       "text": "what do you think early science tools might be?"
+      },
+      {
+       "start": 25.6,
+       "end": 30.3,
+       "text": "What tools might aid in children’s development of early science skills and processes."
+      },
+      {
+       "start": 31.26,
+       "end": 36.68,
+       "text": "While we might lean toward typical science tools, like magnifying glasses and microscopes,"
+      },
+      {
+       "start": 36.96,
+       "end": 40.42,
+       "text": "early science tools can be seen within 3 broad areas:"
+      },
+      {
+       "start": 40.99,
+       "end": 43.65,
+       "text": "tools that aid in scientific observation,"
+      },
+      {
+       "start": 44.13,
+       "end": 46.98,
+       "text": "tools that aid in scientific documentation,"
+      },
+      {
+       "start": 47.01,
+       "end": 49.98,
+       "text": "and tools that aid in scientific analysis."
+      },
+      {
+       "start": 50.46,
+       "end": 53.31,
+       "text": "While these tools are not exclusive to one area,"
+      },
+      {
+       "start": 53.34,
+       "end": 57.95,
+       "text": "it helps to consider how these tools aid in each of these early science processes."
+      }
+     ],
+     "orig": "media/69N3hnRxtlD_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6LybwAkNPvi_44100_160_0.mp3",
+     "duration": 22332,
+     "captions": [
+      {
+       "start": 0.58,
+       "end": 6.72,
+       "text": "In this overall sense, early science tools might not be what you would typically consider tools."
+      },
+      {
+       "start": 7.17,
+       "end": 14.55,
+       "text": "However, if we consider what things support children’s development of early science concepts, skills, and processes,"
+      },
+      {
+       "start": 14.75,
+       "end": 18.37,
+       "text": "then early science tools can encompass a broad range of items"
+      },
+      {
+       "start": 18.69,
+       "end": 21.79,
+       "text": "if they serve to support young children’s science learning."
+      }
+     ],
+     "orig": "media/6LybwAkNPvi_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5cX3kYz78UQ_44100_160_0.mp3",
+     "duration": 54992,
+     "captions": [
+      {
+       "start": 0.7,
+       "end": 7.81,
+       "text": "Scientific analysis tools include tools that help children gather information within a scientific experience,"
+      },
+      {
+       "start": 7.87,
+       "end": 11.14,
+       "text": "analyze this information, and draw conclusions."
+      },
+      {
+       "start": 11.84,
+       "end": 17.03,
+       "text": "This could include graphs, charts, daily science journals, or photographs"
+      },
+      {
+       "start": 17.17,
+       "end": 21.31,
+       "text": "if the purpose is to view this information overall in a meaningful way."
+      },
+      {
+       "start": 21.82,
+       "end": 29.22,
+       "text": "For example, a plant journal could assist children remembering the different ways a plant changed as it grew."
+      },
+      {
+       "start": 29.89,
+       "end": 33.38,
+       "text": "By placing these pieces of documentation in one journal,"
+      },
+      {
+       "start": 33.57,
+       "end": 40.45,
+       "text": "children can easily revisit their documented observations to draw conclusions about how plants grow."
+      },
+      {
+       "start": 40.8,
+       "end": 46.82,
+       "text": "Additionally, using a camera to photograph different phases of a scientific exploration can assist children"
+      },
+      {
+       "start": 46.85,
+       "end": 50.3,
+       "text": "in identifying what occurred within these activities"
+      },
+      {
+       "start": 50.56,
+       "end": 54.94,
+       "text": "and identify what science learning has occurred within these experiences."
+      }
+     ],
+     "orig": "media/5cX3kYz78UQ_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5nIeDnhxumy_44100_160_0.mp3",
+     "duration": 40152,
+     "captions": [
+      {
+       "start": 0.64,
+       "end": 9.92,
+       "text": "Scientific documentation tools include things that aid young children in documenting the learning that is occurring throughout a scientific exploration."
+      },
+      {
+       "start": 10.43,
+       "end": 17.73,
+       "text": "Drawing instruments and paper in this sense, aid children in documenting their observations or changes over time."
+      },
+      {
+       "start": 18.02,
+       "end": 23.68,
+       "text": "This could also include measurement tools, such as balances, measuring sticks, or measuring cups"
+      },
+      {
+       "start": 23.7,
+       "end": 27.97,
+       "text": "if the purpose is to measure something precisely during a scientific exploration."
+      },
+      {
+       "start": 28.28,
+       "end": 33.86,
+       "text": "For example, if children are experimenting with how far balls roll down a ramp,"
+      },
+      {
+       "start": 34.08,
+       "end": 38.88,
+       "text": "then measuring tools could be helpful in documenting how far each ball traveled."
+      }
+     ],
+     "orig": "media/5nIeDnhxumy_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6LmsTauHyUr_44100_160_0.mp3",
+     "duration": 41641,
+     "captions": [
+      {
+       "start": 0.64,
+       "end": 6.94,
+       "text": "Scientific observation tools include ways in which young children can conduct observations to a deeper level."
+      },
+      {
+       "start": 7.62,
+       "end": 10.85,
+       "text": "This could include magnifying glasses to see objects closer,"
+      },
+      {
+       "start": 11.36,
+       "end": 14.85,
+       "text": "but also includes cameras and audio recording devices"
+      },
+      {
+       "start": 14.88,
+       "end": 21.24,
+       "text": "if that purpose is to allow children to observe objects at a later time, or over an extended period of time."
+      },
+      {
+       "start": 22.3,
+       "end": 28.04,
+       "text": "For example, taking photographs of animals within the neighborhood, or recording the sounds that birds make,"
+      },
+      {
+       "start": 28.29,
+       "end": 33.12,
+       "text": "could aid in children being able to conduct observations of these animals later within the classroom."
+      },
+      {
+       "start": 33.66,
+       "end": 36.26,
+       "text": "By revisiting these photos or sounds,"
+      },
+      {
+       "start": 36.38,
+       "end": 40.32,
+       "text": "children can take a closer look rather than viewing animals outdoors."
+      }
+     ],
+     "orig": "media/6LmsTauHyUr_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "61RVynZIlOk",
+   "title": "Check for Understanding #4",
+   "lmsId": "Slide2",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Early science tools are:",
+    "A. Magnifying glasses and microscopes only.",
+    "B. A hammer and screwdriver.",
+    "C. Too dangerous for young children to use.",
+    "D. Any item that aids in young children’s science learning."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Select another answer."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Select another answer."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct! Early science tools are very broad and include any item that aids in young children’s science learning."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "60vLsJp7gYS"
+  },
+  {
+   "id": "5wtwZKQKaAy",
+   "title": "Check for Understanding #5",
+   "lmsId": "Slide3",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Early science processes are similar to…",
+    "A. Rote instruction",
+    "B. Cycles of inquiry",
+    "C. Watching nature videos",
+    "D. Learning animal names"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is not correct, please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is not correct, please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct! Cycles of inquiry are closely aligned to early science processes."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6fE1rRIcgvB"
+  },
+  {
+   "id": "5ndEikIJ4VO",
+   "title": "\"Green Leaves\" Scenario",
+   "lmsId": "Slide1",
+   "text": [
+    "THE “GREEN LEAVES” CLASSROOM SCENARIO",
+    "There are new green leaves \rbeginning to sprout. I wonder \n\nwhy they started sprouting.",
+    "Do you remember what the\rtree looked like yesterday?",
+    "What early science skills, processes, and tools occurred within this scenario?",
+    "What might you do to extend this scenario and incorporate more early science processes?",
+    "What early science tools might you use to aid in children’s early science learning in this scenario?",
+    "What early science skills, processes, and tools occurred within this scenario?\n\nWhat might you do to extend this scenario and incorporate more early science processes? \n\nWhat early science tools might you use to aid in children’s early science learning in this scenario?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5UsdVtsEjiF_90_P_0_0_2048_1654_DX1760_DY1760_CX277_CY224.webp",
+     "srcset": "hd/5UsdVtsEjiF_90_P_0_0_2048_1654_DX1760_DY1760_CX277_CY224.webp 1x, hd/5UsdVtsEjiF_90_P_0_0_2048_1654_DX1760_DY1760_CX277_CY224@2x.webp 2x",
+     "width": 554,
+     "height": 446,
+     "kind": "photo",
+     "orig": "media/5UsdVtsEjiF_90_P_0_0_2048_1654_DX1760_DY1760_CX277_CY224.png",
+     "alt": "Illustrated bare tree with spreading branches."
+    },
+    {
+     "src": "hd/5UsdVtsEjiF_90_C-40_RG_P_0_0_2048_1654_DX1760_DY1760_CX127_CY103.webp",
+     "srcset": "hd/5UsdVtsEjiF_90_C-40_RG_P_0_0_2048_1654_DX1760_DY1760_CX127_CY103.webp 1x, hd/5UsdVtsEjiF_90_C-40_RG_P_0_0_2048_1654_DX1760_DY1760_CX127_CY103@2x.webp 2x",
+     "width": 254,
+     "height": 204,
+     "kind": "graphic",
+     "orig": "media/5UsdVtsEjiF_90_C-40_RG_P_0_0_2048_1654_DX1760_DY1760_CX127_CY103.png",
+     "alt": "Illustrated bare tree with spreading branches."
+    },
+    {
+     "src": "hd/6LmMt0RGiVY_90_DX702_DY702_CX229_CY302.webp",
+     "srcset": "hd/6LmMt0RGiVY_90_DX702_DY702_CX229_CY302.webp 1x, hd/6LmMt0RGiVY_90_DX702_DY702_CX229_CY302@2x.webp 2x",
+     "width": 458,
+     "height": 602,
+     "kind": "photo",
+     "orig": "media/6LmMt0RGiVY_90_DX702_DY702_CX229_CY302.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5dYaVCLVzXp_44100_160_0.mp3",
+     "duration": 69882,
+     "captions": [
+      {
+       "start": 0.77,
+       "end": 4.86,
+       "text": "Now that we’ve examined early science skills, processes, and tools,"
+      },
+      {
+       "start": 4.9,
+       "end": 8.74,
+       "text": "let’s revisit the 2nd classroom scenario from the beginning of the module."
+      },
+      {
+       "start": 9.34,
+       "end": 10.66,
+       "text": "That scenario was:"
+      },
+      {
+       "start": 11.23,
+       "end": 14.43,
+       "text": "In an early childhood classroom during early spring,"
+      },
+      {
+       "start": 14.46,
+       "end": 20.5,
+       "text": "a child notices new green leaves, gets a teacher’s attention and shares her observation."
+      },
+      {
+       "start": 20.91,
+       "end": 25.54,
+       "text": "This time, the teacher says, “There are new green leaves beginning to sprout."
+      },
+      {
+       "start": 25.55,
+       "end": 31.12,
+       "text": "I wonder when they started sprouting. Do you remember what the tree looked like yesterday?”"
+      },
+      {
+       "start": 31.65,
+       "end": 36.86,
+       "text": "The child and the teacher then continue a conversation about how the tree had changed,"
+      },
+      {
+       "start": 37.22,
+       "end": 39.17,
+       "text": "what might happen to the leaves next,"
+      },
+      {
+       "start": 39.39,
+       "end": 46.81,
+       "text": "and how they might document this change over time by drawing pictures and taking photographs over the next few weeks."
+      },
+      {
+       "start": 47.23,
+       "end": 52.29,
+       "text": "What early science skills, processes, and tools occurred within this scenario."
+      },
+      {
+       "start": 53.02,
+       "end": 58.37,
+       "text": "What might you do to extend this scenario and incorporate more early science processes?"
+      },
+      {
+       "start": 59.1,
+       "end": 65.61,
+       "text": "What early science tools might you use to aid in children’s early science learning in this scenario?"
+      },
+      {
+       "start": 66.11,
+       "end": 68.61,
+       "text": "Write down some of your ideas in the box below."
+      }
+     ],
+     "orig": "media/5dYaVCLVzXp_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList1.1",
+     "label": "Do you remember what the tree looked like yesterday?",
+     "anchor": "Do you remember what the tree looked like yesterday?",
+     "starter": "Do you remember what the tree looked like yesterday? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList1.2",
+     "label": "What early science skills, processes, and tools occurred within this scenario?",
+     "anchor": "What early science skills, processes, and tools occurred within this scenario?",
+     "starter": "What early science skills, processes, and tools occurred within this scenario? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList1.3",
+     "label": "What might you do to extend this scenario and incorporate more early science processes?",
+     "anchor": "What might you do to extend this scenario and incorporate more early science processes?",
+     "starter": "What might you do to extend this scenario and incorporate more early science processes? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList1.4",
+     "label": "What early science tools might you use to aid in children’s early science learning in this scenario?",
+     "anchor": "What early science tools might you use to aid in children’s early science learning in this scenario?",
+     "starter": "What early science tools might you use to aid in children’s early science learning in this scenario? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6jMCicbRpE4",
+   "title": "Scenario: Rocks in a Pond",
+   "lmsId": "Slide2",
+   "text": [
+    "ROCKS IN A POND",
+    "What might you do in this situation to support children’s early science observation skills?",
+    "How might you extend this experience into an extended science exploration that uses early science processes to guide young children’s scientific thinking?",
+    "What might you do in this situation to support children’s early science observation skills? \n\nHow might you extend this experience into an extended science exploration that uses early science processes to guide young children’s scientific thinking?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5fYomdeOKum_90_P_452_0_1136_1365_DX1232_DY1232_CX538_CY646.webp",
+     "srcset": "hd/5fYomdeOKum_90_P_452_0_1136_1365_DX1232_DY1232_CX538_CY646.webp 1x, hd/5fYomdeOKum_90_P_452_0_1136_1365_DX1232_DY1232_CX538_CY646@2x.webp 2x",
+     "width": 1024,
+     "height": 1231,
+     "kind": "photo",
+     "orig": "media/5fYomdeOKum_90_P_452_0_1136_1365_DX1232_DY1232_CX538_CY646.jpg",
+     "alt": "Children in rain jackets explore tall grass by the shore."
+    },
+    {
+     "src": "hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/670opzSe2vW_44100_160_0.mp3",
+     "duration": 29881,
+     "captions": [
+      {
+       "start": 0.58,
+       "end": 2.85,
+       "text": "Now let’s take a look at some other scenarios."
+      },
+      {
+       "start": 3.3,
+       "end": 5.54,
+       "text": "During a neighborhood walk to a local park,"
+      },
+      {
+       "start": 5.7,
+       "end": 10.82,
+       "text": "young children have found small rocks and sticks and are throwing them into a small pond."
+      },
+      {
+       "start": 11.49,
+       "end": 16.54,
+       "text": "What might you do in this situation to support children’s early science observation skills?"
+      },
+      {
+       "start": 17.15,
+       "end": 21.82,
+       "text": "How might you extend this experience into an extended science exploration"
+      },
+      {
+       "start": 21.95,
+       "end": 26.18,
+       "text": "that uses early science processes to guide young children’s scientific thinking?"
+      },
+      {
+       "start": 26.62,
+       "end": 29.84,
+       "text": "Write down some of your ideas in the box below."
+      }
+     ],
+     "orig": "media/670opzSe2vW_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList2.1",
+     "label": "What might you do in this situation to support children’s early science observation skills?",
+     "anchor": "What might you do in this situation to support children’s early science observation skills?",
+     "starter": "What might you do in this situation to support children’s early science observation skills? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList2.2",
+     "label": "How might you extend this experience into an extended science exploration that uses early science processes to guide young children’s scientific thinking?",
+     "anchor": "How might you extend this experience into an extended science exploration that uses early science processes to guide young children’s scientific thinking?",
+     "starter": "How might you extend this experience into an extended science exploration that uses early science processes to guide young children’s scientific thinking? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5Y5KhXn080S",
+   "title": "Scenario: Cars on a Ramp",
+   "lmsId": "Slide3",
+   "text": [
+    "CARS GOING DOWN A RAMP",
+    "How would you engage children in developing hypotheses about how far different cars travel?",
+    "How might you support early science processes by guiding children through an experiment to test out their hypotheses and draw conclusions about what they’ve learned?",
+    "What early science tools might you incorporate to aid in children’s science learning?",
+    "How would you engage children in developing hypotheses about how far different cars travel? \n\nHow might you support early science processes by guiding them through an experiment to test out their hypotheses and draw conclusions about what they’ve learned?\n\nWhat early science tools might you incorporate to aid in children’s science learning?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6n7IVXE0M4x_X_90_P_905_0_1142_1367_DX1232_DY1232_CX541_CY647.webp",
+     "srcset": "hd/6n7IVXE0M4x_X_90_P_905_0_1142_1367_DX1232_DY1232_CX541_CY647.webp 1x, hd/6n7IVXE0M4x_X_90_P_905_0_1142_1367_DX1232_DY1232_CX541_CY647@2x.webp 2x",
+     "width": 1024,
+     "height": 1224,
+     "kind": "photo",
+     "orig": "media/6n7IVXE0M4x_X_90_P_905_0_1142_1367_DX1232_DY1232_CX541_CY647.jpg",
+     "alt": "Two children build towers with plastic bricks on the floor."
+    },
+    {
+     "src": "hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5cHjpimwAfD_44100_160_0.mp3",
+     "duration": 34222,
+     "captions": [
+      {
+       "start": 0.7,
+       "end": 2.69,
+       "text": "Let’s examine one more scenario."
+      },
+      {
+       "start": 3.14,
+       "end": 5.89,
+       "text": "In the block area of an early childhood classroom,"
+      },
+      {
+       "start": 6.02,
+       "end": 10.75,
+       "text": "children have built a ramp and are rolling cars down to see how far they will travel."
+      },
+      {
+       "start": 11.01,
+       "end": 16.13,
+       "text": "How would you engage children in developing hypotheses about how far different cars travel?"
+      },
+      {
+       "start": 16.67,
+       "end": 19.36,
+       "text": "How might you support early science processes"
+      },
+      {
+       "start": 19.42,
+       "end": 23.07,
+       "text": "by guiding them through an experiment to test out their hypotheses"
+      },
+      {
+       "start": 23.17,
+       "end": 25.31,
+       "text": "and draw conclusions about what they’ve learned?"
+      },
+      {
+       "start": 26.02,
+       "end": 30.85,
+       "text": "What early science tools might you incorporate to aid in children’s science learning?"
+      },
+      {
+       "start": 31.36,
+       "end": 33.66,
+       "text": "Write down some of your ideas in the box below."
+      }
+     ],
+     "orig": "media/5cHjpimwAfD_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList3.1",
+     "label": "How would you engage children in developing hypotheses about how far different cars travel?",
+     "anchor": "How would you engage children in developing hypotheses about how far different cars travel?",
+     "starter": "How would you engage children in developing hypotheses about how far different cars travel? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList3.2",
+     "label": "How might you support early science processes by guiding children through an experiment to test out their hypotheses and draw conclusions about what they’ve learned?",
+     "anchor": "How might you support early science processes by guiding children through an experiment to test out their hypotheses and draw conclusions about what they’ve learned?",
+     "starter": "How might you support early science processes by guiding children through an experiment to test out their hypotheses and draw conclusions about what they’ve learned? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList3.3",
+     "label": "What early science tools might you incorporate to aid in children’s science learning?",
+     "anchor": "What early science tools might you incorporate to aid in children’s science learning?",
+     "starter": "What early science tools might you incorporate to aid in children’s science learning? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList3.4",
+     "label": "How might you support early science processes by guiding them through an experiment to test out their hypotheses and draw conclusions about what they’ve learned?",
+     "anchor": "How might you support early science processes by guiding them through an experiment to test out their hypotheses and draw conclusions about what they’ve learned?",
+     "starter": "How might you support early science processes by guiding them through an experiment to test out their hypotheses and draw conclusions about what they’ve learned? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6iTDib68goA",
+   "title": "Activity: Find a Lesson",
+   "lmsId": "Slide1",
+   "text": [
+    "FIND A LESSON",
+    "Link below opens in new tab.\n\nWhen you are finished, return to this tab and press NEXT to continue.\n\nhttps://earlysciencematters.org/lessons-by-title/",
+    "Review the lesson and think about how early science processes are supported during this lesson and comment on it in the comments section at the bottom of the page."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI_90_DX800_DY800_CX628_CY533.webp",
+     "srcset": "hd/6eiKd7kdvrI_90_DX800_DY800_CX628_CY533.webp 1x, hd/6eiKd7kdvrI_90_DX800_DY800_CX628_CY533@2x.webp 2x",
+     "width": 1024,
+     "height": 870,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI_90_DX800_DY800_CX628_CY533.png",
+     "alt": "Early Science Matters website lesson search page."
+    },
+    {
+     "src": "hd/6Z2b8B9E2Yz_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/6Z2b8B9E2Yz_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/6Z2b8B9E2Yz_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6Z2b8B9E2Yz_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6PAYwQKG6hw_90_DX638_DY638_CX346_CY163.webp",
+     "srcset": "hd/6PAYwQKG6hw_90_DX638_DY638_CX346_CY163.webp 1x, hd/6PAYwQKG6hw_90_DX638_DY638_CX346_CY163@2x.webp 2x",
+     "width": 690,
+     "height": 326,
+     "kind": "photo",
+     "orig": "media/6PAYwQKG6hw_90_DX638_DY638_CX346_CY163.png",
+     "alt": "Early Science Matters logo with a sun, rabbit, leaf and snowflake."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5vwiUwBSsZa_44100_160_0.mp3",
+     "duration": 41641,
+     "captions": [
+      {
+       "start": 0.42,
+       "end": 2.82,
+       "text": "Let’s visit the Early Science Matters website."
+      },
+      {
+       "start": 3.33,
+       "end": 8.35,
+       "text": "In the other courses you may have reviewed several science lessons focusing on different concepts."
+      },
+      {
+       "start": 8.96,
+       "end": 11.14,
+       "text": "Or if you’re taking these courses in order,"
+      },
+      {
+       "start": 11.17,
+       "end": 13.79,
+       "text": "you will explore lessons in other modules too."
+      },
+      {
+       "start": 14.32,
+       "end": 22.86,
+       "text": "This time, browse through different early science lessons and look for a title that you think is focused on early science processes."
+      },
+      {
+       "start": 23.16,
+       "end": 28.77,
+       "text": "Review the lesson and think about how early science processes are supported during this lesson."
+      },
+      {
+       "start": 29.79,
+       "end": 34.21,
+       "text": "At the bottom of the webpage, in the ‘Comment on this Lesson’ box,"
+      },
+      {
+       "start": 34.27,
+       "end": 40,
+       "text": "share a brief comment that shares some of your ideas around early science processes within the lesson."
+      }
+     ],
+     "orig": "media/5vwiUwBSsZa_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "67jkbV3GEP9",
+   "title": "Revisit Initial Ideas about Skills, Processes, and Tools",
+   "lmsId": "Slide2",
+   "text": [
+    "REVISITING INITIAL IDEAS",
+    "%_player.LetsThinkAnswer%",
+    "TOOLS",
+    "PROCESSES",
+    "SKILLS",
+    "Are there some areas that you were unsure of but now feel a little more confident in?",
+    "What areas of early science skills, processes, and tools might you be interested in learning more about?",
+    "Continue to challenge them in how these early science skills, processes, and tools are used independently by children within early science activities."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6H77VK4tj7v_90_DX380_DY380_CX119_CY119.webp",
+     "srcset": "hd/6H77VK4tj7v_90_DX380_DY380_CX119_CY119.webp 1x, hd/6H77VK4tj7v_90_DX380_DY380_CX119_CY119@2x.webp 2x",
+     "width": 236,
+     "height": 236,
+     "kind": "photo",
+     "orig": "media/6H77VK4tj7v_90_DX380_DY380_CX119_CY119.png",
+     "alt": "Icon of a head with a magnifying glass and a star."
+    },
+    {
+     "src": "hd/62EUlbLdLCv_90_DX380_DY380_CX119_CY119.webp",
+     "srcset": "hd/62EUlbLdLCv_90_DX380_DY380_CX119_CY119.webp 1x, hd/62EUlbLdLCv_90_DX380_DY380_CX119_CY119@2x.webp 2x",
+     "width": 236,
+     "height": 236,
+     "kind": "graphic",
+     "orig": "media/62EUlbLdLCv_90_DX380_DY380_CX119_CY119.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6Qg1XfeVwOu_44100_160_0.mp3",
+     "duration": 49082,
+     "captions": [
+      {
+       "start": 0.48,
+       "end": 7.66,
+       "text": "As we wrap up this module, let’s take a look at your initial thoughts about early science skills, processes, and tools."
+      },
+      {
+       "start": 8.13,
+       "end": 15.19,
+       "text": "How did your initial ideas touch on early science skills, processes, and tools that we covered in this module?"
+      },
+      {
+       "start": 15.55,
+       "end": 20.06,
+       "text": "Are there some areas that you were unsure of but now feel a little more confident in?"
+      },
+      {
+       "start": 20.86,
+       "end": 27.88,
+       "text": "What areas of early science skills, processes, and tools might you be interested in learning more about?"
+      },
+      {
+       "start": 28.42,
+       "end": 32.38,
+       "text": "Remember that these are beginning skills, processes, and tools."
+      },
+      {
+       "start": 32.58,
+       "end": 35.58,
+       "text": "As young children develop these skills and processes,"
+      },
+      {
+       "start": 35.71,
+       "end": 38.62,
+       "text": "and become comfortable using early science tools,"
+      },
+      {
+       "start": 38.82,
+       "end": 44.83,
+       "text": "you can continue to challenge them in how these early science skills, processes, and tools are used"
+      },
+      {
+       "start": 44.86,
+       "end": 48.06,
+       "text": "independently by children within early science activities."
+      }
+     ],
+     "orig": "media/6Qg1XfeVwOu_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList5.1",
+     "label": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "anchor": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "starter": "Are there some areas that you were unsure of but now feel a little more confident in? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList5.2",
+     "label": "What areas of early science skills, processes, and tools might you be interested in learning more about?",
+     "anchor": "What areas of early science skills, processes, and tools might you be interested in learning more about?",
+     "starter": "What areas of early science skills, processes, and tools might you be interested in learning more about? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6A4yeGBesZN",
+   "title": "Your Classroom",
+   "lmsId": "Slide3",
+   "text": [
+    "WHAT WILL YOU DO IN YOUR CLASSROOM?",
+    "TOOLS",
+    "PROCESSES",
+    "SKILLS",
+    "What will you do in your classroom to support these beginning science areas?",
+    "What specifically will you do within early science activities to support different early science skills?",
+    "How might your understanding of early science processes guide you through \n\nscience explorations and experiments in \n\nyour classroom?",
+    "What early science tools might you use \n\nthat you already have in your classroom?",
+    "What will you do in your classroom to support these beginning science areas? \n\nWhat specifically will you do within early science activities to support different early science skills? \n\nHow might your understanding of early science processes guide you through science explorations and experiments in your classroom? \n\nWhat early science tools might you use that you already have in your classroom?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6A5TOdqnnPZ_90_P_0_26_2048_1224_DX1382_DY1382_CX1087_CY650.webp",
+     "srcset": "hd/6A5TOdqnnPZ_90_P_0_26_2048_1224_DX1382_DY1382_CX1087_CY650.webp 1x, hd/6A5TOdqnnPZ_90_P_0_26_2048_1224_DX1382_DY1382_CX1087_CY650@2x.webp 2x",
+     "width": 1024,
+     "height": 612,
+     "kind": "photo",
+     "orig": "media/6A5TOdqnnPZ_90_P_0_26_2048_1224_DX1382_DY1382_CX1087_CY650.jpg",
+     "alt": "A classroom wall with a whiteboard, charts and cubbies."
+    },
+    {
+     "src": "hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_90_DX1286_DY1286_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6H77VK4tj7v_90_DX380_DY380_CX59_CY59.webp",
+     "srcset": "hd/6H77VK4tj7v_90_DX380_DY380_CX59_CY59.webp 1x, hd/6H77VK4tj7v_90_DX380_DY380_CX59_CY59@2x.webp 2x",
+     "width": 118,
+     "height": 118,
+     "kind": "photo",
+     "orig": "media/6H77VK4tj7v_90_DX380_DY380_CX59_CY59.png",
+     "alt": "Icon of a head with a magnifying glass and a star."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5yRfmiiDIdJ_44100_160_0.mp3",
+     "duration": 43571,
+     "captions": [
+      {
+       "start": 0.86,
+       "end": 4.67,
+       "text": "Now that we’ve examined early science skills, processes, and tools,"
+      },
+      {
+       "start": 4.77,
+       "end": 9.15,
+       "text": "what will you do in your classroom to support these beginning science areas?"
+      },
+      {
+       "start": 9.86,
+       "end": 15.3,
+       "text": "What specifically will you do within early science activities to support different early science skills?"
+      },
+      {
+       "start": 16.22,
+       "end": 24.1,
+       "text": "How might your understanding of early science processes guide you through science explorations and experiments in your classroom?"
+      },
+      {
+       "start": 24.42,
+       "end": 28.83,
+       "text": "What early science tools might you use that you already have in your classroom?"
+      },
+      {
+       "start": 29.38,
+       "end": 35.36,
+       "text": "In the box, below share a few ways in which you will put into practice the ideas from this module."
+      },
+      {
+       "start": 35.84,
+       "end": 38.66,
+       "text": "We recommend you also write these down for yourself"
+      },
+      {
+       "start": 39.01,
+       "end": 42.72,
+       "text": "so that can be used for your own early science instructional goals."
+      }
+     ],
+     "orig": "media/5yRfmiiDIdJ_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList4.1",
+     "label": "What will you do in your classroom to support these beginning science areas?",
+     "anchor": "What will you do in your classroom to support these beginning science areas?",
+     "starter": "What will you do in your classroom to support these beginning science areas? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList4.2",
+     "label": "What specifically will you do within early science activities to support different early science skills?",
+     "anchor": "What specifically will you do within early science activities to support different early science skills?",
+     "starter": "What specifically will you do within early science activities to support different early science skills? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList4.3",
+     "label": "How might your understanding of early science processes guide you through science explorations and experiments in your classroom?",
+     "anchor": "How might your understanding of early science processes guide you through science explorations and experiments in your classroom?",
+     "starter": "How might your understanding of early science processes guide you through science explorations and experiments in your classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList4.4",
+     "label": "What early science tools might you use that you already have in your classroom?",
+     "anchor": "What early science tools might you use that you already have in your classroom?",
+     "starter": "What early science tools might you use that you already have in your classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5eLcIPBNfcj",
+   "title": "Final Quiz",
+   "lmsId": "Slide1",
+   "text": [
+    "FINAL QUIZ",
+    "You have just about completed this course.\n\nThere are just a few tasks left to do:\n\n\t1.\tTake the final quiz (10 questions).\n\n\t2.\tComplete the Course Evaluation.\n\n\t3.\tView your course certificate."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5lO4YLZNjom_44100_160_0.mp3",
+     "duration": 22572,
+     "captions": [
+      {
+       "start": 0.54,
+       "end": 3.42,
+       "text": "Congratulations, you have almost completed this module."
+      },
+      {
+       "start": 3.68,
+       "end": 7.42,
+       "text": "In order to receive your certificate, you will need to complete the final quiz."
+      },
+      {
+       "start": 7.78,
+       "end": 12.35,
+       "text": "The final quiz consists of 10 questions related to the topics discussed in this module."
+      },
+      {
+       "start": 12.9,
+       "end": 15.46,
+       "text": "When you finish the quiz, complete the course evaluation."
+      },
+      {
+       "start": 16.21,
+       "end": 22.24,
+       "text": "We hope you have enjoyed this Early Science Matters course on Beginning Skills, Processes, and Tools."
+      }
+     ],
+     "orig": "media/5lO4YLZNjom_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6mndwC8HvEm",
+   "title": "Question 1 of 10",
+   "lmsId": "Slide2",
+   "text": [
+    "Question 1 of 10:",
+    "1. Early science tools include any item that aids in young children’s science learning.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6p1cdAAx5l7"
+  },
+  {
+   "id": "5wvzISkgsZY",
+   "title": "Question 2 of 10",
+   "lmsId": "Slide3",
+   "text": [
+    "Question 2 of 10:",
+    "2. Early science processes align with a typical early childhood curriculum that is developmentally appropriate.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6IL3u36h5KQ"
+  },
+  {
+   "id": "5j0ep2U0ZlK",
+   "title": "Question 3 of 10",
+   "lmsId": "Slide4",
+   "text": [
+    "Question 3 of 10:",
+    "3.Early science skills include rote learning science facts told by a teacher.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "641f9RhDYZ5"
+  },
+  {
+   "id": "5uhNMleI1wW",
+   "title": "Question 4 of 10",
+   "lmsId": "Slide5",
+   "text": [
+    "Question 4 of 10:",
+    "4. Science should not be taught in early childhood as children cannot develop early science skills.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6HDNW2y8Hxs"
+  },
+  {
+   "id": "6a3r2Dpjh1A",
+   "title": "Question 5 of 10",
+   "lmsId": "Slide6",
+   "text": [
+    "Question 5 of 10:",
+    "5. Early science processes include generating scientific \n\n            hypotheses and testing out these hypotheses.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "67WiUdAq6tm"
+  },
+  {
+   "id": "6dXL8wsKZog",
+   "title": "Question 6 of 10",
+   "lmsId": "Slide7",
+   "text": [
+    "Question 6 of 10:",
+    "6. Which of the following are early science skills?",
+    "A. Observation",
+    "B. Documentation",
+    "C. Scientific thinking",
+    "D. All of the above"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6WAtYy5hkV9"
+  },
+  {
+   "id": "65uPw1lRHbE",
+   "title": "Question 7 of 10",
+   "lmsId": "Slide8",
+   "text": [
+    "Question 7 of 10:",
+    "7. How might an early childhood teacher support children’s understanding of early science processes?",
+    "A. By following a pre-planned science curriculum",
+    "B. By guiding children through a science exploration or experiment that is focused on children’s ideas",
+    "C. By correcting children immediately when they are wrong about a science concept",
+    "D. By showing children science videos"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6UQf7MffjbB"
+  },
+  {
+   "id": "6eI4RfrGfVA",
+   "title": "Question 8 of 10",
+   "lmsId": "Slide9",
+   "text": [
+    "Question 8 of 10:",
+    "8. Which of the following is a typical way for children to document scientific observations?",
+    "A. By remembering what happened and talking about it constantly",
+    "B. Scientific observations are too difficult for young children",
+    "C. By listening to a teacher tell children what they learned",
+    "D. By drawing what they have observed"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6DyaitXUdFj"
+  },
+  {
+   "id": "5tiKzrZrkM1",
+   "title": "Question 9 of 10",
+   "lmsId": "Slide10",
+   "text": [
+    "Question 9 of 10:",
+    "9. How might an early childhood teacher support children’s use of early science tools?",
+    "A. By having hammers and screwdrivers accessible to children",
+    "B. By telling children to come ask for early science tools that are in a locked cabinet",
+    "C. By guiding them in using different tools within science explorations and having these tools easily accessible for children to use independently",
+    "D. By placing magnifying glasses in a science corner"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6cS8oDver1I"
+  },
+  {
+   "id": "6qYeDGbhk81",
+   "title": "Question 10 of 10",
+   "lmsId": "Slide11",
+   "text": [
+    "Question 10 of 10:",
+    "10. How should young children engage in science in a typical early childhood classroom?",
+    "A. Young children should be thinking, generating ideas, solving problems, and gathering scientific information",
+    "B. Young children should watch science videos everyday",
+    "C. Young children should listen to the teacher to make sure their science ideas are correct",
+    "D. Young children should follow a teacher’s pre-planned science kit activities"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6UPnzb6xokD"
+  },
+  {
+   "id": "6TkHlx1UZpE",
+   "title": "Results Slide",
+   "lmsId": "Slide12",
+   "text": [
+    "Results",
+    "Your Score:",
+    "%_player.6N14X2Km2Wu.$PercentScore%^%^ (%_player.6N14X2Km2Wu.$Score% points)",
+    "Passing Score:",
+    "%_player.6N14X2Km2Wu.$PassPercent%^%^ (%_player.6N14X2Km2Wu.$PassScore% points)",
+    "Result:",
+    "Here is your score on the final quiz. Your quiz score does not affect your\n\nability to claim your certificate"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "You did not pass."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Congratulations, you passed."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6nXg0vubUnb",
+   "title": "Answer Key",
+   "lmsId": "Slide13",
+   "text": [
+    "1.\tEarly science tools include any item that aids in young children’s science learning.\n\n\tTrue\n\n2.\tEarly science processes align with a typical early childhood curriculum that is developmentally appropriate.\n\n\tTrue\n\n3.   Early science skills include rote learning science facts told by a teacher.\n\n\tFalse\n\n4.\tScience should not be taught in early childhood as children cannot develop early science skills.\n\n\tFalse\n\n5.   Early science processes include generating scientific hypotheses and testing out these hypotheses.\n\n\tTrue",
+    "6.  Which of the following are early science skills?\n\n\tD. All of the above\n\n7.\tHow might an early childhood teacher support children’s understanding of early science processes?\n\n      By guiding children through a science exploration or experiment that is focused on children’s ideas.\n\n8.\tWhich of the following is a typical way for children to document scientific observations?\n\n      By drawing what they have observed\n\n9.\tHow might an early childhood teacher support children’s use of early science tools?\n\n\tBy guiding them in using different tools within science explorations and having these tools easily accessible for children to use independently\n\n10. How should young children engage in science in a typical early childhood classroom?\n\n\tYoung children should be thinking, generating ideas, solving problems, and gathering scientific information",
+    "ANSWER KEY"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6adu3OBABSx",
+   "title": "Untitled Slide",
+   "lmsId": "Slide14",
+   "text": [
+    "Thank you for taking this course. You must complete\n\nthe course evaluation before you receive your certificate.",
+    "CONGRATULATIONS!"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  }
+ ],
+ "quiz": [
+  {
+   "id": "6YIw6Cgopdy",
+   "slide": "6AvEVsmTKXG",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Early science skills include:",
+   "choices": [
+    {
+     "id": "choice_63zibLepwWF",
+     "text": "A. Looking up science facts on the internet.",
+     "correct": false
+    },
+    {
+     "id": "choice_5pNwNyd8GFF",
+     "text": "B. Conservation, identification, and drawing skills.",
+     "correct": false
+    },
+    {
+     "id": "choice_5Yn6LKD6kGJ",
+     "text": "C. Observation, documentation, and scientific thinking.",
+     "correct": true
+    },
+    {
+     "id": "choice_6UXmoXsttTU",
+     "text": "D. Listening to a teacher read science books.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct! Observation, documentation, and scientific thinking are beginning early science skills.",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "6YU9Vc0WBQx",
+   "slide": "5pQDNkRtx4A",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "True or False?\n\nThe most accessible form of young children’s science documentation is \n\nthrough drawings.",
+   "choices": [
+    {
+     "id": "choice_5t4wUVJF0vc",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6D0GrgukQ4s",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Very good. That answer is true. While not the only form of early science documentation, drawings are the most accessible form of documentation as children are typically familiar with creating drawings in an early childhood setting.",
+    "incorrect": "I’m sorry that answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "6XkpruzkHbB",
+   "slide": "64pSQGcj09R",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Young children’s observations are based only on what they can see.",
+   "choices": [
+    {
+     "id": "choice_63UqckIkFjm",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6460nGrQYhz",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct. Observations can be made based on any type of sensory information.",
+    "incorrect": "I’m sorry, that answer is not correct. Please try again."
+   }
+  },
+  {
+   "id": "60vLsJp7gYS",
+   "slide": "61RVynZIlOk",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Early science tools are:",
+   "choices": [
+    {
+     "id": "choice_6YZ9LkmuGBa",
+     "text": "A. Magnifying glasses and microscopes only.",
+     "correct": false
+    },
+    {
+     "id": "choice_6lpC7wysKQn",
+     "text": "B. A hammer and screwdriver.",
+     "correct": false
+    },
+    {
+     "id": "choice_60taFjMXo1N",
+     "text": "C. Too dangerous for young children to use.",
+     "correct": false
+    },
+    {
+     "id": "choice_6fBLZNBdWoS",
+     "text": "D. Any item that aids in young children’s science learning.",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct! Early science tools are very broad and include any item that aids in young children’s science learning.",
+    "incorrect": "I’m sorry, that is not correct. Select another answer."
+   }
+  },
+  {
+   "id": "6fE1rRIcgvB",
+   "slide": "5wtwZKQKaAy",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Early science processes are similar to…",
+   "choices": [
+    {
+     "id": "choice_5qOalshnU52",
+     "text": "A. Rote instruction",
+     "correct": false
+    },
+    {
+     "id": "choice_6SQdOw57jvw",
+     "text": "B. Cycles of inquiry",
+     "correct": true
+    },
+    {
+     "id": "choice_5qbxHIy0iUQ",
+     "text": "C. Watching nature videos",
+     "correct": false
+    },
+    {
+     "id": "choice_5lSOdneC0Ru",
+     "text": "D. Learning animal names",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct! Cycles of inquiry are closely aligned to early science processes.",
+    "incorrect": "That is not correct, please try again."
+   }
+  },
+  {
+   "id": "6p1cdAAx5l7",
+   "slide": "6mndwC8HvEm",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "1. Early science tools include any item that aids in young children’s science learning.",
+   "choices": [
+    {
+     "id": "choice_5YE34GojT10",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6lJPQGThUUP",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6IL3u36h5KQ",
+   "slide": "5wvzISkgsZY",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "2. Early science processes align with a typical early childhood curriculum that is developmentally appropriate.",
+   "choices": [
+    {
+     "id": "choice_5oPWg82bOOu",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6jO4wsszqHC",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "641f9RhDYZ5",
+   "slide": "5j0ep2U0ZlK",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "3.Early science skills include rote learning science facts told by a teacher.",
+   "choices": [
+    {
+     "id": "choice_5kh87HhBE2s",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6N27Ciggstm",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6HDNW2y8Hxs",
+   "slide": "5uhNMleI1wW",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "4. Science should not be taught in early childhood as children cannot develop early science skills.",
+   "choices": [
+    {
+     "id": "choice_6e6NiECmb90",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6r7d0rfCFSM",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "67WiUdAq6tm",
+   "slide": "6a3r2Dpjh1A",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "5. Early science processes include generating scientific \n\n            hypotheses and testing out these hypotheses.",
+   "choices": [
+    {
+     "id": "choice_6VRXXsewVup",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6USFjwqtQ9M",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6WAtYy5hkV9",
+   "slide": "6dXL8wsKZog",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "6. Which of the following are early science skills?",
+   "choices": [
+    {
+     "id": "choice_6L8TiHRidB7",
+     "text": "A. Observation",
+     "correct": false
+    },
+    {
+     "id": "choice_6YwUPaJb7ih",
+     "text": "B. Documentation",
+     "correct": false
+    },
+    {
+     "id": "choice_6Rmqvpw1Al4",
+     "text": "C. Scientific thinking",
+     "correct": false
+    },
+    {
+     "id": "choice_5tcKGOr5Esi",
+     "text": "D. All of the above",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6UQf7MffjbB",
+   "slide": "65uPw1lRHbE",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "7. How might an early childhood teacher support children’s understanding of early science processes?",
+   "choices": [
+    {
+     "id": "choice_6b9OaR125wl",
+     "text": "A. By following a pre-planned science curriculum",
+     "correct": false
+    },
+    {
+     "id": "choice_6hjYugDgJNX",
+     "text": "B. By guiding children through a science exploration or experiment that is focused on children’s ideas",
+     "correct": true
+    },
+    {
+     "id": "choice_6FC1yjU7dNn",
+     "text": "C. By correcting children immediately when they are wrong about a science concept",
+     "correct": false
+    },
+    {
+     "id": "choice_6TJmbY1vPxh",
+     "text": "D. By showing children science videos",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6DyaitXUdFj",
+   "slide": "6eI4RfrGfVA",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "8. Which of the following is a typical way for children to document scientific observations?",
+   "choices": [
+    {
+     "id": "choice_6AgTh9KKRmz",
+     "text": "A. By remembering what happened and talking about it constantly",
+     "correct": false
+    },
+    {
+     "id": "choice_6e79eL46Ymw",
+     "text": "B. Scientific observations are too difficult for young children",
+     "correct": false
+    },
+    {
+     "id": "choice_6cGxegnPQbC",
+     "text": "C. By listening to a teacher tell children what they learned",
+     "correct": false
+    },
+    {
+     "id": "choice_6DhDvPoAH9o",
+     "text": "D. By drawing what they have observed",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6cS8oDver1I",
+   "slide": "5tiKzrZrkM1",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "9. How might an early childhood teacher support children’s use of early science tools?",
+   "choices": [
+    {
+     "id": "choice_5du7zBikc3k",
+     "text": "A. By having hammers and screwdrivers accessible to children",
+     "correct": false
+    },
+    {
+     "id": "choice_62UM0rPfyOo",
+     "text": "B. By telling children to come ask for early science tools that are in a locked cabinet",
+     "correct": false
+    },
+    {
+     "id": "choice_5eieoleeNmC",
+     "text": "C. By guiding them in using different tools within science explorations and having these tools easily accessible for children to use independently",
+     "correct": true
+    },
+    {
+     "id": "choice_5yLUCFoNFJ0",
+     "text": "D. By placing magnifying glasses in a science corner",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6UPnzb6xokD",
+   "slide": "6qYeDGbhk81",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "10. How should young children engage in science in a typical early childhood classroom?",
+   "choices": [
+    {
+     "id": "choice_5cIpuPG10Wy",
+     "text": "A. Young children should be thinking, generating ideas, solving problems, and gathering scientific information",
+     "correct": true
+    },
+    {
+     "id": "choice_5z93E1kLiDT",
+     "text": "B. Young children should watch science videos everyday",
+     "correct": false
+    },
+    {
+     "id": "choice_66XUbOFwlsC",
+     "text": "C. Young children should listen to the teacher to make sure their science ideas are correct",
+     "correct": false
+    },
+    {
+     "id": "choice_6P1OEiDtXgh",
+     "text": "D. Young children should follow a teacher’s pre-planned science kit activities",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  }
+ ],
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 35,
+   "graphic": 10,
+   "banner": 3,
+   "fragment": 5,
+   "blank": 0,
+   "audio": 33,
+   "video": 0
+  }
+ },
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ }
+}

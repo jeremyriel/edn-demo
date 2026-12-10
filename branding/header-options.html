@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Header and accent options | Early Discovery Network</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap">
+<script src="brand-data.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Open Sans", system-ui, sans-serif; background: #f4f2ec; color: #1d2b4f; }
+  header.page { padding: 24px; max-width: 1200px; margin: 0 auto; }
+  h1 { font-family: Poppins, sans-serif; margin: 0 0 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(520px, 1fr)); gap: 22px; padding: 0 24px 40px; max-width: 1200px; margin: 0 auto; }
+  @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+  .opt { background: #fff; border-radius: 16px; overflow: hidden; border: 2px solid transparent; box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+  .opt.fav { border-color: #2a7230; }
+  .mock-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; gap: 8px; }
+  .lock { display: flex; align-items: center; gap: 8px; }
+  .lock svg { width: 40px; height: 40px; }
+  .lock span { font-family: Poppins, sans-serif; font-weight: 700; line-height: 1.02; font-size: .95rem; }
+  .lock em { font-style: normal; display: block; }
+  nav { display: flex; gap: 12px; font-size: .82rem; font-weight: 600; }
+  .pill { font-family: Poppins, sans-serif; font-weight: 700; font-size: .8rem; padding: 7px 14px; border-radius: 999px; }
+  .hero { background: #fdf8ec; padding: 18px 16px 22px; }
+  .hero b { font-family: Poppins, sans-serif; font-size: 1.25rem; display: block; color: #1d2b4f; }
+  .meta { padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; font-size: .85rem; border-top: 1px solid #eee; }
+  .meta h2 { font-family: Poppins, sans-serif; font-size: 1rem; margin: 0; }
+  .sw { display: inline-flex; align-items: center; gap: 6px; margin-right: 10px; }
+  .sw i { width: 18px; height: 18px; border-radius: 4px; border: 1px solid #0003; display: inline-block; }
+  .ok { color: #116329; font-weight: 600; }
+  button { font: inherit; font-weight: 600; border: 2px solid #1d2b4f; background: #fff; border-radius: 999px; padding: 6px 14px; cursor: pointer; min-height: 40px; }
+  :focus-visible { outline: 3px solid #2a7230; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<header class="page">
+  <h1>Header and accent line options</h1>
+  <p>Each option pairs a header color with an accent rule. None use blue, purple, red or black. Mark favorites and send the option number.</p>
+</header>
+<main class="grid" id="grid"></main>
+<script>
+const OPTIONS = [
+  { name: "Light Yellow and Forest Rule", bg: "#fff3c4", rule: "#2a7230", text: "#1d2b4f", logoText: "#2a7230", pill: "#2a7230", note: "Current choice." },
+  { name: "Butter and Burnt Orange", bg: "#fff8dc", rule: "#c2410c", text: "#1d2b4f", logoText: "#2a7230", pill: "#2a7230", note: "Warm and playful. Echoes the Early Math Counts orange." },
+  { name: "Cream and Sunflower", bg: "#fdf8ec", rule: "#f2b705", text: "#1d2b4f", logoText: "#2a7230", pill: "#2a7230", note: "Soft and bright. The rule reads as sunshine." },
+  { name: "Peach and Forest Rule", bg: "#ffe8d1", rule: "#2a7230", text: "#1d2b4f", logoText: "#2a7230", pill: "#2a7230", note: "Friendly peach with a grounded green line." },
+  { name: "Warm Sand and Deep Forest", bg: "#f6ead2", rule: "#1f5a25", text: "#1d2b4f", logoText: "#1f5a25", pill: "#1f5a25", note: "Earthy and calm. Feels like a garden path." },
+  { name: "Honey and Olive", bg: "#fbe3a1", rule: "#556b2f", text: "#1d2b4f", logoText: "#3f5222", pill: "#3f5222", note: "Golden header with a natural olive rule." },
+  { name: "Sun Yellow and Forest Rule", bg: "#ffd25e", rule: "#1f5a25", text: "#1d2b4f", logoText: "#1f5a25", pill: "#1f5a25", note: "The boldest yellow. High energy for a playful brand." },
+  { name: "Apricot and Cocoa", bg: "#ffd7a8", rule: "#7a4a1e", text: "#1d2b4f", logoText: "#2a7230", pill: "#2a7230", note: "Cozy and warm. Cocoa adds a crafted feel." },
+  { name: "Ivory and Path Stripe", bg: "#fffdf5", rule: "linear-gradient(90deg,#2a7230 0 34%,#ffc94a 34% 67%,#c2410c 67%)", text: "#1d2b4f", logoText: "#2a7230", pill: "#2a7230", note: "A three-color stripe borrowed from the sprout's dots." },
+  { name: "Light Yellow and Path Stripe", bg: "#fff3c4", rule: "linear-gradient(90deg,#2a7230 0 34%,#e0861f 34% 67%,#c2410c 67%)", text: "#1d2b4f", logoText: "#2a7230", pill: "#2a7230", note: "The current header with a stripe in place of a single line." },
+  { name: "Forest Header and Sun Rule", bg: "#2a7230", rule: "#ffc94a", text: "#ffffff", logoText: "#ffc94a", pill: "#ffc94a", pillText: "#1d2b4f", logoBg: true, note: "A strong reversed header. The green leads the brand." },
+  { name: "Olive Header and Honey Rule", bg: "#4b5e29", rule: "#fbe3a1", text: "#ffffff", logoText: "#fbe3a1", pill: "#fbe3a1", pillText: "#1d2b4f", logoBg: true, note: "Muted and sophisticated. Reads as professional." },
+  { name: "Cocoa Header and Apricot Rule", bg: "#5c3a1a", rule: "#ffb26b", text: "#ffffff", logoText: "#ffd7a8", pill: "#ffb26b", pillText: "#3a220c", logoBg: true, note: "Rich and grounded. Pairs well with photography." }
+];
+const pal = EDN_PALETTES.find(p => p.id === "prairie");
+const logo = EDN_LOGOS.find(l => l.id === "sprout");
+const lum = h => { const c = [1, 3, 5].map(i => parseInt(h.substr(i, 2), 16) / 255).map(v => v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4)); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
+const ratio = (a, b) => { const x = lum(a), y = lum(b); return ((Math.max(x, y) + .05) / (Math.min(x, y) + .05)).toFixed(1); };
+const favs = new Set(JSON.parse(localStorage.getItem("ednHeaderFavs") || "[]"));
+function render() {
+  document.getElementById("grid").innerHTML = OPTIONS.map((o, i) => {
+    const n = i + 1, ruleCss = o.rule.startsWith("linear") ? o.rule : o.rule;
+    const logoSvg = `<svg viewBox="0 0 120 120" aria-hidden="true" ${o.logoBg ? 'style="background:#fffaf0;border-radius:10px"' : ""}>${logo.svg(pal)}</svg>`;
+    return `<article class="opt ${favs.has(n) ? "fav" : ""}" aria-labelledby="o${n}">
+      <div class="mock-head" style="background:${o.bg};color:${o.text};border-bottom:5px solid transparent;border-image:${o.rule.startsWith("linear") ? o.rule : `linear-gradient(${o.rule},${o.rule})`} 1">
+        <div class="lock">${logoSvg}<span style="color:${o.text}">Early Discovery<em style="color:${o.logoText}">Network</em></span></div>
+        <nav aria-hidden="true"><span>Courses</span><span>My Learning</span><span>Help</span></nav>
+        <span class="pill" style="background:${o.pill};color:${o.pillText || "#fff"}">Sign in</span>
+      </div>
+      <div class="hero"><b>Big ideas for little scientists</b><span>Cream hero below the header for context.</span></div>
+      <div class="meta"><div><h2 id="o${n}">${n}. ${o.name}</h2><p style="margin:4px 0">${o.note}</p>
+        <span class="sw"><i style="background:${o.bg}"></i>${o.bg}</span><span class="sw"><i style="background:${ruleCss}"></i>${o.rule.startsWith("linear") ? "stripe" : o.rule}</span>
+        <span class="ok">Text ${ratio(o.text, o.bg)}:1</span></div>
+        <button type="button" data-n="${n}" aria-pressed="${favs.has(n)}">${favs.has(n) ? "Favorite" : "Mark favorite"}</button></div>
+    </article>`;
+  }).join("");
+  document.querySelectorAll("button[data-n]").forEach(b => b.onclick = () => {
+    const n = +b.dataset.n; favs.has(n) ? favs.delete(n) : favs.add(n);
+    localStorage.setItem("ednHeaderFavs", JSON.stringify([...favs])); render();
+  });
+}
+render();
+</script>
+</body>
+</html>

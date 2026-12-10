@@ -1,0 +1,1857 @@
+{
+ "code": "EMC06",
+ "title": "Data Collection",
+ "discipline": "math",
+ "brand": "Early Math Counts",
+ "source": {
+  "tool": "Articulate Storyline 360 source",
+  "path": "Data Collection.story"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2024,
+ "license": "All rights reserved",
+ "slides": [
+  {
+   "id": "R6a5301tmjJb",
+   "title": "Attention Please",
+   "scene": "Main",
+   "text": [
+    "Attention, Please",
+    "Before you begin…\nMake sure your sound is ON\rand your volume is UP.",
+    "Attention, Please"
+   ],
+   "notes": [
+    "May I have your attention please.  Before you begin, make sure your sound is ON and your volume is Up."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6HI6mwhFXmT.mp3",
+     "captions": [],
+     "orig": "media/R6HI6mwhFXmT.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5jO1kafT1fO",
+   "title": "MATH Sponsors",
+   "scene": "Main",
+   "text": [
+    "Early Math Counts:\rMath Access for Teachers and Home Care Providers\r A Developmentally Appropriate Free Access Online Professional Development Site In Math Literacy For Family Child Care Providers"
+   ],
+   "notes": [
+    "Early Math Counts is brought to you by a generous donation from the Chicago Mercantile Exchange Group Foundation and support from the University of Illinois at Chicago."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5qK7wPSRVEF.mp3",
+     "captions": [],
+     "orig": "media/R5qK7wPSRVEF.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R61s9KbIdtgS",
+   "title": "Welcome",
+   "scene": "Main",
+   "text": [
+    "Data Collection\rand Analysis",
+    "Course # 6\n1-Hour Training"
+   ],
+   "notes": [
+    "Welcome to Early Math Counts’ early childhood professional development program.  My name is Jennifer Asimow and I will be your facilitator for this course. Data Collection and Analysis is the sixth course in an eight-part series designed to support math competencies in teachers of young children.  This course is divided into sections with opportunities for you to review the material and check for understanding. At the end, there is a short, self-correcting quiz.  Once you pass the quiz, you will receive your certificate of completion and you can move on to Course #7. Take moment now to get some paper and something to write with as you might want to take notes as you move through the program.  These will also help you complete the quiz at the end."
+   ],
+   "images": [
+    {
+     "src": "hd/R6atraOWP4uo.webp",
+     "srcset": "hd/R6atraOWP4uo.webp 1x, hd/R6atraOWP4uo@2x.webp 2x",
+     "width": 490,
+     "height": 222,
+     "kind": "photo",
+     "orig": "media/R6atraOWP4uo.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6kzMyQ86O1J.webp",
+     "srcset": "hd/R6kzMyQ86O1J.webp 1x, hd/R6kzMyQ86O1J@2x.webp 2x",
+     "width": 288,
+     "height": 312,
+     "kind": "photo",
+     "orig": "media/R6kzMyQ86O1J.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5mzbFOWrXUz.mp3",
+     "captions": [],
+     "orig": "media/R5mzbFOWrXUz.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6F3Hhq4mtuR",
+   "title": "Definition and Rationale for Data Collection and Analysis",
+   "scene": "Main",
+   "text": [
+    "Definition of Data\rCollection and Analysis",
+    "Definition and Rationale",
+    "What is “data collection and analysis”?\nThe National Council of Teachers of Mathematics (NCTM) defines it as:\nA system of answering questions by collecting relevant data, organizing that data, and interpreting or analyzing the data.",
+    "Why are data collection and analysis important?\nAccording to the NCTM, all children should be able to:\n“Formulate questions that can be addressed with data and collect, organize, and display relevant data to answer them;\nSelect and use appropriate statistical methods to analyze data;\nDevelop and evaluate inferences and predictions that are based on data.”\nThe NCTM argues that these skills are associated with critical thinking: an ability to make sense of important information and make informed decisions."
+   ],
+   "notes": [
+    "The National Council of Teachers of Mathematics defines Data Collection and Analysis as a system of answering questions by collecting relevant data, organizing that data, and interpreting or analyzing the data.  This sounds so sophisticated, with words like “statistical methods” and “developing inferences.”  It really only sounds that way.  As you move through this course you will see how natural and appropriate it is for young children to ask questions that can be answered via data collection.  Once you see all of the possibilities relative to this broad concept, you will be amazed at how engaging and thought-provoking this is for even very young children.\nWe have chosen Data Collection and Analysis as the focus of this course because these skills are necessary for becoming a well-informed citizen and consumer.  You can’t buy a cell phone or vote for your local representative if you can’t collect data and analyze it.  Comparing and contrasting, grouping and sorting, composing and decomposing number, and reading visual representations are all foundational skills necessary for successful engagement with data collection and analysis."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5njUQdWdFn0.mp3",
+     "captions": [],
+     "orig": "media/R5njUQdWdFn0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6L01EUvqjLn",
+   "title": "Learning Outcomes",
+   "scene": "Main",
+   "text": [
+    "Upon completion of this course, participants should be able to:\nDefine data collection and data analysis.\nFormulate appropriate questions with children that can be answered by gathering and analyzing data.\nSort, organize and display data in appropriate ways for the early childhood classroom.\nUse appropriate methods for analyzing data.\nPlan for supporting data gathering and data analysis in the classroom."
+   ],
+   "notes": [
+    "Once you have completed Course: Data Collection and Analysis, participants will be able to.\n1. Define data collection and data analysis\n2. Formulate appropriate questions with children that can be answered by gathering and analyzing data\n3. Sort, organize and display data in appropriate ways for the early childhood classroom\n4. Use appropriate methods for analyzing data\n5. Plan for supporting data gathering and data analysis in the classroom\nAt certain points in this course, you will have an opportunity to Check Your Understandings by answering a few questions based on the content that has been covered.  If you struggle with any of these questions, you can go back over the content as many times as needed until you feel confident that you have met the learning outcomes for this course."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6RzfhgY00p1.mp3",
+     "captions": [],
+     "orig": "media/R6RzfhgY00p1.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6TueLW4QHbj",
+   "title": "Overview of Data Collection and Analysis",
+   "scene": "Main",
+   "text": [
+    "Increase Your Knowledge",
+    "What do data collection and analysis entail?\nData collection is the process of gathering and measuring information.\nData analysis is the process of uncovering useful information from the collected data.\nClick the Increase Your Knowledge icon (below) for a short video about Data Analysis and Probability."
+   ],
+   "notes": [
+    "Young children spend a great deal of time trying to make sense of the world around them.  Learning to systematically collect data, organize, analyze, and ultimately make sense of it occurs quite naturally with young children.  Each day, as children move through their day, they collect data and process it.  As a child eats his breakfast, he notices who is at the table.  He looks around and discovers that his brother is not there.  He internalizes that data and considers it.  The next day, when his brother is at the breakfast table, he realizes that there are days when his brother is there and when his brother is not.  The child is collecting data.  When he asks the question, “Where is my brother?” or “Why is my brother gone?” he will refer to his observations of his brother’s behavior and his previously collected data to answer his own questions.  A natural result of this question is to create a small calendar, where his brother’s attendance at breakfast can be collected.  The child can then look for patterns in the behavior and ultimately answer his own questions.\nIdeally, the collection of data should begin with a question that is both interesting to children and is appropriate for the classroom.  For example, the children in your classroom may be interested in finding out how many siblings everyone has and how old they are.  New babies are of particular interest to young children as are Big brothers and Big sisters.  Instead of developing questions that are interesting to you as an adult, listen to the children and uncover their questions.  They are often good fodder for data collection and analysis.  Once a question is developed, you can begin the process of collecting the data.  Be sure to document the collection process so you have accurate data to analyze.\nClick on the link to watch a short video about data analysis and probability.  Once you have finished, exit out of the video and return to this program."
+   ],
+   "images": [
+    {
+     "src": "hd/R5pHZQN6XuLt.webp",
+     "srcset": "hd/R5pHZQN6XuLt.webp 1x, hd/R5pHZQN6XuLt@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R5pHZQN6XuLt.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5zqbAPDNkmB.mp3",
+     "captions": [],
+     "orig": "media/R5zqbAPDNkmB.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5pgQxbJ2ISt",
+   "title": "Example of Data Collection",
+   "scene": "Main",
+   "text": [
+    "Example of Data Collection and Analysis",
+    "Examples:\nWho has the most brothers or sisters?  How many does she have?\nWho has the fewest brothers or sisters?  How many does he have?\nHow many siblings are there all together?",
+    "3.\tLook at the results, and discuss them.  Look for follow-up questions to ask.",
+    "2.\tCreate a visual system for collecting and displaying the data.",
+    "2.\tCreate a visual system for collecting and displaying the data.",
+    "Example: How many brothers and sisters do the kids in our class have?",
+    "Example: How many brothers and sisters do the kids in our class have?",
+    "1.\tUncover a question worth answering that is interesting to the children.",
+    "How to use data collection and analysis in the classroom:",
+    "Example of Classroom\rData Collection and Analysis"
+   ],
+   "notes": [
+    "Let’s go back to the question I suggested in the previous slide.  Perhaps the children in your classroom want to know about everyone’s siblings.  Start with a simple question that can be answered by collecting simple data from everyone.  Here, you can see that the teacher created a chart that gives visual clues to the data that is collected.  Each child’s name is clearly labeled so they each have their own space on the chart.  This is extremely important for young children.  They need to be able to see the data concretely and connect themselves to the process.  If they do not have a fully developed sense of number, they can still see the differences between the quantities.  For children who have a more developed sense of number, they can see the numbers on the vertical axis of the chart and they can count the data themselves.\nThis simple data chart can answer the original question about siblings.  But what happens when children want to know more?  Perhaps they want to know if the siblings are brothers or sisters, or they may want to know what their ages are?  Do you see ways that data can be added to this chart?"
+   ],
+   "images": [
+    {
+     "src": "hd/R63REwrv3DfB.webp",
+     "srcset": "hd/R63REwrv3DfB.webp 1x, hd/R63REwrv3DfB@2x.webp 2x",
+     "width": 1024,
+     "height": 639,
+     "kind": "graphic",
+     "orig": "media/R63REwrv3DfB.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6D51RhX02N9.mp3",
+     "captions": [],
+     "orig": "media/R6D51RhX02N9.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6WrlY7JzBus",
+   "title": "Example of Follow-Up Questions",
+   "scene": "Main",
+   "text": [
+    "Example of Data Collection and Analysis",
+    "Example of Classroom Data Collection and Analysis (cont.)",
+    "Asking Follow-Up Questions:\nAdding more data to your chart can provide more opportunities for analysis."
+   ],
+   "notes": [
+    "Here you can see how an additional question such as if the siblings are brothers or sisters can be easily added to the chart with small drawings or stickers.  Once this data is added children can analyze much more information and, many, many, more questions can be asked and answered. However, if the children want to go deeper and find out how old each sibling is as well, you may need to create a new system for organizing the data.  It is possible to simply add their ages in numbers next to each figure, but the data will become very complicated, which is something we don’t want to do."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6YxK3n9e8py.mp3",
+     "captions": [],
+     "orig": "media/R6YxK3n9e8py.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5Wdj9TWRXq0",
+   "title": "Check for Understanding 1",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [
+    "Here is our first Check for Understanding.  There are 3 multiple choice questions that make up this check.  Make your choice by clicking on the answer to see if you are correct."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R64nUwBwvsrx.mp3",
+     "captions": [],
+     "orig": "media/R64nUwBwvsrx.mp3"
+    },
+    {
+     "src": "hd/R66sbQKNljoy.mp3",
+     "captions": [],
+     "orig": "media/R66sbQKNljoy.wav"
+    },
+    {
+     "src": "hd/R5fvze2ksRaN.mp3",
+     "captions": [],
+     "orig": "media/R5fvze2ksRaN.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5Wdj9TWRXq0"
+  },
+  {
+   "id": "R5hfD0jmT2LY",
+   "title": "Check for Understanding 2",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6NLJXTPMWb5.mp3",
+     "captions": [],
+     "orig": "media/R6NLJXTPMWb5.mp3"
+    },
+    {
+     "src": "hd/R65nH5enmy7g.mp3",
+     "captions": [],
+     "orig": "media/R65nH5enmy7g.wav"
+    },
+    {
+     "src": "hd/R5fvze2ksRaN.mp3",
+     "captions": [],
+     "orig": "media/R5fvze2ksRaN.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5hfD0jmT2LY"
+  },
+  {
+   "id": "R6ZEKDeZbqrQ",
+   "title": "Check for Understanding 3",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R63o9vQa8UMH.mp3",
+     "captions": [],
+     "orig": "media/R63o9vQa8UMH.mp3"
+    },
+    {
+     "src": "hd/R6hqOl3EQpUo.mp3",
+     "captions": [],
+     "orig": "media/R6hqOl3EQpUo.wav"
+    },
+    {
+     "src": "hd/R6JE7eneeJIS.mp3",
+     "captions": [],
+     "orig": "media/R6JE7eneeJIS.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6ZEKDeZbqrQ"
+  },
+  {
+   "id": "R6HVV7qMfgbO",
+   "title": "Show and Tell 1",
+   "scene": "Main",
+   "text": [
+    "Show and Tell",
+    "Click the link for a related video.  (The video will open in a new browser window.)",
+    "Creating Categories:\nDevelop a question that needs answering.\nCreate the parameters for the collection of data.\nDiscuss the data points.\nSort the data by attributes or commonalities.\nOrganize the data.",
+    "Show and Tell:\rCreating Categories"
+   ],
+   "notes": [
+    "In this video, the teacher prepares the children to collect data about their shoes.  The teacher allows the children to group the shoes together with common attributes and then encourages them to consider “how” and “why” they grouped them this way.  This strategy encourages the children to think about similarities and differences in the shoes, and gives them more control over the activity than if she categorized them herself. Click on the link to watch the video and when you have finished, exit out and return to this program."
+   ],
+   "images": [
+    {
+     "src": "hd/R6NrkswBDCUO.webp",
+     "srcset": "hd/R6NrkswBDCUO.webp 1x, hd/R6NrkswBDCUO@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6NrkswBDCUO.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6ge79RGo1OX.mp3",
+     "captions": [],
+     "orig": "media/R6ge79RGo1OX.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "slide:R6HVV7qMfgbO",
+     "label": "My thoughts about show and tell 1",
+     "anchor": null,
+     "starter": "My thoughts about show and tell 1: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "R6ShlwLztEaf",
+   "title": "Show and Tell 2",
+   "scene": "Main",
+   "text": [
+    "Show and Tell",
+    "Click the link for a related video, and start the playback at 2:37 minutes. (The video will open in a new browser window.)",
+    "Graphing the Data:\nCreate a “physical” or “concrete” graph so that the children can easily see the data.\nAsk questions about the data to further the children’s thinking.\nCreate a “pictograph” in order to move from the concrete to the abstract.",
+    "Show and Tell:\rGraphing the Data"
+   ],
+   "notes": [
+    "This video clip continues where the last one left off and delves further into the Shoe Data Collection and Analysis activity.  Watch as the teacher uses a large graphing mat to create a physical graph of the data.  She also helps the children to place the shoes in their proper category and space on the graph so they can count the shoes and analyze the data. Once all of the shoes are in their place, it is easy for the children to physically see quantity of shoes and answer questions, such as; which has more?, and which has the least. Click on the link to watch the video, and when you have finished, exit out and return to this program."
+   ],
+   "images": [
+    {
+     "src": "hd/R6NrkswBDCUO.webp",
+     "srcset": "hd/R6NrkswBDCUO.webp 1x, hd/R6NrkswBDCUO@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6NrkswBDCUO.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6bguINsIrJt.mp3",
+     "captions": [],
+     "orig": "media/R6bguINsIrJt.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "slide:R6ShlwLztEaf",
+     "label": "My thoughts about show and tell 2",
+     "anchor": null,
+     "starter": "My thoughts about show and tell 2: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "R65yfpZPdIaN",
+   "title": "Definition of Pictograph",
+   "scene": "Main",
+   "text": [
+    "Overview of Pictographs",
+    "Overview of Pictographs",
+    "What is a Pictograph?\nPictographs use small pictures to represent data.\nTips for creating pictographs:\nChildren can create their own pictures by drawing them on small pieces of paper of the same size.\nOther small pictures can be used such as stickers, or pre-made representations.\nConsider representing the data in horizontal graphs and vertical graphs."
+   ],
+   "notes": [
+    "In the video, the second teacher describes a follow-up activity to the physical shoe graph when the children create a “pictograph” of their data.  They each drew a picture of their shoe and placed it on the graph.  This abstract graph can be kept and analyzed more readily than the large floor graph with the children’s actual shoes on it."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6Y4HSdljPMA.mp3",
+     "captions": [],
+     "orig": "media/R6Y4HSdljPMA.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5fYIGTDK8Ms",
+   "title": "Example of a Pictograph",
+   "scene": "Main",
+   "text": [
+    "Overview of Pictographs"
+   ],
+   "notes": [
+    "In this pictograph, you can see how the children drew pictures of their favorite foods.  These were then sorted into the food groups to see which food group had the most favorites.  See how the data is clearly laid out for analysis by the children?"
+   ],
+   "images": [
+    {
+     "src": "hd/R6WUIdduB72R.webp",
+     "srcset": "hd/R6WUIdduB72R.webp 1x, hd/R6WUIdduB72R@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R6WUIdduB72R.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5sQZ2mjTygP.mp3",
+     "captions": [],
+     "orig": "media/R5sQZ2mjTygP.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6Y1pHbKlBaf",
+   "title": "Data Collection Skills",
+   "scene": "Main",
+   "text": [
+    "Number Sense and Data Collection and Analysis",
+    "Data analysis involves classifying data into different categories.  Data must be displayed graphically and described by comparing and contrasting it.  These descriptions usually involve number or measurement.  Therefore, number and measurement are central to data analysis.\nData analysis provides a context to which number and measurement can be applied.",
+    "Consider the role that number sense plays in data collection and analysis.",
+    "Number\rSense",
+    "Data Collection\rand Analysis"
+   ],
+   "notes": [
+    "Even though data collection and analysis is a very rich learning activity for young children, it is important to remember that children need to have a solid sense of number and measurement to make sense of the information. The data must be organized and presented in a logical and thoughtful manner, with as many visual cues as possible so that children in different stages of development can access the information.\nUsually, the data is presented using number and measurement.  Data points are presented in columns or rows, so those need to be even and stable.  If children are not able to count the data points, you should ensure that they can “see” the data points in order to answer simple questions about  “more and less,” “a lot and a little,” and possibly even “none.”"
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5zdmdYfkeDc.mp3",
+     "captions": [],
+     "orig": "media/R5zdmdYfkeDc.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6XrwEYwWP6A",
+   "title": "Check for Understanding 4",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "When organizing data, teachers should move from the abstract to the concrete."
+   ],
+   "notes": [
+    "Here is your second Check for Understanding.  Each of these statements is either True or False.  Read each statement and choose your answer by clicking on your response."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6I2Yx2Z2GFm.mp3",
+     "captions": [],
+     "orig": "media/R6I2Yx2Z2GFm.mp3"
+    },
+    {
+     "src": "hd/R5w6XpN50Bgd.mp3",
+     "captions": [],
+     "orig": "media/R5w6XpN50Bgd.wav"
+    },
+    {
+     "src": "hd/R5ttnSbACQa2.mp3",
+     "captions": [],
+     "orig": "media/R5ttnSbACQa2.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6XrwEYwWP6A"
+  },
+  {
+   "id": "R5keWwmQKVwD",
+   "title": "Check for Understanding 5",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "In an effort to be as clear as possible, teachers should define all of the parameters of the data collection for the children."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6IQqK8LRCDp.mp3",
+     "captions": [],
+     "orig": "media/R6IQqK8LRCDp.wav"
+    },
+    {
+     "src": "hd/R6fr9A91BrQ9.mp3",
+     "captions": [],
+     "orig": "media/R6fr9A91BrQ9.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5keWwmQKVwD"
+  },
+  {
+   "id": "R5Y3mEgIahdb",
+   "title": "Check for Understanding 6",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "Children need a solid sense of number to read and analyze data."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R62FNorIhODw.mp3",
+     "captions": [],
+     "orig": "media/R62FNorIhODw.wav"
+    },
+    {
+     "src": "hd/R6dSbL8VurHv.mp3",
+     "captions": [],
+     "orig": "media/R6dSbL8VurHv.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5Y3mEgIahdb"
+  },
+  {
+   "id": "R5pHIEKwRS2V",
+   "title": "Let’s Visit a Classroom",
+   "scene": "Main",
+   "text": [
+    "Click the picture to watch the video: Hope and Caps for Sale",
+    "Questions to Consider:\nHow does this teacher engage the children?\nWhat kind of data are they collecting?\nWhat do they want to find out?\nHow do the children interpret the data?"
+   ],
+   "notes": [
+    "In this video, the children are voting for their favorite colored cap from the choices in the classic tale “Caps for Sale.”  The teacher has designed the activity so that children can record the data themselves.  Watch how she introduces the activity, encourages participation, and reviews the data with the children."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5qhOegYqJWe.mp3",
+     "captions": [],
+     "orig": "media/R5qhOegYqJWe.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6eaw9MfHrEj",
+   "title": "MATH Blog",
+   "scene": "Main",
+   "text": [
+    "Visit the Early Math Counts Blog",
+    "Get in on the Discussion",
+    "Click the icon on the right to visit the Early Math Counts blog.  \r(The blog will open in a new browser window.)",
+    "Search the blog for one of the concepts explored in the course (e.g., “data collection,” “data analysis,” etc.).\nRespond to a blog post about data collection and analysis."
+   ],
+   "notes": [
+    "Click on the link to visit the Early Math Counts blog.  In the search box, type in one of the concepts we have explored in this course.  You can choose “data collection” or “data analysis” to get started..  Scroll through the blog posts and choose one that speaks to you.  Read through the conversation and add a question or a response.  You can subscribe to the Math Blog at the bottom of the page. Once you have finished, exit out of the website and return to this course."
+   ],
+   "images": [
+    {
+     "src": "hd/R6p4Dld7UkQ9.webp",
+     "srcset": "hd/R6p4Dld7UkQ9.webp 1x, hd/R6p4Dld7UkQ9@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6p4Dld7UkQ9.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6NQ8dt4CBpw.mp3",
+     "captions": [],
+     "orig": "media/R6NQ8dt4CBpw.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6YglhN5PHWH",
+   "title": "Discussion Between Specialists 1",
+   "scene": "Main",
+   "text": [
+    "Discussion with Early Childhood Specialists",
+    "A Discussion Between Two Early Childhood Specialists",
+    "Data Collection: Favorite Bear"
+   ],
+   "notes": [
+    "We’ve asked 2 early childhood experts to join us today to look at some example data collection and analysis activity examples to see what they think.  The data was organized and presented to the children for analysis by creating a chart.  You can see the chart here.\nIn this first example, the children have answered the question, “Which bear is your favorite bear?”  They then voted for their favorites by writing their names above their choice.  The teacher created images from the Bear Books as a referent for the children.  At the top of the graph, they counted up the votes and the numerals were posted."
+   ],
+   "images": [
+    {
+     "src": "hd/R5t0YYUeUCRs.webp",
+     "srcset": "hd/R5t0YYUeUCRs.webp 1x, hd/R5t0YYUeUCRs@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R5t0YYUeUCRs.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R5uno67P6Wdx.webp",
+     "srcset": "hd/R5uno67P6Wdx.webp 1x, hd/R5uno67P6Wdx@2x.webp 2x",
+     "width": 728,
+     "height": 410,
+     "kind": "photo",
+     "orig": "media/R5uno67P6Wdx.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5XyxpMRp6Or.mp3",
+     "captions": [],
+     "orig": "media/R5XyxpMRp6Or.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6rdAZlTgpaP",
+   "title": "Discussion Between Specialists 2",
+   "scene": "Main",
+   "text": [
+    "Discussion with Early Childhood Specialists",
+    "A Discussion Between Two Early Childhood Specialists",
+    "Data Collection: How many people are in your family?"
+   ],
+   "notes": [
+    "In this example, the children collected data about their families.  Each child represented each member of their family with a tally mark, or a line."
+   ],
+   "images": [
+    {
+     "src": "hd/R6ezYtwvCthH.webp",
+     "srcset": "hd/R6ezYtwvCthH.webp 1x, hd/R6ezYtwvCthH@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R6ezYtwvCthH.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R5cCWzBsIxQr.webp",
+     "srcset": "hd/R5cCWzBsIxQr.webp 1x, hd/R5cCWzBsIxQr@2x.webp 2x",
+     "width": 516,
+     "height": 290,
+     "kind": "photo",
+     "orig": "media/R5cCWzBsIxQr.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R5m7lpWmnmvy",
+   "title": "Discussion Between Specialists 3",
+   "scene": "Main",
+   "text": [
+    "Discussion with Early Childhood Specialists",
+    "A Discussion Between Two Early Childhood Specialists",
+    "Data Collection: What is your favorite color?"
+   ],
+   "notes": [
+    "In this example, the children explored their favorite colors.  You can see that the chart was created beforehand with all of the choices clearly available at the top.  The teacher then asked the children to choose a small item and put it under the color of their choice."
+   ],
+   "images": [
+    {
+     "src": "hd/R5zftrBzwnyI.webp",
+     "srcset": "hd/R5zftrBzwnyI.webp 1x, hd/R5zftrBzwnyI@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R5zftrBzwnyI.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R5zwdAgKMF1V.webp",
+     "srcset": "hd/R5zwdAgKMF1V.webp 1x, hd/R5zwdAgKMF1V@2x.webp 2x",
+     "width": 636,
+     "height": 358,
+     "kind": "photo",
+     "orig": "media/R5zwdAgKMF1V.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R5sKQNseATB0",
+   "title": "Find Lesson Plans",
+   "scene": "Main",
+   "text": [
+    "Click the icon on the right to visit the Early Math Counts site, and find a lesson that supports Data Collection and Analysis.  (The site will open in a new browser window.)",
+    "Find a MATH Lesson",
+    "After reviewing the lesson, please submit a few comments about the lesson in the “Comments” section of the lesson."
+   ],
+   "notes": [
+    "There are dozens of lesson plans available on the Early Math Counts site as well. Click on the link to visit the Math Lessons. Put in your search criteria, and find a math lesson that supports data collection and analysis. Once you find one that speaks to you, add your name in the Comments box and write a few comments about the lesson."
+   ],
+   "images": [
+    {
+     "src": "hd/R6SaFlkBarsj.webp",
+     "srcset": "hd/R6SaFlkBarsj.webp 1x, hd/R6SaFlkBarsj@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6SaFlkBarsj.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6oErwlUNk7L.mp3",
+     "captions": [],
+     "orig": "media/R6oErwlUNk7L.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5ybOWJj8Mrp",
+   "title": "Quiz Introduction",
+   "scene": "Quiz",
+   "text": [
+    "Final Quiz",
+    "You have just about completed this course.  There are just a few tasks left to do:\nComplete the final quiz (20 questions, coming up next).\nComplete the course evaluation.\nView your certificate.",
+    "Final Quiz"
+   ],
+   "notes": [
+    "Congratulations.  You have almost completed this course. In order to receive your certificate you will need to complete the final quiz.  The final quiz consists of questions related to the topics discussed in this course.  When you finish the quiz, complete the course evaluation. You can then view your certificate of completion. We hope you have enjoyed the course."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R68dju17HfQM.mp3",
+     "captions": [],
+     "orig": "media/R68dju17HfQM.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6j4jzgsXfJs",
+   "title": "Final Quiz",
+   "scene": "Quiz",
+   "text": [],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R6GZsbgcS5wC",
+   "title": "Results",
+   "scene": "Quiz",
+   "text": [
+    "Quiz Results",
+    "Thank you.  We hope that you have enjoyed Data Collection and Analysis.\nPlease return to the main course page."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6HMyxRYce3T"
+  },
+  {
+   "id": "R6WfAJn63F24",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6WfAJn63F24"
+  },
+  {
+   "id": "R6FFBstzFPrM",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6FFBstzFPrM"
+  },
+  {
+   "id": "R6bSA8YvHRMP",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6bSA8YvHRMP"
+  },
+  {
+   "id": "R6FtXzO71iY5",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6FtXzO71iY5"
+  },
+  {
+   "id": "R687H2QUAGDe",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R687H2QUAGDe"
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5rSDnE6ABus"
+  },
+  {
+   "id": "R6Y6Z6xFQGoa",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6Y6Z6xFQGoa"
+  },
+  {
+   "id": "R6VNcLK0fEiZ",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6VNcLK0fEiZ"
+  },
+  {
+   "id": "R5wuYjwy81aQ",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5wuYjwy81aQ"
+  },
+  {
+   "id": "R5xWg3dlhj7T",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5xWg3dlhj7T"
+  },
+  {
+   "id": "R6iiEBvGjfdI",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6iiEBvGjfdI"
+  },
+  {
+   "id": "R5kIvSwnnm4A",
+   "title": "Final Quiz",
+   "scene": "Final Quiz",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5kIvSwnnm4A"
+  },
+  {
+   "id": "R5yJifSz8zFx",
+   "title": "Final Quiz",
+   "scene": "Final Quiz",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5yJifSz8zFx"
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5v5d14bmQ5a"
+  },
+  {
+   "id": "R5xYhLc2kfq0",
+   "title": "Check for Understanidng",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5xYhLc2kfq0"
+  },
+  {
+   "id": "R6MtNjsvzlLK",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6MtNjsvzlLK"
+  },
+  {
+   "id": "R5VHr13CHfHD",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5VHr13CHfHD"
+  },
+  {
+   "id": "R60SxSCethgQ",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R60SxSCethgQ"
+  },
+  {
+   "id": "R5dr2KRW1Y5t",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5dr2KRW1Y5t"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "R5Wdj9TWRXq0",
+   "slide": "R5Wdj9TWRXq0",
+   "section": "check",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Ideally, classroom data collection should be based on __________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Questions that were asked last year",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "Questions that the teacher is interested in",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Questions that are interesting to children",
+     "correct": true
+    },
+    {
+     "id": "c3",
+     "text": "Questions that are complicated",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Excellent.  Data collection should be focused on questions that are of interest to the children in the classroom.",
+    "incorrect": "That answer is incorrect.  Click “Try Again” to go back, reread the question and choose a different answer."
+   }
+  },
+  {
+   "id": "R5hfD0jmT2LY",
+   "slide": "R5hfD0jmT2LY",
+   "section": "check",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Data should be organized with __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "All data points included on the same chart",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "Visual clues that can support the analysis",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Number representations that support the visual clues",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Excellent.  When organizing the collected data, young children need visual clues in the forms of representative pictures or symbols.  They also need written numerals that support the data.  Data should be organized in clear and easy to understand format with visual clues and number supporting each other.  Do not complicate the organized data by adding too many data points on the same chart.",
+    "incorrect": "That answer is incorrect.  Click “Try Again” to go back, reread the question and choose a different answer."
+   }
+  },
+  {
+   "id": "R6ZEKDeZbqrQ",
+   "slide": "R6ZEKDeZbqrQ",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Collecting and analyzing data will prepare children to be informed citizens.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Very Good.  You are correct.  It is important that children learn how to collect and analyze data so they can make educated decisions throughout their lives.  In order to be an informed citizen, we all need to know how to collect and analyze data in order to make educated decisions.",
+    "incorrect": "That answer is incorrect.  Click “Try Again” to go back, reread the question and choose a different answer."
+   }
+  },
+  {
+   "id": "R6XrwEYwWP6A",
+   "slide": "R6XrwEYwWP6A",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "This question is false.  Very good.  When organizing data, teachers should begin with the concrete and move toward more abstract representations.",
+    "incorrect": "I am sorry. That answer is incorrect. When organizing data, teachers should begin with the concrete and move toward more abstract representations"
+   }
+  },
+  {
+   "id": "R5keWwmQKVwD",
+   "slide": "R5keWwmQKVwD",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "This one is also false.  Good job.  Teachers should include the children in defining the parameters of the data collection.",
+    "incorrect": "I am sorry.  That answer is incorrect. Teachers should include the children in defining the parameters of the data collection."
+   }
+  },
+  {
+   "id": "R5Y3mEgIahdb",
+   "slide": "R5Y3mEgIahdb",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Good job.  This is true.  Children do need to have a solid grasp of  number in order to read and analyze data.",
+    "incorrect": "I am sorry. That answer is incorrect. Children do need to have a solid grasp of  number in order to read and analyze data."
+   }
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "slide": "R6HMyxRYce3T",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "It is possible to analyze data without using any numerals.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6WfAJn63F24",
+   "slide": "R6WfAJn63F24",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "When young children begin analyzing data, it is important to start with concrete examples.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6FFBstzFPrM",
+   "slide": "R6FFBstzFPrM",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Collecting and analyzing data in the classroom can be done in both small and large groups of children.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6bSA8YvHRMP",
+   "slide": "R6bSA8YvHRMP",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Children should be involved in categorizing data.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6FtXzO71iY5",
+   "slide": "R6FtXzO71iY5",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "A large graphing floor mat is a good tool for collecting data.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R687H2QUAGDe",
+   "slide": "R687H2QUAGDe",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "A large graphing floor mat is a good way to display data in the classroom.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "slide": "R5rSDnE6ABus",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Data collection is best done when ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "children are involved in formulating the questions that need answering",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "teachers formulate questions that they are interested in answering",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "children observe teachers collecting the data",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is children are involved in formulating the questions that need answering."
+   }
+  },
+  {
+   "id": "R6Y6Z6xFQGoa",
+   "slide": "R6Y6Z6xFQGoa",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When preparing data for display in the classroom, the data should be _____________ organized.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "somewhat",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "barely",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "very",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is very,"
+   }
+  },
+  {
+   "id": "R6VNcLK0fEiZ",
+   "slide": "R6VNcLK0fEiZ",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Data should be organized into ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "categories",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "levels",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "facets",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is categories."
+   }
+  },
+  {
+   "id": "R5wuYjwy81aQ",
+   "slide": "R5wuYjwy81aQ",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "A pictograph is a ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "photograph of a favorite graph",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "graph using symbols or pictures to represent data",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "chart, usually found on the Internet",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is graph using symbols or pictures to represent data."
+   }
+  },
+  {
+   "id": "R5xWg3dlhj7T",
+   "slide": "R5xWg3dlhj7T",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "The National Council of Teachers of Mathematics defines data collection and analysis as ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "a system of answering questions by collecting relevant data",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "a system of collecting information in order to organize it",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "a system of analyzing information in order to develop reports",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is a system of answering questions by collecting relevant data."
+   }
+  },
+  {
+   "id": "R6iiEBvGjfdI",
+   "slide": "R6iiEBvGjfdI",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Questions that are good for data collection and analysis should be ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "complicated and difficult to understand",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "appropriate for the early childhood classroom",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "one-dimensional",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is appropriate for the early childhood classroom."
+   }
+  },
+  {
+   "id": "R5kIvSwnnm4A",
+   "slide": "R5kIvSwnnm4A",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Using the data chart, what is a good question to ask young children?",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Do we have more chickens or rabbits?",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "Do we have more dogs or cats?",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Do we have fewer cats than rabbits?",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is Do we have more dogs or cats?"
+   }
+  },
+  {
+   "id": "R5yJifSz8zFx",
+   "slide": "R5yJifSz8zFx",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "If the teacher replaced the children’s names with stickers of pets, this data chart would be called a __________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "graph",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "symbol map",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "pictograph",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is pictograph."
+   }
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "slide": "R5v5d14bmQ5a",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Data collection should be __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "made visible to children",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "simple, with few variables",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "complicated, with many variables",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are made visible to children and simple, with few variables."
+   }
+  },
+  {
+   "id": "R5xYhLc2kfq0",
+   "slide": "R5xYhLc2kfq0",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Making informed decisions throughout life requires people to be able to __________. (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "collect data",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "analyze data",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "ask and answer important questions",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are collect data, analyze data, and ask and answer important questions."
+   }
+  },
+  {
+   "id": "R6MtNjsvzlLK",
+   "slide": "R6MtNjsvzlLK",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Appropriate ways of displaying data in the classroom include __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "charts",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "graphs",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "pictographs",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are charts, graphs, and pictographs."
+   }
+  },
+  {
+   "id": "R5VHr13CHfHD",
+   "slide": "R5VHr13CHfHD",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Data collection and analysis also require children to __________ information.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "sort",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "group",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "categorize",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are sort, group, and categorize."
+   }
+  },
+  {
+   "id": "R60SxSCethgQ",
+   "slide": "R60SxSCethgQ",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "What skill(s) will children use to analyze data?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Counting skills",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Measuring skills",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Estimating skills",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are Counting skills, Measuring skills, and Estimating skills."
+   }
+  },
+  {
+   "id": "R5dr2KRW1Y5t",
+   "slide": "R5dr2KRW1Y5t",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Keeping data charts in the classroom is important because  __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "young children can revisit them",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "additional data can be added and analyzed",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "teachers can refer to them as a point of reference with the children",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are young children can revisit them, additional data can be added and analyzed, and teachers can refer to them as a point of reference with the children."
+   }
+  }
+ ],
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ },
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 38,
+   "graphic": 1,
+   "banner": 11,
+   "fragment": 1,
+   "blank": 0,
+   "audio": 33,
+   "video": 0
+  }
+ }
+}

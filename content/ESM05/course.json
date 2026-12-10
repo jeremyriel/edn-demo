@@ -1,0 +1,3788 @@
+{
+ "code": "ESM05",
+ "title": "Force and Motion",
+ "discipline": "science",
+ "brand": "Early Science Matters",
+ "source": {
+  "tool": "Articulate Storyline",
+  "version": "3.62.27443.0",
+  "path": "ESM05 Force and Motion NAVLOCK"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2022,
+ "license": "All rights reserved",
+ "duration": "About 27 minutes",
+ "slides": [
+  {
+   "id": "5giAWIUNtdt",
+   "title": "Title Page/Sponsors",
+   "lmsId": "Slide1",
+   "text": [
+    "PROFESSIONAL DEVELOPMENT SERIES",
+    "Marjorie Pelino",
+    "This module contains audio.\rClosed Captions are available at bottom right\rA pause button is in the player below."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6U1ZHtbd3Qp_44100_128_0.mp3",
+     "duration": 11182,
+     "captions": [
+      {
+       "start": 0.06,
+       "end": 5.62,
+       "text": "The Early Science Matters professional development series is brought to you by the Caplan Foundation for Early Childhood"
+      },
+      {
+       "start": 5.68,
+       "end": 11.08,
+       "text": "and a generous donation from Marjorie Pelino, with support from the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/6U1ZHtbd3Qp_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5Y4Z1qhKzXl",
+   "title": "Welcome",
+   "lmsId": "Slide2",
+   "text": [
+    "Early Science Matters Professional Development Series",
+    "1. Curiosity and Wonder",
+    "2. Engineering",
+    "3. Beginning Skills, \n\n    Processes and Tools",
+    "5. Force and Motion",
+    "4. Weather and Seasons",
+    "6. Growth and Change",
+    "7. Physical Properties",
+    "8. Earth, Water and Air",
+    "FORCE AND MOTION",
+    "Review Material",
+    "Engage & Reflect",
+    "Complete Checks\n\n for Understanding",
+    "At the end of this course there is a short quiz.",
+    "Once you have completed the quiz, you will receive\n\nyour certificate of completion.",
+    "Certificate"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6nH5Uo2Zg6P_P_0_544_1919_710_DX832_DY832_CX654_CY242.webp",
+     "srcset": "hd/6nH5Uo2Zg6P_P_0_544_1919_710_DX832_DY832_CX654_CY242.webp 1x, hd/6nH5Uo2Zg6P_P_0_544_1919_710_DX832_DY832_CX654_CY242@2x.webp 2x",
+     "width": 1024,
+     "height": 377,
+     "kind": "photo",
+     "orig": "media/6nH5Uo2Zg6P_P_0_544_1919_710_DX832_DY832_CX654_CY242.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6LmMt0RGiVY_DX742_DY742_CX420_CY553.webp",
+     "srcset": "hd/6LmMt0RGiVY_DX742_DY742_CX420_CY553.webp 1x, hd/6LmMt0RGiVY_DX742_DY742_CX420_CY553@2x.webp 2x",
+     "width": 840,
+     "height": 1106,
+     "kind": "photo",
+     "orig": "media/6LmMt0RGiVY_DX742_DY742_CX420_CY553.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/63FxBiH4ciL_44100_128_0.mp3",
+     "duration": 40332,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 3.26,
+       "text": "Welcome to the Early Science Matters professional development series."
+      },
+      {
+       "start": 3.52,
+       "end": 11,
+       "text": "Force and Motion is the fifth course in a nine-part series designed to support early science teaching and learning for teachers of young children."
+      },
+      {
+       "start": 11.33,
+       "end": 15.26,
+       "text": "This course is divided into sections with opportunities for you to review the material,"
+      },
+      {
+       "start": 15.33,
+       "end": 19.73,
+       "text": "engage and reflect on young children’s learning, and to complete checks for understanding."
+      },
+      {
+       "start": 20.26,
+       "end": 22.34,
+       "text": "At the end of this course, there is a short quiz."
+      },
+      {
+       "start": 22.48,
+       "end": 28.64,
+       "text": "Once you have completed the quiz, you will receive your certificate of completion and you can move on to the next course in this series."
+      },
+      {
+       "start": 29.34,
+       "end": 31.97,
+       "text": "Take a moment to grab some paper and something to write with."
+      },
+      {
+       "start": 32.48,
+       "end": 37.43,
+       "text": "You will need these for activities in this course and you might want to take notes as you move through the course."
+      },
+      {
+       "start": 37.76,
+       "end": 40.19,
+       "text": "This may also be helpful for the final quiz."
+      }
+     ],
+     "orig": "media/63FxBiH4ciL_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5rcNqp0Ey2o",
+   "title": "Slide 3: Connection to other modules",
+   "lmsId": "Slide3",
+   "text": [
+    "CONNECTION TO OTHER EARLY SCIENCE MODULES",
+    "Curiosity and Wonder",
+    "Beginning Skills,\n\nProcesses, and Tools",
+    "Engineering",
+    "Force & Motion",
+    "Force and motion concepts are explored by children everyday in early childhood classrooms.",
+    "Engage children",
+    "Support their science learning"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5YlsvMZvuq6_P_0_0_1513_970_DX1080_DY1080_CX626_CY402.webp",
+     "srcset": "hd/5YlsvMZvuq6_P_0_0_1513_970_DX1080_DY1080_CX626_CY402.webp 1x, hd/5YlsvMZvuq6_P_0_0_1513_970_DX1080_DY1080_CX626_CY402@2x.webp 2x",
+     "width": 1024,
+     "height": 657,
+     "kind": "graphic",
+     "orig": "media/5YlsvMZvuq6_P_0_0_1513_970_DX1080_DY1080_CX626_CY402.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5tKYiVEUhyt_P_6_6_685_1238_DX440_DY440_CX168_CY304.webp",
+     "srcset": "hd/5tKYiVEUhyt_P_6_6_685_1238_DX440_DY440_CX168_CY304.webp 1x, hd/5tKYiVEUhyt_P_6_6_685_1238_DX440_DY440_CX168_CY304@2x.webp 2x",
+     "width": 336,
+     "height": 606,
+     "kind": "photo",
+     "orig": "media/5tKYiVEUhyt_P_6_6_685_1238_DX440_DY440_CX168_CY304.png",
+     "alt": "Illustrated boy in a yellow shirt looking surprised."
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6DAMWDbsR9b_44100_128_0.mp3",
+     "duration": 32762,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 6.08,
+       "text": "As you explore this module, consider how force and motion are connected to concepts that will be covered in other modules."
+      },
+      {
+       "start": 6.56,
+       "end": 10.27,
+       "text": "Consider how force and motion are connected to Curiosity and Wonder,"
+      },
+      {
+       "start": 10.85,
+       "end": 17.54,
+       "text": "Beginning Skills, Processes, and Tools, Engineering and other Early Science Matters modules."
+      },
+      {
+       "start": 17.73,
+       "end": 22.69,
+       "text": "Force and motion concepts are explored by children every day in early childhood classrooms,"
+      },
+      {
+       "start": 22.94,
+       "end": 25.06,
+       "text": "whether intentionally or unintentionally,"
+      },
+      {
+       "start": 25.57,
+       "end": 32.49,
+       "text": "And these concepts can be the center of early science activities that easily engage children and support their science learning."
+      }
+     ],
+     "orig": "media/6DAMWDbsR9b_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6YUDfG47jSX",
+   "title": "Slide 4: Cold-Open",
+   "lmsId": "Slide4",
+   "text": [],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5vovyUqJgzI_44100_128_0.mp3",
+     "duration": 26781,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 3.17,
+       "text": "What do all of these experiences have in common with each other?"
+      },
+      {
+       "start": 3.74,
+       "end": 8.21,
+       "text": "All involve children’s observation of force and motion in different forms,"
+      },
+      {
+       "start": 8.67,
+       "end": 13.5,
+       "text": "and all occurred during typical activities that occur in a typical early childhood classroom."
+      },
+      {
+       "start": 14.24,
+       "end": 18.72,
+       "text": "In this module, we’ll examine how these common experiences with force and motion"
+      },
+      {
+       "start": 18.75,
+       "end": 21.57,
+       "text": "can lead to rich early science learning opportunities,"
+      },
+      {
+       "start": 21.93,
+       "end": 26.75,
+       "text": "and how teachers can engage and support children’s understanding of force and motion."
+      }
+     ],
+     "orig": "media/5vovyUqJgzI_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6mnn9Ybw18i",
+   "title": "Learning Outcomes",
+   "lmsId": "Slide5",
+   "text": [
+    "Identify how force and motion are connected to early science learning",
+    "LEARNING OUTCOMES",
+    "Explore how to engage young children’s scientific thinking through force and motion explorations",
+    "Examine how to incorporate ideas of force \n\nand motion in different areas of an early childhood environment, including indoor and outdoor materials",
+    "Plan meaningful science activities around force and motion concepts"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.webp 1x, hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6Pg9mqB5FsW_DX464_DY464_CX365_CY354.webp",
+     "srcset": "hd/6Pg9mqB5FsW_DX464_DY464_CX365_CY354.webp 1x, hd/6Pg9mqB5FsW_DX464_DY464_CX365_CY354@2x.webp 2x",
+     "width": 728,
+     "height": 708,
+     "kind": "photo",
+     "orig": "media/6Pg9mqB5FsW_DX464_DY464_CX365_CY354.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5p9k2VMz3go_44100_128_0.mp3",
+     "duration": 26332,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 3.55,
+       "text": "Upon completion of this course, participants should be able to:"
+      },
+      {
+       "start": 4.1,
+       "end": 7.58,
+       "text": "Identify how force and motion are connected to early science learning."
+      },
+      {
+       "start": 8.35,
+       "end": 16.58,
+       "text": "Examine how to incorporate ideas of force and motion in different areas of an early childhood environment, including indoor and outdoor materials."
+      },
+      {
+       "start": 16.99,
+       "end": 21.63,
+       "text": "Explore how to engage young children’s scientific thinking through force and motion explorations."
+      },
+      {
+       "start": 22.18,
+       "end": 25.79,
+       "text": "Plan meaningful science activities around force and motion concepts."
+      }
+     ],
+     "orig": "media/5p9k2VMz3go_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6kPdq7vFXrm",
+   "title": "Let’s Think!",
+   "lmsId": "Slide1",
+   "text": [
+    "How might these concepts be taught in an early childhood classroom?",
+    "What are your own experiences with these early science concepts?",
+    "What do you think force and motion are?",
+    "How might a child explore these concepts in your classroom?",
+    "LET’S THINK!",
+    "How might force be an early science concept that can be taught within an early childhood classroom?",
+    "How might a child explore force in an early childhood classroom?",
+    "How do you think motion is related\rto early science instruction?",
+    "What daily experiences might a young child have with motion that can be used to examine motion in an early childhood classroom?",
+    "What are your experiences with these early science concepts of force and motion?",
+    "Where in your classroom might you support young children’s development of these early science concepts of force and motion?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5l4vRzcjsdS_44100_128_0.mp3",
+     "duration": 47262,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 5.18,
+       "text": "Before we begin, let’s think about the early science ideas we will explore within this module."
+      },
+      {
+       "start": 5.89,
+       "end": 7.55,
+       "text": "What do you think force is?"
+      },
+      {
+       "start": 7.94,
+       "end": 13.44,
+       "text": "How might force be an early science concept that can be taught within an early childhood classroom?"
+      },
+      {
+       "start": 13.86,
+       "end": 17.31,
+       "text": "How might a child explore force in an early childhood classroom?"
+      },
+      {
+       "start": 17.95,
+       "end": 18.91,
+       "text": "What about motion?"
+      },
+      {
+       "start": 19.58,
+       "end": 22.72,
+       "text": "How do you think motion is related to early science instruction?"
+      },
+      {
+       "start": 23.1,
+       "end": 30.34,
+       "text": "What daily experiences might a young child have with motion that can be used to examine motion in an early childhood classroom?"
+      },
+      {
+       "start": 30.48,
+       "end": 35.74,
+       "text": "And finally, what are your experiences with these early science concepts of force and motion?"
+      },
+      {
+       "start": 36.03,
+       "end": 42.24,
+       "text": "Where in your classroom might you support young children’s development of these early science concepts of force and motion?"
+      },
+      {
+       "start": 42.72,
+       "end": 47.11,
+       "text": "In the box below, write your ideas about force and motion in early science."
+      }
+     ],
+     "orig": "media/5l4vRzcjsdS_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:LetsThinkTextEntry1.1",
+     "label": "How might these concepts be taught in an early childhood classroom?",
+     "anchor": "How might these concepts be taught in an early childhood classroom?",
+     "starter": "How might these concepts be taught in an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkTextEntry1.2",
+     "label": "What are your own experiences with these early science concepts?",
+     "anchor": "What are your own experiences with these early science concepts?",
+     "starter": "What are your own experiences with these early science concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkTextEntry1.3",
+     "label": "What do you think force and motion are?",
+     "anchor": "What do you think force and motion are?",
+     "starter": "What do you think force and motion are? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkTextEntry1.4",
+     "label": "How might a child explore these concepts in your classroom?",
+     "anchor": "How might a child explore these concepts in your classroom?",
+     "starter": "How might a child explore these concepts in your classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkTextEntry1.5",
+     "label": "How might force be an early science concept that can be taught within an early childhood classroom?",
+     "anchor": "How might force be an early science concept that can be taught within an early childhood classroom?",
+     "starter": "How might force be an early science concept that can be taught within an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkTextEntry1.6",
+     "label": "How might a child explore force in an early childhood classroom?",
+     "anchor": "How might a child explore force in an early childhood classroom?",
+     "starter": "How might a child explore force in an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkTextEntry1.7",
+     "label": "How do you think motion is related to early science instruction?",
+     "anchor": "How do you think motion is related to early science instruction?",
+     "starter": "How do you think motion is related to early science instruction? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkTextEntry1.8",
+     "label": "What daily experiences might a young child have with motion that can be used to examine motion in an early childhood classroom?",
+     "anchor": "What daily experiences might a young child have with motion that can be used to examine motion in an early childhood classroom?",
+     "starter": "What daily experiences might a young child have with motion that can be used to examine motion in an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkTextEntry1.9",
+     "label": "What are your experiences with these early science concepts of force and motion?",
+     "anchor": "What are your experiences with these early science concepts of force and motion?",
+     "starter": "What are your experiences with these early science concepts of force and motion? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:LetsThinkTextEntry1.10",
+     "label": "Where in your classroom might you support young children’s development of these early science concepts of force and motion?",
+     "anchor": "Where in your classroom might you support young children’s development of these early science concepts of force and motion?",
+     "starter": "Where in your classroom might you support young children’s development of these early science concepts of force and motion? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6ZQEVv0spgj",
+   "title": "What is Force and Motion?",
+   "lmsId": "Slide2",
+   "text": [
+    "A young child may ride in a car, and feel how the car accelerates and stops, and physically feel the motion.",
+    "A child who walks to school uses the force of his body to move himself from one place to another.",
+    "We can explore these ideas within an early childhood classroom with activities and experiences where children can actively observe force and motion concepts.",
+    "Force is generally defined as energy that is applied to a physical object.",
+    "Motion involves physical objects that are actually moving, with the motion caused by a specific force that acts upon it.",
+    "FORCE",
+    "MOTION"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6qCTy63DBHI_P_0_146_1367_1874_DX454_DY454_CX239_CY327.webp",
+     "srcset": "hd/6qCTy63DBHI_P_0_146_1367_1874_DX454_DY454_CX239_CY327.webp 1x, hd/6qCTy63DBHI_P_0_146_1367_1874_DX454_DY454_CX239_CY327@2x.webp 2x",
+     "width": 476,
+     "height": 654,
+     "kind": "photo",
+     "orig": "media/6qCTy63DBHI_P_0_146_1367_1874_DX454_DY454_CX239_CY327.jpg",
+     "alt": "A smiling girl rides a seesaw on the grass."
+    },
+    {
+     "src": "hd/6HJHjin16N1_P_623_0_1097_1492_DX570_DY570_CX240_CY326.webp",
+     "srcset": "hd/6HJHjin16N1_P_623_0_1097_1492_DX570_DY570_CX240_CY326.webp 1x, hd/6HJHjin16N1_P_623_0_1097_1492_DX570_DY570_CX240_CY326@2x.webp 2x",
+     "width": 480,
+     "height": 652,
+     "kind": "graphic",
+     "orig": "media/6HJHjin16N1_P_623_0_1097_1492_DX570_DY570_CX240_CY326.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6ro29hXCxgV_P_399_0_1005_1367_DX622_DY622_CX240_CY326.webp",
+     "srcset": "hd/6ro29hXCxgV_P_399_0_1005_1367_DX622_DY622_CX240_CY326.webp 1x, hd/6ro29hXCxgV_P_399_0_1005_1367_DX622_DY622_CX240_CY326@2x.webp 2x",
+     "width": 480,
+     "height": 652,
+     "kind": "photo",
+     "orig": "media/6ro29hXCxgV_P_399_0_1005_1367_DX622_DY622_CX240_CY326.jpg",
+     "alt": "A child in a red cape jumps on a bed."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5YHAcblkqer_44100_128_0.mp3",
+     "duration": 100961,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 6.03,
+       "text": "Young children experience concepts of force and motion every day as they go about their typical routines and activities,"
+      },
+      {
+       "start": 6.08,
+       "end": 12.31,
+       "text": "however, it's likely that  children  are not intentionally attending to force and motion as scientific concepts."
+      },
+      {
+       "start": 12.45,
+       "end": 16.58,
+       "text": "For example, to get to school in the morning, a young child may ride in a car,"
+      },
+      {
+       "start": 16.82,
+       "end": 21.53,
+       "text": "and feel how the car accelerates and stops, and physically feel motion."
+      },
+      {
+       "start": 21.64,
+       "end": 28.1,
+       "text": "A child who walks to school with his family uses the force of his body to move himself from one place to the other."
+      },
+      {
+       "start": 28.45,
+       "end": 34.11,
+       "text": "However, children are unlikely to describe and understand how these force and motion concepts are explained."
+      },
+      {
+       "start": 34.46,
+       "end": 37.79,
+       "text": "While we don’t expect a young child to explain how a car functions,"
+      },
+      {
+       "start": 38.02,
+       "end": 41.09,
+       "text": "or the anatomical function that allows our bodies to move,"
+      },
+      {
+       "start": 41.54,
+       "end": 45.86,
+       "text": "we can explore these ideas within an early childhood classroom with activities"
+      },
+      {
+       "start": 46.02,
+       "end": 50.66,
+       "text": "and experiences where children can actively observe force and motion concepts."
+      },
+      {
+       "start": 50.91,
+       "end": 54.11,
+       "text": "What then are force and motion as early science concepts?"
+      },
+      {
+       "start": 54.46,
+       "end": 58.91,
+       "text": "Force is generally defined as energy that is applied to a physical object."
+      },
+      {
+       "start": 59.25,
+       "end": 61.98,
+       "text": "This can involve a force that pushes or pulls,"
+      },
+      {
+       "start": 62.27,
+       "end": 66.08,
+       "text": "or causes an object to move. Thinking about the previous examples,"
+      },
+      {
+       "start": 66.46,
+       "end": 69.18,
+       "text": "where force causes a toy car to roll down a ramp,"
+      },
+      {
+       "start": 69.63,
+       "end": 71.65,
+       "text": "a real car to accelerate or stop,"
+      },
+      {
+       "start": 72.26,
+       "end": 76.63,
+       "text": "scarves to fall when thrown, magnetic tiles to be drawn together,"
+      },
+      {
+       "start": 76.74,
+       "end": 81.86,
+       "text": "or water to come out of a faucet? All of these involve energy exerting force."
+      },
+      {
+       "start": 82.4,
+       "end": 85.7,
+       "text": "Motion involves physical objects that are actually moving,"
+      },
+      {
+       "start": 85.86,
+       "end": 89.22,
+       "text": "with the motion caused by a specific force that acts upon it,"
+      },
+      {
+       "start": 89.41,
+       "end": 91.9,
+       "text": "and how this motion continues or changes."
+      },
+      {
+       "start": 92.22,
+       "end": 94.62,
+       "text": "Let’s examine these concepts of force and motion"
+      },
+      {
+       "start": 94.88,
+       "end": 100.81,
+       "text": "and explore how young children might experience these concepts during a typical day in an early childhood classroom."
+      }
+     ],
+     "orig": "media/5YHAcblkqer_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6PTzGSaHSsI",
+   "title": "Force",
+   "lmsId": "Slide3",
+   "text": [
+    "When energy \ris exerted onto \ran object",
+    "Physics",
+    "Examines physical\n\nobjects",
+    "We’ll examine different types of forces that can be explored in an early childhood classroom, including:",
+    "Gravity",
+    "Friction",
+    "Physical Force",
+    "Atmospheric force",
+    "Motion"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5hSRJt5OIM2_X_P_0_0_836_1227_DX570_DY570_CX163_CY239.webp",
+     "srcset": "hd/5hSRJt5OIM2_X_P_0_0_836_1227_DX570_DY570_CX163_CY239.webp 1x, hd/5hSRJt5OIM2_X_P_0_0_836_1227_DX570_DY570_CX163_CY239@2x.webp 2x",
+     "width": 324,
+     "height": 478,
+     "kind": "photo",
+     "orig": "media/5hSRJt5OIM2_X_P_0_0_836_1227_DX570_DY570_CX163_CY239.png",
+     "alt": "Illustrated girl with glasses in a lab coat."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5VNf25KVUit_44100_128_0.mp3",
+     "duration": 69302,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 5.8,
+       "text": "Force, when energy is exerted onto an object, can occur in many different ways."
+      },
+      {
+       "start": 6.27,
+       "end": 12.74,
+       "text": "Force is one of the main concepts in the scientific field of physics, which examines physical objects."
+      },
+      {
+       "start": 13.09,
+       "end": 17.57,
+       "text": "While you might think of physics in terms of formulas and advanced mathematics,"
+      },
+      {
+       "start": 17.63,
+       "end": 21.95,
+       "text": "physics involves how physical objects move and interact due to forces,"
+      },
+      {
+       "start": 22.4,
+       "end": 26.5,
+       "text": "something that young children in a typical early childhood classroom explore regularly."
+      },
+      {
+       "start": 27.1,
+       "end": 31.36,
+       "text": "A force can affect a physical object as it moves or as it stays in place."
+      },
+      {
+       "start": 31.58,
+       "end": 34.59,
+       "text": "For example, let’s think about the force of gravity."
+      },
+      {
+       "start": 35.1,
+       "end": 37.89,
+       "text": "Gravity causes objects, including ourselves,"
+      },
+      {
+       "start": 37.92,
+       "end": 39.58,
+       "text": "to be forced to the ground."
+      },
+      {
+       "start": 40.02,
+       "end": 45.73,
+       "text": "When we jump, we come right back down. When we throw a ball into the sky, it comes back down."
+      },
+      {
+       "start": 45.95,
+       "end": 49.98,
+       "text": "This force also keeps us on the ground instead of floating away."
+      },
+      {
+       "start": 50.44,
+       "end": 56.26,
+       "text": "As we move we experience gravity, but as we stay still we also experience gravity."
+      },
+      {
+       "start": 56.64,
+       "end": 61.66,
+       "text": "We’ll examine different types of forces that can be explored in an early childhood classroom,"
+      },
+      {
+       "start": 61.89,
+       "end": 69.09,
+       "text": "including gravity, friction, physical force, and atmospheric force, but first let’s think about motion."
+      }
+     ],
+     "orig": "media/5VNf25KVUit_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5nJUjLqr64F",
+   "title": "Motion",
+   "lmsId": "Slide4",
+   "text": [
+    "A",
+    "B",
+    "How they speed up",
+    "How they are affected\n\nby other forces",
+    "How they slow down",
+    "How they stop",
+    "+",
+    "Forces",
+    "When sprinting, a child feels",
+    "Her body speed up",
+    "The air on her face",
+    "Pressure on her legs",
+    "Ask comparative questions",
+    "Ask about the motion itself",
+    "Ask what it is we observe"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5hSRJt5OIM2_DX570_DY570_CX302_CY448.webp",
+     "srcset": "hd/5hSRJt5OIM2_DX570_DY570_CX302_CY448.webp 1x, hd/5hSRJt5OIM2_DX570_DY570_CX302_CY448@2x.webp 2x",
+     "width": 602,
+     "height": 896,
+     "kind": "photo",
+     "orig": "media/5hSRJt5OIM2_DX570_DY570_CX302_CY448.png",
+     "alt": "Illustrated girl with glasses in a lab coat."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6ahbGY37Iv0_44100_128_0.mp3",
+     "duration": 67272,
+     "captions": [
+      {
+       "start": 0.51,
+       "end": 5.72,
+       "text": "When we think about force, we also think about motion, or how things move from one place to another."
+      },
+      {
+       "start": 5.76,
+       "end": 10,
+       "text": "This includes how they speed up, how they’re affected by other forces,"
+      },
+      {
+       "start": 10.18,
+       "end": 12.64,
+       "text": "how they slow down, and how they stop."
+      },
+      {
+       "start": 13.25,
+       "end": 16.35,
+       "text": "Motion, when examined in an early childhood classroom,"
+      },
+      {
+       "start": 16.58,
+       "end": 21.02,
+       "text": "can always be discussed alongside the forces that cause and affect the motion."
+      },
+      {
+       "start": 21.48,
+       "end": 27.49,
+       "text": "For example, as a young child sprints across an outdoor space, she can feel her body speed up,"
+      },
+      {
+       "start": 27.58,
+       "end": 34.26,
+       "text": "possibly feel the air move across her face, and feel the pressure on her legs as she begins to slow down and stop."
+      },
+      {
+       "start": 34.88,
+       "end": 37.09,
+       "text": "Her motion is caused by different forces,"
+      },
+      {
+       "start": 37.28,
+       "end": 42.14,
+       "text": "just like a ball that is rolled down a ramp is affected by forces that cause the ball to speed up,"
+      },
+      {
+       "start": 42.21,
+       "end": 44.35,
+       "text": "maintain speed, then slow down."
+      },
+      {
+       "start": 45.18,
+       "end": 48.38,
+       "text": "We might ask young children comparative questions about this motion,"
+      },
+      {
+       "start": 48.86,
+       "end": 53.49,
+       "text": "like asking them which ball rolled the furthest out of a group of different sized balls,"
+      },
+      {
+       "start": 53.5,
+       "end": 56.32,
+       "text": "but we can also ask questions about the motion itself,"
+      },
+      {
+       "start": 56.7,
+       "end": 58.94,
+       "text": "and what we observe as we watch the ball’s motion."
+      },
+      {
+       "start": 59.39,
+       "end": 62.46,
+       "text": "Let’s examine what these common forces are that affect motion,"
+      },
+      {
+       "start": 62.88,
+       "end": 67.2,
+       "text": "and think about how they might be explored and discussed in an early childhood classroom."
+      }
+     ],
+     "orig": "media/6ahbGY37Iv0_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6gjW8Nh1yQF",
+   "title": "Gravity",
+   "lmsId": "Slide5",
+   "text": [],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5WBu1aPHCqx_DX934_DY934_CX467_CY350.webp",
+     "srcset": "hd/5WBu1aPHCqx_DX934_DY934_CX467_CY350.webp 1x, hd/5WBu1aPHCqx_DX934_DY934_CX467_CY350@2x.webp 2x",
+     "width": 934,
+     "height": 700,
+     "kind": "graphic",
+     "orig": "media/5WBu1aPHCqx_DX934_DY934_CX467_CY350.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6SboZbXVa4x_44100_128_0.mp3",
+     "duration": 62751,
+     "captions": [
+      {
+       "start": 0.32,
+       "end": 5.6,
+       "text": "Gravity is a constant force that affects everything on earth as it draws things to the ground."
+      },
+      {
+       "start": 6.3,
+       "end": 14.08,
+       "text": "Discussions of force and motion in an early childhood classroom typically involve some reference to gravity as a force that causes objects to move."
+      },
+      {
+       "start": 14.82,
+       "end": 17.38,
+       "text": "Balls or toy cars roll down ramps,"
+      },
+      {
+       "start": 17.82,
+       "end": 20.13,
+       "text": "objects get thrown in the air and fall down,"
+      },
+      {
+       "start": 20.42,
+       "end": 22.69,
+       "text": "and anything dropped will fall to the ground."
+      },
+      {
+       "start": 23.33,
+       "end": 28.29,
+       "text": "This force has a clear connection to what children can observe when dropping objects, or jumping up,"
+      },
+      {
+       "start": 28.64,
+       "end": 32.67,
+       "text": "however there are also opportunities to draw children’s attention to this concept"
+      },
+      {
+       "start": 33.09,
+       "end": 36.22,
+       "text": "when they might not be able to observe an object fall straight down."
+      },
+      {
+       "start": 36.61,
+       "end": 41.85,
+       "text": "For example, a ball going down a ramp is put into motion because of gravity,"
+      },
+      {
+       "start": 42.02,
+       "end": 45.82,
+       "text": "however the ramp redirects this gravitational force,"
+      },
+      {
+       "start": 46.27,
+       "end": 49.02,
+       "text": "pushing the ball forward as it gets pulled to the ground."
+      },
+      {
+       "start": 49.54,
+       "end": 54.31,
+       "text": "This could lead to incorrect assumptions about what is causing the ball to move."
+      },
+      {
+       "start": 54.43,
+       "end": 59.49,
+       "text": "These assumptions, however, could lead to rich early science discussions and explorations"
+      },
+      {
+       "start": 59.71,
+       "end": 62.72,
+       "text": "to support children’s understanding of gravitational force."
+      }
+     ],
+     "orig": "media/6SboZbXVa4x_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5k2P41NXyAP",
+   "title": "Physical Force",
+   "lmsId": "Slide6",
+   "text": [
+    "Applying a controllable force to something",
+    "Push",
+    "Pull",
+    "Pick up",
+    "Place down",
+    "Pulleys",
+    "Levers"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/69HyBAnoZzd_P_-2_306_1368_462_DX1368_DY1368_CX1072_CY362.webp",
+     "srcset": "hd/69HyBAnoZzd_P_-2_306_1368_462_DX1368_DY1368_CX1072_CY362.webp 1x, hd/69HyBAnoZzd_P_-2_306_1368_462_DX1368_DY1368_CX1072_CY362@2x.webp 2x",
+     "width": 1024,
+     "height": 346,
+     "kind": "graphic",
+     "orig": "media/69HyBAnoZzd_P_-2_306_1368_462_DX1368_DY1368_CX1072_CY362.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6HmIVmz2jk1_44100_128_0.mp3",
+     "duration": 33462,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 3.49,
+       "text": "Young children have experiences with physical force all the time."
+      },
+      {
+       "start": 3.87,
+       "end": 10.2,
+       "text": "Physical force, as it relates to physics and early science, includes applying a controllable force to something."
+      },
+      {
+       "start": 10.4,
+       "end": 16.76,
+       "text": "A controllable force, typically a pushing or pulling force, means that we can control the force."
+      },
+      {
+       "start": 17.12,
+       "end": 24.8,
+       "text": "force, means that we can control the force. In an early childhood setting, this means young children themselves as they push, pull, pick up, or place items down."
+      },
+      {
+       "start": 25.12,
+       "end": 29.57,
+       "text": "Physical force can also be applied to simple machines that offer mechanical advantage,"
+      },
+      {
+       "start": 29.6,
+       "end": 33.22,
+       "text": "such as pulleys or levers, in order to move objects."
+      }
+     ],
+     "orig": "media/6HmIVmz2jk1_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5VzbV13iBp8",
+   "title": "Friction",
+   "lmsId": "Slide7",
+   "text": [
+    "The resistance of one object against another"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6F9OhghnMll_DX1368_DY1368_CX1076_CY642.webp",
+     "srcset": "hd/6F9OhghnMll_DX1368_DY1368_CX1076_CY642.webp 1x, hd/6F9OhghnMll_DX1368_DY1368_CX1076_CY642@2x.webp 2x",
+     "width": 1024,
+     "height": 611,
+     "kind": "graphic",
+     "orig": "media/6F9OhghnMll_DX1368_DY1368_CX1076_CY642.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6kEmYy3ZQe8_44100_128_0.mp3",
+     "duration": 34931,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 3.23,
+       "text": "Friction is the resistance of one object against another."
+      },
+      {
+       "start": 3.94,
+       "end": 6.98,
+       "text": "This typically relates to the change in motion in something,"
+      },
+      {
+       "start": 7.33,
+       "end": 9.76,
+       "text": "such as a ball speeding up or slowing down."
+      },
+      {
+       "start": 10.43,
+       "end": 15.21,
+       "text": "Think about a ball being kicked onto grass or onto smooth concrete."
+      },
+      {
+       "start": 15.42,
+       "end": 18.53,
+       "text": "The rougher texture of the grass will cause a ball to slow down,"
+      },
+      {
+       "start": 18.75,
+       "end": 23.94,
+       "text": "while the concrete will allow the ball to roll further due to its texture being smoother than the grass."
+      },
+      {
+       "start": 24.42,
+       "end": 31.44,
+       "text": "This phenomenon might not be directly observable to children, but they can certainly gather information through comparative experiments,"
+      },
+      {
+       "start": 31.75,
+       "end": 34.88,
+       "text": "drawing conclusions from these cause and effect experiences."
+      }
+     ],
+     "orig": "media/6kEmYy3ZQe8_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6aBXWw7EF2x",
+   "title": "Atmospheric Force",
+   "lmsId": "Slide8",
+   "text": [],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6YET0lr1l44_44100_128_0.mp3",
+     "duration": 29681,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 4.04,
+       "text": "While atmospheric forces are complex and involve weather concepts,"
+      },
+      {
+       "start": 4.58,
+       "end": 9.47,
+       "text": "the clearest atmospheric force that children will experience is air movement, or wind."
+      },
+      {
+       "start": 9.82,
+       "end": 12.29,
+       "text": "This force can be felt easily on a windy day,"
+      },
+      {
+       "start": 12.64,
+       "end": 17.42,
+       "text": "but can also lead to discussions of how air can be moved in different forms other than wind."
+      },
+      {
+       "start": 17.7,
+       "end": 24.28,
+       "text": "While not as many opportunities and experiences may occur with atmospheric force compared to other force and motion experiences,"
+      },
+      {
+       "start": 24.45,
+       "end": 29.5,
+       "text": "it may be an additional opportunity to support young children’s understanding of different types of force."
+      }
+     ],
+     "orig": "media/6YET0lr1l44_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6AvEVsmTKXG",
+   "title": "Check for Understanding #1",
+   "lmsId": "Slide1",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Which type of force can cause moving objects to slow down:",
+    "A. Gravity",
+    "B. Physical force",
+    "C. Friction",
+    "D. Atmospheric force"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct! Friction causes moving objects to slow down."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6ErEHiCcqK6_44100_128_0.mp3",
+     "duration": 18732,
+     "captions": [
+      {
+       "start": 0.32,
+       "end": 3.84,
+       "text": "Before we examine force and motion in early childhood classrooms,"
+      },
+      {
+       "start": 3.9,
+       "end": 7.14,
+       "text": "let’s stop here and check for understanding before we move on."
+      },
+      {
+       "start": 7.42,
+       "end": 9.25,
+       "text": "There is one multiple choice question"
+      },
+      {
+       "start": 9.47,
+       "end": 12.48,
+       "text": "and two true/false questions that make up this check."
+      },
+      {
+       "start": 13.09,
+       "end": 16.96,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      },
+      {
+       "start": 17.15,
+       "end": 18.69,
+       "text": "Select all that apply."
+      }
+     ],
+     "orig": "media/6ErEHiCcqK6_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6YIw6Cgopdy"
+  },
+  {
+   "id": "5pQDNkRtx4A",
+   "title": "Check for Understanding #2",
+   "lmsId": "Slide2",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "True",
+    "False",
+    "True or False?\n\nMotion is not directly connected to concepts of force."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct. Motion is directly affected by different forms of force."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6YU9Vc0WBQx"
+  },
+  {
+   "id": "64pSQGcj09R",
+   "title": "Check for Understanding #3",
+   "lmsId": "Slide3",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Gravity is a constant force that affects everyone and everything on earth.",
+    "True",
+    "False",
+    "True or False?"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that answer is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that answer is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6XkpruzkHbB"
+  },
+  {
+   "id": "66xxrkcWWeZ",
+   "title": "Force and Motion in the Early Childhood Classroom",
+   "lmsId": "Slide1",
+   "text": [
+    "Force & Motion in the\n\nEarly Childhood Classroom",
+    "Click each of the categories below for ideas to help you explore each concept",
+    "Gravity",
+    "Friction",
+    "Physical Forces",
+    "Atmospheric Forces"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Using paper fans to create wind force.",
+      "Observing how different lightweight objects can move by blowing air at them.",
+      "< Please choose another category",
+      "ATMOSPHERIC FORCE"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Exploring simple machines such as pulleys or levers.",
+      "Controlling their own physical force with precision through bowling or target games",
+      "Observing and describing the weight of different objects as they are carried",
+      "< Please choose another category",
+      "PHYSICAL FORCE"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Rolling objects of different weights and textures on different surfaces.",
+      "Observing how objects slow down",
+      "Observing which items roll down a ramp, such as round objects vs flat objects",
+      "< Please choose another category",
+      "FRICTION"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Dropping objects to observe how they fall",
+      "Rolling different objects down inclined ramps",
+      "Jumping games",
+      "< Please choose another category",
+      "GRAVITY"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6B3wmDAqpze_44100_128_0.mp3",
+     "duration": 9041,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 2.62,
+       "text": "Now that we’ve examined what force and motion are,"
+      },
+      {
+       "start": 2.98,
+       "end": 8.79,
+       "text": "let’s discuss how we might explore specific force and motion concepts in an early childhood classroom."
+      }
+     ],
+     "orig": "media/6B3wmDAqpze_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/6Ay6yLQqHJE_44100_128_0.mp3",
+     "duration": 14451,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 5.85,
+       "text": "While specific to air movement, or wind, children can explore atmospheric forces by"
+      },
+      {
+       "start": 6.04,
+       "end": 8.48,
+       "text": "Using paper fans to create wind force"
+      },
+      {
+       "start": 8.99,
+       "end": 12.58,
+       "text": "Observing how different lightweight objects can move by blowing air at them"
+      },
+      {
+       "start": 13.41,
+       "end": 18.82,
+       "text": "While early childhood classrooms may have areas too small for some of these force and motion experiences,"
+      },
+      {
+       "start": 19.17,
+       "end": 23.59,
+       "text": "consider other areas within your school building that will allow for these activities,"
+      },
+      {
+       "start": 23.72,
+       "end": 27.48,
+       "text": "such as gross motor spaces, hallways, or stairways."
+      }
+     ],
+     "orig": "media/6Ay6yLQqHJE_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/5ergucG66GB_44100_128_0.mp3",
+     "duration": 13112,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 5.85,
+       "text": "While specific to air movement, or wind, children can explore atmospheric forces by"
+      },
+      {
+       "start": 6.04,
+       "end": 8.48,
+       "text": "Using paper fans to create wind force"
+      },
+      {
+       "start": 8.99,
+       "end": 12.58,
+       "text": "Observing how different lightweight objects can move by blowing air at them"
+      },
+      {
+       "start": 13.41,
+       "end": 18.82,
+       "text": "While early childhood classrooms may have areas too small for some of these force and motion experiences,"
+      },
+      {
+       "start": 19.17,
+       "end": 23.59,
+       "text": "consider other areas within your school building that will allow for these activities,"
+      },
+      {
+       "start": 23.72,
+       "end": 27.48,
+       "text": "such as gross motor spaces, hallways, or stairways."
+      }
+     ],
+     "orig": "media/5ergucG66GB_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/66t5ClsJxdF_44100_128_0.mp3",
+     "duration": 14812,
+     "captions": [
+      {
+       "start": 0.45,
+       "end": 3.14,
+       "text": "Children can experience physcial force by:"
+      },
+      {
+       "start": 3.36,
+       "end": 6.14,
+       "text": "Exploring simple machines such as pulleys or levers"
+      },
+      {
+       "start": 6.59,
+       "end": 11,
+       "text": "Controlling their own physical force with precision through bowling or target games"
+      },
+      {
+       "start": 11.12,
+       "end": 14.64,
+       "text": "Observing and describing the weight of different objects as they are carried"
+      }
+     ],
+     "orig": "media/66t5ClsJxdF_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/6Ph6XHomjyx_44100_128_0.mp3",
+     "duration": 15121,
+     "captions": [
+      {
+       "start": 0.29,
+       "end": 3.33,
+       "text": "Children can explore friction within the classroom by:"
+      },
+      {
+       "start": 3.87,
+       "end": 7.42,
+       "text": "Rolling objects of different weights and textures on different surfaces"
+      },
+      {
+       "start": 7.94,
+       "end": 9.92,
+       "text": "Observing how objects slow down"
+      },
+      {
+       "start": 10.37,
+       "end": 14.88,
+       "text": "Observing which items roll down a ramp, such as round objects vs flat objects"
+      }
+     ],
+     "orig": "media/6Ph6XHomjyx_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/6LQ9xiDW8Bg_44100_128_0.mp3",
+     "duration": 13142,
+     "captions": [
+      {
+       "start": 0.42,
+       "end": 5.59,
+       "text": "As gravity is a constant force, activities to explore gravity can include:"
+      },
+      {
+       "start": 5.82,
+       "end": 8.03,
+       "text": "Dropping objects to observe how they fall"
+      },
+      {
+       "start": 8.67,
+       "end": 11.33,
+       "text": "Rolling different objects down inclined ramps"
+      },
+      {
+       "start": 11.74,
+       "end": 12.77,
+       "text": "Jumping games"
+      }
+     ],
+     "orig": "media/6LQ9xiDW8Bg_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5ZRweluAvKF",
+   "title": "Exploring Force and Motion Outdoors",
+   "lmsId": "Slide2",
+   "text": [
+    "Larger experiments similar to the activities suggested for indoors can easily be done outdoors, while allowing children to better observe these force and motion ideas.",
+    "A larger space also allows children to explore force and motion with their own bodies.",
+    "These observations can be connected to previous force and motion experiences and allow children to apply their science knowledge and attempt to explain how they observe and understand force and motion ideas in their neighborhood."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5cHlmdLDGWS_P_118_0_1314_2064_DX730_DY730_CX343_CY539.webp",
+     "srcset": "hd/5cHlmdLDGWS_P_118_0_1314_2064_DX730_DY730_CX343_CY539.webp 1x, hd/5cHlmdLDGWS_P_118_0_1314_2064_DX730_DY730_CX343_CY539@2x.webp 2x",
+     "width": 686,
+     "height": 1078,
+     "kind": "photo",
+     "orig": "media/5cHlmdLDGWS_P_118_0_1314_2064_DX730_DY730_CX343_CY539.png",
+     "alt": "Illustrated green tree."
+    },
+    {
+     "src": "hd/5rxSStEoyxs_P_0_0_1224_2000_DX774_DY774_CX363_CY593.webp",
+     "srcset": "hd/5rxSStEoyxs_P_0_0_1224_2000_DX774_DY774_CX363_CY593.webp 1x, hd/5rxSStEoyxs_P_0_0_1224_2000_DX774_DY774_CX363_CY593@2x.webp 2x",
+     "width": 726,
+     "height": 1186,
+     "kind": "photo",
+     "orig": "media/5rxSStEoyxs_P_0_0_1224_2000_DX774_DY774_CX363_CY593.png",
+     "alt": "Illustrated tree with a slanted trunk."
+    },
+    {
+     "src": "hd/6FvzaAhdnAk_P_0_0_1617_1057_DX298_DY298_CX232_CY152.webp",
+     "srcset": "hd/6FvzaAhdnAk_P_0_0_1617_1057_DX298_DY298_CX232_CY152.webp 1x, hd/6FvzaAhdnAk_P_0_0_1617_1057_DX298_DY298_CX232_CY152@2x.webp 2x",
+     "width": 464,
+     "height": 304,
+     "kind": "photo",
+     "orig": "media/6FvzaAhdnAk_P_0_0_1617_1057_DX298_DY298_CX232_CY152.png",
+     "alt": "Illustrated green bush."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6IJp5t1vgNk_44100_128_0.mp3",
+     "duration": 72412,
+     "captions": [
+      {
+       "start": 0.54,
+       "end": 3.26,
+       "text": "In addition to exploring force and motion indoors,"
+      },
+      {
+       "start": 3.52,
+       "end": 9.47,
+       "text": "outdoor play opportunities can also be used to allow children to physically observe force and motion concepts,"
+      },
+      {
+       "start": 9.82,
+       "end": 14,
+       "text": "and allow space for experiments that might not easily be done indoors."
+      },
+      {
+       "start": 14.26,
+       "end": 19.82,
+       "text": "Larger experiments similar to the activities suggested for indoors can easily be done outdoors,"
+      },
+      {
+       "start": 19.94,
+       "end": 23.55,
+       "text": "while allowing children to better observe these force and motion ideas."
+      },
+      {
+       "start": 24.32,
+       "end": 28.45,
+       "text": "While indoor activities around motion can be done on a larger scale outdoors,"
+      },
+      {
+       "start": 28.8,
+       "end": 33.6,
+       "text": "a larger space also allows children to explore force and motion with their own bodies."
+      },
+      {
+       "start": 33.9,
+       "end": 39.62,
+       "text": "Discussions around force could focus simply on how their muscles provide force to allow them to move,"
+      },
+      {
+       "start": 40.19,
+       "end": 44.03,
+       "text": "with movement activities drawing children’s attention to their own physical force."
+      },
+      {
+       "start": 44.83,
+       "end": 48.13,
+       "text": "Outdoor neighborhood walks can also focus on force and motion."
+      },
+      {
+       "start": 48.96,
+       "end": 54.28,
+       "text": "Guided outdoor observations can focus on observing and discussing how things in the neighborhood move,"
+      },
+      {
+       "start": 54.53,
+       "end": 59.19,
+       "text": "such as people, cars, bicycles, or anything else in motion."
+      },
+      {
+       "start": 59.62,
+       "end": 63.62,
+       "text": "These observations can be connected to previous force and motion experiences"
+      },
+      {
+       "start": 63.71,
+       "end": 69.73,
+       "text": "and allow children to apply their science knowledge and attempt to explain how they observe and understand"
+      },
+      {
+       "start": 69.88,
+       "end": 72.38,
+       "text": "force and motion ideas in their neighborhood."
+      }
+     ],
+     "orig": "media/6IJp5t1vgNk_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "67Ro637ttHY",
+   "title": "Force & Motion Experiments",
+   "lmsId": "Slide3",
+   "text": [
+    "Force and Motion\n\nExperiments",
+    "Cycles of Inquiry",
+    "Scientific Method",
+    "Simple Experiments",
+    "> Cause & Effect",
+    "How tall?",
+    "How long?",
+    "Which ball will \n\nroll furthest?",
+    "What makes the \n\nballs move?",
+    "During small groups, the teacher:",
+    "Writes down the children’s predictions",
+    "Discusses what makes the balls move",
+    "Asks the children why they made their predictions",
+    "Has each child try rolling the balls",
+    "Asks the children to record what happened",
+    "Results",
+    "Predictions",
+    "The teacher’s knowledge intentionally guided this experiment in supporting children’s understanding of gravity and motion through these experiences."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6paL62lOP2F_P_443_174_1200_1165_DX1440_DY1440_CX664_CY645.webp",
+     "srcset": "hd/6paL62lOP2F_P_443_174_1200_1165_DX1440_DY1440_CX664_CY645.webp 1x, hd/6paL62lOP2F_P_443_174_1200_1165_DX1440_DY1440_CX664_CY645@2x.webp 2x",
+     "width": 1024,
+     "height": 993,
+     "kind": "photo",
+     "orig": "media/6paL62lOP2F_P_443_174_1200_1165_DX1440_DY1440_CX664_CY645.jpg",
+     "alt": "A classroom wall with a whiteboard, charts and cubbies."
+    },
+    {
+     "src": "hd/6LmMt0RGiVY_DX742_DY742_CX251_CY330.webp",
+     "srcset": "hd/6LmMt0RGiVY_DX742_DY742_CX251_CY330.webp 1x, hd/6LmMt0RGiVY_DX742_DY742_CX251_CY330@2x.webp 2x",
+     "width": 500,
+     "height": 660,
+     "kind": "photo",
+     "orig": "media/6LmMt0RGiVY_DX742_DY742_CX251_CY330.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6LmMt0RGiVY_DX742_DY742_CX443_CY583.webp",
+     "srcset": "hd/6LmMt0RGiVY_DX742_DY742_CX443_CY583.webp 1x, hd/6LmMt0RGiVY_DX742_DY742_CX443_CY583@2x.webp 2x",
+     "width": 884,
+     "height": 1166,
+     "kind": "photo",
+     "orig": "media/6LmMt0RGiVY_DX742_DY742_CX443_CY583.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5s1keZXVCkL_44100_128_0.mp3",
+     "duration": 158542,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 5.66,
+       "text": "Force and motion concepts can be explored using experiments that follow early science processes,"
+      },
+      {
+       "start": 5.89,
+       "end": 8.61,
+       "text": "such as cycles of inquiry or the scientific method."
+      },
+      {
+       "start": 9.38,
+       "end": 15.01,
+       "text": "Structured experiments around force and motion can easily be set up in a typical early childhood classroom"
+      },
+      {
+       "start": 15.14,
+       "end": 20.67,
+       "text": "and provide a direct experience for children to develop an understanding of a force and motion concept."
+      },
+      {
+       "start": 21.18,
+       "end": 24.64,
+       "text": "For example, let’s examine a gravity and friction experiment."
+      },
+      {
+       "start": 25.15,
+       "end": 27.9,
+       "text": "In the block area of an early childhood classroom,"
+      },
+      {
+       "start": 28.1,
+       "end": 31.55,
+       "text": "a teacher has noticed that children have been building inclined ramps"
+      },
+      {
+       "start": 31.58,
+       "end": 35.41,
+       "text": "and rolling small balls down it to see how far they travel"
+      },
+      {
+       "start": 35.62,
+       "end": 37.95,
+       "text": "a common occurrence in early childhood settings."
+      },
+      {
+       "start": 38.37,
+       "end": 42.08,
+       "text": "While this spontaneous ramp building has been occurring for several days,"
+      },
+      {
+       "start": 42.24,
+       "end": 45.92,
+       "text": "the teacher plans simple experiments that draw children’s attention"
+      },
+      {
+       "start": 45.95,
+       "end": 52.71,
+       "text": "to cause and effect relationships and how ideas of force and motion are at the heart of these ramp experiments."
+      },
+      {
+       "start": 52.9,
+       "end": 58.88,
+       "text": "During circle time, the teacher invites children to create a ramp using unit blocks and wooden planks."
+      },
+      {
+       "start": 59.25,
+       "end": 65.57,
+       "text": "After children help construct a ramp, the teacher asks children to describe how tall and long the ramp is"
+      },
+      {
+       "start": 65.66,
+       "end": 69.18,
+       "text": "to establish what type of ramp might be used for these experiments."
+      },
+      {
+       "start": 69.76,
+       "end": 72.35,
+       "text": "She explains that later, in small groups,"
+      },
+      {
+       "start": 72.64,
+       "end": 78.11,
+       "text": "children will participate in ramp experiments by making predictions about whether a golf ball,"
+      },
+      {
+       "start": 78.27,
+       "end": 82.88,
+       "text": "a tennis ball, or a ping pong ball will roll furthest down the ramp."
+      },
+      {
+       "start": 83.04,
+       "end": 87.81,
+       "text": "To end the circle time, she asks children to think about what makes the balls move,"
+      },
+      {
+       "start": 88.16,
+       "end": 90.46,
+       "text": "and guides a discussion around children’s ideas."
+      },
+      {
+       "start": 90.9,
+       "end": 96.54,
+       "text": "During small groups, she writes down children’s predictions about which ball will roll furthest"
+      },
+      {
+       "start": 96.93,
+       "end": 98.98,
+       "text": "and which will roll shortest."
+      },
+      {
+       "start": 99.01,
+       "end": 103.65,
+       "text": "After making these predictions, she returns to the discussion of what makes the balls move,"
+      },
+      {
+       "start": 103.87,
+       "end": 106.11,
+       "text": "and why they made the predications that they did."
+      },
+      {
+       "start": 106.59,
+       "end": 110.37,
+       "text": "She then invites them to take turns rolling the balls down the ramp,"
+      },
+      {
+       "start": 110.78,
+       "end": 115.12,
+       "text": "allowing children to roll each ball down and recording what happened."
+      },
+      {
+       "start": 115.46,
+       "end": 117.95,
+       "text": "After each child rolls all the balls down,"
+      },
+      {
+       "start": 118.3,
+       "end": 121.57,
+       "text": "they observe that the golf ball consistently rolled the furthest,"
+      },
+      {
+       "start": 121.92,
+       "end": 126.12,
+       "text": "followed by the ping pong ball, and the tennis ball rolled the shortest."
+      },
+      {
+       "start": 126.5,
+       "end": 131.3,
+       "text": "The teacher then asks children to compare their results to their predictions"
+      },
+      {
+       "start": 131.49,
+       "end": 134.62,
+       "text": "and attempt to explain why each ball rolled as far as it did,"
+      },
+      {
+       "start": 135.04,
+       "end": 137.73,
+       "text": "with connections to what was causing the balls to move"
+      },
+      {
+       "start": 137.95,
+       "end": 141.31,
+       "text": "and then slow down and the concepts of gravity and friction."
+      },
+      {
+       "start": 142.34,
+       "end": 146.94,
+       "text": "While these experiments might be typical experiences during an early childhood classroom,"
+      },
+      {
+       "start": 147.17,
+       "end": 151.71,
+       "text": "the teacher’s knowledge of force and motion concepts of gravity and friction"
+      },
+      {
+       "start": 151.78,
+       "end": 158.36,
+       "text": "intentionally guided this experiment in supporting children’s understanding of gravity and motion through these experiences."
+      }
+     ],
+     "orig": "media/5s1keZXVCkL_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6kRhOZhIqaO",
+   "title": "Force and Motion Projects",
+   "lmsId": "Slide4",
+   "text": [
+    "These repeated experiments should be coupled with predictions and in-depth discussions to draw conclusions about force and motion concepts that are being explored.",
+    "Stairwell",
+    "Elevator",
+    "Force and motion concepts might be at the heart of a long-term project aimed at creating something functional while using force and motion.",
+    "“I took the elevator instead of the stairs!”",
+    "“How does the elevator work?”",
+    "We could build a book elevator!",
+    "PLANNING",
+    "DESIGNING",
+    "CREATING",
+    "These extended experiments and projects allow children to deeply examine force and motion concepts through repeated observation as well as using these force and motion concepts in a functional manner.",
+    "EXTENDED ACTIVITIES",
+    "FORCE AND MOTION\n\nCONCEPTS",
+    "CLASSROOM\n\nPROJECT"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5pwbvQqIPIc_P_196_0_1545_1529_DX476_DY476_CX278_CY275.webp",
+     "srcset": "hd/5pwbvQqIPIc_P_196_0_1545_1529_DX476_DY476_CX278_CY275.webp 1x, hd/5pwbvQqIPIc_P_196_0_1545_1529_DX476_DY476_CX278_CY275@2x.webp 2x",
+     "width": 554,
+     "height": 550,
+     "kind": "graphic",
+     "orig": "media/5pwbvQqIPIc_P_196_0_1545_1529_DX476_DY476_CX278_CY275.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6fFQPHq6gor_P_0_0_2048_641_DX1368_DY1368_CX718_CY225.webp",
+     "srcset": "hd/6fFQPHq6gor_P_0_0_2048_641_DX1368_DY1368_CX718_CY225.webp 1x, hd/6fFQPHq6gor_P_0_0_2048_641_DX1368_DY1368_CX718_CY225@2x.webp 2x",
+     "width": 1024,
+     "height": 320,
+     "kind": "graphic",
+     "orig": "media/6fFQPHq6gor_P_0_0_2048_641_DX1368_DY1368_CX718_CY225.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6Xqvfu6KFOi_44100_128_0.mp3",
+     "duration": 131061,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 10.08,
+       "text": "Extended activities and experiences can connect these force and motion activities or utilize the force and motion concepts in application to a project within a classroom."
+      },
+      {
+       "start": 10.3,
+       "end": 15.14,
+       "text": "These long-term projects can support young children’s understanding of force and motion concepts"
+      },
+      {
+       "start": 15.26,
+       "end": 18.91,
+       "text": "by giving them repeated exposure to similar force and motion concepts."
+      },
+      {
+       "start": 19.4,
+       "end": 29.08,
+       "text": "For example, the ramp experiment can be extended over several days by using different variables for children to use to explore concepts of gravity and friction."
+      },
+      {
+       "start": 29.13,
+       "end": 32.54,
+       "text": "The teacher might invite children to create ramps at different angles,"
+      },
+      {
+       "start": 32.8,
+       "end": 36.16,
+       "text": "use different objects such as flat objects instead of balls,"
+      },
+      {
+       "start": 36.42,
+       "end": 43.92,
+       "text": "or have these object roll onto different textured surfaces such as a smooth floor, a carpet, or even into a sand table."
+      },
+      {
+       "start": 44.83,
+       "end": 50.85,
+       "text": "These repeated experiments should be coupled with predictions and in-depth discussions to draw conclusions about"
+      },
+      {
+       "start": 50.88,
+       "end": 53.44,
+       "text": "force and motions concepts that are being explored."
+      },
+      {
+       "start": 53.95,
+       "end": 60.99,
+       "text": "Additionally, force and motion concepts might be at the heart a long-term project aimed at creating something functional"
+      },
+      {
+       "start": 61.34,
+       "end": 62.75,
+       "text": "While using force and motion."
+      },
+      {
+       "start": 63.55,
+       "end": 68,
+       "text": "For example, in an early childhood center there are multiple floors within the building,"
+      },
+      {
+       "start": 68.1,
+       "end": 69.95,
+       "text": "with stairwells and an elevator."
+      },
+      {
+       "start": 70.78,
+       "end": 78.06,
+       "text": "A child came in excitedly one morning sharing that he took the elevator with his mother instead of taking the stairs like he normally does."
+      },
+      {
+       "start": 78.3,
+       "end": 82.21,
+       "text": "The teacher shares in this enthusiasm and asks him how the elevator works."
+      },
+      {
+       "start": 82.85,
+       "end": 87.74,
+       "text": "This draws in other children and the class spends a week drawing pictures of the elevator"
+      },
+      {
+       "start": 87.81,
+       "end": 90.21,
+       "text": "and sharing their ideas of how the elevator works."
+      },
+      {
+       "start": 90.88,
+       "end": 93.5,
+       "text": "The following week, the teacher brings in pulleys,"
+      },
+      {
+       "start": 93.73,
+       "end": 98.4,
+       "text": "and explains how simple machines like the pulley can be used to move things up and down."
+      },
+      {
+       "start": 98.75,
+       "end": 101.15,
+       "text": "A child shares that they could create a ‘book elevator’"
+      },
+      {
+       "start": 101.28,
+       "end": 104.19,
+       "text": "to take books up and down from the reading loft in their classroom."
+      },
+      {
+       "start": 104.74,
+       "end": 108.1,
+       "text": "The class then spends several days, planning,"
+      },
+      {
+       "start": 108.22,
+       "end": 110.59,
+       "text": "designing, and creating a ‘book elevator’"
+      },
+      {
+       "start": 110.88,
+       "end": 113.02,
+       "text": "based around the ideas of simple machines,"
+      },
+      {
+       "start": 113.25,
+       "end": 119.29,
+       "text": "with the teacher guiding the project through discussion about the pulley and other simple machines."
+      },
+      {
+       "start": 119.42,
+       "end": 124.96,
+       "text": "These extended experiments and projects allow children to deeply examine force and motion concepts"
+      },
+      {
+       "start": 125.02,
+       "end": 130.7,
+       "text": "through repeated observation as well as using these force and motion concepts in a functional manner."
+      }
+     ],
+     "orig": "media/6Xqvfu6KFOi_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "61RVynZIlOk",
+   "title": "Check for Understanding #4",
+   "lmsId": "Slide1",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Outdoor force and motion activities…",
+    "A. can connect and extend indoor force and motion experiences.",
+    "B. give space for children to explore force and motion through \n\ntheir own movements.",
+    "C. Too dangerous for young children to participate in.",
+    "D. both A & B."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Select another answer."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Select another answer."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/67LVRRYzOS7_44100_128_0.mp3",
+     "duration": 11392,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 3.01,
+       "text": "Let’s pause here for our second Check for Understanding."
+      },
+      {
+       "start": 3.33,
+       "end": 6.46,
+       "text": "There are 2 multiple choice questions about force and motion."
+      },
+      {
+       "start": 6.91,
+       "end": 10.91,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      }
+     ],
+     "orig": "media/67LVRRYzOS7_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "60vLsJp7gYS"
+  },
+  {
+   "id": "5wtwZKQKaAy",
+   "title": "Check for Understanding #5",
+   "lmsId": "Slide2",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "What might be used in extended force and motion projects?",
+    "A. Instructional videos",
+    "B. Simple machines like pulleys or levers",
+    "C. A field trip to the zoo",
+    "D. Observing and recording the outside temperature over \n\nseveral days"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is not correct, please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is not correct, please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6fE1rRIcgvB"
+  },
+  {
+   "id": "618iuI8fWKh",
+   "title": "Let's Revisit the Classroom Scenario",
+   "lmsId": "Slide1",
+   "text": [
+    "How might you use one of these experiences to develop and early science activity focused on force and motion?\n\nHow might you extend this scenario to incorporate specific force and motion concepts and implement them to intentionally draw children’s attention to these force and motion concepts?\n\nWhat other activities might you plan to extend and connect the concepts of force and motion over several days?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/61hpKIH159Y_44100_128_0.mp3",
+     "duration": 86961,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 3.68,
+       "text": "Now that we’ve examined these early science concepts of force and motion,"
+      },
+      {
+       "start": 4,
+       "end": 7.23,
+       "text": "let’s revisit the classroom scenario from the beginning of the module."
+      },
+      {
+       "start": 7.68,
+       "end": 11.68,
+       "text": "That scenario was:\nIn the block area of an early childhood classroom,"
+      },
+      {
+       "start": 11.74,
+       "end": 14.91,
+       "text": "a young child is making a roadway for cars with unit blocks."
+      },
+      {
+       "start": 15.26,
+       "end": 18.66,
+       "text": "She begins experimenting with different blocks for toy cars to drive on."
+      },
+      {
+       "start": 19.07,
+       "end": 22.85,
+       "text": "In this process, she creates a ramp for cars to drive up and down,"
+      },
+      {
+       "start": 23.01,
+       "end": 27.18,
+       "text": "and notices that the steeper the ramp gets, the faster cars go down."
+      },
+      {
+       "start": 27.21,
+       "end": 28.93,
+       "text": "In another area of the classroom,"
+      },
+      {
+       "start": 29.12,
+       "end": 32.64,
+       "text": "another child is dancing to music and throwing scarves in the air"
+      },
+      {
+       "start": 32.8,
+       "end": 34.86,
+       "text": "and watching them slowly float down."
+      },
+      {
+       "start": 34.98,
+       "end": 40.54,
+       "text": "In another area, another child is using magnetic tiles to create different shapes,"
+      },
+      {
+       "start": 40.64,
+       "end": 46.53,
+       "text": "and notices how the tiles stick together or push apart depending on the orientation of the magnetic tile."
+      },
+      {
+       "start": 46.94,
+       "end": 53.18,
+       "text": "Finally, after painting, a child goes over to the sink and turns on the water to wash his hands."
+      },
+      {
+       "start": 53.44,
+       "end": 56.61,
+       "text": "He notices how the water comes out of the faucet in different ways,"
+      },
+      {
+       "start": 56.99,
+       "end": 59.52,
+       "text": "depending on how far he turns the faucet handle."
+      },
+      {
+       "start": 60.1,
+       "end": 66.52,
+       "text": "How might you use one of these experiences to develop and early science activity focused on force and motion?"
+      },
+      {
+       "start": 66.88,
+       "end": 68.99,
+       "text": "How would you extend this scenario"
+      },
+      {
+       "start": 69.38,
+       "end": 72.03,
+       "text": "to incorporate specific force and motion concepts"
+      },
+      {
+       "start": 72.32,
+       "end": 77.68,
+       "text": "and implement them to intentionally draw children’s attention to these force and motion concepts?"
+      },
+      {
+       "start": 77.92,
+       "end": 84.04,
+       "text": "What other activities might you plan to extend and connect the concepts of force and motion over several days?"
+      },
+      {
+       "start": 84.15,
+       "end": 86.9,
+       "text": "Write down some of your ideas in the box below:"
+      }
+     ],
+     "orig": "media/61hpKIH159Y_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList6.1",
+     "label": "How might you use one of these experiences to develop and early science activity focused on force and motion?",
+     "anchor": "How might you use one of these experiences to develop and early science activity focused on force and motion?",
+     "starter": "How might you use one of these experiences to develop and early science activity focused on force and motion? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList6.2",
+     "label": "How might you extend this scenario to incorporate specific force and motion concepts and implement them to intentionally draw children’s attention to these force and motion concepts?",
+     "anchor": "How might you extend this scenario to incorporate specific force and motion concepts and implement them to intentionally draw children’s attention to these force and motion concepts?",
+     "starter": "How might you extend this scenario to incorporate specific force and motion concepts and implement them to intentionally draw children’s attention to these force and motion concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList6.3",
+     "label": "What other activities might you plan to extend and connect the concepts of force and motion over several days?",
+     "anchor": "What other activities might you plan to extend and connect the concepts of force and motion over several days?",
+     "starter": "What other activities might you plan to extend and connect the concepts of force and motion over several days? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6jMCicbRpE4",
+   "title": "Scenario 1 – Kicking and Throwing",
+   "lmsId": "Slide2",
+   "text": [
+    "KICKING AND THROWING",
+    "What would you do in this situation to support children’s understanding of force and motion?",
+    "What might you discuss with children?",
+    "What questions would you pose?",
+    "How might you extend this experience into an extended science exploration on force and motion concepts?",
+    "What would you do in this situation to support children’s understanding of force and motion? \n\nWhat might you discuss with children? \n\nWhat questions would you pose? \n\nHow might you extend this experience into an extended science exploration on force and motion concepts?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6o9g45qOSrJ_P_333_5_992_1199_DX1440_DY1440_CX549_CY663.webp",
+     "srcset": "hd/6o9g45qOSrJ_P_333_5_992_1199_DX1440_DY1440_CX549_CY663.webp 1x, hd/6o9g45qOSrJ_P_333_5_992_1199_DX1440_DY1440_CX549_CY663@2x.webp 2x",
+     "width": 1024,
+     "height": 1236,
+     "kind": "photo",
+     "orig": "media/6o9g45qOSrJ_P_333_5_992_1199_DX1440_DY1440_CX549_CY663.jpg",
+     "alt": "Three boys chase a soccer ball on a field."
+    },
+    {
+     "src": "hd/6TdRG1vyct8_X_P_544_184_995_1163_DX1440_DY1440_CX550_CY643.webp",
+     "srcset": "hd/6TdRG1vyct8_X_P_544_184_995_1163_DX1440_DY1440_CX550_CY643.webp 1x, hd/6TdRG1vyct8_X_P_544_184_995_1163_DX1440_DY1440_CX550_CY643@2x.webp 2x",
+     "width": 1024,
+     "height": 1195,
+     "kind": "photo",
+     "orig": "media/6TdRG1vyct8_X_P_544_184_995_1163_DX1440_DY1440_CX550_CY643.jpg",
+     "alt": "A toddler carries a ball on a playground."
+    },
+    {
+     "src": "hd/5cmR5FjG5KL_X_P_384_241_711_866_DX1966_DY1966_CX537_CY654.webp",
+     "srcset": "hd/5cmR5FjG5KL_X_P_384_241_711_866_DX1966_DY1966_CX537_CY654.webp 1x, hd/5cmR5FjG5KL_X_P_384_241_711_866_DX1966_DY1966_CX537_CY654@2x.webp 2x",
+     "width": 1024,
+     "height": 1247,
+     "kind": "photo",
+     "orig": "media/5cmR5FjG5KL_X_P_384_241_711_866_DX1966_DY1966_CX537_CY654.jpg",
+     "alt": "A girl kicks a ball on a grassy yard."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6FYWoAaP0xj_44100_128_0.mp3",
+     "duration": 44801,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 2.37,
+       "text": "Now let’s take a look at some other scenarios."
+      },
+      {
+       "start": 2.72,
+       "end": 6.14,
+       "text": "During outdoor play, several children are playing with soccer balls."
+      },
+      {
+       "start": 6.62,
+       "end": 9.28,
+       "text": "Some children are kicking them, and others are throwing them."
+      },
+      {
+       "start": 9.7,
+       "end": 14.37,
+       "text": "As this play progresses, a child tries to kick a ball as far as she can"
+      },
+      {
+       "start": 14.72,
+       "end": 17.12,
+       "text": "and invites others to see how far they can kick the ball."
+      },
+      {
+       "start": 17.65,
+       "end": 23.17,
+       "text": "One child throws the ball and notices that he can’t throw the ball as far as other children are kicking the ball."
+      },
+      {
+       "start": 23.51,
+       "end": 30.59,
+       "text": "As the teacher in this outdoor play, what would you do in this situation to support children’s understanding of force and motion?"
+      },
+      {
+       "start": 30.98,
+       "end": 32.67,
+       "text": "What might you discuss with children?"
+      },
+      {
+       "start": 33.18,
+       "end": 34.69,
+       "text": "What questions would you pose?"
+      },
+      {
+       "start": 35.07,
+       "end": 41.09,
+       "text": "How might you extend this experience into an extended science exploration on force and motion concepts?"
+      },
+      {
+       "start": 41.12,
+       "end": 44.71,
+       "text": "Write down some of your ideas in the box below."
+      }
+     ],
+     "orig": "media/6FYWoAaP0xj_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList2.1",
+     "label": "What would you do in this situation to support children’s understanding of force and motion?",
+     "anchor": "What would you do in this situation to support children’s understanding of force and motion?",
+     "starter": "What would you do in this situation to support children’s understanding of force and motion? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList2.2",
+     "label": "What might you discuss with children?",
+     "anchor": "What might you discuss with children?",
+     "starter": "What might you discuss with children? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList2.3",
+     "label": "What questions would you pose?",
+     "anchor": "What questions would you pose?",
+     "starter": "What questions would you pose? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList2.4",
+     "label": "How might you extend this experience into an extended science exploration on force and motion concepts?",
+     "anchor": "How might you extend this experience into an extended science exploration on force and motion concepts?",
+     "starter": "How might you extend this experience into an extended science exploration on force and motion concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5Y5KhXn080S",
+   "title": "Scenario 2 – Paper and Crayons",
+   "lmsId": "Slide3",
+   "text": [
+    "PAPER AND CRAYONS",
+    "How would you use this experience to support the child’s understanding of force and motion concepts within that specific moment?",
+    "How might you bring other children into this experience to explore force and motion?",
+    "What activities might you develop to further explore force and motion?",
+    "How would you use this experience to support the child’s understanding of force and motion concepts within that specific moment? \n\nHow might you bring other children into this experience to explore force and motion? \n\nWhat activities might you develop to further explore force and motion?"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5eBmEvr6k0r_44100_128_0.mp3",
+     "duration": 46321,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 1.98,
+       "text": "Let’s examine one more scenario."
+      },
+      {
+       "start": 2.78,
+       "end": 7.14,
+       "text": "While drawing with paper and crayons at a table in an early childhood classroom,"
+      },
+      {
+       "start": 7.26,
+       "end": 12.26,
+       "text": "a young child watches as his crayon rolls gently off the table and falls to the floor."
+      },
+      {
+       "start": 12.64,
+       "end": 14.69,
+       "text": "As he reaches down to pick up the crayon,"
+      },
+      {
+       "start": 14.91,
+       "end": 20.54,
+       "text": "his paper slips off the table and falls slowly to the floor, swaying back and forth before it gently lands."
+      },
+      {
+       "start": 20.86,
+       "end": 22.98,
+       "text": "He has a puzzled look on his face"
+      },
+      {
+       "start": 23.07,
+       "end": 26.5,
+       "text": "and begins dropping the crayon and paper from different heights."
+      },
+      {
+       "start": 27.1,
+       "end": 34.13,
+       "text": "How would you use this experience to support the child’s understanding of force and motion concepts within that specific moment?"
+      },
+      {
+       "start": 34.37,
+       "end": 38.46,
+       "text": "How might you bring other children into this experience to explore force and motion?"
+      },
+      {
+       "start": 39.04,
+       "end": 42.62,
+       "text": "What activities might you develop to further explore force and motion?"
+      },
+      {
+       "start": 43.04,
+       "end": 45.6,
+       "text": "Write down some of your ideas in the box below."
+      }
+     ],
+     "orig": "media/5eBmEvr6k0r_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList3.1",
+     "label": "How would you use this experience to support the child’s understanding of force and motion concepts within that specific moment?",
+     "anchor": "How would you use this experience to support the child’s understanding of force and motion concepts within that specific moment?",
+     "starter": "How would you use this experience to support the child’s understanding of force and motion concepts within that specific moment? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList3.2",
+     "label": "How might you bring other children into this experience to explore force and motion?",
+     "anchor": "How might you bring other children into this experience to explore force and motion?",
+     "starter": "How might you bring other children into this experience to explore force and motion? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList3.3",
+     "label": "What activities might you develop to further explore force and motion?",
+     "anchor": "What activities might you develop to further explore force and motion?",
+     "starter": "What activities might you develop to further explore force and motion? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6iTDib68goA",
+   "title": "Explore Early Science Matters Lessons (one that focuses on early science processes)",
+   "lmsId": "Slide1",
+   "text": [
+    "Explore Early Science Matters Lessons",
+    "Link below opens in new tab.\n\nWhen you are finished, return to this tab and press NEXT to continue.\n\n https://earlysciencematters.org/lessons/slide-experiments/",
+    "Review the lesson plan titled “Slide Experiments.” Think about what types of forces you might discuss with children if you implemented this lesson. \n\nShare a brief comment that shares some of your ideas around different types of forces within the lesson."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI_DX800_DY800_CX628_CY533.webp",
+     "srcset": "hd/6eiKd7kdvrI_DX800_DY800_CX628_CY533.webp 1x, hd/6eiKd7kdvrI_DX800_DY800_CX628_CY533@2x.webp 2x",
+     "width": 1024,
+     "height": 870,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI_DX800_DY800_CX628_CY533.png",
+     "alt": "Early Science Matters website lesson search page."
+    },
+    {
+     "src": "hd/6Z2b8B9E2Yz_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/6Z2b8B9E2Yz_DX1366_DY1366_CX683_CY409.webp 1x, hd/6Z2b8B9E2Yz_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6Z2b8B9E2Yz_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5vQnxQyqTQe_44100_128_0.mp3",
+     "duration": 44751,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 2.4,
+       "text": "Let’s visit the Early Science Matters website."
+      },
+      {
+       "start": 2.78,
+       "end": 7.65,
+       "text": "In the other courses you may have reviewed several science lessons focusing on different concepts."
+      },
+      {
+       "start": 8,
+       "end": 10.18,
+       "text": "Or if you’re taking these courses in order,"
+      },
+      {
+       "start": 10.37,
+       "end": 12.67,
+       "text": "you will explore lessons in other modules too."
+      },
+      {
+       "start": 13.06,
+       "end": 16.26,
+       "text": "This time, browse through different early science lessons"
+      },
+      {
+       "start": 16.29,
+       "end": 19.52,
+       "text": "and look for a title that you think is focused on force and motion."
+      },
+      {
+       "start": 19.94,
+       "end": 24.64,
+       "text": "Review the lesson and think about how early science processes are supported during this lesson."
+      },
+      {
+       "start": 25.47,
+       "end": 30.5,
+       "text": "Once you’ve explored a few lesson plans, review the lesson plan titled “Slide Experiments.”"
+      },
+      {
+       "start": 30.78,
+       "end": 35.42,
+       "text": "Think about what types of forces you might discuss with children if you implemented this lesson."
+      },
+      {
+       "start": 35.87,
+       "end": 39.56,
+       "text": "At the bottom of the webpage, in the ‘Comment on this Lesson’ box,"
+      },
+      {
+       "start": 39.75,
+       "end": 44.55,
+       "text": "share a brief comment that shares some of your ideas around different types of forces within the lesson."
+      }
+     ],
+     "orig": "media/5vQnxQyqTQe_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "67jkbV3GEP9",
+   "title": "Revisit Initial Ideas about Force and Motion",
+   "lmsId": "Slide2",
+   "text": [
+    "%_player.LetsThinkTextEntry1%",
+    "How did your initial ideas touch on force and motion concepts that we covered in this module?",
+    "Are there some areas that you were unsure of but now feel a little more confident in?",
+    "What areas of force and motion teaching might you be interested in learning more about?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6j7gdyVS8Jn_44100_128_0.mp3",
+     "duration": 41251,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 6.64,
+       "text": "As we wrap up this module, let’s take a look at your initial thoughts about force and motion in early science instruction."
+      },
+      {
+       "start": 7.01,
+       "end": 11.52,
+       "text": "How did your initial ideas touch on force and motion concepts that we covered in this module?"
+      },
+      {
+       "start": 12.03,
+       "end": 14.14,
+       "text": "Are there some areas that you were unsure of"
+      },
+      {
+       "start": 14.3,
+       "end": 16.03,
+       "text": "but now feel a little more confident in?"
+      },
+      {
+       "start": 16.64,
+       "end": 20.54,
+       "text": "What areas of force and motion teaching might you be interested in learning more about?"
+      },
+      {
+       "start": 21.31,
+       "end": 27.71,
+       "text": "Remember that force and motion concepts can be explored throughout the classroom and outdoors on a daily basis."
+      },
+      {
+       "start": 27.9,
+       "end": 33.82,
+       "text": "While you may not plan specific force and motion lessons, activities, or projects every day with young children,"
+      },
+      {
+       "start": 34.08,
+       "end": 36.67,
+       "text": "consider teach-able moments throughout the day"
+      },
+      {
+       "start": 36.81,
+       "end": 40.81,
+       "text": "when you can spontaneously support children’s understanding of force and motion ideas."
+      }
+     ],
+     "orig": "media/6j7gdyVS8Jn_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "slide:67jkbV3GEP9.1",
+     "label": "How did your initial ideas touch on force and motion concepts that we covered in this module?",
+     "anchor": "How did your initial ideas touch on force and motion concepts that we covered in this module?",
+     "starter": "How did your initial ideas touch on force and motion concepts that we covered in this module? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "slide:67jkbV3GEP9.2",
+     "label": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "anchor": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "starter": "Are there some areas that you were unsure of but now feel a little more confident in? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "slide:67jkbV3GEP9.3",
+     "label": "What areas of force and motion teaching might you be interested in learning more about?",
+     "anchor": "What areas of force and motion teaching might you be interested in learning more about?",
+     "starter": "What areas of force and motion teaching might you be interested in learning more about? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6A4yeGBesZN",
+   "title": "Now what will you do in your classroom?",
+   "lmsId": "Slide3",
+   "text": [
+    "What will you do in your classroom to support children’s understanding of force and motion?",
+    "What specifically will you do within early science activities to support learning of force and motion concepts?",
+    "How might your understanding of these physics concepts of force and motion guide you through science explorations and experiments in your classroom?",
+    "What materials might you use that you already have in your classroom to develop force and motion activities and explorations?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_DX1366_DY1366_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5a2yeQtRa94_44100_128_0.mp3",
+     "duration": 45402,
+     "captions": [
+      {
+       "start": 0.45,
+       "end": 4.03,
+       "text": "Now that we’ve examined these early science concepts of force and motion,"
+      },
+      {
+       "start": 4.32,
+       "end": 8.54,
+       "text": "what will you do in your classroom to support children’s understanding of force and motion?"
+      },
+      {
+       "start": 9.54,
+       "end": 15.33,
+       "text": "What specifically will you do within early science activities to support learning of force and motion concepts?"
+      },
+      {
+       "start": 16.38,
+       "end": 20.22,
+       "text": "How might your understanding of these physics’ concepts of force and motion"
+      },
+      {
+       "start": 20.42,
+       "end": 24.1,
+       "text": "guide you through science explorations and experiments in your classroom?"
+      },
+      {
+       "start": 24.77,
+       "end": 32.03,
+       "text": "What materials might you use that you already have in your classroom to develop force and motion activities and explorations?"
+      },
+      {
+       "start": 32.14,
+       "end": 37.41,
+       "text": "In the box, below share a few ways in which you will put into practice the ideas from this module."
+      },
+      {
+       "start": 38.08,
+       "end": 40.7,
+       "text": "We recommend you also write these down elsewhere"
+      },
+      {
+       "start": 40.86,
+       "end": 44.77,
+       "text": "So that your thoughts can be used for your own early science instructional goals."
+      }
+     ],
+     "orig": "media/5a2yeQtRa94_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList4.1",
+     "label": "What will you do in your classroom to support children’s understanding of force and motion?",
+     "anchor": "What will you do in your classroom to support children’s understanding of force and motion?",
+     "starter": "What will you do in your classroom to support children’s understanding of force and motion? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList4.2",
+     "label": "What specifically will you do within early science activities to support learning of force and motion concepts?",
+     "anchor": "What specifically will you do within early science activities to support learning of force and motion concepts?",
+     "starter": "What specifically will you do within early science activities to support learning of force and motion concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList4.3",
+     "label": "How might your understanding of these physics concepts of force and motion guide you through science explorations and experiments in your classroom?",
+     "anchor": "How might your understanding of these physics concepts of force and motion guide you through science explorations and experiments in your classroom?",
+     "starter": "How might your understanding of these physics concepts of force and motion guide you through science explorations and experiments in your classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList4.4",
+     "label": "What materials might you use that you already have in your classroom to develop force and motion activities and explorations?",
+     "anchor": "What materials might you use that you already have in your classroom to develop force and motion activities and explorations?",
+     "starter": "What materials might you use that you already have in your classroom to develop force and motion activities and explorations? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5eLcIPBNfcj",
+   "title": "Final Quiz",
+   "lmsId": "Slide1",
+   "text": [
+    "FINAL QUIZ",
+    "You have just about completed this course.\n\nThere are just a few tasks left to do:\n\n\t1.\tTake the final quiz (10 questions).\n\n\t2.\tComplete the Course Evaluation.\n\n\t3.\tView your course certificate."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6Jry9qTFs27_44100_128_0.mp3",
+     "duration": 20431,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 3.14,
+       "text": "Congratulations, you have almost completed this module."
+      },
+      {
+       "start": 3.58,
+       "end": 6.91,
+       "text": "In order to receive your certificate, you will need to complete the final quiz."
+      },
+      {
+       "start": 7.14,
+       "end": 11.84,
+       "text": "The final quiz consists of 10 questions related to the topics discussed in this module."
+      },
+      {
+       "start": 12.38,
+       "end": 15.1,
+       "text": "When you finish the quiz, complete the course evaluation."
+      },
+      {
+       "start": 15.65,
+       "end": 20.1,
+       "text": "We hope you have enjoyed this Early Science Matters course on Force and Motion."
+      }
+     ],
+     "orig": "media/6Jry9qTFs27_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6mndwC8HvEm",
+   "title": "Question 1 of 10",
+   "lmsId": "Slide2",
+   "text": [
+    "Question 1 of 10:",
+    "1. Force is defined as energy that is applied to a physical object.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6p1cdAAx5l7"
+  },
+  {
+   "id": "5wvzISkgsZY",
+   "title": "Question 2 of 10",
+   "lmsId": "Slide3",
+   "text": [
+    "Question 2 of 10:",
+    "2. Motion concepts only refer to objects that are constantly moving without stopping or slowing down.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6IL3u36h5KQ"
+  },
+  {
+   "id": "5j0ep2U0ZlK",
+   "title": "Question 3 of 10",
+   "lmsId": "Slide4",
+   "text": [
+    "Question 3 of 10:",
+    "3. Force and motion are separate early science concepts that are not directly related to each other.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "641f9RhDYZ5"
+  },
+  {
+   "id": "5uhNMleI1wW",
+   "title": "Question 4 of 10",
+   "lmsId": "Slide5",
+   "text": [
+    "Question 4 of 10:",
+    "4. Long term projects around force and motion are too complex for young children.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6HDNW2y8Hxs"
+  },
+  {
+   "id": "6a3r2Dpjh1A",
+   "title": "Question 5 of 10",
+   "lmsId": "Slide6",
+   "text": [
+    "Question 5 of 10:",
+    "5. Early science processes following the scientific method can be utilized when supporting children’s development of force and motion concepts.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "67WiUdAq6tm"
+  },
+  {
+   "id": "6dXL8wsKZog",
+   "title": "Question 6 of 10",
+   "lmsId": "Slide7",
+   "text": [
+    "Question 6 of 10:",
+    "6. Which of the following is NOT a typical type of force that can be explored in an early childhood classroom?",
+    "A. Physical force",
+    "B. Gravity",
+    "C. Hydraulic force",
+    "D. Friction"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6WAtYy5hkV9"
+  },
+  {
+   "id": "65uPw1lRHbE",
+   "title": "Question 7 of 10",
+   "lmsId": "Slide8",
+   "text": [
+    "Question 7 of 10:",
+    "7. Outdoor activities around force and motion allow children to…",
+    "A. Explore force and motion with their own bodies.",
+    "B. Get fresh air.",
+    "C. Observe how trees change with the seasons.",
+    "D. Watch different animal habitats in their neighborhood."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6UQf7MffjbB"
+  },
+  {
+   "id": "6eI4RfrGfVA",
+   "title": "Question 8 of 10",
+   "lmsId": "Slide9",
+   "text": [
+    "Question 8 of 10:",
+    "8. Which of the following is a way for children to explore gravity in an early childhood classroom?",
+    "A. Making paper fans to create wind.",
+    "B. Rolling balls on flat surfaces of different texture.",
+    "C. Observing how cars speed up and slow down.",
+    "D. Rolling objects down an inclined ramp."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6DyaitXUdFj"
+  },
+  {
+   "id": "5tiKzrZrkM1",
+   "title": "Question 9 of 10",
+   "lmsId": "Slide10",
+   "text": [
+    "Question 9 of 10:",
+    "9. How might an early childhood teacher use early science processes to support force and motion concepts?",
+    "A. By showing them force and motion videos",
+    "B. By asking children to make predictions before a force and motion experiment",
+    "C. By telling them definitions of force and motion",
+    "D. By allowing them to use magnifying glasses to observe force and motion"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6cS8oDver1I"
+  },
+  {
+   "id": "6qYeDGbhk81",
+   "title": "Question 10 of 10",
+   "lmsId": "Slide11",
+   "text": [
+    "Question 10 of 10:",
+    "10. Real-world applications of force and motion concepts…",
+    "A. Are too difficult for young children to understand",
+    "B. Can be explored through long-term projects.",
+    "C. Provide children with connections to life science concepts.",
+    "D. Should not be done within an early childhood classroom as they are too dangerous."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6UPnzb6xokD"
+  },
+  {
+   "id": "6TkHlx1UZpE",
+   "title": "Results Slide",
+   "lmsId": "Slide12",
+   "text": [
+    "Results",
+    "Your Score:",
+    "%_player.6N14X2Km2Wu.$PercentScore%^%^ (%_player.6N14X2Km2Wu.$Score% points)",
+    "Passing Score:",
+    "%_player.6N14X2Km2Wu.$PassPercent%^%^ (%_player.6N14X2Km2Wu.$PassScore% points)",
+    "Result:",
+    "Here is your score on the final quiz. Your quiz score does not affect your\n\nability to claim your certificate"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "You did not pass."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Congratulations, you passed."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6nXg0vubUnb",
+   "title": "Answer Key",
+   "lmsId": "Slide13",
+   "text": [
+    "1.  Force is defined as energy that is applied to a physical object.\n\n\tTrue\n\n2.\tMotion concepts only refer to objects that are constantly moving without stopping or slowing down.\n\n\tFalse\n\n3.   Force and motion are separate early science concepts that are not directly related to each other.\n\n\tFalse\n\n4.\tLong term projects around force and motion are too complex for young children.\n\n\tFalse\n\n5.   Early science processes following the scientific method can be utilized when supporting children’s development of force and motion concepts.\n\n\tTrue",
+    "6.  Which of the following is NOT a typical type of force that can be explored in an early childhood classroom?\n\n\tC. Hydraulic force\n\n7.  Outdoor activities around force and motion allow children to…\n\n      A. Explore force and motion with their own bodies..\n\n8.  Which of the following is a way for children to explore gravity in an early childhood classroom?\n\n        D. Rolling objects down an inclined ramp.\n\n9.\tHow might an early childhood teacher use early science processes to support force and motion concepts?\n\n\tB. By asking children to make predictions before a force and motion experiment.\n\n10. Real-world applications of force and motion concepts…\n\n\tB. Can be explored through long-term projects.",
+    "ANSWER KEY"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6adu3OBABSx",
+   "title": "Untitled Slide",
+   "lmsId": "Slide14",
+   "text": [
+    "Thank you for taking this course. You must complete\n\nthe course evaluation before you receive your certificate.",
+    "CONGRATULATIONS!"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  }
+ ],
+ "quiz": [
+  {
+   "id": "6YIw6Cgopdy",
+   "slide": "6AvEVsmTKXG",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Which type of force can cause moving objects to slow down:",
+   "choices": [
+    {
+     "id": "choice_63zibLepwWF",
+     "text": "A. Gravity",
+     "correct": false
+    },
+    {
+     "id": "choice_5pNwNyd8GFF",
+     "text": "B. Physical force",
+     "correct": false
+    },
+    {
+     "id": "choice_5Yn6LKD6kGJ",
+     "text": "C. Friction",
+     "correct": true
+    },
+    {
+     "id": "choice_6UXmoXsttTU",
+     "text": "D. Atmospheric force",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct! Friction causes moving objects to slow down.",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "6YU9Vc0WBQx",
+   "slide": "5pQDNkRtx4A",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "True or False?\n\nMotion is not directly connected to concepts of force.",
+   "choices": [
+    {
+     "id": "choice_5t4wUVJF0vc",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6D0GrgukQ4s",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct. Motion is directly affected by different forms of force.",
+    "incorrect": "I’m sorry that answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "6XkpruzkHbB",
+   "slide": "64pSQGcj09R",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Gravity is a constant force that affects everyone and everything on earth.",
+   "choices": [
+    {
+     "id": "choice_63UqckIkFjm",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6460nGrQYhz",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "I’m sorry, that answer is not correct. Please try again."
+   }
+  },
+  {
+   "id": "60vLsJp7gYS",
+   "slide": "61RVynZIlOk",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "B. give space for children to explore force and motion through \n\ntheir own movements.",
+   "choices": [
+    {
+     "id": "choice_6YZ9LkmuGBa",
+     "text": "A. can connect and extend indoor force and motion experiences.",
+     "correct": false
+    },
+    {
+     "id": "choice_6lpC7wysKQn",
+     "text": "B. give space for children to explore force and motion through \ntheir own movements.",
+     "correct": false
+    },
+    {
+     "id": "choice_60taFjMXo1N",
+     "text": "C. Too dangerous for young children to participate in.",
+     "correct": false
+    },
+    {
+     "id": "choice_6fBLZNBdWoS",
+     "text": "D. both A & B.",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "I’m sorry, that is not correct. Select another answer."
+   }
+  },
+  {
+   "id": "6fE1rRIcgvB",
+   "slide": "5wtwZKQKaAy",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "D. Observing and recording the outside temperature over \n\nseveral days",
+   "choices": [
+    {
+     "id": "choice_5qOalshnU52",
+     "text": "A. Instructional videos",
+     "correct": false
+    },
+    {
+     "id": "choice_6SQdOw57jvw",
+     "text": "B. Simple machines like pulleys or levers",
+     "correct": true
+    },
+    {
+     "id": "choice_5qbxHIy0iUQ",
+     "text": "C. A field trip to the zoo",
+     "correct": false
+    },
+    {
+     "id": "choice_5lSOdneC0Ru",
+     "text": "D. Observing and recording the outside temperature over \nseveral days",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "That is not correct, please try again."
+   }
+  },
+  {
+   "id": "6p1cdAAx5l7",
+   "slide": "6mndwC8HvEm",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "1. Force is defined as energy that is applied to a physical object.",
+   "choices": [
+    {
+     "id": "choice_5YE34GojT10",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6lJPQGThUUP",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6IL3u36h5KQ",
+   "slide": "5wvzISkgsZY",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "2. Motion concepts only refer to objects that are constantly moving without stopping or slowing down.",
+   "choices": [
+    {
+     "id": "choice_5oPWg82bOOu",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6jO4wsszqHC",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "641f9RhDYZ5",
+   "slide": "5j0ep2U0ZlK",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "3. Force and motion are separate early science concepts that are not directly related to each other.",
+   "choices": [
+    {
+     "id": "choice_5kh87HhBE2s",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6N27Ciggstm",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6HDNW2y8Hxs",
+   "slide": "5uhNMleI1wW",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "4. Long term projects around force and motion are too complex for young children.",
+   "choices": [
+    {
+     "id": "choice_6e6NiECmb90",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6r7d0rfCFSM",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "67WiUdAq6tm",
+   "slide": "6a3r2Dpjh1A",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "5. Early science processes following the scientific method can be utilized when supporting children’s development of force and motion concepts.",
+   "choices": [
+    {
+     "id": "choice_6VRXXsewVup",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6USFjwqtQ9M",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6WAtYy5hkV9",
+   "slide": "6dXL8wsKZog",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "6. Which of the following is NOT a typical type of force that can be explored in an early childhood classroom?",
+   "choices": [
+    {
+     "id": "choice_6L8TiHRidB7",
+     "text": "A. Physical force",
+     "correct": false
+    },
+    {
+     "id": "choice_6YwUPaJb7ih",
+     "text": "B. Gravity",
+     "correct": false
+    },
+    {
+     "id": "choice_6Rmqvpw1Al4",
+     "text": "C. Hydraulic force",
+     "correct": true
+    },
+    {
+     "id": "choice_5tcKGOr5Esi",
+     "text": "D. Friction",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6UQf7MffjbB",
+   "slide": "65uPw1lRHbE",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "7. Outdoor activities around force and motion allow children to…",
+   "choices": [
+    {
+     "id": "choice_6b9OaR125wl",
+     "text": "A. Explore force and motion with their own bodies.",
+     "correct": true
+    },
+    {
+     "id": "choice_6hjYugDgJNX",
+     "text": "B. Get fresh air. ",
+     "correct": false
+    },
+    {
+     "id": "choice_6FC1yjU7dNn",
+     "text": "C. Observe how trees change with the seasons.",
+     "correct": false
+    },
+    {
+     "id": "choice_6TJmbY1vPxh",
+     "text": "D. Watch different animal habitats in their neighborhood.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6DyaitXUdFj",
+   "slide": "6eI4RfrGfVA",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "8. Which of the following is a way for children to explore gravity in an early childhood classroom?",
+   "choices": [
+    {
+     "id": "choice_6AgTh9KKRmz",
+     "text": "A. Making paper fans to create wind.",
+     "correct": false
+    },
+    {
+     "id": "choice_6e79eL46Ymw",
+     "text": "B. Rolling balls on flat surfaces of different texture.",
+     "correct": false
+    },
+    {
+     "id": "choice_6cGxegnPQbC",
+     "text": "C. Observing how cars speed up and slow down.",
+     "correct": false
+    },
+    {
+     "id": "choice_6DhDvPoAH9o",
+     "text": "D. Rolling objects down an inclined ramp.",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6cS8oDver1I",
+   "slide": "5tiKzrZrkM1",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "9. How might an early childhood teacher use early science processes to support force and motion concepts?",
+   "choices": [
+    {
+     "id": "choice_5du7zBikc3k",
+     "text": "A. By showing them force and motion videos",
+     "correct": false
+    },
+    {
+     "id": "choice_62UM0rPfyOo",
+     "text": "B. By asking children to make predictions before a force and motion experiment",
+     "correct": true
+    },
+    {
+     "id": "choice_5eieoleeNmC",
+     "text": "C. By telling them definitions of force and motion",
+     "correct": false
+    },
+    {
+     "id": "choice_5yLUCFoNFJ0",
+     "text": "D. By allowing them to use magnifying glasses to observe force and motion",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6UPnzb6xokD",
+   "slide": "6qYeDGbhk81",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "10. Real-world applications of force and motion concepts…",
+   "choices": [
+    {
+     "id": "choice_5cIpuPG10Wy",
+     "text": "A. Are too difficult for young children to understand",
+     "correct": false
+    },
+    {
+     "id": "choice_5z93E1kLiDT",
+     "text": "B. Can be explored through long-term projects.",
+     "correct": true
+    },
+    {
+     "id": "choice_66XUbOFwlsC",
+     "text": "C. Provide children with connections to life science concepts.",
+     "correct": false
+    },
+    {
+     "id": "choice_6P1OEiDtXgh",
+     "text": "D. Should not be done within an early childhood classroom as they are too dangerous.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  }
+ ],
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 18,
+   "graphic": 11,
+   "banner": 0,
+   "fragment": 16,
+   "blank": 1,
+   "audio": 0,
+   "video": 0
+  }
+ },
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ }
+}

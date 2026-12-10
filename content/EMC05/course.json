@@ -1,0 +1,1996 @@
+{
+ "code": "EMC05",
+ "title": "Measurement",
+ "discipline": "math",
+ "brand": "Early Math Counts",
+ "source": {
+  "tool": "Articulate Storyline 360 source",
+  "path": "Measurement.story"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2024,
+ "license": "All rights reserved",
+ "slides": [
+  {
+   "id": "R6a5301tmjJb",
+   "title": "Attention Please",
+   "scene": "Main",
+   "text": [
+    "Attention, Please",
+    "Before you begin…\nMake sure your sound is ON\rand your volume is UP.",
+    "Attention, Please"
+   ],
+   "notes": [
+    "May I have your attention please.  Before you begin, make sure your sound is ON and your volume is Up."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6RIEUSftPJK.mp3",
+     "captions": [],
+     "orig": "media/R6RIEUSftPJK.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5jO1kafT1fO",
+   "title": "MATH Sponsors",
+   "scene": "Main",
+   "text": [
+    "Math At Home:\rMath Access for Teachers and Home Care Providers\r A Developmentally Appropriate Free Access Online Professional Development Site In Math Literacy For Family Child Care Providers"
+   ],
+   "notes": [
+    "Math at Home is brought to you by a generous donation from the Chicago Mercantile Exchange Group Foundation and support from the University of Illinois at Chicago."
+   ],
+   "images": [
+    {
+     "src": "hd/R6Ri2nt6oGNS.webp",
+     "srcset": "hd/R6Ri2nt6oGNS.webp 1x, hd/R6Ri2nt6oGNS@2x.webp 2x",
+     "width": 1024,
+     "height": 547,
+     "kind": "photo",
+     "orig": "media/R6Ri2nt6oGNS.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5hyBOORs5WO.mp3",
+     "captions": [],
+     "orig": "media/R5hyBOORs5WO.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R61s9KbIdtgS",
+   "title": "Welcome",
+   "scene": "Main",
+   "text": [
+    "Measure for\rMeasure",
+    "Course # 5\n1-Hour Training"
+   ],
+   "notes": [
+    "Welcome to Math at Home’s early childhood professional development program.  My name is Jennifer Asimow, and I will be your facilitator for this course. Measure for Measure is the fifth course in an eight-part series designed to support math competencies in teachers of young children.  This course is divided into sections with opportunities for you to review the material and check for understanding. At the end, there is a short, self-correcting quiz.  Once you pass the quiz, you will receive your certificate of completion and you can move on to Course #6. Take moment now to get some paper and something to write with as you might want to take notes as you move through the program.  These will also help you complete the quiz at the end."
+   ],
+   "images": [
+    {
+     "src": "hd/R6atraOWP4uo.webp",
+     "srcset": "hd/R6atraOWP4uo.webp 1x, hd/R6atraOWP4uo@2x.webp 2x",
+     "width": 490,
+     "height": 222,
+     "kind": "photo",
+     "orig": "media/R6atraOWP4uo.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6WlvfND1ssA.webp",
+     "srcset": "hd/R6WlvfND1ssA.webp 1x, hd/R6WlvfND1ssA@2x.webp 2x",
+     "width": 626,
+     "height": 330,
+     "kind": "photo",
+     "orig": "media/R6WlvfND1ssA.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6kzMyQ86O1J.webp",
+     "srcset": "hd/R6kzMyQ86O1J.webp 1x, hd/R6kzMyQ86O1J@2x.webp 2x",
+     "width": 288,
+     "height": 312,
+     "kind": "photo",
+     "orig": "media/R6kzMyQ86O1J.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6clNMVKJguq.mp3",
+     "captions": [],
+     "orig": "media/R6clNMVKJguq.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6F3Hhq4mtuR",
+   "title": "Definition and Rationale",
+   "scene": "Main",
+   "text": [
+    "Why Measurement?\nMeasurement is a fundamental focus of mathematics which spans two other foci of early math education: geometry and number. Measurement is an everyday skill that children will encounter throughout their lives.  Early exposure and opportunities to explore measurement are a natural fit in the early childhood classroom.",
+    "What is Measurement?\nMeasurement is defined as finding a number that shows the size or the amount of something.  Most often measurement quantifies length, area, volume, mass, temperature, or time."
+   ],
+   "notes": [
+    "Measurement is defined as finding a number that shows the size or quantity of something. In most real – world circumstances, we measure things to find the length, area, volume, mass, temperature, or time of something.  Remember, these are called attributes.\nWe have chosen Measurement as the focus of this course because this is a mathematical skill that children will use nearly everyday of their lives. They will learn to tell time, have their feet measured to buy new shoes, calculate the size of their bedroom to see if they have room for a new desk, and check out the thermometer to determine if they need to wear a warm coat.  The study of measurement is a natural fit in any early childhood environment as young children love to make comparisons."
+   ],
+   "images": [
+    {
+     "src": "hd/R5jvGdcPe21i.webp",
+     "srcset": "hd/R5jvGdcPe21i.webp 1x, hd/R5jvGdcPe21i@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R5jvGdcPe21i.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6ZBlBKJesT6.mp3",
+     "captions": [],
+     "orig": "media/R6ZBlBKJesT6.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6L01EUvqjLn",
+   "title": "Learning Outcomes",
+   "scene": "Main",
+   "text": [
+    "Upon completion of this course, participants should be able to:\nDefine measurement and how it fits into the early childhood curriculum.\nDifferentiate between standard and nonstandard units of measure and how they can be used with young children.\nDescribe the developmental trajectory of measurement skills in young children.\nChoose and use appropriate tools for measurement.\nPlan for supporting measurement activities in the classroom."
+   ],
+   "notes": [
+    "Once you have completed the course, Measure by Measure, you will be able to.\n1. Define measurement and how it fits into the early childhood curriculum.\n2. Differentiate between standard and nonstandard units of measure  and how they can be used with young children.\n3. Describe the developmental trajectory of measurement skills in young children.\n4. Choose and use appropriate tools for measurement.\n5. Plan for supporting measurement activities in the classroom.\nAt certain points in this course, you will have an opportunity to Check Yo ur Understandings by answering a few questions based on the content that has been covered.  If you struggle with any of these questions, you can go back over the content as many times as needed until you feel confident that you have met the learning outcomes for this course."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6QmfGcIFVD5.mp3",
+     "captions": [],
+     "orig": "media/R6QmfGcIFVD5.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6TueLW4QHbj",
+   "title": "Overview of Measurement for Young Children",
+   "scene": "Main",
+   "text": [
+    "Increase Your Knowledge",
+    "Click the icon on the right for a video about measurement.  (The video will open in a new browser window.)",
+    "What Does Measurement Look Like for Young Children?\nYoung children use measurement when they compare sizes and amounts.\nMeasurement naturally lends itself to the use of concrete objects in the classroom.\nIn the early years, the focus should be on the comparison of objects (heavier/lighter and longer/shorter)."
+   ],
+   "notes": [
+    "The early childhood classroom is the perfect place for young children to explore measurement in meaningful ways. They learn to measure when given actual objects to explore.  They then compare those objects to standard or nonstandard units of measure.  Appropriate measurement activities are found naturally when children are problem-solving and using other mathematical skills.\nClick on the video link to watch a short video about Measurement.  Notice the examples the narrator provides about ways to introduce the measurement of length, time and weight."
+   ],
+   "images": [
+    {
+     "src": "hd/R5pHZQN6XuLt.webp",
+     "srcset": "hd/R5pHZQN6XuLt.webp 1x, hd/R5pHZQN6XuLt@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R5pHZQN6XuLt.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5WdiPXab8HP.mp3",
+     "captions": [],
+     "orig": "media/R5WdiPXab8HP.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5pgQxbJ2ISt",
+   "title": "Units of Measurement",
+   "scene": "Main",
+   "text": [
+    "When we measure objects, we use standard or non-standard units of measurement.",
+    "Standard Units",
+    "Non-Standard Units",
+    "Are known as “customary units”",
+    "Are informal units of measure",
+    "Are universally recognized and agreed upon (e.g., inch, gallon, minute)",
+    "Vary in size or amount (e.g., hand, stride, mugful)",
+    "Show Examples"
+   ],
+   "notes": [
+    "Adults nearly always use standard units of measurement to describe attributes.  Imagine if gas stations used variable ways of measuring gasoline and one customer received a bucketful of gasoline for a dollar and another received a mugful. That wouldn’t be fair at all.  Standard units of measurement are agreed upon units and are universally understood.  A mile is a mile is a mile no matter where you are in the world.\nNon-standard units are informal and vary from situation to situation.  For example, you can measure the width of a card with paper clips, but the length of paper clips is variable.  So one paper clip is not necessarily the same length as another.  Therefore, as a unit of measure, it is not standardized."
+   ],
+   "images": [
+    {
+     "src": "hd/R62FlCzENY4l.webp",
+     "srcset": "hd/R62FlCzENY4l.webp 1x, hd/R62FlCzENY4l@2x.webp 2x",
+     "width": 790,
+     "height": 424,
+     "kind": "photo",
+     "orig": "media/R62FlCzENY4l.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6acTIyS79TS.webp",
+     "srcset": "hd/R6acTIyS79TS.webp 1x, hd/R6acTIyS79TS@2x.webp 2x",
+     "width": 730,
+     "height": 716,
+     "kind": "photo",
+     "orig": "media/R6acTIyS79TS.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5baaaNI8a9V.mp3",
+     "captions": [],
+     "orig": "media/R5baaaNI8a9V.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6QmTVriKY2a",
+   "title": "Units of Measurement",
+   "scene": "Main",
+   "text": [
+    "Standard Vs. Non-Standard Units of Measurement",
+    "Click the picture below for a video of early childhood professionals discussing standard versus non-standard units of measurement."
+   ],
+   "notes": [
+    "Click on the second video to watch two early childhood professionals discuss Standard vs. Non Standard Units of Measurement."
+   ],
+   "images": [
+    {
+     "src": "hd/R6TmeeVEM5Cw.webp",
+     "srcset": "hd/R6TmeeVEM5Cw.webp 1x, hd/R6TmeeVEM5Cw@2x.webp 2x",
+     "width": 454,
+     "height": 254,
+     "kind": "photo",
+     "orig": "media/R6TmeeVEM5Cw.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6E58pWrDihQ.webp",
+     "srcset": "hd/R6E58pWrDihQ.webp 1x, hd/R6E58pWrDihQ@2x.webp 2x",
+     "width": 1024,
+     "height": 577,
+     "kind": "photo",
+     "orig": "media/R6E58pWrDihQ.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5jBbVvupeza.mp3",
+     "captions": [],
+     "orig": "media/R5jBbVvupeza.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5Wdj9TWRXq0",
+   "title": "Check for Understanding 1",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [
+    "Here is our first Check for Understanding.  There are 3 multiple choice questions that make up this check.  Make your choice by clicking on the answer and submitting to see if you are correct.  Once you have answered all 3 questions correctly, you can move on."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6rI5zk41Mlm.mp3",
+     "captions": [],
+     "orig": "media/R6rI5zk41Mlm.mp3"
+    },
+    {
+     "src": "hd/R5X4whS2z0hK.mp3",
+     "captions": [],
+     "orig": "media/R5X4whS2z0hK.wav"
+    },
+    {
+     "src": "hd/R60ZGhgESmJC.mp3",
+     "captions": [],
+     "orig": "media/R60ZGhgESmJC.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5Wdj9TWRXq0"
+  },
+  {
+   "id": "R6fXUxYVk3Jc",
+   "title": "Check for Understanding 2",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [
+    "In the second question, mark all the answers."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5xFCQcHK56s.mp3",
+     "captions": [],
+     "orig": "media/R5xFCQcHK56s.mp3"
+    },
+    {
+     "src": "hd/R6raIBMfsCVA.mp3",
+     "captions": [],
+     "orig": "media/R6raIBMfsCVA.wav"
+    },
+    {
+     "src": "hd/R60ZGhgESmJC.mp3",
+     "captions": [],
+     "orig": "media/R60ZGhgESmJC.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6fXUxYVk3Jc"
+  },
+  {
+   "id": "R6YdIDGcwpDY",
+   "title": "Check for Understanding 3",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [
+    "Here is the third question in our first Check for Understanding."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5lFCyIMEkxb.mp3",
+     "captions": [],
+     "orig": "media/R5lFCyIMEkxb.mp3"
+    },
+    {
+     "src": "hd/R64rvULcSdAq.mp3",
+     "captions": [],
+     "orig": "media/R64rvULcSdAq.wav"
+    },
+    {
+     "src": "hd/R60ZGhgESmJC.mp3",
+     "captions": [],
+     "orig": "media/R60ZGhgESmJC.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6YdIDGcwpDY"
+  },
+  {
+   "id": "R6ShlwLztEaf",
+   "title": "Show and Tell",
+   "scene": "Main",
+   "text": [
+    "Notice how the teachers in the video apply the following strategies to support the development of the children's understanding of measurement:\nExplore through play.\nDiscuss the children’s discoveries.\nEncourage precise language.\nMeasure together.\nDiscuss again to explore the children’s thinking and new discoveries.",
+    "Click the link for a related video: “Which Holds More?”  (The video will open in a new browser window.)"
+   ],
+   "notes": [
+    "In this video, two teachers are exploring quantity with two sets of children.  Both are trying to answer the question, “Which holds more?”  See how the teachers encourage the children to play with the measuring tools before they discuss them.   Rather than trying to determine how much liquid each one hold, the children are investigating the measurement through comparisons; such as which one is bigger. Watch how the teacher in the second classroom also uses hand gestures to reinforce the mathematical vocabulary with her English language learners."
+   ],
+   "images": [
+    {
+     "src": "hd/R6NrkswBDCUO.webp",
+     "srcset": "hd/R6NrkswBDCUO.webp 1x, hd/R6NrkswBDCUO@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6NrkswBDCUO.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5ZXMRT8qqm8.mp3",
+     "captions": [],
+     "orig": "media/R5ZXMRT8qqm8.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "slide:R6ShlwLztEaf",
+     "label": "My thoughts about show and tell",
+     "anchor": null,
+     "starter": "My thoughts about show and tell: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "R6OZsdD7TIN8",
+   "title": "Measurement and Development",
+   "scene": "Main",
+   "text": [
+    "Step",
+    "Ages",
+    "Goals",
+    "Informally recognize length in one dimensional space.\nCompare 2 objects noting quality and inequality.\nInformally combine objects in a line.\nCompare size.",
+    "Compare the length of 2 objects by representing them with a 3rd object.\nSeriate up to 6 objects by length (e.g., connecting cubes).\nUnderstand that lengths can be concatenated or linked together.",
+    "1",
+    "2 and\r3 years",
+    "2",
+    "4 years",
+    "Measure by repeatedly using one unit.\nAdd two lengths to determine the length of the whole.",
+    "3",
+    "5 years",
+    "(National Research Council, 2010)"
+   ],
+   "notes": [
+    "In the early years, most linear measurement takes place in 1-dimension.  That means that children are not thinking about the length and the width of an object so they can calculate the area, they are primarily measuring just the length or one dimension.  This begins with simple comparisons of 2 objects to determine which is longer and which is shorter.  Eventually, children will use a third object to measure by lying units end to end, or repeatedly using the same object over and over."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5Xn6AiMN5yo.mp3",
+     "captions": [],
+     "orig": "media/R5Xn6AiMN5yo.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6JxGOw5LQXq",
+   "title": "Measuring Physical Quantities",
+   "scene": "Main",
+   "text": [
+    "An Approach to Measuring Physical Quantities",
+    "After young children recognize that objects have measurable properties and are able to make comparisons, they are ready to measure.",
+    "Decide\rwhat to\rdo with the\rleftovers",
+    "Count\r the\r units",
+    "Use the unit to\rcover the objects\rwithout any\rspaces, gaps,\ror overlaps",
+    "Choose\rthe appropriate\runit",
+    "Here is one way to begin the process:"
+   ],
+   "notes": [
+    "This method describes one approach to use with children when they are faced with a measurement problem.  First they need to choose an appropriate unit of measure.  For example, you wouldn’t use paper clips to measure the length of a classroom but you might to measure the width of a table.  Second, have the children use the units to measure without leaving spaces or overlapping.  Third, the children count the units and if there is any space leftover, decide what to do with it."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5okPBScleyi.mp3",
+     "captions": [],
+     "orig": "media/R5okPBScleyi.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6kY2rxoJsAG",
+   "title": "Measurement Issues to Consider",
+   "scene": "Main",
+   "text": [
+    "Discern measures on a continuous scale\nDistinguish between the appearance of objects\nDistinguish between measurement units\nTransition from non-standard units to standard units",
+    "Measurement Issues\rto Consider",
+    "Planning to support the development of young children’s measurement skills presents a few issues to consider:\nPhysical measurement versus non-physical measurement\nDifficulties that the children may have trying to:"
+   ],
+   "notes": [
+    "When planning to implement this type of approach (or a similar approach) to help promote children’s development of measurement skills, there are several issues to consider.  For example, choosing the appropriate unit requires being aware of whether you are engaging the children in physical (direct) measurement or non-physical (indirect) measurement.  It is also important to consider (and plan for) the types of difficulties that young children tend to have with specific measurement concepts.  Examples include, difficulties that children may have discerning measures on a continuous scale, distinguishing the appearance of objects, and distinguishing between different measurement units, including switching from non-standard units of measure to standard units."
+   ],
+   "images": [
+    {
+     "src": "hd/R6byMcFJEWCu.webp",
+     "srcset": "hd/R6byMcFJEWCu.webp 1x, hd/R6byMcFJEWCu@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R6byMcFJEWCu.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R63YyHvRQfwc.mp3",
+     "captions": [],
+     "orig": "media/R63YyHvRQfwc.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6KrhdV2jjYv",
+   "title": "Physical Measurement vs Non-Physical Measurement",
+   "scene": "Main",
+   "text": [
+    "Physical Measurement versus Non-Physical Measurement",
+    "Measurement Issues to Consider",
+    "A non-physical attribute of something is measured indirectly.",
+    "A physical attribute of an object is measured directly by applying measurement units to the object.",
+    "Physical Measurement\r(Direct)",
+    "Non-Physical Measurement (Indirect)",
+    "For example:\nWe measure the passage of time indirectly via a tool such as a clock.  This progression (the passage of time) is not a physical attribute of time.\nTemperature is measured indirectly as mercury rises or falls as a result of the energy movement of particles.",
+    "For example:\nThe length or height of an object is measured in inches or centimeters.\nThe mass and weight of an object are measured directly by putting the object on a scale.\nThe volume of coffee is measured in ounces."
+   ],
+   "notes": [
+    "It is important to note that some measurement is done directly as units are applied to the object itself.  This is true when we stand on a scale and the scale measures how much we weigh or when we use a measuring cup to bake a cake.  However, other types of measurement are used indirectly as the attribute they are measuring is not a physical one.  Cost is not a physical property of an object, there is nothing inherent in an item that tells us how to measure its worth.  It is an indirect measure of many factors, including fluctuations in the economy.  We measure the passage of time rather than time itself which is another type of indirect measurement.\nFor these reasons, the measurement of physical properties is more concrete and therefore a better choice for young children’s explorations..  Begin with physical measurement, and attributes that can be seen or felt easily by children."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6m08lqq1g3M.mp3",
+     "captions": [],
+     "orig": "media/R6m08lqq1g3M.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5kTE8Xz9wqk",
+   "title": "Measurement Issues",
+   "scene": "Main",
+   "text": [
+    "Measurement Issues to Consider",
+    "Measurement Issues\rto Consider (cont.)",
+    "Children may have issues measuring objects because measuring is a complex task that involves continuous data rather than discrete data. With continuous data, their observations may take on any value within an interval versus discrete data that takes on only a specific value ie: how many.",
+    "When trying to measure objects, young children often have difficulties:\nDiscerning measures on a continuous scale"
+   ],
+   "notes": [
+    "Young children love to solve problems.  They like to answer questions about “how many?” especially if they have become competent counters and have a secure sense of number.  If you ask the children, “How many glue sticks are in the box?” many children will volunteer their counting skills.  Weighing the box of glue sticks requires children to look at numbers on a scale that are continuous and determine which number represents the weight.  This can be very difficult."
+   ],
+   "images": [
+    {
+     "src": "hd/R5gaXeEbKCGH.webp",
+     "srcset": "hd/R5gaXeEbKCGH.webp 1x, hd/R5gaXeEbKCGH@2x.webp 2x",
+     "width": 1024,
+     "height": 1442,
+     "kind": "photo",
+     "orig": "media/R5gaXeEbKCGH.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6XzxBB8yeDa.mp3",
+     "captions": [],
+     "orig": "media/R6XzxBB8yeDa.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6jkXiQHsCcx",
+   "title": "Measurement Issues 2",
+   "scene": "Main",
+   "text": [
+    "Measurement Issues to Consider",
+    "Measurement Issues\rto Consider (cont.)",
+    "Why?  Children are confused by appearances.  To a young child, a really big feather should weigh more than a small stone. A young child may also believe that a taller person is older than a shorter person.",
+    "When trying to measure objects, young children often have difficulties:\nDiscerning measures on a continuous scale\nDistinguishing between the appearance of objects"
+   ],
+   "notes": [
+    "Measurement is also difficult for the young child because of an inability to conserve length, size, amount, or quantity.  A tall glass of water looks like more to a child than a short and wide bowl of water.  Since appearances are tricky, measurement can also be tricky.  Think back to the video where the children are exploring “Which Holds More?”  It is clear that they are confused by the appearance of the cups and the bottles."
+   ],
+   "images": [
+    {
+     "src": "hd/R6gH6d8lOCyK.webp",
+     "srcset": "hd/R6gH6d8lOCyK.webp 1x, hd/R6gH6d8lOCyK@2x.webp 2x",
+     "width": 1024,
+     "height": 328,
+     "kind": "photo",
+     "orig": "media/R6gH6d8lOCyK.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6Yv01jp8BFg.mp3",
+     "captions": [],
+     "orig": "media/R6Yv01jp8BFg.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6AR0hX7Uaa5",
+   "title": "Measurement Issues 3",
+   "scene": "Main",
+   "text": [
+    "Measurement Issues to Consider",
+    "Measurement Issues\rto Consider (cont.)",
+    "Why?  Measurement units are confusing.  For instance, a ruler with many small lines representing units within an inch may look like “more” than a ruler with only 12 lines representing inches.",
+    "When trying to measure objects, young children often have difficulties:\nDiscerning measures on a continuous scale\nDistinguishing between the appearance of objects\nDistinguishing between measurement units"
+   ],
+   "notes": [
+    "In addition to being fooled by the appearance of the objects themselves, young children may also be fooled by the look of the units of measure.  Many small units look like “more” than fewer larger units."
+   ],
+   "images": [
+    {
+     "src": "hd/R6FCzLskhFJv.webp",
+     "srcset": "hd/R6FCzLskhFJv.webp 1x, hd/R6FCzLskhFJv@2x.webp 2x",
+     "width": 1024,
+     "height": 588,
+     "kind": "photo",
+     "orig": "media/R6FCzLskhFJv.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5x2lWLbWptX.mp3",
+     "captions": [],
+     "orig": "media/R5x2lWLbWptX.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5WICTcXf0Vj",
+   "title": "Measurement Issues 4",
+   "scene": "Main",
+   "text": [
+    "Measurement Issues to Consider",
+    "Measurement Issues\rto Consider (cont.)",
+    "Why?  The move from non-standard units of measure to standard units of measure usually happens too quickly.  Young children need a lot of experience with measurement vocabulary, comparisons of quantity and size, and plenty of opportunities to play with non-standard units of measurement before moving on.",
+    "When trying to measure objects, young children often have difficulties:\nDiscerning measures on a continuous scale\nDistinguishing between the appearance of objects\nDistinguishing between measurement units\nTransitioning from non-standard units to standard units"
+   ],
+   "notes": [
+    "It is very important for teachers to take their time with measurement and not jump in to standard units of measure too quickly.  Using the preschool years to solidify children’s understandings of measurement vocabulary, practicing with non standard units of measurement, and playing with measurement tools will be far more useful in the long run than jumping in to rulers and scales too early."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R63kDXSjfkoc.mp3",
+     "captions": [],
+     "orig": "media/R63kDXSjfkoc.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6hG3GPvbMyq",
+   "title": "Check for Understanding 4",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "Teachers can support young children’s attempts at measurement by helping them choose an appropriate tool for their measurement needs."
+   ],
+   "notes": [
+    "Here is your fourth Check for Understanding.  Each of these statements is either True or False.  Read each statement and choose your answer by clicking on your response."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6FSptZdUMRA.mp3",
+     "captions": [],
+     "orig": "media/R6FSptZdUMRA.mp3"
+    },
+    {
+     "src": "hd/R68ZPL4BGRLo.mp3",
+     "captions": [],
+     "orig": "media/R68ZPL4BGRLo.wav"
+    },
+    {
+     "src": "hd/R6Ycvcp8s69u.mp3",
+     "captions": [],
+     "orig": "media/R6Ycvcp8s69u.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6hG3GPvbMyq"
+  },
+  {
+   "id": "R5trUn4lZnY3",
+   "title": "Check for Understanding 5",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "Temperature is measured directly."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5dAtJueEeRb.mp3",
+     "captions": [],
+     "orig": "media/R5dAtJueEeRb.mp3"
+    },
+    {
+     "src": "hd/R5hmnFIac0KS.mp3",
+     "captions": [],
+     "orig": "media/R5hmnFIac0KS.wav"
+    },
+    {
+     "src": "hd/R62hpcv1ouqj.mp3",
+     "captions": [],
+     "orig": "media/R62hpcv1ouqj.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5trUn4lZnY3"
+  },
+  {
+   "id": "R5keWwmQKVwD",
+   "title": "Check for Understanding 6",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "When children use units to measure objects, it is important that they don’t leave any gaps or overlap the units."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6atZ0kEU8hK.mp3",
+     "captions": [],
+     "orig": "media/R6atZ0kEU8hK.mp3"
+    },
+    {
+     "src": "hd/R5Wh54ormOL3.mp3",
+     "captions": [],
+     "orig": "media/R5Wh54ormOL3.wav"
+    },
+    {
+     "src": "hd/R60ZGhgESmJC.mp3",
+     "captions": [],
+     "orig": "media/R60ZGhgESmJC.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5keWwmQKVwD"
+  },
+  {
+   "id": "R6Cvk2JP5fOB",
+   "title": "Support in the Classroom",
+   "scene": "Main",
+   "text": [
+    "Measurement Support in the Classroom",
+    "Comparison and Ordering",
+    "Length and Area",
+    "Use math vocabulary, such as:\nMore/Less\nLonger/Shorter\nBigger/Smaller\nWarmer/Colder",
+    "Engage children in linear measurement through questions such as:\nHow long\nHow high, far, wide?",
+    "Capacity/Volume/Weight",
+    "Use math vocabulary, such as:\nHeavier/Lighter\nEmpty/Full\nPose questions such as: How much?\nEngage children in measurement during play at the Water and Sand Table.",
+    "Time",
+    "Pose questions about:\nAge\nTime of day\nTime relation (e.g., soon/later)\nPassage of time (e.g., days, months, years)",
+    "Temperature",
+    "Use math vocabulary, such as hotter/colder.\nPose questions about the weather.",
+    "Some basic ways teachers can support the development of key concepts and skills in the area of measurement in the classroom"
+   ],
+   "notes": [
+    "This chart provides some basic ways teachers can support the development of key concepts and skills in the area of measurement in the classroom.  You can see that one of the best ways to support young children’s understandings is through the use of “measurement vocabulary.”  Asking questions of comparison, providing plentiful opportunities for play in the water and sand table, discussing the outside temperature in ways that engage children are just a few of they ways that you can provide a “measurement rich” environment."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6QG5eoOeUYe.mp3",
+     "captions": [],
+     "orig": "media/R6QG5eoOeUYe.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6LI7Qk1sMkp",
+   "title": "Visit a Classroom",
+   "scene": "Main",
+   "text": [
+    "Let’s Visit a Classroom: How Tall Are You?",
+    "Let’s Visit a Classroom",
+    "In this classroom the teacher suggested that the children measure one another to see who was tallest and who was shortest.\nHow to support the children’s measurement skills:",
+    "Engage the children with comparisons of height.\nChoose an appropriate measurement tool.\nHave the children take turns laying down and measuring.\nEncourage the children to avoid gaps or overlaps.\nCount the units.\nDecide what to do if the units are not exact.\nGraph the results."
+   ],
+   "notes": [
+    "In this classroom, the children were talking about who was tallest and who was shortest.  The teacher suggested they measure one another.  She also suggested they use blocks as their measurement tool.  At first, some of the children struggled with laying the blocks end to end as well as where to place the first block, but after a few children successfully figured it out, the rest followed."
+   ],
+   "images": [
+    {
+     "src": "hd/R5XYTDaS90Zf.webp",
+     "srcset": "hd/R5XYTDaS90Zf.webp 1x, hd/R5XYTDaS90Zf@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R5XYTDaS90Zf.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5m0GAXoXZO1.mp3",
+     "captions": [],
+     "orig": "media/R5m0GAXoXZO1.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5mFD77BNEqp",
+   "title": "Visit a Classroom 2",
+   "scene": "Main",
+   "text": [
+    "Let’s Visit a Classroom: The Cat’s Hat",
+    "Let’s Visit a Classroom",
+    "The teacher provided small unit blocks as the measurement tool.\nThe children measured the hats and compared their sizes.  Then the children counted the units and described the heights.",
+    "After reading “The Cat in the Hat,” the teacher in this classroom created a measurement activity so the children could compare the sizes of various hats."
+   ],
+   "notes": [
+    "This activity took place during free choice time, after the teacher read The Cat in the Hat. The teacher recreated the hats from the book in a few sizes and set up the math table so the children could measure the hats using small unit blocks."
+   ],
+   "images": [
+    {
+     "src": "hd/R6byMcFJEWCu.webp",
+     "srcset": "hd/R6byMcFJEWCu.webp 1x, hd/R6byMcFJEWCu@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R6byMcFJEWCu.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5j55ctQXCL1.mp3",
+     "captions": [],
+     "orig": "media/R5j55ctQXCL1.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R67ChBANabHf",
+   "title": "Visit a Classroom 3",
+   "scene": "Main",
+   "text": [
+    "Let’s Visit a Classroom: How Long is Our Classroom?",
+    "Let’s Visit a Classroom",
+    "The children in this classroom were playing with the Unifix cubes, trying to see who could make the longest rod.\nUnifix cubes are a great non-standard measurement tool.\nThe children tried to see if they had enough Unifix Cubes to span the classroom.  Working together, the children attached all of the classroom Unifix cubes and lay them across the floor.  They did not have quite enough, but a lot of conversation ensued, estimating how many more they would need to get an exact measurement of the classroom."
+   ],
+   "notes": [
+    "The children in this classroom were playing with the Unifix cubes, trying to see who could make the longest rod.  Together they decided to see if they had enough Unifix Cubes to span the classroom.  They worked together attaching all of the Unifix Cubes.  Although the connected cubes did not make it all the way across, the children were very excited to talk about how many more they would need to get an exact measurement of the classroom."
+   ],
+   "images": [
+    {
+     "src": "hd/R6Q1hBGNCcGX.webp",
+     "srcset": "hd/R6Q1hBGNCcGX.webp 1x, hd/R6Q1hBGNCcGX@2x.webp 2x",
+     "width": 1024,
+     "height": 1365,
+     "kind": "photo",
+     "orig": "media/R6Q1hBGNCcGX.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5jSpNnZGYR6.mp3",
+     "captions": [],
+     "orig": "media/R5jSpNnZGYR6.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6XrfiIYspiC",
+   "title": "Visit a Classroom 4",
+   "scene": "Main",
+   "text": [
+    "Let’s Visit a Classroom",
+    "The children in the video are buying shoes:\nThe children measure their feet using a tool created by the teacher.\nThe children use their number sense skills to identify the numerals on the tool and on the shoe boxes.\nMeasuring feet in order to buy shoes is an experience that many children can relate to and understand.",
+    "Let’s Visit a Classroom: Shoe Store",
+    "This video provides another look at measurement.  (The video will open in a new browser window.)"
+   ],
+   "notes": [
+    "In this video, the children are playing “shoe store.”  The housekeeping area has been set up so that children can measure feet and choose shoes that match the correct size.  This fantasy play experience is one that children can readily relate to as many children have had their feet measured when they buy new shoes and the teacher has created a tool to measure the feet that resembles the real thing.  In addition to measuring, the children use other mathematical skills during the play.  Watch for examples of children using their number sense such as number recognition, identifying and matching colors, and money exchanges.  What do you think?  Is this an idea you would adopt for your classroom?"
+   ],
+   "images": [
+    {
+     "src": "hd/R6NrkswBDCUO.webp",
+     "srcset": "hd/R6NrkswBDCUO.webp 1x, hd/R6NrkswBDCUO@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6NrkswBDCUO.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6Q8bgT7WHC0.mp3",
+     "captions": [],
+     "orig": "media/R6Q8bgT7WHC0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6eaw9MfHrEj",
+   "title": "MATH Blog",
+   "scene": "Main",
+   "text": [
+    "Visit the Math at Home Blog",
+    "Get in on the Discussion",
+    "Click the icon to the right to visit the Math at Home blog.  (The blog will open in a new browser window.)\nSearch the blog for a post about measurement.",
+    "Get in on the discussion by adding a comment or responding to the post."
+   ],
+   "notes": [
+    "Click on the link to visit the Math at Home blog.  Remember, you can search by age, material or concept.  Scroll through the blog posts and choose one about measurement that speaks to you.  Read through the conversation and add a question or a response.  You can subscribe to the Math Blog at the bottom of the page. Once you have finished, exit out of the website and return to this course."
+   ],
+   "images": [
+    {
+     "src": "hd/R6p4Dld7UkQ9.webp",
+     "srcset": "hd/R6p4Dld7UkQ9.webp 1x, hd/R6p4Dld7UkQ9@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6p4Dld7UkQ9.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6973EUe1bp4.mp3",
+     "captions": [],
+     "orig": "media/R6973EUe1bp4.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5sKQNseATB0",
+   "title": "MATH Lesson",
+   "scene": "Main",
+   "text": [
+    "Lesson Plans",
+    "Click the icon on the right for a lesson that supports measurement.  (The lesson will open in a new browser window.)",
+    "Find a MATH Lesson",
+    "After reviewing the lesson, please submit a few comments about the lesson in the “Comments” section of the lesson."
+   ],
+   "notes": [
+    "Click on the link that will take you to the Math at Home lessons.  Use the search engine to explore lessons connected to measurement.  You can try “standard” or “non standard” units of measurement to begin.  Once you find a lesson that speaks to you, write your name in the comments box and write a few comments about the lesson."
+   ],
+   "images": [
+    {
+     "src": "hd/R6SaFlkBarsj.webp",
+     "srcset": "hd/R6SaFlkBarsj.webp 1x, hd/R6SaFlkBarsj@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6SaFlkBarsj.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5wAxqie02lF.mp3",
+     "captions": [],
+     "orig": "media/R5wAxqie02lF.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5ybOWJj8Mrp",
+   "title": "Quiz Introduction",
+   "scene": "Quiz",
+   "text": [
+    "Final Quiz",
+    "You have just about completed this course.  There are just a few tasks left to do:\nComplete the final quiz (18 questions, coming up next).\nComplete the course evaluation.\nView your certificate.",
+    "Final Quiz"
+   ],
+   "notes": [
+    "Congratulations, you have almost completed this module. In order to receive your certificate you will need to complete the final quiz.  The final quiz consists of questions related to the topics discussed in this module.  When you finish the quiz, complete the course evaluation  We hope you have enjoyed this module about Measurement."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6lPgbIvFsBP.mp3",
+     "captions": [],
+     "orig": "media/R6lPgbIvFsBP.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6j4jzgsXfJs",
+   "title": "Final Quiz",
+   "scene": "Quiz",
+   "text": [],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R6GZsbgcS5wC",
+   "title": "Results",
+   "scene": "Quiz",
+   "text": [
+    "Quiz Results",
+    "Thank you.  We hope that you have enjoyed Measurement.\nPlease return to the main course page."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6HMyxRYce3T"
+  },
+  {
+   "id": "R6FFBstzFPrM",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6FFBstzFPrM"
+  },
+  {
+   "id": "R6bSA8YvHRMP",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6bSA8YvHRMP"
+  },
+  {
+   "id": "R6FtXzO71iY5",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6FtXzO71iY5"
+  },
+  {
+   "id": "R687H2QUAGDe",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R687H2QUAGDe"
+  },
+  {
+   "id": "R6b17wVpw0rQ",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6b17wVpw0rQ"
+  },
+  {
+   "id": "R5jX5drIxkV5",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5jX5drIxkV5"
+  },
+  {
+   "id": "R6SsvEZdDpaQ",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6SsvEZdDpaQ"
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5rSDnE6ABus"
+  },
+  {
+   "id": "R6Y6Z6xFQGoa",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6Y6Z6xFQGoa"
+  },
+  {
+   "id": "R6VNcLK0fEiZ",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6VNcLK0fEiZ"
+  },
+  {
+   "id": "R5wuYjwy81aQ",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5wuYjwy81aQ"
+  },
+  {
+   "id": "R5xWg3dlhj7T",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5xWg3dlhj7T"
+  },
+  {
+   "id": "R6iiEBvGjfdI",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6iiEBvGjfdI"
+  },
+  {
+   "id": "R5yJifSz8zFx",
+   "title": "Final Quiz",
+   "scene": "Final Quiz",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5yJifSz8zFx"
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5v5d14bmQ5a"
+  },
+  {
+   "id": "R5xYhLc2kfq0",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5xYhLc2kfq0"
+  },
+  {
+   "id": "R5VHr13CHfHD",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5VHr13CHfHD"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "R5Wdj9TWRXq0",
+   "slide": "R5Wdj9TWRXq0",
+   "section": "check",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Which of the following is a list of non-standard units of measurement?",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Inches, gallons, liters, degrees",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "Ounces, pounds, centimeters, minutes",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Scoops, ladles, cups, pints",
+     "correct": false
+    },
+    {
+     "id": "c3",
+     "text": "Hands, foot lengths, heights, buckets",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Excellent. Hands, human feet, buckets, and heights are all varying in size and amount.  They can be used to measure but they are not standard.",
+    "incorrect": "That answer is incorrect.  Click “Try Again” to go back and reread the question and submit another choice."
+   }
+  },
+  {
+   "id": "R6fXUxYVk3Jc",
+   "slide": "R6fXUxYVk3Jc",
+   "section": "check",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Tools for “time measurement” in the classroom include:  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Face clocks",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Analog clocks",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Timers",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Correct. Face clocks, analog clocks and timers are all great tool to measure time in the classroom.",
+    "incorrect": "That answer is incorrect.  Click “Try Again” to go back, reread the question and choose a different answer."
+   }
+  },
+  {
+   "id": "R6YdIDGcwpDY",
+   "slide": "R6YdIDGcwpDY",
+   "section": "check",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Measurement is defined as",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Identifying the length of an object",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "Weighing and comparing objects",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Finding a number that shows the size or amount of something",
+     "correct": true
+    },
+    {
+     "id": "c3",
+     "text": "Using a ruler or thermometer as a standard tool",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Correct.  Measurement is broadly defined as finding a number that represents the size or amount of something.",
+    "incorrect": "That answer is incorrect.  Click “Try Again” to go back and reread the question and submit another choice."
+   }
+  },
+  {
+   "id": "R6hG3GPvbMyq",
+   "slide": "R6hG3GPvbMyq",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "This question is true.  Very good.  Measurement requires an appropriate tool in order to be done well.  Teachers can help children choose their tools wisely.",
+    "incorrect": "I am sorry. That answer is incorrect. Measurement requires an appropriate tool in order to be done well.  Teachers can help children choose their tools wisely."
+   }
+  },
+  {
+   "id": "R5trUn4lZnY3",
+   "slide": "R5trUn4lZnY3",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "This one is false.  Good job.  Temperature is measured indirectly.",
+    "incorrect": "I am sorry.  That answer is incorrect. Temperature is measured indirectly."
+   }
+  },
+  {
+   "id": "R5keWwmQKVwD",
+   "slide": "R5keWwmQKVwD",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Good job.  This one is true.  Measurement is most accurate when there are no overlaps or gaps in the units.",
+    "incorrect": "I am sorry. That answer is incorrect. Measurement is most accurate when there are no overlaps or gaps in the units."
+   }
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "slide": "R6HMyxRYce3T",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "In order to understand the measurement of temperature, young children need to understand the properties of mercury.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R6FFBstzFPrM",
+   "slide": "R6FFBstzFPrM",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "When measuring weight, young children should only use a balance scale to begin.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R6bSA8YvHRMP",
+   "slide": "R6bSA8YvHRMP",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "There are few, if any, opportunities for young children to explore measurement in the early childhood environment.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R6FtXzO71iY5",
+   "slide": "R6FtXzO71iY5",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Providing children with multiple measuring tools and opportunities to play with them is a good way to introduce measurement.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R687H2QUAGDe",
+   "slide": "R687H2QUAGDe",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "It is far easier to measure the non-physical properties of objects than the physical properties.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R6b17wVpw0rQ",
+   "slide": "R6b17wVpw0rQ",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Teachers of young children can introduce a measurement activity by setting up a problem.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R5jX5drIxkV5",
+   "slide": "R5jX5drIxkV5",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "The water and sand table is an effective place to explore measurement.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6SsvEZdDpaQ",
+   "slide": "R6SsvEZdDpaQ",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Teachers should move quickly from using non-standard units of measurement to standards units of measurement because it is best for children.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "slide": "R5rSDnE6ABus",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Measurement is defined as __________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "assigning a random number to define an attribute of an object",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "finding the number that defines an attribute of an object",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "looking for a number on an object that defines its attribute",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is finding the number that defines an attribute of an object."
+   }
+  },
+  {
+   "id": "R6Y6Z6xFQGoa",
+   "slide": "R6Y6Z6xFQGoa",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Which tools are considered to be non-standard units of measure?",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "cups, gallons, inches, degrees",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "paper clips, hands, notecards, pencils",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "yardsticks, rulers, measuring cups, Ziploc baggies",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are paper clips, hands, notecards, and pencils."
+   }
+  },
+  {
+   "id": "R6VNcLK0fEiZ",
+   "slide": "R6VNcLK0fEiZ",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Young children begin playing with measurement by __________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "using standard units of measure to define attributes",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "comparing the attributes of objects",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "having their feet measured",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is comparing the attributes of objects."
+   }
+  },
+  {
+   "id": "R5wuYjwy81aQ",
+   "slide": "R5wuYjwy81aQ",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Children begin measuring in how many dimensions?",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "One",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Two",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Three",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is One."
+   }
+  },
+  {
+   "id": "R5xWg3dlhj7T",
+   "slide": "R5xWg3dlhj7T",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Measurement can be confusing to young children because:",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "They are easily fooled by appearances.",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "They aren’t interested in it.",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "There is only one right way to do it.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is They are easily fooled by appearances."
+   }
+  },
+  {
+   "id": "R6iiEBvGjfdI",
+   "slide": "R6iiEBvGjfdI",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When children measure an object, they will learn to be more accurate if:",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "They only use standard units of measure.",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "They do not leave any gaps between where their measurement tools.",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "The teacher does most of the measuring for them.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is They do not leave any gaps between where their measurement tools."
+   }
+  },
+  {
+   "id": "R5yJifSz8zFx",
+   "slide": "R5yJifSz8zFx",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "The objects that children measure in the classroom should be concrete and __________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "big in size",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "interesting to the children",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "chosen by the teacher",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is interesting to the children."
+   }
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "slide": "R5v5d14bmQ5a",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Standard units of measure are __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "known as “customary units”",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "uncommonly used units",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "attributes of objects",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is known as “customary units”."
+   }
+  },
+  {
+   "id": "R5xYhLc2kfq0",
+   "slide": "R5xYhLc2kfq0",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "When exploring measurement with young children, teachers should __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "help children find an appropriate tool with which to measure",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "let the children explore measurement tools on their own to uncover their uses",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "start the children using standard units of measure",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are help children find an appropriate tool with which to measure and let the children explore measurement tools on their own to uncover their uses."
+   }
+  },
+  {
+   "id": "R5VHr13CHfHD",
+   "slide": "R5VHr13CHfHD",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Which mathematical skills do children often use when they explore measurement?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Number recognition",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Matching",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Attribute definition",
+     "correct": false
+    },
+    {
+     "id": "c3",
+     "text": "Number sense",
+     "correct": true
+    },
+    {
+     "id": "c4",
+     "text": "Comparing/contrasting",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are Number recognition and Matching."
+   }
+  }
+ ],
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ },
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 42,
+   "graphic": 0,
+   "banner": 1,
+   "fragment": 0,
+   "blank": 0,
+   "audio": 40,
+   "video": 0
+  }
+ }
+}

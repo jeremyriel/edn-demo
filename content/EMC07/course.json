@@ -1,0 +1,1677 @@
+{
+ "code": "EMC07",
+ "title": "Math Processes",
+ "discipline": "math",
+ "brand": "Early Math Counts",
+ "source": {
+  "tool": "Articulate Storyline 360 source",
+  "path": "Math Processes.story"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2024,
+ "license": "All rights reserved",
+ "slides": [
+  {
+   "id": "R6a5301tmjJb",
+   "title": "Attention Please",
+   "scene": "Main",
+   "text": [
+    "Attention, Please",
+    "Before you begin…\nMake sure your sound is ON\rand your volume is UP.",
+    "Attention, Please"
+   ],
+   "notes": [
+    "May I have your attention please.  Before you begin, make sure your sound is ON and your volume is Up.  \rClick on Next or Previous to move through the program."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R66ulP55VLq8.mp3",
+     "captions": [],
+     "orig": "media/R66ulP55VLq8.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5jO1kafT1fO",
+   "title": "MATH Sponsors",
+   "scene": "Main",
+   "text": [
+    "Math At Home:\rMath Access for Teachers and Home Care Providers\r A Developmentally Appropriate Free Access Online Professional Development Site In Math Literacy For Family Child Care Providers"
+   ],
+   "notes": [
+    "Math at Home is brought to you by a generous donation from the Chicago Mercantile Exchange Group Foundation and support from the University of Illinois at Chicago."
+   ],
+   "images": [
+    {
+     "src": "hd/R6Ri2nt6oGNS.webp",
+     "srcset": "hd/R6Ri2nt6oGNS.webp 1x, hd/R6Ri2nt6oGNS@2x.webp 2x",
+     "width": 1024,
+     "height": 547,
+     "kind": "photo",
+     "orig": "media/R6Ri2nt6oGNS.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5nRkVIqjCEH.mp3",
+     "captions": [],
+     "orig": "media/R5nRkVIqjCEH.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R61s9KbIdtgS",
+   "title": "Welcome",
+   "scene": "Main",
+   "text": [
+    "Math Processes",
+    "Course # 7\n1-Hour Training"
+   ],
+   "notes": [
+    "Welcome to Math at Home’s early childhood professional development program.  My name is Jennifer Asimow and I will be your facilitator for this course. Math Processes is the seventh course in an eight-part series designed to support math competencies in teachers of young children.  This course is divided into sections with opportunities for you to review the material and check for understanding. At the end, there is a short, self-correcting quiz.  Once you pass the quiz, you will receive your certificate of completion and you can move on to the final course, #8. Take moment now to get some paper and something to write with as you might want to take notes as you move through the program.  These will also help you complete the quiz at the end."
+   ],
+   "images": [
+    {
+     "src": "hd/R6atraOWP4uo.webp",
+     "srcset": "hd/R6atraOWP4uo.webp 1x, hd/R6atraOWP4uo@2x.webp 2x",
+     "width": 490,
+     "height": 222,
+     "kind": "photo",
+     "orig": "media/R6atraOWP4uo.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6WlvfND1ssA.webp",
+     "srcset": "hd/R6WlvfND1ssA.webp 1x, hd/R6WlvfND1ssA@2x.webp 2x",
+     "width": 626,
+     "height": 330,
+     "kind": "photo",
+     "orig": "media/R6WlvfND1ssA.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6kzMyQ86O1J.webp",
+     "srcset": "hd/R6kzMyQ86O1J.webp 1x, hd/R6kzMyQ86O1J@2x.webp 2x",
+     "width": 288,
+     "height": 312,
+     "kind": "photo",
+     "orig": "media/R6kzMyQ86O1J.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5kYY1zv6OnZ.mp3",
+     "captions": [],
+     "orig": "media/R5kYY1zv6OnZ.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6F3Hhq4mtuR",
+   "title": "Definition and Rationale",
+   "scene": "Main",
+   "text": [
+    "What are math processes?\nMath processes are a set of skills and actions that describe what “doing math” really means.  They are:\nProblem solving\nReasoning\nCommunication\nConnections\nRepresentations",
+    "Picture source: http://earlychildhoodmathematics.weebly.com/resources.html"
+   ],
+   "notes": [
+    "If you completed the previous courses you are now familiar with early math content areas, such as, number, patterns, geometry, measurement, and data analysis.  The processes of mathematics go hand in hand with the content areas.  These processes, as defined by NCTM, are Problem solving, Reasoning, Communication, Connections and Representations are critical to young children and their understandings of mathematics."
+   ],
+   "images": [
+    {
+     "src": "hd/R6NNusmBR214.webp",
+     "srcset": "hd/R6NNusmBR214.webp 1x, hd/R6NNusmBR214@2x.webp 2x",
+     "width": 818,
+     "height": 546,
+     "kind": "photo",
+     "orig": "media/R6NNusmBR214.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6gwqEmpCg7i.mp3",
+     "captions": [],
+     "orig": "media/R6gwqEmpCg7i.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6MmZVPZ0065",
+   "title": "Importance of Math Processes",
+   "scene": "Main",
+   "text": [
+    "Definition and Rationale",
+    "The math processes are “vehicles for children to deepen, extend, elaborate, and refine their thinking” (NRC, 2009, p. 42).",
+    "Picture source:\rhttp://www.moe.gov.sg/education/\rsyllabuses/sciences/files/maths-primary-2007.pdf"
+   ],
+   "notes": [
+    "The National Research Council in their 2009 report on Mathematics learning in early childhood elaborated on the importance of math processes as part of the early math curriculum.  They described math processes as “vehicles for children to deepen, extend, elaborate, and refine their thinking”  These processes are inter-related and connected to the early math content areas.  For example, young children cannot solve problems if they don’t understand number concepts. Children need reasoning skills to identify and analyze patterns.  And in order to think algebraically, children need to be able to represent relationships, connect the ideas represented, and communicate those ideas. Those of you familiar with Common Core math standards may notice some connections between early math processes and the math practice standards."
+   ],
+   "images": [
+    {
+     "src": "hd/R6KiJDn7W2Wq.webp",
+     "srcset": "hd/R6KiJDn7W2Wq.webp 1x, hd/R6KiJDn7W2Wq@2x.webp 2x",
+     "width": 1024,
+     "height": 934,
+     "kind": "photo",
+     "orig": "media/R6KiJDn7W2Wq.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R63JNgGszLrR.webp",
+     "srcset": "hd/R63JNgGszLrR.webp 1x, hd/R63JNgGszLrR@2x.webp 2x",
+     "width": 1024,
+     "height": 934,
+     "kind": "photo",
+     "orig": "media/R63JNgGszLrR.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R5skS5bSvQxk.webp",
+     "srcset": "hd/R5skS5bSvQxk.webp 1x, hd/R5skS5bSvQxk@2x.webp 2x",
+     "width": 1024,
+     "height": 934,
+     "kind": "photo",
+     "orig": "media/R5skS5bSvQxk.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6mCGE58J1dC.mp3",
+     "captions": [],
+     "orig": "media/R6mCGE58J1dC.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6L01EUvqjLn",
+   "title": "Learning Outcomes",
+   "scene": "Main",
+   "text": [
+    "Upon completion of this course, participants should be able to:\nDefine the five math processes.\nIdentify connections between math processes and dispositions towards learning.\nDescribe how to support young children’s development of math processes.\nPlan for supporting math processes in the classroom."
+   ],
+   "notes": [
+    "Once you have completed Course #7 –  Math Processes, you will be able to\nDefine the five math processes.\nIdentify connections between math processes and dispositions towards learning.\nDescribe how to support young children’s development of math processes.\nPlan for supporting math processes in the classroom.\nAt certain points in this course, you will have an opportunity to Check Your Understandings by answering a few questions based on the content that has been covered.  If you struggle with any of these questions, you can go back over the content as many times as needed until you feel confident that you have met the learning outcomes for this course."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R664Vnw0DFsh.mp3",
+     "captions": [],
+     "orig": "media/R664Vnw0DFsh.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6TueLW4QHbj",
+   "title": "Focus on How Children Learn",
+   "scene": "Main",
+   "text": [
+    "How Children Learn",
+    "When considering how children learn, it’s important to pay attention to:\nAttitudes towards learning\nEngagement in learning",
+    "Picture source: https://www.kaplanco.com/ii/preschool-math-learning-center"
+   ],
+   "notes": [
+    "This course represents a shift from a focus on math content areas, the specifics of WHAT children are learning,  to a focus on HOW children learn.  When considering how children learn, it’s important to pay attention to two related areas– children’s attitudes towards learning and their engagement in learning.  These areas are often described as approaches to learning, learning behaviors, or executive functioning skills.  Notice how focused the boys in the picture.  They interested and engaged."
+   ],
+   "images": [
+    {
+     "src": "hd/R6Ebm861iSju.webp",
+     "srcset": "hd/R6Ebm861iSju.webp 1x, hd/R6Ebm861iSju@2x.webp 2x",
+     "width": 884,
+     "height": 498,
+     "kind": "photo",
+     "orig": "media/R6Ebm861iSju.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6bkgBolcMhX.mp3",
+     "captions": [],
+     "orig": "media/R6bkgBolcMhX.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R63ZKdozpDmm",
+   "title": "Children’s Attitudes Towards Learning",
+   "scene": "Main",
+   "text": [
+    "How Children Learn",
+    "Children’s healthy attitudes towards learning can be observed as they:\nTake initiative\nShow interest\nShow enjoyment and \rpleasure",
+    "Picture source:  https://tinytrees.org/about/",
+    "Show enjoyment and pleasure",
+    "Take initiative",
+    "Show interest"
+   ],
+   "notes": [
+    "Our attitudes towards learning impact how much we learn.  Fortunately, young children naturally have positive attitudes towards learning.  They are curious about the world around them and eager to explore their environment.   As teachers of young children it is our job to help maintain and build upon children’s natural enthusiasm towards learning.  Children’s healthy attitudes towards learning can be observed as they take initiative to engage in activities, show interest in materials and new ideas, and show enjoyment and pleasure while learning new things."
+   ],
+   "images": [
+    {
+     "src": "hd/R5xoYtmpuw6R.webp",
+     "srcset": "hd/R5xoYtmpuw6R.webp 1x, hd/R5xoYtmpuw6R@2x.webp 2x",
+     "width": 1024,
+     "height": 678,
+     "kind": "photo",
+     "orig": "media/R5xoYtmpuw6R.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6XX8K8FRmNR.mp3",
+     "captions": [],
+     "orig": "media/R6XX8K8FRmNR.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R62iRfZf0G6D",
+   "title": "Children’s Engagement in Learning",
+   "scene": "Main",
+   "text": [
+    "How Children Learn",
+    "The type and level of children’s engagement is another indicator their approach to learning.  Children demonstrate their engagement in learning through:\nFocused attention\nPersistence\nFlexibility",
+    "Picture source: https://xiongmao12.wordpress.com/category/centers/",
+    "Focused attention",
+    "Persistence",
+    "Flexibility"
+   ],
+   "notes": [
+    "The type and level of children’s engagement is another indicator their approach to learning.  Children demonstrate engagement in learning through focused attention during an activity, persistence in an activity, such as continuing to try to build a block structure even as the blocks keep falling down or working on a challenging puzzle. Children also show engagement through their flexible approaches to new ideas and materials, they try alternative ways of doing things and figure out different ways of making something work.  Teachers of young children should support children’s engagement by providing interesting and challenging materials and activities and validating children’s efforts.  Keep these ideas in mind about how children learn as you learn more about the specific math processes for young children."
+   ],
+   "images": [
+    {
+     "src": "hd/R5iJMGNNA91v.webp",
+     "srcset": "hd/R5iJMGNNA91v.webp 1x, hd/R5iJMGNNA91v@2x.webp 2x",
+     "width": 1024,
+     "height": 1147,
+     "kind": "photo",
+     "orig": "media/R5iJMGNNA91v.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5VBQ6rJCMcp.mp3",
+     "captions": [],
+     "orig": "media/R5VBQ6rJCMcp.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6X2FKheFNEw",
+   "title": "Overview of Math Processes",
+   "scene": "Main",
+   "text": [
+    "Click the box below for a short video about\nmath processes.  (The video will open in a new browser window.)"
+   ],
+   "notes": [
+    "In this overview about Math Processes from the Math at Home site, the narrator provides some suggestions for helping children learn to be problem solvers by phrasing questions that allow children to figure things out and asking children to explain how they figured something out.. Click on the icon to watch a short video about Math Processes.  Pay attention to the narrator’s examples of how we can support children’s problem solving, reasoning skills, help children connect, communicate, and represent their ideas."
+   ],
+   "images": [
+    {
+     "src": "hd/R6YuRdpBb5QC.webp",
+     "srcset": "hd/R6YuRdpBb5QC.webp 1x, hd/R6YuRdpBb5QC@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6YuRdpBb5QC.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6WRKpmhjwMm.mp3",
+     "captions": [],
+     "orig": "media/R6WRKpmhjwMm.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6r4bhsMf0Iu",
+   "title": "Overview of Math Processes",
+   "scene": "Main",
+   "text": [
+    "One of the most challenging things for teachers of young children is being able to sit back and let children figure things out for themselves.",
+    "Problem Solving",
+    "Picture source: http://tomsensori.blogspot.com/2012/02/multiple-trays-multiple-levels.html"
+   ],
+   "notes": [
+    "Lets take a look at each of the math processes individually starting with problem solving.  One of the most challenging things for teachers of young children is being able to sit back and let children figure things out for themselves.  We often think our role is to show and tell always.  Instead our role is to set up situations and scenarios where children encounter problems and need to find solutions.  For example too many children crowded around the sensory table allows for children to have conversations about how many children can fit? Can two children be next to one another on one side?  How many is the right number of children for playing at the sensory table.   Can lots of children crowded together problem solve how to play together?"
+   ],
+   "images": [
+    {
+     "src": "hd/R5VUD4aGbURC.webp",
+     "srcset": "hd/R5VUD4aGbURC.webp 1x, hd/R5VUD4aGbURC@2x.webp 2x",
+     "width": 1024,
+     "height": 1011,
+     "kind": "photo",
+     "orig": "media/R5VUD4aGbURC.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6dhHbofQp3D.mp3",
+     "captions": [],
+     "orig": "media/R6dhHbofQp3D.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5UfhacJfTmD",
+   "title": "Math Processes",
+   "scene": "Main",
+   "text": [
+    "Consider the following strategies for helping children become problem solvers:\nEncourage children to describe the problems they face.  Support them by adding language to their descriptions.\nFocus children’s attention on what is working and what is not working.  Help children see the cause and effect connection.\nOffer solutions and options if children are frustrated.",
+    "Problem Solving: Intentional Teaching",
+    "Encourage children to describe the problems they face.  Support them by adding language to their descriptions.",
+    "Focus children’s attention on what is working and what is not working.  Help children see the cause and effect connection.",
+    "Offer solutions and options if children are frustrated."
+   ],
+   "notes": [
+    "While it is important for teachers to let children encounter and solve problems on their own -- it doesn’t mean that teachers aren’t also intentional about how they support children’s problem solving skills.  Consider the following strategies for helping children become problem solvers:\nEncourage children to describe the problems they face.  Support them by adding language to their descriptions, for example “so it sounds like the problem is you don’t have enough space at the sand table to fill your bucket.”\nFocus children’s attention on what is working and what is not working.  Help children see the cause and effect connection.  For example, “if you just keep pushing other children to get more space, will that help you or just make other children upset?\nOffer solutions and options if children are frustrated.  Such as,   “How about we find you space on the other side of the sand table where there is more room for you to play.”\nNotice the math language used as well as language to support children’s social-emotional development."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6OVCItrE356.mp3",
+     "captions": [],
+     "orig": "media/R6OVCItrE356.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5p4H43iDOvA",
+   "title": "Check for Understanding 1",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [
+    "Let’s stop here and check for understanding before we move on to the next 4 math processes..  There is one multiple choice questions and twotrue/false  that make up this check.  Make your choice by clicking on the answer and submitting to see if you are correct.  Once you have answered all 3 questions correctly, you can move on."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6jwRJ4YNsVh.mp3",
+     "captions": [],
+     "orig": "media/R6jwRJ4YNsVh.mp3"
+    },
+    {
+     "src": "hd/R67YwzYvnzV3.mp3",
+     "captions": [],
+     "orig": "media/R67YwzYvnzV3.mp3"
+    },
+    {
+     "src": "hd/R5qm2LOOQPwX.mp3",
+     "captions": [],
+     "orig": "media/R5qm2LOOQPwX.mp3"
+    }
+   ],
+   "video": [],
+   "question": "R5p4H43iDOvA"
+  },
+  {
+   "id": "R6hG3GPvbMyq",
+   "title": "Check for Understanding 2",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "When teaching math to young children, it is best to first focus on math content and then on math processes."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6Z6q03UFE3y.mp3",
+     "captions": [],
+     "orig": "media/R6Z6q03UFE3y.wav"
+    },
+    {
+     "src": "hd/R62jpCpc3yKT.mp3",
+     "captions": [],
+     "orig": "media/R62jpCpc3yKT.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6hG3GPvbMyq"
+  },
+  {
+   "id": "R5zLTuv1VIJf",
+   "title": "Check for Understanding 3",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "Teachers should avoid setting up situations that require children to solve problems."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6gkL5V4Q6x6.mp3",
+     "captions": [],
+     "orig": "media/R6gkL5V4Q6x6.wav"
+    },
+    {
+     "src": "hd/R6Wtn6NlZY2e.mp3",
+     "captions": [],
+     "orig": "media/R6Wtn6NlZY2e.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5zLTuv1VIJf"
+  },
+  {
+   "id": "R60AzG4cE5Wm",
+   "title": "Math Processes: Reasoning",
+   "scene": "Main",
+   "text": [
+    "Reasoning is “the ability to think logically and reflect on, explain, and justify one’s thinking” (NRC, 2001).",
+    "Reasoning"
+   ],
+   "notes": [
+    "The National Research Council defines reasoning as the ability to think logically, reflect on, explain, and justify one’s thinking.  The ability to reason requires complex thinking and develops over time.  Most young children are pre-operational thinkers, they have not yet developed the ability to think logically and apply reasoning to problem solving.  For example, even when playing a game that involves some level of strategic thinking such as I spy, children may just make random guesses and then assume the winner of the game is just lucky.  When asked questions, young children often answer intuitively rather than using reasoning.  And when asked to provide a reason, they may just shrug their shoulders or say “just because” or “I just know it.”  Even though these are likely to be the responses from children when asked to explain their thinking, it is still important to continually to encourage reasoning."
+   ],
+   "images": [
+    {
+     "src": "hd/R60vyN5RrOwE.webp",
+     "srcset": "hd/R60vyN5RrOwE.webp 1x, hd/R60vyN5RrOwE@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R60vyN5RrOwE.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6cK4BeJck26.mp3",
+     "captions": [],
+     "orig": "media/R6cK4BeJck26.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6ShlwLztEaf",
+   "title": "Visit a Classroom",
+   "scene": "Main",
+   "text": [
+    "Let’s Visit a Classroom",
+    "Click on the box below for a video on attendance routine.  (The video will open in a new browser window.)  As you watch the video, consider the following questions:\nHow does the teacher encourage children to reason?\nHow does the teacher respond an “incorrect” response from a child?”"
+   ],
+   "notes": [
+    "Let’s visit a preschool classroom and observe a common, daily routine– the taking of attendance to see how teachers encourage children’s reasoning.  Focus on the questions the teacher poses to encourage children to provide a reason or explanation for their answers.  How does the teacher respond to a child’s incorrect answer?  What additional question does he ask to help children reason towards the correct answer?"
+   ],
+   "images": [
+    {
+     "src": "hd/R6NrkswBDCUO.webp",
+     "srcset": "hd/R6NrkswBDCUO.webp 1x, hd/R6NrkswBDCUO@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6NrkswBDCUO.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6NnYSyfEUTz.mp3",
+     "captions": [],
+     "orig": "media/R6NnYSyfEUTz.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6GHiR8uMMWV",
+   "title": "Language of Reasoning",
+   "scene": "Main",
+   "text": [
+    "Math Processes: Reasoning",
+    "Language of logic and reasoning:\nIf ….. then\nBecause….\nAll/some\nAlways/never",
+    "Language of logic and reasoning:\nIf ….. then\nBecause….\nAll/some\nAlways/never",
+    "Questions to encourage reasoning:\nAre you sure?\nWhat might happen if….\nHow do you know that?\nWhat do you think?\nHow come?"
+   ],
+   "notes": [
+    "Teachers can help children develop reasoning skills.  You can do this by using the language of logic and reason, such as if …. Then, because, all/some, and always/never.  For example,  all of us have coats on but only some of us are wearing hats.\nThrough questioning, teachers also can encourage children to reason and explain their thinking.  Try to figure ways to continually incorporate questions such as “are you sure?, What might happen if..,  How do you know that? and What do you think?   Notice these questions don’t necessarily have a right or wrong answer and they certainly encourage children to provide more than one word responses.  That leads us to the next math process:  Communication."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5ueU6SpbB8u.mp3",
+     "captions": [],
+     "orig": "media/R5ueU6SpbB8u.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R65VkxW6H92k",
+   "title": "Math Processes: Communication",
+   "scene": "Main",
+   "text": [
+    "Teachers can support children mathematical communication by:\nUsing the language of logic and reasoning\nObserving what children are doing and providing rich mathematical commentary (e.g. I see you put the smallest block on top, now how many do you have?)\nEncouraging math discussion among the children where they can explain their reasoning and critique the reasoning of others.",
+    "Communication",
+    "Using the language of logic and reasoning",
+    "Observing what children are doing and providing rich mathematical commentary (e.g. I see you put the smallest block on top, now how many do you have?)",
+    "Encouraging math discussion among the children where they can explain their reasoning and critique the reasoning of others."
+   ],
+   "notes": [
+    "Communication is the ability to articulate our ideas and thoughts in ways that others can understand.  It’s important to children’s overall mathematical development that they begin to communicate their math thinking.  The steps for supporting children’s problem solving as well as the language of reasoning are foundational to supporting children’s mathematics communication.  Additionally, teachers support children mathematical communication by carefully observing what children are doing and providing a math commentary.  For example, I see you put the smallest block on top, now how many do you have?\nEqually important are opportunities for children to talk to one another, explain their math thinking, listen to the math thinking of others, and critique that thinking.  For example sitting down for snack the teacher ask one student if everyone has the same number of crackers and then ask others whether they agree or disagree."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5kG4NrobzGr.mp3",
+     "captions": [],
+     "orig": "media/R5kG4NrobzGr.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R69tvwipKUGP",
+   "title": "Connections",
+   "scene": "Main",
+   "text": [
+    "Math Processes: Connections",
+    "Another important purpose of math communication is to make connections between children’s informal thinking and formal mathematics.\nMaking connections is about seeing the math in the everyday routines in the classroom and across other parts of the  curriculum."
+   ],
+   "notes": [
+    "Another important purpose of math communication used by the teacher is to help children make connections between their informal or intuitive mathematical thinking such as “Who am I going to play with today?  Who can I choose from? Who is here” It’s also important to make math connections in the everyday classroom routines  and across other parts of the  curriculum.  For example when working with children to take attendance, you might also show the numbers in several ways, such as tally marks, and symbols. When singing the Hokey-Pokey you might also try stopping and count how many feet are “in?” and ask ”are the same number of feet out as in?  Do we need to count?  As you get more comfortable with early math concepts you’ll find many ways to make connections."
+   ],
+   "images": [
+    {
+     "src": "hd/R5wddI0oAQBY.webp",
+     "srcset": "hd/R5wddI0oAQBY.webp 1x, hd/R5wddI0oAQBY@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R5wddI0oAQBY.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5YLt49QHaaO.mp3",
+     "captions": [],
+     "orig": "media/R5YLt49QHaaO.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5sKQNseATB0",
+   "title": "MATH Lesson",
+   "scene": "Main",
+   "text": [
+    "Lesson Plans",
+    "Click the icon on the right for a lesson that supports making connections for babies between typical routines and math concepts.  (The lesson will open in a new browser window.)",
+    "Find a MATH Lesson",
+    "After reviewing the lesson, please submit a few comments about the lesson in the “Comments” section of the lesson."
+   ],
+   "notes": [
+    "Let’s visit the Math at Home site and search through the infant math lessons.  Can you find a lesson that makes connections for babies between typical routines and math concepts? There are several to choose from. Pick one and add any ideas you may have to the comment box. Be sure to include your name."
+   ],
+   "images": [
+    {
+     "src": "hd/R6SaFlkBarsj.webp",
+     "srcset": "hd/R6SaFlkBarsj.webp 1x, hd/R6SaFlkBarsj@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6SaFlkBarsj.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6OhjQc4paVw.mp3",
+     "captions": [],
+     "orig": "media/R6OhjQc4paVw.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5veVK5phnaa",
+   "title": "Math Processes: Representation",
+   "scene": "Main",
+   "text": [
+    "Representation",
+    "Representation makes mathematical ideas and concepts more concrete for children.  They can see and even touch the objects that represent their thinking."
+   ],
+   "notes": [
+    "The last math process is representation.  Representation is the concrete description of mathematical thinking.  These concrete representations allow for more discussion and reflection about math. We often think of it as the pencil and paper activities where children “show their work” as they figure out problems such as if you have 2 balloons and you get three more how many do you have?  Children can also represent their math thinking using objects and manipulatives.  They can move and rearrange the objects to express their thinking.  For example children can represent the number of people who live in their homes by drawing symbols to represent each person.  In this picture the child drew squares to represent each member of her family.  She also drew “people” above the houses to explain her idea.  Both of these are ways of “showing” number in a way that makes sense to the young child."
+   ],
+   "images": [
+    {
+     "src": "hd/R5xALjQZor10.webp",
+     "srcset": "hd/R5xALjQZor10.webp 1x, hd/R5xALjQZor10@2x.webp 2x",
+     "width": 1024,
+     "height": 1108,
+     "kind": "photo",
+     "orig": "media/R5xALjQZor10.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6nUdfro5eAv.mp3",
+     "captions": [],
+     "orig": "media/R6nUdfro5eAv.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R66BfiijpifN",
+   "title": "Representation",
+   "scene": "Main",
+   "text": [
+    "Representation (cont.)",
+    "In the early childhood environment numerical representations take many forms including:\nPips on dice and dominos\nDot cards\nTally mark\nFingers",
+    "Picture source: https://wordsthatserve.files.wordpress.com/2012/12/counting-on-fingers.jpg"
+   ],
+   "notes": [
+    "In the early childhood environment numerical representations take many forms including:\nPips on dice and dominos\nDot cards\nTally mark and perhaps the most important counting on our fingers.\nFingers"
+   ],
+   "images": [
+    {
+     "src": "hd/R6696tDxstsH.webp",
+     "srcset": "hd/R6696tDxstsH.webp 1x, hd/R6696tDxstsH@2x.webp 2x",
+     "width": 1024,
+     "height": 683,
+     "kind": "photo",
+     "orig": "media/R6696tDxstsH.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6JFXrBRfJFB.mp3",
+     "captions": [],
+     "orig": "media/R6JFXrBRfJFB.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6nexFIEpxfk",
+   "title": "Check for Understanding 4",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [
+    "Here is our second Check for Understanding.  There are 2 multiple choice questions.  Make your choice by clicking on the answer and submitting to see if you are correct.  Once you have answered both questions correctly, you can move on."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6AbjP0LPSj6.mp3",
+     "captions": [],
+     "orig": "media/R6AbjP0LPSj6.mp3"
+    },
+    {
+     "src": "hd/R64MsvfBeQ5k.mp3",
+     "captions": [],
+     "orig": "media/R64MsvfBeQ5k.wav"
+    },
+    {
+     "src": "hd/R6RrxJemOJ2u.mp3",
+     "captions": [],
+     "orig": "media/R6RrxJemOJ2u.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6nexFIEpxfk"
+  },
+  {
+   "id": "R5e4IqzUBqFQ",
+   "title": "Check for Understanding 5",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6L3zfAv4KBx.mp3",
+     "captions": [],
+     "orig": "media/R6L3zfAv4KBx.wav"
+    },
+    {
+     "src": "hd/R5qm2LOOQPwX.mp3",
+     "captions": [],
+     "orig": "media/R5qm2LOOQPwX.mp3"
+    }
+   ],
+   "video": [],
+   "question": "R5e4IqzUBqFQ"
+  },
+  {
+   "id": "R5snsgAgweyM",
+   "title": "Meet the Experts",
+   "scene": "Main",
+   "text": [
+    "Click the button below for a video of experts discussing math for young children.  While watching the video, pay attention to:\nThe types of questions asked\nHow problem solving is encouraged\nHow teachers support children’s reasoning",
+    "(Video opens in a new window)"
+   ],
+   "notes": [],
+   "images": [
+    {
+     "src": "hd/R6G8V3uX2GCb.webp",
+     "srcset": "hd/R6G8V3uX2GCb.webp 1x, hd/R6G8V3uX2GCb@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6G8V3uX2GCb.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5njFI5nQhBf.mp3",
+     "captions": [],
+     "orig": "media/R5njFI5nQhBf.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6eaw9MfHrEj",
+   "title": "MATH Blog",
+   "scene": "Main",
+   "text": [
+    "Visit the Math at Home Blog",
+    "Get in on the Discussion",
+    "Click the icon to the right to visit the Math at Home blog.  (The blog will open in a new browser window.)\nSearch the blog for a post focusing on problem solving or reasoning.",
+    "Get in on the discussion by adding a comment or responding to the post."
+   ],
+   "notes": [
+    "Lets take one more visit to the Math at Home site.  This time you’ll goto the Math at Home Blog.  The blog has 100s of posts related to early math.  It also provides an opportunity to engage in an online community and discussion about different early math topics.  Check it out, see if you can find a post related this course’s focus on math processes.  Search for problem solving or reasoning and see what you discover. Then join in the discussion, share a new insight you may have learned from participating in this course."
+   ],
+   "images": [
+    {
+     "src": "hd/R6p4Dld7UkQ9.webp",
+     "srcset": "hd/R6p4Dld7UkQ9.webp 1x, hd/R6p4Dld7UkQ9@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6p4Dld7UkQ9.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R67fQiDyUdoW.mp3",
+     "captions": [],
+     "orig": "media/R67fQiDyUdoW.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6kyYRdZDIAk",
+   "title": "Math Processes and Standards",
+   "scene": "Main",
+   "text": [
+    "Early Math Processes and Common Core Math Standards",
+    "Problem solving",
+    "Make sense of problems and persevere in solving them.\nReason abstractly and quantitatively.\nConstruct viable arguments and critique the reasoning of others.\nModel with mathematics.\nUse appropriate tools strategically.\nAttend to precision.\nLook for and make use of structure.\nLook for and express regularity in repeated reasoning.",
+    "Representation",
+    "Some basic ways teachers can support the development of key concepts and skills in the area of measurement in the classroom",
+    "Reasoning",
+    "Math\rProcesses",
+    "Common Core\rMath Practices Standards",
+    "Communication",
+    "Connections"
+   ],
+   "notes": [
+    "As mentioned earlier, the early math processes are connected to the Common Core Math Practice Standards.  Take a look at the two lists above, can you see any connections?  Click on the Math Processes to see which common core math practice standards it is aligned with.  It’s important for early childhood teachers to be aware of the next steps and expectations for children as they move in elementary school.  While math in early childhood may look very differently from how you remember learning and doing math in school, it is well-connected and it provides a critical foundation."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6fmc0bRLTFB.mp3",
+     "captions": [],
+     "orig": "media/R6fmc0bRLTFB.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5ybOWJj8Mrp",
+   "title": "Quiz Introduction",
+   "scene": "Quiz",
+   "text": [
+    "Final Quiz",
+    "You have just about completed this course.  There are just a few tasks left to do:\nComplete the final quiz (14 questions, coming up next).\nComplete the course evaluation.\nView your certificate.",
+    "Final Quiz"
+   ],
+   "notes": [
+    "Congratulations, you have almost completed this course. In order to receive your certificate you will need to complete the final quiz.  The final quiz consists of 14 questions related to the topics discussed in this course.  When you finish the quiz, complete the course evaluation  We hope you have enjoyed Math Processes."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5l4k9wbRnTh.mp3",
+     "captions": [],
+     "orig": "media/R5l4k9wbRnTh.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6j4jzgsXfJs",
+   "title": "Final Quiz",
+   "scene": "Quiz",
+   "text": [],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R6GZsbgcS5wC",
+   "title": "Results",
+   "scene": "Quiz",
+   "text": [
+    "Quiz Results",
+    "Thank you.  We hope that you have enjoyed Math Processes.\nPlease return to the main course page."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6HMyxRYce3T"
+  },
+  {
+   "id": "R6WfAJn63F24",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6WfAJn63F24"
+  },
+  {
+   "id": "R6bXQ8ncNkXU",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6bXQ8ncNkXU"
+  },
+  {
+   "id": "R5ggQnofXqoF",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5ggQnofXqoF"
+  },
+  {
+   "id": "R5uChHCpi0Ks",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5uChHCpi0Ks"
+  },
+  {
+   "id": "R6ZxvSBhb7O2",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6ZxvSBhb7O2"
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5rSDnE6ABus"
+  },
+  {
+   "id": "R6oKdDiJk6Of",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6oKdDiJk6Of"
+  },
+  {
+   "id": "R63cUd28WbrV",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R63cUd28WbrV"
+  },
+  {
+   "id": "R5fCpHmMBgxE",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5fCpHmMBgxE"
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5v5d14bmQ5a"
+  },
+  {
+   "id": "R6Bwn5y7bcNj",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6Bwn5y7bcNj"
+  },
+  {
+   "id": "R5jvCQsdhSzI",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5jvCQsdhSzI"
+  },
+  {
+   "id": "R5UsSq0VDF35",
+   "title": "Reasoning",
+   "scene": "Final Quiz",
+   "text": [
+    "Ability to think logically",
+    "Problem solving",
+    "Ability to figure things out",
+    "Communicating",
+    "Ability to articulate ideas and thoughts",
+    "Connecting",
+    "Ability to see in everyday routines",
+    "Representation",
+    "Concrete description of mathematical thinking",
+    "Check for Understanding",
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  }
+ ],
+ "quiz": [
+  {
+   "id": "R5p4H43iDOvA",
+   "slide": "R5p4H43iDOvA",
+   "section": "check",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Which of the following is a math process?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Problem solving",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Algebra",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Connections",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Yes, that is correct.  Algebra is a math content area, not a math process.",
+    "incorrect": "I’m sorry.  That answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "R6hG3GPvbMyq",
+   "slide": "R6hG3GPvbMyq",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Very good.  That answer is false.  It is best to work simultaneously on math content and math processes with children.",
+    "incorrect": "I’m sorry.  That answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "R5zLTuv1VIJf",
+   "slide": "R5zLTuv1VIJf",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Very good. That answer is correct. It is important that children encounter problems so they can work toward solving them.",
+    "incorrect": "I’m sorry.  That answer is False.  It is important that children encounter problems so they can work toward solving them."
+   }
+  },
+  {
+   "id": "R6nexFIEpxfk",
+   "slide": "R6nexFIEpxfk",
+   "section": "check",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Early math processes include __________. (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Problem solving",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Communicating",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Connecting",
+     "correct": true
+    },
+    {
+     "id": "c3",
+     "text": "Reasoning",
+     "correct": true
+    },
+    {
+     "id": "c4",
+     "text": "Representation",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Yes, that is correct.  Problem solving, reasoning, communicating and representation are all math processes.",
+    "incorrect": "I’m sorry.  That answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "R5e4IqzUBqFQ",
+   "slide": "R5e4IqzUBqFQ",
+   "section": "check",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Which tool(s) should be encouraged as numerical representations with young children?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Dot cards",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Pips on dice",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Fingers",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct.  Dot cards, pips on dice, and fingers should all be used as mathematical representations with young children.",
+    "incorrect": "I’m sorry.  That answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "slide": "R6HMyxRYce3T",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Math processes focus on how children learn.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R6WfAJn63F24",
+   "slide": "R6WfAJn63F24",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Children’s approaches to learning math include both attitude and engagement.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R6bXQ8ncNkXU",
+   "slide": "R6bXQ8ncNkXU",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Teachers should avoid setting up situations that require children to solve problems.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R5ggQnofXqoF",
+   "slide": "R5ggQnofXqoF",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Providing a commentary on what you observe children doing supports their communication skills.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R5uChHCpi0Ks",
+   "slide": "R5uChHCpi0Ks",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Connecting math to other activities in the classroom is important for developing children’s reasoning skills.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R6ZxvSBhb7O2",
+   "slide": "R6ZxvSBhb7O2",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "When teaching math to young children, it’s best to first focus on math content and then on math processes.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "slide": "R5rSDnE6ABus",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Representation is _________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "best taught in elementary school",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "an abstract description of mathematical thinking",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "a concrete description of mathematical thinking",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R6oKdDiJk6Of",
+   "slide": "R6oKdDiJk6Of",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When children persist in an activity, ___________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "The teacher should validate their efforts.",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "The teacher should leave them alone.",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "The teacher should simplify it.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R63cUd28WbrV",
+   "slide": "R63cUd28WbrV",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Pre-operational children may have trouble __________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "reasoning",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "talking",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "playing",
+     "correct": false
+    },
+    {
+     "id": "c3",
+     "text": "eating",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R5fCpHmMBgxE",
+   "slide": "R5fCpHmMBgxE",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Uses the phrase, “if ….. then,” helps children develop __________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "logic",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "knowledge of shapes",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "counting skills",
+     "correct": false
+    },
+    {
+     "id": "c3",
+     "text": "reading skills",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "slide": "R5v5d14bmQ5a",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Children’s attitude’s towards learning math can be measured how much they __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Take initiative",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Show interest in activities.",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Show enjoyment and pleasure.",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R6Bwn5y7bcNj",
+   "slide": "R6Bwn5y7bcNj",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Which of the following routines is an example of infant routine that can be connected to math?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Eating",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Diapering",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Transitions",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  },
+  {
+   "id": "R5jvCQsdhSzI",
+   "slide": "R5jvCQsdhSzI",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "What form(s) does numerical representation take in the early childhood environment?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Pips on dice and dominos",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Dot cards",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Fingers",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is"
+   }
+  }
+ ],
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ },
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 49,
+   "graphic": 0,
+   "banner": 5,
+   "fragment": 0,
+   "blank": 0,
+   "audio": 35,
+   "video": 0
+  }
+ }
+}

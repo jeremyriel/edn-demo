@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courses | Early Discovery Network</title>
+<meta name="description" content="Search early science and math courses for early childhood teachers.">
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+</head>
+<body data-page="catalog">
+<main id="main">
+  <div class="page-head"><div class="wrap">
+    <h1>Find a course</h1>
+    <p>Search 17 courses across two libraries. Filter by subject, hours, price and format.</p>
+    <form role="search" onsubmit="return false" style="max-width:640px">
+      <label for="search" class="sr-only">Search courses</label>
+      <input id="search" type="search" placeholder="Try ramps, counting, weather or shapes" autocomplete="off">
+    </form>
+  </div></div>
+  <section class="block"><div class="wrap catalog">
+    <aside aria-label="Filters">
+      <fieldset><legend>Discipline</legend>
+        <label class="check"><input type="checkbox" name="d" value="science" checked> Early Science Matters</label>
+        <label class="check"><input type="checkbox" name="d" value="math" checked> Early Math Counts</label>
+      </fieldset>
+      <fieldset><legend>Price</legend>
+        <label class="check"><input type="radio" name="price" value="all" checked> All</label>
+        <label class="check"><input type="radio" name="price" value="free"> Free</label>
+        <label class="check"><input type="radio" name="price" value="sale"> On sale</label>
+      </fieldset>
+      <fieldset><legend>PD hours</legend>
+        <label class="check"><input type="radio" name="hours" value="0" checked> Any</label>
+        <label class="check"><input type="radio" name="hours" value="1"> 1 hour</label>
+        <label class="check"><input type="radio" name="hours" value="2"> 2 hours</label>
+      </fieldset>
+      <fieldset><legend>Format</legend>
+        <label class="check"><input type="checkbox" name="fmt" value="self" checked> Self-paced, no end date</label>
+        <label class="check"><input type="checkbox" name="fmt" value="live"> Facilitated cohort (coming soon)</label>
+      </fieldset>
+      <label for="sort">Sort by</label>
+      <select id="sort"><option value="rel">Best match</option><option value="title">Title</option><option value="price">Price, low to high</option><option value="hours">Hours</option></select>
+    </aside>
+    <div>
+      <p id="resultCount" role="status" aria-live="polite"></p>
+      <div class="grid g3" id="results"></div>
+      <h2 id="bundles" style="margin-top:48px">Bundles</h2>
+      <div class="grid g3" id="bundleGrid"></div>
+      <h2 style="margin-top:48px">Picked for you</h2>
+      <p class="hint">Suggestions use your courses, quiz results and interests. The live site builds them from Moodle activity data.</p>
+      <div class="grid g3" id="recs"></div>
+    </div>
+  </div></section>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+(function () {
+  const qs = new URLSearchParams(location.search);
+  if (qs.get("d")) document.querySelectorAll('input[name=d]').forEach(i => i.checked = i.value === qs.get("d"));
+  const $ = s => document.querySelector(s);
+  function score(c, q) {
+    if (!q) return 1;
+    const hay = (c.title + " " + c.desc + " " + c.topics.join(" ") + " " + c.id).toLowerCase();
+    return q.split(/\s+/).reduce((s, w) => s + (c.title.toLowerCase().includes(w) ? 3 : 0) + (hay.includes(w) ? 1 : 0), 0);
+  }
+  function run() {
+    const q = $("#search").value.trim().toLowerCase();
+    const ds = [...document.querySelectorAll('input[name=d]:checked')].map(i => i.value);
+    const price = document.querySelector('input[name=price]:checked').value;
+    const hours = +document.querySelector('input[name=hours]:checked').value;
+    let list = EDN_COURSES.map(c => [c, score(c, q)]).filter(([c, s]) => s > 0 && ds.includes(c.d)
+      && (price === "all" || (price === "free" && c.price === 0) || (price === "sale" && c.sale))
+      && (!hours || c.hours === hours));
+    const sort = $("#sort").value;
+    list.sort((a, b) => sort === "title" ? a[0].title.localeCompare(b[0].title) : sort === "price" ? (a[0].sale || a[0].price) - (b[0].sale || b[0].price) : sort === "hours" ? b[0].hours - a[0].hours : b[1] - a[1]);
+    $("#results").innerHTML = list.map(([c]) => EDN.card(c)).join("") || "<p>No courses match. Try a broader word or clear a filter.</p>";
+    $("#resultCount").textContent = list.length + (list.length === 1 ? " course found" : " courses found");
+  }
+  document.querySelectorAll("aside input, #sort").forEach(el => el.addEventListener("change", run));
+  $("#search").addEventListener("input", run);
+  $("#bundleGrid").innerHTML = EDN_BUNDLES.map(EDN.bundleCard).join("");
+  /* Simple content-based recommendation: shared topics with courses the learner touched. */
+  const mine = EDN.store.get("enrolled", ["ESM01", "ESM05"]);
+  const topics = new Set(mine.flatMap(id => EDN_COURSES.find(c => c.id === id).topics));
+  const recs = EDN_COURSES.filter(c => !mine.includes(c.id)).map(c => [c, c.topics.filter(t => topics.has(t)).length + (c.d === "math" ? .5 : 0)])
+    .sort((a, b) => b[1] - a[1]).slice(0, 3);
+  $("#recs").innerHTML = recs.map(([c]) => EDN.card(c)).join("");
+  run();
+})();
+</script>
+</body>
+</html>

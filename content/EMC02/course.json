@@ -1,0 +1,2037 @@
+{
+ "code": "EMC02",
+ "title": "Number Sense",
+ "discipline": "math",
+ "brand": "Early Math Counts",
+ "source": {
+  "tool": "Articulate Storyline 360 source",
+  "path": "Number Sense.story"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2024,
+ "license": "All rights reserved",
+ "slides": [
+  {
+   "id": "R6a5301tmjJb",
+   "title": "Attention Please",
+   "scene": "Main",
+   "text": [
+    "Attention, Please",
+    "Before you begin…\nMake sure your sound is ON\rand your volume is UP.",
+    "Attention, Please"
+   ],
+   "notes": [
+    "May I have your attention please.  Before you begin, make sure your sound is ON and your volume is Up."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6LlHm8nmymg.mp3",
+     "captions": [],
+     "orig": "media/R6LlHm8nmymg.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5jO1kafT1fO",
+   "title": "MATH Sponsors",
+   "scene": "Main",
+   "text": [
+    "Math At Home:\rMath Access for Teachers and Home Care Providers\r A Developmentally Appropriate Free Access Online Professional Development Site In Math Literacy For Family Child Care Providers"
+   ],
+   "notes": [
+    "Math at Home is brought to you by a generous donation from the Chicago Mercantile Exchange Group Foundation and support from the University of Illinois at Chicago."
+   ],
+   "images": [
+    {
+     "src": "hd/R6Ri2nt6oGNS.webp",
+     "srcset": "hd/R6Ri2nt6oGNS.webp 1x, hd/R6Ri2nt6oGNS@2x.webp 2x",
+     "width": 1024,
+     "height": 547,
+     "kind": "photo",
+     "orig": "media/R6Ri2nt6oGNS.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5zof2MbvpPS.mp3",
+     "captions": [],
+     "orig": "media/R5zof2MbvpPS.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R61s9KbIdtgS",
+   "title": "Welcome",
+   "scene": "Main",
+   "text": [
+    "Making Sense of \rNumber Sense",
+    "Course # 2\n1-Hour Training"
+   ],
+   "notes": [
+    "Welcome to Math at Home’s early childhood professional development series.  My name is Jennifer Asimow and I will be your facilitator for this program. Making Sense of Number Sense is the second course in an eight-part series designed to support math competencies in teachers of young children.  This course is divided into sections with opportunities for you to review the material and check for understanding. At the end, there is a short quiz.  Once you pass the quiz, you will receive your certificate of completion and you can move on to the next course. Take moment now to get some paper and something to write with as you might want to take notes as you move through the program.  These will also help you complete the quiz at the end."
+   ],
+   "images": [
+    {
+     "src": "hd/R6atraOWP4uo.webp",
+     "srcset": "hd/R6atraOWP4uo.webp 1x, hd/R6atraOWP4uo@2x.webp 2x",
+     "width": 490,
+     "height": 222,
+     "kind": "photo",
+     "orig": "media/R6atraOWP4uo.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6WlvfND1ssA.webp",
+     "srcset": "hd/R6WlvfND1ssA.webp 1x, hd/R6WlvfND1ssA@2x.webp 2x",
+     "width": 626,
+     "height": 330,
+     "kind": "photo",
+     "orig": "media/R6WlvfND1ssA.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6kzMyQ86O1J.webp",
+     "srcset": "hd/R6kzMyQ86O1J.webp 1x, hd/R6kzMyQ86O1J@2x.webp 2x",
+     "width": 288,
+     "height": 312,
+     "kind": "photo",
+     "orig": "media/R6kzMyQ86O1J.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6DgaTeyFzfq.mp3",
+     "captions": [],
+     "orig": "media/R6DgaTeyFzfq.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5WMsWeY10lG",
+   "title": "Definition and Rationale 1",
+   "scene": "Main",
+   "text": [
+    "Definition of\rNumber Sense",
+    "Definition and Rationale",
+    "Number sense is broadly defined as an understanding of number and number operations and the ability to use them for problem solving."
+   ],
+   "notes": [
+    "Number sense refers to an interconnected knowledge of numbers and operations but may be defined differently in different fields of study.  For our purposes, we will use the National Council of Teachers of Mathematics to define Number Sense as an understanding of number and number operations and the ability to use numbers for problem solving. For example number sense includes the meaning of a number, ways of representing numbers, relationships among numbers, and the relative magnitude of numbers. In addition to these skills is the flexibility of thought required to use number sense in a variety of situations for a variety of purposes."
+   ],
+   "images": [
+    {
+     "src": "hd/R5ZD6v6vTfgu.webp",
+     "srcset": "hd/R5ZD6v6vTfgu.webp 1x, hd/R5ZD6v6vTfgu@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R5ZD6v6vTfgu.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6RRnFMyKfue.mp3",
+     "captions": [],
+     "orig": "media/R6RRnFMyKfue.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6OnygIUhdem",
+   "title": "Definition and Rationale 2",
+   "scene": "Main",
+   "text": [
+    "Importance of\rNumber Sense",
+    "Definition and Rationale",
+    "Plus, there is a growing body of research that says that the development of early math skills, such as number sense, is connected to later success in school–not just in math but in other academic areas as well!",
+    "Why Number Sense?\nThe number sense children bring to kindergarten is highly predictive of later achievement in math."
+   ],
+   "notes": [
+    "We have chosen Number Sense as the focus of our second course because the development of strong skills associated with this broad concept is indicative of later mathematical achievement as well as later success in school.  Much of what we will cover in this course is foundational and is used in other mathematical areas.  As you move through the rest of the Math at Home courses, you will see how Number Sense informs other broad mathematical concepts."
+   ],
+   "images": [
+    {
+     "src": "hd/R67d3gUIq35Y.webp",
+     "srcset": "hd/R67d3gUIq35Y.webp 1x, hd/R67d3gUIq35Y@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R67d3gUIq35Y.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R61A5uGajfc9.mp3",
+     "captions": [],
+     "orig": "media/R61A5uGajfc9.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6L01EUvqjLn",
+   "title": "Learning Outcomes",
+   "scene": "Main",
+   "text": [
+    "Upon completion of this course, participants should be able to:\n1. Define number sense.\n2. Identify the 5 counting principles.\n3. Discern between number labels and counting skills.\n4. Plan for supporting number sense in the classroom.\n5. Assess children’s number sense."
+   ],
+   "notes": [
+    "Once you have completed Course #2 – Making Sense of Number Sense, you will be able to do the following.\nDefine number sense\nIdentify the 5 counting principles\nDiscern between number labels and counting skills\nPlan for supporting number sense in your classroom\nAnd Assess children’s number sense.\nAt certain points in this course, you will have an opportunity to Check Your Understandings by answering a few questions based on the content that has been covered.  If you struggle with any of these questions, you can go back over the content as many times as needed until you feel confident that you have met the learning outcomes for this course."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5plzLmMwsIJ.mp3",
+     "captions": [],
+     "orig": "media/R5plzLmMwsIJ.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6TueLW4QHbj",
+   "title": "Overview of Number Sense",
+   "scene": "Main",
+   "text": [
+    "Increase Your Knowledge",
+    "Click the icon for a short video about number sense.  (The video will open in a new browser window.)",
+    "What is Number Sense?\nNumber sense \"describes a cluster of ideas, such as the meaning of a number, ways of representing numbers, relationships among numbers, the relative magnitude of numbers, and skill in working with them.”"
+   ],
+   "notes": [
+    "Here, again you can see another definition of Number Sense.  You may be asking yourself, “Which one is correct?”  The truth is, they all are.  The most important thing to remember is that Number Sense for young children is developmental and will happen in stages.  We don’t expect 3-year-olds to have a fully established number sense, but we do see the beginnings of this when they count, or assign a number as a quantity – even if they are not quite counting correctly, or assigning numbers correctly.  Frequent supported exposure to these early concepts is far more important than accuracy. You can do this throughout the day by providing abundant opportunities for counting, comparing, predicting, and applying number skills to classroom activities.  Click on the icon to watch a short video about Number Sense.  Pay close attention to the narrator’s definition as well as the examples of how to support number sense in your program.\nOnce you have finished watching the video, exit the website and return to this program."
+   ],
+   "images": [
+    {
+     "src": "hd/R5pHZQN6XuLt.webp",
+     "srcset": "hd/R5pHZQN6XuLt.webp 1x, hd/R5pHZQN6XuLt@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R5pHZQN6XuLt.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6fM5ajO981g.mp3",
+     "captions": [],
+     "orig": "media/R6fM5ajO981g.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6oQDp0jdLkS",
+   "title": "Counting Principles 1",
+   "scene": "Main",
+   "text": [
+    "Counting Principles",
+    "Counting Principles",
+    "Counting Principle",
+    "Definition",
+    "One-to-One Correspondence",
+    "One object is matched exactly with one other object."
+   ],
+   "notes": [
+    "Children do not achieve number sense until they are able to follow 5 basic counting principles and count successfully.  The first is one-to-one correspondence.  Children who are able to recognize that each number word is used for  one object, no more and no less, and can match objects correctly, in a one-to-one structure have one-to-one correspondence.. Placing one small block in each space of an egg carton, no more and no less, uses one-to-one correspondence as does putting one sock on each foot and then one foot in each shoe."
+   ],
+   "images": [
+    {
+     "src": "hd/R5ttbKuQUDeL.webp",
+     "srcset": "hd/R5ttbKuQUDeL.webp 1x, hd/R5ttbKuQUDeL@2x.webp 2x",
+     "width": 1024,
+     "height": 576,
+     "kind": "photo",
+     "orig": "media/R5ttbKuQUDeL.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R66LnveZNgdp.mp3",
+     "captions": [],
+     "orig": "media/R66LnveZNgdp.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5qeo03GXddU",
+   "title": "Counting Principles 2",
+   "scene": "Main",
+   "text": [
+    "Counting Principles",
+    "Counting Principles",
+    "Counting Principle",
+    "Definition",
+    "One-to-One Correspondence",
+    "One object is matched exactly with one other object.",
+    "The Stable Order Rule",
+    "Number words are always said in the same order."
+   ],
+   "notes": [
+    "The Stable Order Rule is used when children use their number words consistently in the same order or sequence.  They know that the number words are always used in the same order and it doesn’t make sense to go out of order.  When a child counts 1,2,3,6,5,8 that child has not internalized the Stable Order Rule.  One way to check if the child knows the order of the numbers is to have them start counting from a number other than 1.  If the child begins at 4 but then cannot move to 5 he probably doesn’t .  Don’t be fooled by the child who can count easily, “1,2,3,4,5,6,7,8,9,10” as it is entirely possible that that child has memorized the number words in order but does not have number sense."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6nJF7aWlF98.mp3",
+     "captions": [],
+     "orig": "media/R6nJF7aWlF98.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5jTc5gnUcLp",
+   "title": "Counting Principles 3",
+   "scene": "Main",
+   "text": [
+    "Counting Principles",
+    "Counting Principles",
+    "Counting Principle",
+    "Definition",
+    "One-to-One Correspondence",
+    "One object is matched exactly with one other object.",
+    "The Stable Order Rule",
+    "Number words are always said in the same order.",
+    "The Cardinality Rule",
+    "When counting, the final number word said is the quantity of objects."
+   ],
+   "notes": [
+    "When children apply the Cardinality Rule they know that the final number word said when counting is the total number in the set.  That means if the child counts 3 items, “one, two, three” the last number that is said is the quantity."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6hQduazyciN.mp3",
+     "captions": [],
+     "orig": "media/R6hQduazyciN.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5pGUldaVNi0",
+   "title": "Counting Principles 4",
+   "scene": "Main",
+   "text": [
+    "Counting Principles",
+    "Counting Principles",
+    "Counting Principle",
+    "Definition",
+    "One-to-One Correspondence",
+    "One object is matched exactly with one other object.",
+    "The Stable Order Rule",
+    "Number words are always said in the same order.",
+    "The Cardinality Rule",
+    "When counting, the final number word said is the quantity of objects.",
+    "The Abstraction Rule",
+    "Objects that are not a part of the group are not counted in the group."
+   ],
+   "notes": [
+    "The Abstraction Rule says that objects that are not the same cannot be counted in the same group. So, if you were to ask a child how many “boys” are there in our group, that child knows that he cannot include “girls” in his counting.  The Abstraction Rule is further complicated when we ask children to consider more than one aspect of a problem at a time.  The egocentric child struggles with this and will focus on the most obvious part of the question.  If you were to ask a child, “How many big, red blocks” there are in a group, the child may only be able to count the “big” blocks, or the “red” blocks but not both at the same time.  Be sure to practice this with simple directions that describe only one attribute at a time. The Abstraction Rule also allows that if dissimilar objects are placed together as a group with a shared identity, the child knows to count them as a part of the group.  For example, if you have a collection of farm animals such as chickens, cows, and goats, and you ask a child, “How many animals are there?” the child will group all of the animals into one group and count them as such."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R64isQf22gaM.mp3",
+     "captions": [],
+     "orig": "media/R64isQf22gaM.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6r4LYWa4ZLH",
+   "title": "Counting Principles 5",
+   "scene": "Main",
+   "text": [
+    "Counting Principles",
+    "Counting Principles",
+    "Counting Principle",
+    "Definition",
+    "One-to-One Correspondence",
+    "One object is matched exactly with one other object.",
+    "The Stable Order Rule",
+    "Number words are always said in the same order.",
+    "The Cardinality Rule",
+    "When counting, the final number word said is the quantity of objects.",
+    "The Abstraction Rule",
+    "Objects that are not a part of the group are not counted in the group.",
+    "The Order Irrelevant Rule",
+    "Objects can be counted in any order as long as each object is only counted once."
+   ],
+   "notes": [
+    "The Order Irrelevant Principle allows that items can be counted in any order as long as each object is only counted once.  It is irrelevant if a child goes right to left, up to down, or around in a circle when she counts as long as she only counts each item once.  Children who use a system such as moving items as they are counted, or checking them off, are ensuring that they are applying the Order Irrelevant Rule."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6SwcVc90ovo.mp3",
+     "captions": [],
+     "orig": "media/R6SwcVc90ovo.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5pHIEKwRS2V",
+   "title": "Let’s Visit a Classroom",
+   "scene": "Main",
+   "text": [],
+   "notes": [
+    "Setting the table is one way children can practice one-to-one correspondence.  Take a look at each of these videos and watch how both children set the table.  See how the first child places the items in a haphazard fashion and how the second child systematically places each item at each place.  Which child has achieved one-to-one correspondence?"
+   ],
+   "images": [
+    {
+     "src": "hd/R5zrzBgaZBED.webp",
+     "srcset": "hd/R5zrzBgaZBED.webp 1x, hd/R5zrzBgaZBED@2x.webp 2x",
+     "width": 1024,
+     "height": 577,
+     "kind": "photo",
+     "orig": "media/R5zrzBgaZBED.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6AkDwbzCTlr.webp",
+     "srcset": "hd/R6AkDwbzCTlr.webp 1x, hd/R6AkDwbzCTlr@2x.webp 2x",
+     "width": 1024,
+     "height": 577,
+     "kind": "photo",
+     "orig": "media/R6AkDwbzCTlr.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6kvzpHhz433.mp3",
+     "captions": [],
+     "orig": "media/R6kvzpHhz433.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5Wdj9TWRXq0",
+   "title": "Check for Understanding 1",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "What is the Cardinality Rule?"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5ky6NQxiQQJ.mp3",
+     "captions": [],
+     "orig": "media/R5ky6NQxiQQJ.mp3"
+    },
+    {
+     "src": "hd/R62iLhaDP3ll.mp3",
+     "captions": [],
+     "orig": "media/R62iLhaDP3ll.wav"
+    },
+    {
+     "src": "hd/R6N6oyffSjnI.mp3",
+     "captions": [],
+     "orig": "media/R6N6oyffSjnI.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5Wdj9TWRXq0"
+  },
+  {
+   "id": "R5yL9NyQ8XLC",
+   "title": "Check for Understanding 2",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "What is the Stable Order Rule?"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6im1hHzD5Rc.mp3",
+     "captions": [],
+     "orig": "media/R6im1hHzD5Rc.mp3"
+    },
+    {
+     "src": "hd/R5kzUH4Clhe7.mp3",
+     "captions": [],
+     "orig": "media/R5kzUH4Clhe7.wav"
+    },
+    {
+     "src": "hd/R5aOXVNlJkAT.mp3",
+     "captions": [],
+     "orig": "media/R5aOXVNlJkAT.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5yL9NyQ8XLC"
+  },
+  {
+   "id": "R5mk7LivuA2B",
+   "title": "Check for Understanding 3",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "Setting the table by placing one plate at each chair is an example of"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6IORjgBhTkP.mp3",
+     "captions": [],
+     "orig": "media/R6IORjgBhTkP.mp3"
+    },
+    {
+     "src": "hd/R6dPwtK6aAee.mp3",
+     "captions": [],
+     "orig": "media/R6dPwtK6aAee.wav"
+    },
+    {
+     "src": "hd/R6mfu4v8kvlX.mp3",
+     "captions": [],
+     "orig": "media/R6mfu4v8kvlX.mp3"
+    }
+   ],
+   "video": [],
+   "question": "R5mk7LivuA2B"
+  },
+  {
+   "id": "R65yfpZPdIaN",
+   "title": "Development of Number Sense 1",
+   "scene": "Main",
+   "text": [
+    "Development of Number Sense",
+    "The Development of \rNumber Sense Skills",
+    "Between the ages of 2 to 3 years, children can",
+    "At age 4,\rchildren can:",
+    "At age 5,\rchildren can:",
+    "Count orally the numbers 1 to 10\nCount 1 to 6 items, especially if the items are organized\nSubitize groups of objects, 1 to 5",
+    "Source: National Research Council, 2009"
+   ],
+   "notes": [
+    "The skill of counting happens in stages for young children.  Even though infants and young toddlers are exposed to number and quantity, it is not until the later toddler years when we begin to see counting as a developing skill.  There is a difference between the skill of counting orally and the skill of assigning numbers in order to objects.\nSubitizing is the ability to look at a group of objects for a very short time, and being able to tell how many are in the group without counting each object.  It is like taking a mental snapshot of a quantity and recognizing the quantity .  We do this when we toss a pair of dice, or see a dozen eggs.  We know instinctively what 5 on a die looks like without needing to count the pips."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6IaPffVqDNB.mp3",
+     "captions": [],
+     "orig": "media/R6IaPffVqDNB.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5jMC4X2OPcB",
+   "title": "Development of Number Sense 2",
+   "scene": "Main",
+   "text": [
+    "Development of Number Sense",
+    "The Development of \rNumber Sense Skills",
+    "Count orally the numbers 1 to 10\nCount 1 to 6 items, especially if the items are organized\nSubitize groups of objects, 1 to 5",
+    "Count orally from 1 to 39\nCount 1 to 15 items, especially if the items are organized\nCompose and decompose numbers (6 to 10) and connect those numbers to fingers on their hands",
+    "Between the ages of 2 to 3 years, children can",
+    "At age 4,\rchildren can:",
+    "At age 5,\rchildren can:",
+    "Source: National Research Council, 2009"
+   ],
+   "notes": [
+    "When children compose and decompose number they use the fingers on both hands to put numbers together and then take them apart again.  If you were to ask a child to make 7 with their fingers, he may hold up 5 fingers on one hand and 2 fingers on the other. He may also hold up 3 fingers on one hand and 4 on the other.  Both of these groupings create 7 and they are both correct.  You can also ask children to decompose number by asking them to take their 7 fingers and take away 4 fingers.  That will leave 3 fingers that may be represented by 3 fingers on one hand or 2 on 1 and 1 on the other."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6V3C4o5IEuS.mp3",
+     "captions": [],
+     "orig": "media/R6V3C4o5IEuS.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6LeqkWxj6t7",
+   "title": "Development of Number Sense 3",
+   "scene": "Main",
+   "text": [
+    "Development of Number Sense",
+    "The Development of \rNumber Sense Skills",
+    "Count orally from 1 to 100, by 10s or 1s\nCount 25 items in a row\nRecognize the teen numbers (11 to 19) as sums that include 10 (e.g., 10 + 7 = 17)",
+    "Count orally the numbers 1 to 10\nCount 1 to 6 items, especially if the items are organized\nSubitize groups of objects, 1 to 5",
+    "Between the ages of 2 to 3 years, children can",
+    "Count orally from 1 to 39\nCount 1 to 15 items, especially if the items are organized\nCompose and decompose numbers (6 to 10) and connect those numbers to fingers on their hands",
+    "At age 4,\rchildren can:",
+    "At age 5,\rchildren can:",
+    "Source: National Research Council, 2009"
+   ],
+   "notes": [
+    "By the time children are in kindergarten, they are able to count easily by 1s and 10s and may be able to add and subtract numbers with single digits.  They may also be able to compose and decompose numbers that using the number 10."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6VYNGL1HfWH.mp3",
+     "captions": [],
+     "orig": "media/R6VYNGL1HfWH.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5fYIGTDK8Ms",
+   "title": "Development of Number Sense",
+   "scene": "Main",
+   "text": [
+    "Infants and Toddlers",
+    "The earliest signs of number sense appear as:\nIdeas about concepts like some, none, and more\nEarly understandings of quantity (e.g., a lot, a little)\nImpressions of size differences (e.g., small and big)"
+   ],
+   "notes": [
+    "One of the earliest signs that infants understand quantity can be observed when they eat.  They will indicate they want “more” in a variety of ways.  This idea is then supported and expanded upon when the caregiver provides language to the interaction, “Oh, do you want more milk?” or “Are you all done?” Even very young infants are developing an understanding that there is “some” and “none”.\nWatch the short video and see how this baby indicates that he wants his friend to come back.  He sees that he is there and then he is gone.  Even with people, babies know when someone is there and then they are gone. Just like cereal in a bowl, his friend is there some and then there is none.  These early understandings of there and gone are directly related to the development of number sense."
+   ],
+   "images": [
+    {
+     "src": "hd/R5qXTLUAnWKS.webp",
+     "srcset": "hd/R5qXTLUAnWKS.webp 1x, hd/R5qXTLUAnWKS@2x.webp 2x",
+     "width": 1024,
+     "height": 576,
+     "kind": "photo",
+     "orig": "media/R5qXTLUAnWKS.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6ASvZr1gfB0.mp3",
+     "captions": [],
+     "orig": "media/R6ASvZr1gfB0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6HVV7qMfgbO",
+   "title": "Show and Tell",
+   "scene": "Main",
+   "text": [
+    "Click the icon for a related video.  (The video will open in a new browser window.)\nPay close attention to the way that the child compares quantity.",
+    "The Big Ideas\nYoung children are fooled by appearances.\nComparing sets is possible when the sets are distinctly different.\nQuantity is an attribute of a collection of objects.",
+    "Show and Tell: Quantity and Comparison"
+   ],
+   "notes": [
+    "During the toddler and preschool years, opportunities to compare quantity are abundant in the early childhood classroom.  Since young children are very interested in their own experiences and have their own notions of fairness, they will compare what they have against what other children have.  They may become worried when another child has “more” toys and try to figure out ways to make the amounts more equal.  Teachers can support children with mathematical development by further examining the quantities, counting them out, and splitting them evenly.\nThis short video shows a young child comparing quantity.  Watch how his thinking changes as the teacher asks scaffolding questions.  Piaget’s tests of Conservation ask children to make judgments about two sets of objects.  When the size of the objects looks the same, the child will report that they are the same, even if counting the objects reveals that this is not true. When you take away the one-to-one match positions of the items, they are no longer able to ascertain that the sameness exists because it no longer looks like it does.\nOnce you have finished watching the video, exit out of the website and return to this program."
+   ],
+   "images": [
+    {
+     "src": "hd/R6NrkswBDCUO.webp",
+     "srcset": "hd/R6NrkswBDCUO.webp 1x, hd/R6NrkswBDCUO@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6NrkswBDCUO.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6YFBOZigP50.mp3",
+     "captions": [],
+     "orig": "media/R6YFBOZigP50.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "slide:R6HVV7qMfgbO",
+     "label": "My thoughts about show and tell",
+     "anchor": null,
+     "starter": "My thoughts about show and tell: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "R6XrwEYwWP6A",
+   "title": "Check for Understanding 4",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "Young children believe that quantities that look the same are the same."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5V9fr9p6auT.mp3",
+     "captions": [],
+     "orig": "media/R5V9fr9p6auT.mp3"
+    },
+    {
+     "src": "hd/R5p9wXn7TVTo.mp3",
+     "captions": [],
+     "orig": "media/R5p9wXn7TVTo.wav"
+    },
+    {
+     "src": "hd/R6X36Hq9rVUY.mp3",
+     "captions": [],
+     "orig": "media/R6X36Hq9rVUY.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6XrwEYwWP6A"
+  },
+  {
+   "id": "R5keWwmQKVwD",
+   "title": "Check for Understanding 5",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "Knowing the number words is not the same as understanding number."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5xXB8csJ0qV.mp3",
+     "captions": [],
+     "orig": "media/R5xXB8csJ0qV.mp3"
+    },
+    {
+     "src": "hd/R5mIGmheU1GY.mp3",
+     "captions": [],
+     "orig": "media/R5mIGmheU1GY.wav"
+    },
+    {
+     "src": "hd/R5YkyMBo13NG.mp3",
+     "captions": [],
+     "orig": "media/R5YkyMBo13NG.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5keWwmQKVwD"
+  },
+  {
+   "id": "R5Y3mEgIahdb",
+   "title": "Check for Understanding 6",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "It is unnecessary for teachers to use math vocabulary when talking about quantity, as young children already know those words."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6RVjuJCJqBA.mp3",
+     "captions": [],
+     "orig": "media/R6RVjuJCJqBA.mp3"
+    },
+    {
+     "src": "hd/R6HC1pmxkomG.mp3",
+     "captions": [],
+     "orig": "media/R6HC1pmxkomG.wav"
+    },
+    {
+     "src": "hd/R6C3a4BkAzq2.mp3",
+     "captions": [],
+     "orig": "media/R6C3a4BkAzq2.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5Y3mEgIahdb"
+  },
+  {
+   "id": "R6eaw9MfHrEj",
+   "title": "Math at Home Blog",
+   "scene": "Main",
+   "text": [
+    "Visit the Math at Home Blog",
+    "Get in on the Discussion",
+    "Search the blog for a discussion about Number Sense.\nGet in on the discussion by responding to the blog post.",
+    "Click the icon to visit the Math at Home blog.\r(The blog will open in a new browser window.)"
+   ],
+   "notes": [
+    "On the Internet, you can find wonderful resources to help support your work.  Opportunities for teachers to talk to teachers is a one way to explore ideas and get feedback. Math at Home also hosts a blog that focuses on math and young children.   Click on the link to visit the Math at Home blog.  In the search box, type in one of the concepts we have explored in this course.  You can choose “Number Sense” or “Counting”.  You might try “adding” or “One-to-One Correspondence”.  Scroll through the blog posts and choose one that speaks to you.  Read through the conversation and add a question or a response.  You can subscribe to the Math Blog at the bottom of the page. Once you have finished, exit out of the website and return to this course."
+   ],
+   "images": [
+    {
+     "src": "hd/R6p4Dld7UkQ9.webp",
+     "srcset": "hd/R6p4Dld7UkQ9.webp 1x, hd/R6p4Dld7UkQ9@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6p4Dld7UkQ9.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5vSnidYe1ny.mp3",
+     "captions": [],
+     "orig": "media/R5vSnidYe1ny.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6YglhN5PHWH",
+   "title": "Let’s Hear From a Teacher",
+   "scene": "Main",
+   "text": [
+    "In what ways might we see emerging Number Sense in the early childhood classroom?\nWhat is the best way to support young children as they develop Number Sense?\nHow does strong Number Sense support other mathematical competencies?",
+    "Questions for a Teacher"
+   ],
+   "notes": [],
+   "images": [
+    {
+     "src": "hd/R6gFK88eGcSO.webp",
+     "srcset": "hd/R6gFK88eGcSO.webp 1x, hd/R6gFK88eGcSO@2x.webp 2x",
+     "width": 516,
+     "height": 290,
+     "kind": "photo",
+     "orig": "media/R6gFK88eGcSO.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R61SyrizDroQ.mp3",
+     "captions": [],
+     "orig": "media/R61SyrizDroQ.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6bd9bKC4SYe",
+   "title": "Simple Computation",
+   "scene": "Main",
+   "text": [
+    "Strategies that children use for simple computation:\nCounting On\nTake Away"
+   ],
+   "notes": [
+    "Simple computation begins once children have a solid grasp on counting and a secure sense of number.  Joining and separating groups and understanding part-whole relationships is the foundation of simple computation.  It is wise to start small, playing with 1s and 2s providing opportunities for children to think about addition.  If 2 children want the same toy, you may want to say, “There is only 1 truck, but there are 2 of you.  How many more trucks do we need if you both want one?”\nWhen children begin putting two numbers together in order to add them, one strategy that works well is “counting on.  It is is a system that asks children to begin with the first number and then “count on” to add the second number.  This begins with children counting out the first number one by one and then continuing by counting out the next number.  For example, if there are 3 apples in one basket and 4 apples in the other basket the child may count, “one, two, three,” in the first basket, and then move over to the other basket and count,” four, five, six, seven.” Older children will begin with the “3” from the first basket and simply count on by saying, “four, five, six, seven.” Remember, the being able to look at the 3 apples in the basket and know that there are 3, without counting is called subitizing.\nCounting back is much more difficult since it is not as natural for children to count backward.  However, using items to decompose number allows children to “take away” items.  This strategy works very well with concrete objects that are easily seen and manipulated."
+   ],
+   "images": [
+    {
+     "src": "hd/R5ispJWe3EqW.webp",
+     "srcset": "hd/R5ispJWe3EqW.webp 1x, hd/R5ispJWe3EqW@2x.webp 2x",
+     "width": 524,
+     "height": 600,
+     "kind": "photo",
+     "orig": "media/R5ispJWe3EqW.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R5xWZpr9MYJS.webp",
+     "srcset": "hd/R5xWZpr9MYJS.webp 1x, hd/R5xWZpr9MYJS@2x.webp 2x",
+     "width": 570,
+     "height": 496,
+     "kind": "photo",
+     "orig": "media/R5xWZpr9MYJS.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6ecXS3Dq04b.mp3",
+     "captions": [],
+     "orig": "media/R6ecXS3Dq04b.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R64UQOfgUEyO",
+   "title": "In The Classroom",
+   "scene": "Main",
+   "text": [
+    "In the Classroom",
+    "In the Classroom",
+    "Play lots of games that include number sense skills such as:\nSubitizing\nCounting on\nGrouping\nMatching",
+    "Ways of supporting emerging number sense in young children:\nProvide ample opportunities for counting throughout the day.\nMake your classroom “number rich” by placing numbers around your classroom in meaningful and strategic ways."
+   ],
+   "notes": [
+    "Just as the early childhood teacher considers a multitude of ways to incorporate language and literacy opportunities into the classroom, so too must she consider foundational mathematics experiences.  Preparing a “math-rich” environment will set the stage for math exploration in meaningful and organic ways. Ensuring that there are numbers everywhere, just as there are letters, is one small way to begin.  Find ways to encourage children to count, sort, group, and compose and decompose number, throughout the day as they go about their play as well as during the more structured times. Play games with spinners and dice, line up by number, count off, sort the toys, and vote whenever opportunities arise.\nChildren are natural investigators.  They begin their exploration of mathematics with a internal desire to discover the world around them. They are curious, creative, and inquisitive risk-takers who use mathematics as a way to understand themselves, others, and their environment. Early opportunities for math exploration matter.\nLater, in grade school, what children are ready to learn in mathematics depends largely on their previous opportunities. In general, children learn by constructing knowledge and building on prior knowledge. Mathematical concepts build on one another, so that strong and frequent exposure will strengthen later math learning and early misunderstandings will impede further learning. You play a key role in ensuring that the children in your care receive the best early math experiences possible."
+   ],
+   "images": [
+    {
+     "src": "hd/R5czcjufplh3.webp",
+     "srcset": "hd/R5czcjufplh3.webp 1x, hd/R5czcjufplh3@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R5czcjufplh3.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5gdU80BGeyx.mp3",
+     "captions": [],
+     "orig": "media/R5gdU80BGeyx.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5sKQNseATB0",
+   "title": "Find Lesson Plans",
+   "scene": "Main",
+   "text": [
+    "Click the icon to go to the Math at Home site, and find a lesson that supports Number Sense.  (The site will open in a new browser window.)",
+    "Find a MATH Lesson",
+    "After reviewing the lesson, please submit a few comments about the lesson in the “Comments” section of the lesson."
+   ],
+   "notes": [],
+   "images": [
+    {
+     "src": "hd/R6SaFlkBarsj.webp",
+     "srcset": "hd/R6SaFlkBarsj.webp 1x, hd/R6SaFlkBarsj@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6SaFlkBarsj.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6VEcueyascB.mp3",
+     "captions": [],
+     "orig": "media/R6VEcueyascB.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6eQY4JJ6few",
+   "title": "Quiz Introduction",
+   "scene": "Quiz",
+   "text": [
+    "Final Quiz",
+    "You have just about completed this course.  There are just a few tasks left to do:\nComplete the quiz (20 questions, coming up next).\nComplete the course evaluation.\nView your certificate.",
+    "Final Quiz"
+   ],
+   "notes": [
+    "Congratulations.  You have almost completed this course. In order to receive your certificate you will need to complete the final quiz.  The final quiz consists of questions related to the topics discussed in this course.  When you finish the quiz, complete the course evaluation  We hope you have enjoyed this course about Number Sense."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6nR5GbksNFx.mp3",
+     "captions": [],
+     "orig": "media/R6nR5GbksNFx.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5aEqP8dhUGA",
+   "title": "Final Quiz",
+   "scene": "Quiz",
+   "text": [],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R5qwbomYrLit",
+   "title": "Results",
+   "scene": "Quiz",
+   "text": [
+    "Quiz Results",
+    "Thank you.  We hope that you have enjoyed Making Sense of Number Sense.\nPlease return to the main course page."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6HMyxRYce3T"
+  },
+  {
+   "id": "R6WfAJn63F24",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6WfAJn63F24"
+  },
+  {
+   "id": "R6FFBstzFPrM",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6FFBstzFPrM"
+  },
+  {
+   "id": "R6bSA8YvHRMP",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6bSA8YvHRMP"
+  },
+  {
+   "id": "R6FtXzO71iY5",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6FtXzO71iY5"
+  },
+  {
+   "id": "R687H2QUAGDe",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R687H2QUAGDe"
+  },
+  {
+   "id": "R5rQT49vfNUm",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5rQT49vfNUm"
+  },
+  {
+   "id": "R6FY8f7kHIJ0",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6FY8f7kHIJ0"
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5rSDnE6ABus"
+  },
+  {
+   "id": "R6Y6Z6xFQGoa",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6Y6Z6xFQGoa"
+  },
+  {
+   "id": "R6VNcLK0fEiZ",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6VNcLK0fEiZ"
+  },
+  {
+   "id": "R5wuYjwy81aQ",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5wuYjwy81aQ"
+  },
+  {
+   "id": "R5xWg3dlhj7T",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5xWg3dlhj7T"
+  },
+  {
+   "id": "R6iiEBvGjfdI",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6iiEBvGjfdI"
+  },
+  {
+   "id": "R5kIvSwnnm4A",
+   "title": "Final Quiz",
+   "scene": "Final Quiz",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5kIvSwnnm4A"
+  },
+  {
+   "id": "R6oWWJSJcWLq",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6oWWJSJcWLq"
+  },
+  {
+   "id": "R6o8Oscp5cq3",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6o8Oscp5cq3"
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5v5d14bmQ5a"
+  },
+  {
+   "id": "R5xYhLc2kfq0",
+   "title": "Check for Understanidng",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5xYhLc2kfq0"
+  },
+  {
+   "id": "R5VHr13CHfHD",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5VHr13CHfHD"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "R5Wdj9TWRXq0",
+   "slide": "R5Wdj9TWRXq0",
+   "section": "check",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "What is the Cardinality Rule?",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "The last number said when counting is the number or quantity of objects.",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Cardinal numbers are used in a certain order in counting.",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "The first number said when counting is the number or quantity of objects.",
+     "correct": false
+    },
+    {
+     "id": "c3",
+     "text": "The order of cardinal numbers can change in counting.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Excellent.  The Cardinality Rule is very important since it ensures that children are understanding that numbers are connected to quantity and answer the question, “How many?”",
+    "incorrect": "That answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "R5yL9NyQ8XLC",
+   "slide": "R5yL9NyQ8XLC",
+   "section": "check",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Numbers are said in the same order in counting.",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Objects should be placed in some sort of order for children to counted.",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "As long as objects are counted in the order they appear, children will count them correctly.",
+     "correct": false
+    },
+    {
+     "id": "c3",
+     "text": "The order of numbers can change in counting.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Excellent.  The Stable Order Rule says that number words are always counted in the same order or sequence .",
+    "incorrect": "That answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "R5mk7LivuA2B",
+   "slide": "R5mk7LivuA2B",
+   "section": "check",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "The Stable Order Rule",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "The Abstraction Rule",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "One-to-One Correspondence",
+     "correct": true
+    },
+    {
+     "id": "c3",
+     "text": "The Order Irrelevant Principle",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Excellent.  Matching objects in a one-to-one structure is called “One-to-One Correspondence.”",
+    "incorrect": "That answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "R6XrwEYwWP6A",
+   "slide": "R6XrwEYwWP6A",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Correct!  Young children are often fooled by appearances.  Quantities that look the same even when they are not may be seen as the same.  Even when young children count the items and discover the quantities are different, they may hold on to their own idea that they are the same.",
+    "incorrect": "That answer is incorrect.  Young children do believe that what looks the same IS the same."
+   }
+  },
+  {
+   "id": "R5keWwmQKVwD",
+   "slide": "R5keWwmQKVwD",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "This one is also true.  Many children know the number words, and may even be able to say them in order, but that is not the same as having number sense.",
+    "incorrect": "That answer is incorrect.  Many children know the number words, and may even be able to say them in order, but that is not the same as having number sense."
+   }
+  },
+  {
+   "id": "R5Y3mEgIahdb",
+   "slide": "R5Y3mEgIahdb",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "This answer is false.  Teachers of young children should use math vocabulary as much as possible to reinforce concepts, establish understanding, and to ensure correct usage.",
+    "incorrect": "That answer is incorrect.  Teachers of young children should use math vocabulary as much as possible to reinforce concepts, establish understanding, and to ensure correct usage."
+   }
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "slide": "R6HMyxRYce3T",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "A strong foundation in number will support the later development of mathematical skills.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6WfAJn63F24",
+   "slide": "R6WfAJn63F24",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Teachers of young children should use math language and vocabulary as frequently as possible.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6FFBstzFPrM",
+   "slide": "R6FFBstzFPrM",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "As long as all items in a group are counted once and only once, it doesn’t matter what order they are counted in.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6bSA8YvHRMP",
+   "slide": "R6bSA8YvHRMP",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "It is important to engage children with ideas about number that are interesting to them.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6FtXzO71iY5",
+   "slide": "R6FtXzO71iY5",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Children have an easier time counting objects if the objects are organized clearly.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R687H2QUAGDe",
+   "slide": "R687H2QUAGDe",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Young children do not need to have a strong grasp of number in order to study geometry in later years.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R5rQT49vfNUm",
+   "slide": "R5rQT49vfNUm",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Children count objects long before they simply count aloud.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R6FY8f7kHIJ0",
+   "slide": "R6FY8f7kHIJ0",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "When counting, it is easier for young children to “take away” than to “count on” because counting backward is more natural to them.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "slide": "R5rSDnE6ABus",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Matching items in a one-to-one structure is called ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "The Cardinality Rule",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "The Abstraction Rule",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "The Order Irrelevant Rule",
+     "correct": false
+    },
+    {
+     "id": "c3",
+     "text": "One-to-One Correspondence",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is One-to-One Correspondence."
+   }
+  },
+  {
+   "id": "R6Y6Z6xFQGoa",
+   "slide": "R6Y6Z6xFQGoa",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When a child counts, “1,2,3,4,5” in a group and knows that the last number said is the quantity, he or she is exhibiting the ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "The Abstraction Rule",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "The Order Irrelevant Rule",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "The Cardinality Rule",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is The Cardinality Rule."
+   }
+  },
+  {
+   "id": "R6VNcLK0fEiZ",
+   "slide": "R6VNcLK0fEiZ",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When a child is subitizing, he or she is ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "subtracting one number from another",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "composing number from two other numbers",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "taking a mental snapshot of a quantity and knowing how many there are without counting.",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is taking a mental snapshot of a quantity and knowing how many there are without counting."
+   }
+  },
+  {
+   "id": "R5wuYjwy81aQ",
+   "slide": "R5wuYjwy81aQ",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When children decompose a number, they are ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "adding",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "subtracting",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "multiplying",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is subtracting."
+   }
+  },
+  {
+   "id": "R5xWg3dlhj7T",
+   "slide": "R5xWg3dlhj7T",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When a child is “counting on,” he or she is ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "adding",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "subtracting",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "multiplying",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is adding."
+   }
+  },
+  {
+   "id": "R6iiEBvGjfdI",
+   "slide": "R6iiEBvGjfdI",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When a young child counts, “1, 2, 3, 5, 8”,” he or she has not internalized the ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Cardinality Rule",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "Abstraction Rule",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Order Irrelevant Rule",
+     "correct": false
+    },
+    {
+     "id": "c3",
+     "text": "Stable Order Rule",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is Stable Order Rule."
+   }
+  },
+  {
+   "id": "R5kIvSwnnm4A",
+   "slide": "R5kIvSwnnm4A",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When a child rolls the following die and knows that it means “6” without counting the pips, he or she is ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "guessing",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "subitizing",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "estimating",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is subitizing."
+   }
+  },
+  {
+   "id": "R6oWWJSJcWLq",
+   "slide": "R6oWWJSJcWLq",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When children have difficulty comparing quantities, it is most likely because they ____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "has not developed the concepts of “more” and “less”",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "are confused by the appearances of the objects",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "prefers smaller quantities of objects",
+     "correct": false
+    },
+    {
+     "id": "c3",
+     "text": "prefers larger quantities of objects",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is: are confused by the appearances of the objects."
+   }
+  },
+  {
+   "id": "R6o8Oscp5cq3",
+   "slide": "R6o8Oscp5cq3",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When teaching early number concepts, teachers should _____________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "begin with complicated concepts and break them down",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "begin with simple concepts and build them up",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "work with abstract number concepts",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is begin with simple concepts and build them up."
+   }
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "slide": "R5v5d14bmQ5a",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "What is number sense?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "The memorization of number labels",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "An understanding of number and number relations",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "The ability to use number relations for problem solving",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are An understanding of number and number relations and The ability to use number relations for problem solving."
+   }
+  },
+  {
+   "id": "R5xYhLc2kfq0",
+   "slide": "R5xYhLc2kfq0",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Early number sense includes ______________. (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "counting",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "comparing quantity",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "composing number",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are counting, comparing quantity,and composing number."
+   }
+  },
+  {
+   "id": "R5VHr13CHfHD",
+   "slide": "R5VHr13CHfHD",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Playing games with spinners, dice, and opportunities to count will support early _______.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "number sense",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "counting skills",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "number awareness",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are number sense, counting skills, and number awareness."
+   }
+  }
+ ],
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ },
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 48,
+   "graphic": 0,
+   "banner": 8,
+   "fragment": 0,
+   "blank": 0,
+   "audio": 42,
+   "video": 0
+  }
+ }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Early Discovery Network | Early STEM professional learning</title>
+<meta name="description" content="Playful, self-paced early science and math courses for early childhood teachers. Earn Gateways and ISBE professional development hours.">
+<meta name="theme-color" content="#2f7d32">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+</head>
+<body data-page="home">
+<main id="main">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Early STEM professional learning</span>
+        <h1 id="heroTitle" data-i18n="hero.title">Big ideas for little scientists and mathematicians</h1>
+        <p class="lead" data-i18n="hero.lead">Playful courses for early childhood teachers. Earn Gateways and ISBE hours at your own pace.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="catalog.html" data-i18n="hero.cta1">Explore courses</a>
+          <button class="btn btn-ghost" type="button" onclick="EDN.startTour()" data-i18n="hero.cta2">Take the tour</button>
+        </div>
+        <div class="badge-row" style="margin-top:22px">
+          <span class="tag">17 courses</span><span class="tag">2 free starters</span><span class="tag">Works on any phone</span><span class="tag">PDF certificates</span>
+        </div>
+      </div>
+      <svg class="hero-art" viewBox="0 0 520 440" role="img" aria-labelledby="artT">
+        <title id="artT">Animated scene with a sun, a growing sprout, number blocks, a kite and floating bubbles</title>
+        <circle cx="420" cy="80" r="46" fill="var(--accent)" class="float"/>
+        <g class="spin" style="transform-origin:420px 80px"><path d="M420 14 v-10 M420 156 v-10 M354 80 h-10 M496 80 h-10 M373 33 l-7 -7 M467 127 l7 7 M373 127 l-7 7 M467 33 l7 -7" stroke="var(--accent)" stroke-width="6" stroke-linecap="round"/></g>
+        <path d="M0 360 C120 320 220 340 300 360 S460 390 520 350 V440 H0Z" fill="var(--primary)" opacity=".9"/>
+        <path d="M0 390 C140 360 260 380 360 396 S480 410 520 392 V440 H0Z" fill="var(--ink)" opacity=".15"/>
+        <g class="grow"><path d="M140 360 V250" stroke="var(--primary)" stroke-width="10" stroke-linecap="round"/>
+          <path d="M140 280 C100 280 84 250 88 220 C122 220 140 246 140 280Z" fill="var(--primary)"/>
+          <path d="M140 262 C180 262 200 232 196 200 C160 200 140 228 140 262Z" fill="var(--primary)" opacity=".75"/></g>
+        <g class="float d2"><rect x="250" y="280" width="64" height="64" rx="12" fill="var(--secondary)"/><text x="282" y="324" text-anchor="middle" font-size="36" font-weight="800" fill="#fff" font-family="var(--hf)">3</text></g>
+        <g class="float d3"><rect x="322" y="250" width="56" height="56" rx="12" fill="var(--sky)"/><text x="350" y="289" text-anchor="middle" font-size="30" font-weight="800" fill="#fff" font-family="var(--hf)">+</text></g>
+        <g class="float"><rect x="290" y="208" width="48" height="48" rx="10" fill="var(--accent)" transform="rotate(10 314 232)"/></g>
+        <g class="float d2"><path d="M220 60 L256 100 L220 140 L184 100Z" fill="var(--secondary)"/><path d="M220 60 L256 100 L220 100Z" fill="var(--accent)"/>
+          <path d="M220 140 C210 170 190 170 182 196 S160 226 150 230" fill="none" stroke="var(--ink)" stroke-width="3"/></g>
+        <circle cx="60" cy="110" r="18" fill="var(--sky)" opacity=".7" class="float d3"/><circle cx="96" cy="70" r="10" fill="var(--secondary)" opacity=".7" class="float"/>
+        <circle cx="470" cy="230" r="14" fill="var(--primary)" opacity=".6" class="float d2"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="discTitle">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Two libraries, one home</span><h2 id="discTitle">Choose a discipline</h2>
+        <p>Each discipline is a library of short courses. Start with one course or take the whole set.</p></div>
+      <div class="grid g3" id="disciplines"></div>
+    </div>
+  </section>
+
+  <section class="block alt" aria-labelledby="howTitle">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">How it works</span><h2 id="howTitle">Three steps to your hours</h2></div>
+      <ol class="grid g3" style="list-style:none;padding:0">
+        <li class="panel"><div class="stat">1</div><h3>Pick a course</h3><p>Search by topic, hours or price. Two starter courses are free.</p></li>
+        <li class="panel"><div class="stat">2</div><h3>Learn anywhere</h3><p>Watch, listen and try ideas on a phone, tablet or computer. Your place is saved.</p></li>
+        <li class="panel"><div class="stat">3</div><h3>Earn your certificate</h3><p>Pass the short quiz. Download a PDF and send hours to Illinois.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Made for busy teachers</span><h2 id="featTitle">Everything in one place</h2></div>
+      <div class="grid g4">
+        <div class="panel"><div class="feature-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="18" rx="3" fill="var(--primary)"/><circle cx="22" cy="22" r="6" fill="var(--accent)"/></svg></div><h3>Official certificates</h3><p>Each PDF shows your name, the course and your hours.</p></div>
+        <div class="panel"><div class="feature-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26 V10 L16 4 L26 10 V26Z" fill="var(--secondary)"/><rect x="13" y="16" width="6" height="10" fill="#fff"/></svg></div><h3>Illinois credit</h3><p>Hours count toward Gateways and ISBE professional development.</p></div>
+        <div class="panel"><div class="feature-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="10" y="3" width="12" height="26" rx="3" fill="var(--sky)"/><circle cx="16" cy="25" r="1.6" fill="#fff"/></svg></div><h3>Phone friendly</h3><p>Lessons fit small screens. The Moodle app keeps courses offline too.</p></div>
+        <div class="panel"><div class="feature-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="7" r="3" fill="var(--primary)"/><path d="M6 12 L16 14 L26 12 M16 14 V21 M16 21 L11 29 M16 21 L21 29" stroke="var(--primary)" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><h3>Access for all</h3><p>Captions, transcripts, read aloud, Spanish and adjustable text come standard.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" aria-labelledby="popTitle">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Start here</span><h2 id="popTitle">Popular courses</h2></div>
+      <div class="grid g4" id="popular"></div>
+      <p style="margin-top:20px"><a class="btn btn-ghost" href="catalog.html">See all 17 courses</a></p>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="bunTitle">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Save more</span><h2 id="bunTitle">Bundles and passes</h2><p>Bundles unlock a full library at a lower price. Centers can buy seats for a whole team.</p></div>
+      <div class="grid g3" id="bundles"></div>
+    </div>
+  </section>
+
+  <section class="block alt" aria-labelledby="quoteTitle">
+    <div class="wrap">
+      <h2 id="quoteTitle" class="sr-only">Teacher voices</h2>
+      <div class="grid g3">
+        <figure class="panel" style="margin:0"><blockquote style="margin:0">Sample teacher quote about trying ramps with toddlers will appear here.</blockquote><figcaption style="margin-top:10px">Placeholder name, preschool teacher</figcaption></figure>
+        <figure class="panel" style="margin:0"><blockquote style="margin:0">Sample director quote about team training will appear here.</blockquote><figcaption style="margin-top:10px">Placeholder name, center director</figcaption></figure>
+        <figure class="panel" style="margin:0"><blockquote style="margin:0">Sample home provider quote about phone learning will appear here.</blockquote><figcaption style="margin-top:10px">Placeholder name, family child care</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="ctaTitle">
+    <div class="wrap callout" style="text-align:center;padding:40px">
+      <h2 id="ctaTitle">Your first course is free</h2>
+      <p>Create an account in one minute. Start learning today.</p>
+      <a class="btn btn-primary" href="signup.html">Create a free account</a>
+    </div>
+  </section>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+  const D = EDN_DISCIPLINES;
+  document.getElementById("disciplines").innerHTML = D.map(d => `
+    <article class="course-card ${d.color}"><div class="band">${EDN_ART[d.id] || EDN_ART.bundle}${d.soon ? "Coming soon" : "Library"}</div>
+    <div class="body"><h3>${d.soon ? d.name : `<a href="catalog.html?d=${d.id}">${d.name}</a>`}</h3><p style="margin:0">${d.blurb}</p>
+    <div class="tags"><span class="tag">${EDN_COURSES.filter(c => c.d === d.id).length || "New"} courses</span></div></div></article>`).join("");
+  document.getElementById("popular").innerHTML = ["ESM01", "EMC01", "ESM05", "EMC03"].map(id => EDN.card(EDN_COURSES.find(c => c.id === id))).join("");
+  document.getElementById("bundles").innerHTML = EDN_BUNDLES.map(EDN.bundleCard).join("");
+</script>
+</body>
+</html>

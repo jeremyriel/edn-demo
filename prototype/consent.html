@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research consent | Early Discovery Network</title>
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="assets/pdf.js"></script>
+</head>
+<body data-page="consent">
+<main id="main">
+  <div class="page-head"><div class="wrap"><h1>Research consent</h1>
+    <p>Our team studies how teachers use online courses. Joining is your choice. Your answer does not change your access to any course.</p></div></div>
+  <section class="block"><div class="wrap" style="max-width:860px">
+    <div class="panel">
+      <h2>Consent form</h2>
+      <p class="hint">Placeholder text. The IRB-approved PDF replaces this frame on the live site. Admins upload it in Site administration.</p>
+      <object data="consent-placeholder.pdf" type="application/pdf" width="100%" height="320" aria-label="Consent form PDF">
+        <div id="consentText" class="callout" tabindex="0" style="max-height:300px;overflow:auto">
+          <p>Study title: Early Discovery Network Online Professional Learning Study (placeholder).</p>
+          <p>Purpose: We want to learn how early childhood teachers use course ideas with children.</p>
+          <p>Procedures: We use your course activity, quiz scores and survey answers. Some participants get an invitation to a short interview.</p>
+          <p>Privacy: Researchers see coded IDs. Your name stays with EDN staff only.</p>
+          <p>Risks: Risks are minimal. You may skip any survey question.</p>
+          <p>Choice: You can leave the study at any time from your profile page.</p>
+          <p>Contact: The principal investigator and IRB contacts appear on the approved form.</p>
+        </div>
+      </object>
+      <p><a href="#consentText">Read the consent text on this page</a></p>
+      <fieldset><legend>Your decision</legend>
+        <label class="check"><input type="radio" name="dec" value="Consented"> I agree to take part in the research study.</label>
+        <label class="check"><input type="radio" name="dec" value="Declined"> I do not wish to take part.</label>
+        <label class="check"><input type="checkbox" id="age"> I am 18 years of age or older.</label>
+      </fieldset>
+      <label for="sig">Sign with your finger, mouse or stylus</label>
+      <canvas id="sig" class="sig" width="700" height="140" aria-describedby="sigHint"></canvas>
+      <p class="hint" id="sigHint">Prefer to type? Enter your full name below as your signature.</p>
+      <label for="typed">Typed signature</label><input id="typed" type="text" autocomplete="name">
+      <p id="err" role="alert" class="warn"></p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+        <button class="btn btn-primary" type="button" id="submit">Save my decision</button>
+        <button class="btn btn-ghost" type="button" id="clear">Clear signature</button>
+      </div>
+      <p class="hint">EDN stores a signed PDF named Last,First,UsernameConsent.pdf with your record.</p>
+    </div>
+  </div></section>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+(function () {
+  const $ = s => document.querySelector(s);
+  const cv = $("#sig"), ctx = cv.getContext("2d"); let drawing = false, inked = false;
+  ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.strokeStyle = "#111";
+  const pos = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv.width / r.width, (e.clientY - r.top) * cv.height / r.height]; };
+  cv.addEventListener("pointerdown", e => { drawing = true; ctx.beginPath(); ctx.moveTo(...pos(e)); cv.setPointerCapture(e.pointerId); });
+  cv.addEventListener("pointermove", e => { if (!drawing) return; ctx.lineTo(...pos(e)); ctx.stroke(); inked = true; });
+  cv.addEventListener("pointerup", () => drawing = false);
+  $("#clear").onclick = () => { ctx.clearRect(0, 0, cv.width, cv.height); inked = false; };
+  $("#submit").onclick = () => {
+    const dec = document.querySelector("input[name=dec]:checked");
+    const typed = $("#typed").value.trim();
+    if (!dec || !$("#age").checked || (!inked && !typed)) { $("#err").textContent = "Please choose a decision, confirm your age and sign."; return; }
+    const u = EDN.store.get("user", { first: "Jordan", last: "Rivera", email: "jordan@example.org" });
+    const username = (u.email || "user").split("@")[0];
+    if (typed && !inked) { ctx.font = "italic 40px Georgia, serif"; ctx.fillText(typed, 20, 90); }
+    const doc = EDN_PDF.consent({ first: u.first, last: u.last, username, decision: dec.value, study: "EDN Online Professional Learning Study",
+      protocol: "IRB protocol number TBD", version: "Draft 0.1", timestamp: new Date().toISOString(), recordId: "CNS-" + Date.now(),
+      text: $("#consentText").innerText, signature: cv.toDataURL("image/png") });
+    EDN.savePdf(doc, `${u.last},${u.first},${username}Consent.pdf`);
+    EDN.store.set("consent", { decision: dec.value, at: new Date().toISOString() });
+    EDN.toast("Your decision was saved. A signed copy downloaded.");
+    setTimeout(() => location.href = "dashboard.html", 1600);
+  };
+})();
+</script>
+</body>
+</html>

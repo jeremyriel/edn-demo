@@ -1,0 +1,4038 @@
+{
+ "code": "ESM08",
+ "title": "Earth, Water, and Air",
+ "discipline": "science",
+ "brand": "Early Science Matters",
+ "source": {
+  "tool": "Articulate Storyline",
+  "version": "3.73.29904.0",
+  "path": "ESM08 Earth, Water, and Air"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2022,
+ "license": "All rights reserved",
+ "duration": "About 33 minutes",
+ "slides": [
+  {
+   "id": "5jsZX7YdrKY",
+   "title": "Title Page/Sponsors",
+   "lmsId": "Slide1",
+   "text": [
+    "PROFESSIONAL DEVELOPMENT SERIES",
+    "Marjorie Pelino",
+    "This module contains audio.\rClosed Captions are available at bottom right\rA pause button is in the player below."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6fJ2jxi88qB_44100_48_0.mp3",
+     "duration": 12847,
+     "captions": [
+      {
+       "start": 0.51,
+       "end": 6.43,
+       "text": "The Early Science Matters professional development series is brought to you by the Caplan Foundation for Early Childhood"
+      },
+      {
+       "start": 6.78,
+       "end": 8.96,
+       "text": "and a generous donation from Marjorie Pelino,"
+      },
+      {
+       "start": 9.16,
+       "end": 12.79,
+       "text": "with support from the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/6fJ2jxi88qB_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "61UuSLl87UT",
+   "title": "Welcome!",
+   "lmsId": "Slide2",
+   "text": [
+    "Early Science Matters Professional Development Series",
+    "1. Curiosity and Wonder",
+    "2. Engineering",
+    "3. Beginning Skills, \n\n    Processes and Tools",
+    "4. Weather and Seasons",
+    "5. Force and Motion",
+    "6. Physical Properties",
+    "7. Growth and Change",
+    "8. Earth, Water and Air",
+    "Review Material",
+    "Engage & Reflect",
+    "Complete Checks\n\n for Understanding",
+    "At the end of this course there is a short quiz.",
+    "Once you have completed the quiz, you will receive\n\nyour certificate of completion.",
+    "Certificate"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6nH5Uo2Zg6P_P_0_544_1919_710.webp",
+     "srcset": "hd/6nH5Uo2Zg6P_P_0_544_1919_710.webp 1x, hd/6nH5Uo2Zg6P_P_0_544_1919_710@2x.webp 2x",
+     "width": 1024,
+     "height": 378,
+     "kind": "photo",
+     "orig": "media/6nH5Uo2Zg6P_P_0_544_1919_710.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6LmMt0RGiVY.webp",
+     "srcset": "hd/6LmMt0RGiVY.webp 1x, hd/6LmMt0RGiVY@2x.webp 2x",
+     "width": 1024,
+     "height": 1348,
+     "kind": "photo",
+     "orig": "media/6LmMt0RGiVY.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5bIxAZWu895_44100_48_0.mp3",
+     "duration": 41817,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 3.39,
+       "text": "Welcome to the Early Science Matters professional development series."
+      },
+      {
+       "start": 3.52,
+       "end": 9.54,
+       "text": "Earth, water, and air is the eighth course in a nine-part series designed to support early science teaching and learning"
+      },
+      {
+       "start": 9.57,
+       "end": 11.17,
+       "text": "for teachers of young children."
+      },
+      {
+       "start": 12.54,
+       "end": 16.7,
+       "text": "This course is divided into sections with opportunities for you to review the material,"
+      },
+      {
+       "start": 16.77,
+       "end": 21.25,
+       "text": "engage and reflect on young children’s learning, and to complete checks for understanding."
+      },
+      {
+       "start": 21.76,
+       "end": 23.94,
+       "text": "At the end of this course, there is a short quiz."
+      },
+      {
+       "start": 24.42,
+       "end": 30.4,
+       "text": "Once you have completed the quiz, you will receive your certificate of completion and you can move on to the next course in this series."
+      },
+      {
+       "start": 31.04,
+       "end": 33.92,
+       "text": "Take a moment to grab some paper and something to write with."
+      },
+      {
+       "start": 34.3,
+       "end": 36.35,
+       "text": "You will need these for activities in this course"
+      },
+      {
+       "start": 36.51,
+       "end": 38.69,
+       "text": "and you might want to take notes as you move along"
+      },
+      {
+       "start": 39.16,
+       "end": 41.75,
+       "text": "This may also be helpful for the final quiz."
+      }
+     ],
+     "orig": "media/5bIxAZWu895_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5pj4WHVmrsa",
+   "title": "Connections to Other Modules",
+   "lmsId": "Slide3",
+   "text": [
+    "Growth and Change",
+    "Physical Properties",
+    "Weather\n\nand Seasons",
+    "Earth, Water, and Air",
+    "EARTH",
+    "WATER",
+    "AIR",
+    "Earth, water, and air concepts are explored by children everyday in early childhood classrooms.",
+    "Observe & explore the natural world",
+    "Bring the outside in"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5YlsvMZvuq6_P_0_0_1513_970.webp",
+     "srcset": "hd/5YlsvMZvuq6_P_0_0_1513_970.webp 1x, hd/5YlsvMZvuq6_P_0_0_1513_970@2x.webp 2x",
+     "width": 1024,
+     "height": 657,
+     "kind": "graphic",
+     "orig": "media/5YlsvMZvuq6_P_0_0_1513_970.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5tKYiVEUhyt_P_6_6_685_1238.webp",
+     "srcset": "hd/5tKYiVEUhyt_P_6_6_685_1238.webp 1x, hd/5tKYiVEUhyt_P_6_6_685_1238@2x.webp 2x",
+     "width": 1024,
+     "height": 1852,
+     "kind": "photo",
+     "orig": "media/5tKYiVEUhyt_P_6_6_685_1238.png",
+     "alt": "Illustrated boy in a yellow shirt looking surprised."
+    },
+    {
+     "src": "hd/6Z2b8B9E2Yz.webp",
+     "srcset": "hd/6Z2b8B9E2Yz.webp 1x, hd/6Z2b8B9E2Yz@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6Z2b8B9E2Yz.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5tTZ6PrvXAW_44100_48_0.mp3",
+     "duration": 33275,
+     "captions": [
+      {
+       "start": 0.29,
+       "end": 4.13,
+       "text": "As you explore this module, consider how Earth, Water, and Air"
+      },
+      {
+       "start": 4.35,
+       "end": 7.23,
+       "text": "are connected to other concepts that will be covered in other modules."
+      },
+      {
+       "start": 8.29,
+       "end": 11.68,
+       "text": "Consider how Earth, Water, and Air are connected to Growth and Change,"
+      },
+      {
+       "start": 12.1,
+       "end": 14.82,
+       "text": "Physical Properties, Weather and Seasons,"
+      },
+      {
+       "start": 14.98,
+       "end": 17.12,
+       "text": "and other Early Science Matters modules."
+      },
+      {
+       "start": 18.05,
+       "end": 23.04,
+       "text": "Earth, water, and air concepts can be explored by children every day in early childhood classrooms"
+      },
+      {
+       "start": 23.46,
+       "end": 30.04,
+       "text": "as children observe and explore the natural world, including how the natural world can be brought into an early childhood classroom"
+      },
+      {
+       "start": 30.13,
+       "end": 32.93,
+       "text": "and can be the focus of early science explorations."
+      }
+     ],
+     "orig": "media/5tTZ6PrvXAW_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5XDxDxo45OE",
+   "title": "What Does Dirt Do?",
+   "lmsId": "Slide4",
+   "text": [
+    "WHAT DOES DIRT DO?",
+    "The dirt feels \rdifferent than sand!",
+    "What does\rdirt do?",
+    "It’s where \rworms live!",
+    "The bottom of plants are in it!",
+    "Which classroom do you think supports children in their exploration of early science concepts related to earth, water, and air?",
+    "What might children in either of these classrooms observe and discuss further related to earth, water, and air concepts?",
+    "BOTH"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6SnsYncImGg_P_0_0_1341_2048.webp",
+     "srcset": "hd/6SnsYncImGg_P_0_0_1341_2048.webp 1x, hd/6SnsYncImGg_P_0_0_1341_2048@2x.webp 2x",
+     "width": 1024,
+     "height": 1563,
+     "kind": "photo",
+     "orig": "media/6SnsYncImGg_P_0_0_1341_2048.png",
+     "alt": "Illustrated tall tree."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6SCCG29tC7H_44100_48_0.mp3",
+     "duration": 110210,
+     "captions": [
+      {
+       "start": 0.29,
+       "end": 4.83,
+       "text": "In an early childhood classroom, a teacher has planned a project on plants and growing"
+      },
+      {
+       "start": 5.06,
+       "end": 10.08,
+       "text": "and set up a sensory table with potting soil instead of the sand that is usually available to children."
+      },
+      {
+       "start": 10.75,
+       "end": 15.36,
+       "text": "She adds some digging tools and gardening gloves and children play with the potting soil"
+      },
+      {
+       "start": 15.46,
+       "end": 19.07,
+       "text": "in a similar way to their typical play when sand is in the table."
+      },
+      {
+       "start": 19.71,
+       "end": 22.34,
+       "text": "Children dig, they make small mounds,"
+      },
+      {
+       "start": 22.37,
+       "end": 24.99,
+       "text": "and they mention that the dirt feels different than sand."
+      },
+      {
+       "start": 25.63,
+       "end": 30.3,
+       "text": "In another early childhood classroom, a teacher has planned a similar project on plants,"
+      },
+      {
+       "start": 30.66,
+       "end": 34.91,
+       "text": "but takes children outdoors to a playground to look at planting boxes that have dirt in them."
+      },
+      {
+       "start": 35.9,
+       "end": 40.9,
+       "text": "She brings digging tools and let’s children dig in the dirt, in a similar way to the other teacher."
+      },
+      {
+       "start": 41.7,
+       "end": 43.78,
+       "text": "However, as children are playing,"
+      },
+      {
+       "start": 43.87,
+       "end": 46.5,
+       "text": "she asks them, “What does dirt do?”"
+      },
+      {
+       "start": 48.16,
+       "end": 49.82,
+       "text": "Children seem puzzled at first,"
+      },
+      {
+       "start": 50.11,
+       "end": 55.81,
+       "text": "but then start noticing worms and insects in the dirt as well as plant roots from last years’ garden."
+      },
+      {
+       "start": 56.06,
+       "end": 58.62,
+       "text": "One child says, “It’s where worms live.”"
+      },
+      {
+       "start": 59.17,
+       "end": 62.02,
+       "text": "Another child says, “And the bottom of plants are in it.”"
+      },
+      {
+       "start": 62.98,
+       "end": 66.85,
+       "text": "They continue discussing the dirt and its role within this outdoor environment."
+      },
+      {
+       "start": 68.29,
+       "end": 75.17,
+       "text": "Which classroom do you think supports children their exploration of early science concepts related to earth, water, and air?"
+      },
+      {
+       "start": 75.84,
+       "end": 82.87,
+       "text": "What might children in either of these classrooms observe and discuss further related to earth, water, and air concepts?"
+      },
+      {
+       "start": 83.55,
+       "end": 84.45,
+       "text": "In this module,"
+      },
+      {
+       "start": 84.61,
+       "end": 90.62,
+       "text": "we’ll examine how experiences in both of these classrooms have the potential to explore earth, water, and air"
+      },
+      {
+       "start": 90.66,
+       "end": 93.41,
+       "text": "concepts with intentional teacher guidance."
+      },
+      {
+       "start": 94.18,
+       "end": 100.68,
+       "text": "We’ll also examine how earth, water, and air change activities can lead to rich early science learning opportunities,"
+      },
+      {
+       "start": 101.09,
+       "end": 107.1,
+       "text": "and how teachers can engage and support children’s understanding of the role that earth, water, and air science"
+      },
+      {
+       "start": 107.14,
+       "end": 109.6,
+       "text": "concepts play in our daily lives."
+      }
+     ],
+     "orig": "media/6SCCG29tC7H_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6Hq2KHksPg6",
+   "title": "Learning Outcomes",
+   "lmsId": "Slide5",
+   "text": [
+    "LEARNING OUTCOMES",
+    "Identify how earth, water, and air are connected to early science learning",
+    "Examine how to incorporate ideas of earth, water, and air in different areas of an early childhood environment",
+    "Explore how to engage young children’s scientific thinking through earth, water, and air explorations",
+    "Plan meaningful science activities around earth, water, and air concepts"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6OJUgYyCpEv.webp",
+     "srcset": "hd/6OJUgYyCpEv.webp 1x, hd/6OJUgYyCpEv@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/66S6a6vxBFO.webp",
+     "srcset": "hd/66S6a6vxBFO.webp 1x, hd/66S6a6vxBFO@2x.webp 2x",
+     "width": 824,
+     "height": 800,
+     "kind": "graphic",
+     "orig": "media/66S6a6vxBFO.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6oA40OkOimI_44100_48_0.mp3",
+     "duration": 28155,
+     "captions": [
+      {
+       "start": 0.45,
+       "end": 3.81,
+       "text": "Upon completion of this course, participants should be able to:"
+      },
+      {
+       "start": 4.1,
+       "end": 8.19,
+       "text": "Identify how earth, water, and air are connected to early science learning"
+      },
+      {
+       "start": 8.93,
+       "end": 14.94,
+       "text": "Examine how to incorporate ideas of earth, water, and air in different areas of an early childhood environment"
+      },
+      {
+       "start": 16.29,
+       "end": 22.21,
+       "text": "Explore how to engage young children’s scientific thinking through earth, water, and air explorations"
+      },
+      {
+       "start": 23.36,
+       "end": 27.78,
+       "text": "Plan meaningful science activities around earth, water, and air concepts"
+      }
+     ],
+     "orig": "media/6oA40OkOimI_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6UANCdEYmhV",
+   "title": "Let's Think!",
+   "lmsId": "Slide6",
+   "text": [
+    "LET’S THINK!",
+    "What area of science do you think earth is related to?",
+    "How might earth be an early science concept that can be taught within an early childhood classroom?",
+    "How might a child explore earth in an early childhood classroom?",
+    "How do you think water and air are related to early                    \n\n     science instruction?",
+    "How might earth, water, and air, as individual areas of      \n\nscience, be related to each other?",
+    "What common experiences might a young child have   \n\n     with earth, water, and air that can be used to support science learning in an early childhood classroom?",
+    "What are your experiences with exploring early science  \n\n   concepts of earth, water, and air?",
+    "Where in your classroom might you support young  \n\n   children’s development of these early science concepts earth, water, and air?",
+    "What area of science do you think earth is related?\n\nHow might earth be an early science concept that can be taught within an early childhood classroom?\n\nHow might a child explore earth in an early childhood classroom?\n\nHow do you think water and air are related to early science instruction? \n\nHow might earth, water, and air, as individual areas of science, be related to each other? \n\nWhat common experiences might a young child have with earth, water, and air that can be used to support science learning in an early childhood classroom?\n\nWhat are your experiences with exploring early science concepts of earth, water, and air? \n\nWhere in your classroom might you support young children’s development of these early science concepts earth, water, and air?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5mTiSqj4cGG_P_0_238_1366_1365.webp",
+     "srcset": "hd/5mTiSqj4cGG_P_0_238_1366_1365.webp 1x, hd/5mTiSqj4cGG_P_0_238_1366_1365@2x.webp 2x",
+     "width": 1024,
+     "height": 1023,
+     "kind": "photo",
+     "orig": "media/5mTiSqj4cGG_P_0_238_1366_1365.jpg",
+     "alt": "Two people walk through a dry grassy field under a cloudy sky."
+    },
+    {
+     "src": "hd/5dvaSZtbksG_P_0_0_1351_1350.webp",
+     "srcset": "hd/5dvaSZtbksG_P_0_0_1351_1350.webp 1x, hd/5dvaSZtbksG_P_0_0_1351_1350@2x.webp 2x",
+     "width": 1024,
+     "height": 1023,
+     "kind": "graphic",
+     "orig": "media/5dvaSZtbksG_P_0_0_1351_1350.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6ZaHtc1j7OL.webp",
+     "srcset": "hd/6ZaHtc1j7OL.webp 1x, hd/6ZaHtc1j7OL@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5anJgITdGJc_44100_48_0.mp3",
+     "duration": 64361,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 5.54,
+       "text": "Before we begin, let’s think about the early science ideas we will explore within this module."
+      },
+      {
+       "start": 6.53,
+       "end": 10.4,
+       "text": "What area of science do you think earth is related?"
+      },
+      {
+       "start": 11.3,
+       "end": 16.29,
+       "text": "How might earth be an early science concept that can be taught within an early childhood classroom?"
+      },
+      {
+       "start": 17.12,
+       "end": 21.21,
+       "text": "How might a child explore earth in an early childhood classroom?"
+      },
+      {
+       "start": 21.76,
+       "end": 23.49,
+       "text": "What about water and air?"
+      },
+      {
+       "start": 24,
+       "end": 27.49,
+       "text": "How do you think water and air are related to early science instruction?"
+      },
+      {
+       "start": 28.06,
+       "end": 33.57,
+       "text": "How might earth, water, and air, as individual areas of science, be related to each other?"
+      },
+      {
+       "start": 34.27,
+       "end": 42.93,
+       "text": "What common experiences might a young child have with earth, water, and air that can be used to support science learning in an early childhood classroom?"
+      },
+      {
+       "start": 43.37,
+       "end": 49.86,
+       "text": "And finally, what are your experiences with exploring early science concepts of earth, water, and air?"
+      },
+      {
+       "start": 50.72,
+       "end": 57.74,
+       "text": "Where in your classroom might you support young children’s development of these early science concepts earth, water, and air?"
+      },
+      {
+       "start": 58.43,
+       "end": 64.06,
+       "text": "In the box on screen, write your ideas of earth, water, and air in early science."
+      }
+     ],
+     "orig": "media/5anJgITdGJc_44100_48_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:varLetsThink06.1",
+     "label": "What area of science do you think earth is related to?",
+     "anchor": "What area of science do you think earth is related to?",
+     "starter": "What area of science do you think earth is related to? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThink06.2",
+     "label": "How might earth be an early science concept that can be taught within an early childhood classroom?",
+     "anchor": "How might earth be an early science concept that can be taught within an early childhood classroom?",
+     "starter": "How might earth be an early science concept that can be taught within an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThink06.3",
+     "label": "How might a child explore earth in an early childhood classroom?",
+     "anchor": "How might a child explore earth in an early childhood classroom?",
+     "starter": "How might a child explore earth in an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThink06.4",
+     "label": "What area of science do you think earth is related?",
+     "anchor": "What area of science do you think earth is related?",
+     "starter": "What area of science do you think earth is related? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThink06.5",
+     "label": "How do you think water and air are related to early science instruction?",
+     "anchor": "How do you think water and air are related to early science instruction?",
+     "starter": "How do you think water and air are related to early science instruction? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThink06.6",
+     "label": "How might earth, water, and air, as individual areas of science, be related to each other?",
+     "anchor": "How might earth, water, and air, as individual areas of science, be related to each other?",
+     "starter": "How might earth, water, and air, as individual areas of science, be related to each other? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThink06.7",
+     "label": "What common experiences might a young child have with earth, water, and air that can be used to support science learning in an early childhood classroom?",
+     "anchor": "What common experiences might a young child have with earth, water, and air that can be used to support science learning in an early childhood classroom?",
+     "starter": "What common experiences might a young child have with earth, water, and air that can be used to support science learning in an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThink06.8",
+     "label": "What are your experiences with exploring early science concepts of earth, water, and air?",
+     "anchor": "What are your experiences with exploring early science concepts of earth, water, and air?",
+     "starter": "What are your experiences with exploring early science concepts of earth, water, and air? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThink06.9",
+     "label": "Where in your classroom might you support young children’s development of these early science concepts earth, water, and air?",
+     "anchor": "Where in your classroom might you support young children’s development of these early science concepts earth, water, and air?",
+     "starter": "Where in your classroom might you support young children’s development of these early science concepts earth, water, and air? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "66GGsbkoXyQ",
+   "title": "What Do Earth, Water, and Air Have to Do With Early Science?",
+   "lmsId": "Slide7",
+   "text": [
+    "EARTH",
+    "WATER",
+    "AIR",
+    "NATURAL\n\nSCIENCES",
+    "LIFE\n\nSCIENCES",
+    "This means that these earth, water, and air concepts primarily deal with the natural world and the environment that living things rely on, and how the natural world may change across time.",
+    "Earth, water, and air concepts explorations are best begun with observation activities in outdoor experiences.",
+    "Physical Properties",
+    "OBSERVING",
+    "IDENTIFYING",
+    "DESCRIBING",
+    "Consider the opportunities that might exist for you to support young children’s development of these early science concepts in the areas, neighborhoods, and environments where your classroom is.",
+    "Think about opportunities to offer children these experiences even if you feel there is little access to natural settings in your area."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6drqsOT55H1_P_309_0_1228_1489.webp",
+     "srcset": "hd/6drqsOT55H1_P_309_0_1228_1489.webp 1x, hd/6drqsOT55H1_P_309_0_1228_1489@2x.webp 2x",
+     "width": 1024,
+     "height": 1240,
+     "kind": "photo",
+     "orig": "media/6drqsOT55H1_P_309_0_1228_1489.jpg",
+     "alt": "A girl in green runs across a playground."
+    },
+    {
+     "src": "hd/6RgpbCxO8Ke_P_238_0_1140_1365.webp",
+     "srcset": "hd/6RgpbCxO8Ke_P_238_0_1140_1365.webp 1x, hd/6RgpbCxO8Ke_P_238_0_1140_1365@2x.webp 2x",
+     "width": 1024,
+     "height": 1226,
+     "kind": "photo",
+     "orig": "media/6RgpbCxO8Ke_P_238_0_1140_1365.jpg",
+     "alt": "A wooden play structure and slide in a park."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6hFZAn2qtVE_44100_48_0.mp3",
+     "duration": 154070,
+     "captions": [
+      {
+       "start": 0.67,
+       "end": 5.09,
+       "text": "Earth, water, and air, for the purposes of examining early science concepts,"
+      },
+      {
+       "start": 5.28,
+       "end": 7.94,
+       "text": "relate to concepts of the natural sciences,"
+      },
+      {
+       "start": 8.16,
+       "end": 12.38,
+       "text": "and the natural world, that are not part of life sciences."
+      },
+      {
+       "start": 12.86,
+       "end": 18.88,
+       "text": "This means that these earth, water, and air concepts primarily deal with the natural world"
+      },
+      {
+       "start": 18.91,
+       "end": 21.34,
+       "text": "and the environment that living things rely on,"
+      },
+      {
+       "start": 21.86,
+       "end": 24.61,
+       "text": "and how the natural world may change across time."
+      },
+      {
+       "start": 25.5,
+       "end": 31.52,
+       "text": "In early science, we can consider earth, water, and air concepts that young children can observe in outdoor"
+      },
+      {
+       "start": 31.55,
+       "end": 33.66,
+       "text": "experiences in their environment"
+      },
+      {
+       "start": 34.05,
+       "end": 38.21,
+       "text": "as well as observation of earth, water, and air within indoor experiences."
+      },
+      {
+       "start": 38.94,
+       "end": 41.66,
+       "text": "While we will see that early science experiments"
+      },
+      {
+       "start": 41.79,
+       "end": 45.31,
+       "text": "and explorations can occur in indoor classroom activities,"
+      },
+      {
+       "start": 45.7,
+       "end": 54,
+       "text": "earth, water, and air concepts explorations are best begun with observation activities in outdoor experiences."
+      },
+      {
+       "start": 54.5,
+       "end": 58.72,
+       "text": "In order for a child to understand concepts related to the natural world and environment,"
+      },
+      {
+       "start": 59.04,
+       "end": 60.67,
+       "text": "they must first observe them."
+      },
+      {
+       "start": 61.15,
+       "end": 66.84,
+       "text": "These observations are the introduction into science concepts related to earth, water, and air."
+      },
+      {
+       "start": 67.33,
+       "end": 71.07,
+       "text": "What then are earth, water, and air early science concepts?"
+      },
+      {
+       "start": 71.87,
+       "end": 76.54,
+       "text": "Earth, water, and air early science concepts relate to the non-living natural environment."
+      },
+      {
+       "start": 77.15,
+       "end": 81.95,
+       "text": "While we can think about the differences between earth, water, and air in terms of their physical properties,"
+      },
+      {
+       "start": 82.02,
+       "end": 88.3,
+       "text": "within this module, we will examine earth, water, and air as they pertain to the natural world."
+      },
+      {
+       "start": 88.8,
+       "end": 96.98,
+       "text": "Though we do recommend completing the Physical Properties module if you’d like to learn more about how physical properties can be explored in early childhood education."
+      },
+      {
+       "start": 97.47,
+       "end": 101.22,
+       "text": "To this end, we will examine earth, water, and air in the world,"
+      },
+      {
+       "start": 101.47,
+       "end": 105.06,
+       "text": "as they exist in both urban, rural, and nature settings."
+      },
+      {
+       "start": 105.57,
+       "end": 108.51,
+       "text": "These early science concepts relate to observing,"
+      },
+      {
+       "start": 108.67,
+       "end": 112.67,
+       "text": "identifying, and describing earth, water, and air in these settings,"
+      },
+      {
+       "start": 113.22,
+       "end": 115.94,
+       "text": "and discussion of how we can care for our environment"
+      },
+      {
+       "start": 116.22,
+       "end": 119.07,
+       "text": "so it can continue to support living things in our world."
+      },
+      {
+       "start": 119.74,
+       "end": 125.34,
+       "text": "While we understand that the extent to which young children can explore earth, water, and air in natural settings,"
+      },
+      {
+       "start": 125.38,
+       "end": 129.41,
+       "text": "consider the opportunities that might exist for you"
+      },
+      {
+       "start": 129.44,
+       "end": 134.34,
+       "text": "to support young children’s development of these early science concepts in the areas,"
+      },
+      {
+       "start": 134.5,
+       "end": 137.41,
+       "text": "neighborhoods, and environments where your classroom is."
+      },
+      {
+       "start": 137.76,
+       "end": 141.34,
+       "text": "Think about opportunities to offer children these experiences"
+      },
+      {
+       "start": 141.44,
+       "end": 145.15,
+       "text": "even if you feel there is little access to natural settings in your area."
+      },
+      {
+       "start": 145.76,
+       "end": 148.51,
+       "text": "Let’s examine these concepts of earth, water, and air further"
+      },
+      {
+       "start": 148.74,
+       "end": 153.89,
+       "text": "and explore how young children might experience these concepts within an early childhood classroom."
+      }
+     ],
+     "orig": "media/6hFZAn2qtVE_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6GArYdLRvOK",
+   "title": "Non-Living But Essential for Living",
+   "lmsId": "Slide8",
+   "text": [
+    "NON-LIVING BUT ESSENTIAL FOR LIVING",
+    "Growth & Change",
+    "TREES DEPEND UPON",
+    "Earth for nutrients",
+    "Earth for a foundation",
+    "Water from precipitation",
+    "Air for carbon dioxide",
+    "Sunlight for photosynthesis",
+    "While earth, water, and air concepts relate to non-living early science concepts, they are necessary to support living things in our world."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/60yplahFN1X_P_0_0_1288_1995.webp",
+     "srcset": "hd/60yplahFN1X_P_0_0_1288_1995.webp 1x, hd/60yplahFN1X_P_0_0_1288_1995@2x.webp 2x",
+     "width": 1024,
+     "height": 1586,
+     "kind": "photo",
+     "orig": "media/60yplahFN1X_P_0_0_1288_1995.png",
+     "alt": "Illustrated leafy tree."
+    },
+    {
+     "src": "hd/5V01zi7KKuY_P_0_0_2048_1239.webp",
+     "srcset": "hd/5V01zi7KKuY_P_0_0_2048_1239.webp 1x, hd/5V01zi7KKuY_P_0_0_2048_1239@2x.webp 2x",
+     "width": 1024,
+     "height": 620,
+     "kind": "photo",
+     "orig": "media/5V01zi7KKuY_P_0_0_2048_1239.png",
+     "alt": "Illustrated green shrub."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5ko0AtOXSB4_44100_48_0.mp3",
+     "duration": 100278,
+     "captions": [
+      {
+       "start": 0.58,
+       "end": 3.33,
+       "text": "When we consider the natural world and environment,"
+      },
+      {
+       "start": 3.55,
+       "end": 8.65,
+       "text": "we might immediately think about plants, trees, and things that grow."
+      },
+      {
+       "start": 9.12,
+       "end": 12.8,
+       "text": "While this certainly is included in discussions about the natural environment,"
+      },
+      {
+       "start": 12.99,
+       "end": 16.06,
+       "text": "we must also discuss the things that make life possible on earth."
+      },
+      {
+       "start": 16.93,
+       "end": 19.58,
+       "text": "That includes concepts related to the earth, water, and air."
+      },
+      {
+       "start": 19.9,
+       "end": 27.07,
+       "text": "If you’ve completed the Early Science Matters Growth and Change module, then you’re familiar with concepts related to early life sciences,"
+      },
+      {
+       "start": 27.39,
+       "end": 34.6,
+       "text": "but here we dig deeper into what children might learn about earth, water, and air that supports living things in our world."
+      },
+      {
+       "start": 34.91,
+       "end": 36.22,
+       "text": "Let’s consider trees"
+      },
+      {
+       "start": 36.35,
+       "end": 40.29,
+       "text": "and how they grow and depend on certain things in our natural environment to thrive."
+      },
+      {
+       "start": 40.83,
+       "end": 42.66,
+       "text": "Trees, of course, live in the earth,"
+      },
+      {
+       "start": 42.85,
+       "end": 48.16,
+       "text": "in the ground, and need this ground to develop a root system that allows it to take in nutrients"
+      },
+      {
+       "start": 48.29,
+       "end": 51.68,
+       "text": "and have a firm foundation upon which to grow above ground."
+      },
+      {
+       "start": 52.45,
+       "end": 55.2,
+       "text": "Therefore, it needs the physical earth in which to grow."
+      },
+      {
+       "start": 55.87,
+       "end": 57.66,
+       "text": "A tree also needs water to grow."
+      },
+      {
+       "start": 57.89,
+       "end": 61.15,
+       "text": "And it needs the air, as it takes in carbon dioxide"
+      },
+      {
+       "start": 61.28,
+       "end": 63.17,
+       "text": "and makes oxygen in the process."
+      },
+      {
+       "start": 63.81,
+       "end": 68.61,
+       "text": "Trees also need sunlight to take in and convert to energy through photosynthesis."
+      },
+      {
+       "start": 69.25,
+       "end": 76.14,
+       "text": "This, of course, is a more complicated process, and may be outside the realm of early science learning that children can observe firsthand."
+      },
+      {
+       "start": 76.51,
+       "end": 80.77,
+       "text": "We’ll explore and discuss the need for sun a bit more in the Weather and Seasons module."
+      },
+      {
+       "start": 81.34,
+       "end": 84.38,
+       "text": "It should be noted too that what trees need to grow"
+      },
+      {
+       "start": 84.51,
+       "end": 90.76,
+       "text": "also indirectly benefits humans, as we need oxygen to breathe, which trees make in their use of air."
+      },
+      {
+       "start": 91.14,
+       "end": 97.09,
+       "text": "Therefore, while earth, water, and air concepts relate to non-living early science concepts,"
+      },
+      {
+       "start": 97.31,
+       "end": 99.94,
+       "text": "they are necessary to support living things in our world."
+      }
+     ],
+     "orig": "media/5ko0AtOXSB4_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6b930JJCI0K",
+   "title": "What Is Earth, Water, and Air?",
+   "lmsId": "Slide9",
+   "text": [
+    "WHAT IS EARTH, WATER, AND AIR?",
+    "EARTH",
+    "AIR",
+    "WATER",
+    "Click on each icon to learn more",
+    "You may now click Next to proceed in the course"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "AIR",
+      "OXYGEN",
+      "CARBON\n\nDIOXIDE"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "WATER"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "EARTH",
+      "What aspects of the natural environment might we see in a major city?",
+      "What might we not see?",
+      "What might you do to support children’s understanding of the natural environment?",
+      "Young children learn about this by digging outside, or exploring different types of ground"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/6Q3njMdHB0s_P_0_0_1881_1393.webp",
+     "srcset": "hd/6Q3njMdHB0s_P_0_0_1881_1393.webp 1x, hd/6Q3njMdHB0s_P_0_0_1881_1393@2x.webp 2x",
+     "width": 1024,
+     "height": 758,
+     "kind": "photo",
+     "orig": "media/6Q3njMdHB0s_P_0_0_1881_1393.png",
+     "alt": "Illustrated grassy hill with evergreen trees."
+    },
+    {
+     "src": "hd/66YuLFgahlb_P_0_0_2048_1224.webp",
+     "srcset": "hd/66YuLFgahlb_P_0_0_2048_1224.webp 1x, hd/66YuLFgahlb_P_0_0_2048_1224@2x.webp 2x",
+     "width": 1024,
+     "height": 612,
+     "kind": "photo",
+     "orig": "media/66YuLFgahlb_P_0_0_2048_1224.jpg",
+     "alt": "Watercolor painting of a lake at sunset."
+    },
+    {
+     "src": "hd/6oFQ8Rrbb8v_P_677_0_1370_1366.webp",
+     "srcset": "hd/6oFQ8Rrbb8v_P_677_0_1370_1366.webp 1x, hd/6oFQ8Rrbb8v_P_677_0_1370_1366@2x.webp 2x",
+     "width": 1024,
+     "height": 1020,
+     "kind": "photo",
+     "orig": "media/6oFQ8Rrbb8v_P_677_0_1370_1366.jpg",
+     "alt": "Ocean waves near rocky cliffs."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5Yj8GJ1mw5J_44100_48_0.mp3",
+     "duration": 22146,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 4.78,
+       "text": "Air is the natural gases that exist in our world."
+      },
+      {
+       "start": 5.38,
+       "end": 10.02,
+       "text": "Within the natural environment, we can consider the gases that support life on our planet,"
+      },
+      {
+       "start": 10.08,
+       "end": 12.86,
+       "text": "and in particular in discussions with young children,"
+      },
+      {
+       "start": 12.9,
+       "end": 16.58,
+       "text": "we can focus on oxygen and carbon dioxide in our air"
+      },
+      {
+       "start": 16.96,
+       "end": 21.76,
+       "text": "to distinguish how animals and plants take in and use the air in different ways."
+      }
+     ],
+     "orig": "media/5Yj8GJ1mw5J_44100_48_0.mp3"
+    },
+    {
+     "src": "hd/6RCfeF5GH99_44100_48_0.mp3",
+     "duration": 36227,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 3.42,
+       "text": "Water, when we consider the natural environment,"
+      },
+      {
+       "start": 3.68,
+       "end": 8,
+       "text": "in early science concepts refers to natural bodies of water that exist in the world."
+      },
+      {
+       "start": 8.38,
+       "end": 10.46,
+       "text": "This can be vast oceans"
+      },
+      {
+       "start": 10.82,
+       "end": 13.57,
+       "text": "to tiny ponds and everything in between."
+      },
+      {
+       "start": 14.11,
+       "end": 15.74,
+       "text": "For early science concepts,"
+      },
+      {
+       "start": 15.94,
+       "end": 21.95,
+       "text": "young children can explore and understand differences between lakes and ponds which typically consist of steady water,"
+      },
+      {
+       "start": 22.56,
+       "end": 26.05,
+       "text": "and rivers and streams which flow in a consistent direction."
+      },
+      {
+       "start": 26.53,
+       "end": 31.74,
+       "text": "Of course, considering what natural bodies of water exist, or don’t exist, within your area"
+      },
+      {
+       "start": 31.78,
+       "end": 36.05,
+       "text": "will dictate the extent to which young children can observe water in the natural environment."
+      }
+     ],
+     "orig": "media/6RCfeF5GH99_44100_48_0.mp3"
+    },
+    {
+     "src": "hd/6dbrr7gAZMO_44100_48_0.mp3",
+     "duration": 81549,
+     "captions": [
+      {
+       "start": 0.42,
+       "end": 4.5,
+       "text": "In early science, earth can be considered in two ways:"
+      },
+      {
+       "start": 4.99,
+       "end": 8.8,
+       "text": "the physical ground itself that young children can dig and explore"
+      },
+      {
+       "start": 9.44,
+       "end": 15.78,
+       "text": "and all the things that make up the ground, and the Earth itself, as in the overall environment."
+      },
+      {
+       "start": 16.38,
+       "end": 19.52,
+       "text": "The overall environment consists of everything we live in."
+      },
+      {
+       "start": 19.68,
+       "end": 24.06,
+       "text": "While we might consider nature areas when we think of the natural environment,"
+      },
+      {
+       "start": 24.1,
+       "end": 27.87,
+       "text": "this includes all areas where earth, water, and air might be."
+      },
+      {
+       "start": 28.32,
+       "end": 32.64,
+       "text": "This includes urban, suburban, rural, and nature settings."
+      },
+      {
+       "start": 33.22,
+       "end": 38.55,
+       "text": "While we expect a forest preserve to be an easy way to observe and explore the natural environment,"
+      },
+      {
+       "start": 38.59,
+       "end": 46.93,
+       "text": "young children can explore the natural environment in all of these settings, prompting discussions about nature, or the lack of nature, in these settings."
+      },
+      {
+       "start": 47.14,
+       "end": 50.78,
+       "text": "What aspects of the natural environment might we see in a major city?"
+      },
+      {
+       "start": 51.3,
+       "end": 52.86,
+       "text": "What might we not see?"
+      },
+      {
+       "start": 53.79,
+       "end": 59.55,
+       "text": "If we do not see much, what might you do to support children’s understanding of the natural environment?"
+      },
+      {
+       "start": 60.1,
+       "end": 61.89,
+       "text": "We’ll examine this more in a bit."
+      },
+      {
+       "start": 62.53,
+       "end": 66.49,
+       "text": "In addition to the idea of the earth being all-encompassing natural environments,"
+      },
+      {
+       "start": 66.49,
+       "end": 70.75,
+       "text": "earth can also be understood as the ground and all things underground."
+      },
+      {
+       "start": 71.26,
+       "end": 74.14,
+       "text": "Young children explore this in digging outside,"
+      },
+      {
+       "start": 74.18,
+       "end": 81.22,
+       "text": "or exploring different types of ground such as dirt, soil, clay, sand, and combinations of all of these."
+      }
+     ],
+     "orig": "media/6dbrr7gAZMO_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6knISmlHCtx",
+   "title": "Characteristics of Earth, Water, and Air - Classification and Identification",
+   "lmsId": "Slide10",
+   "text": [
+    "CHARACTERISTICS OF EARTH, WATER, & AIR",
+    "EARTH",
+    "WATER",
+    "AIR",
+    "SORTING ACTIVITY",
+    "Drag each word onto the appropriate category",
+    "RIVER",
+    "GROUND",
+    "OXYGEN",
+    "SOIL",
+    "LAKE",
+    "ROCKS",
+    "DRINK",
+    "MINERALS",
+    "RAIN",
+    "CLAY",
+    "ROOTS",
+    "WIND",
+    "OCEAN",
+    "SAND",
+    "STREAM",
+    "BREATHE",
+    "DIRT",
+    "POND",
+    "WINDMILL",
+    "These observations should center on characteristics of different earth, water, or air phenomena so young children can identify and describe what they see and experience."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You may continue."
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/5VUQuPuo8oW_P_-70_185_2048_1187.webp",
+     "srcset": "hd/5VUQuPuo8oW_P_-70_185_2048_1187.webp 1x, hd/5VUQuPuo8oW_P_-70_185_2048_1187@2x.webp 2x",
+     "width": 1024,
+     "height": 594,
+     "kind": "photo",
+     "orig": "media/5VUQuPuo8oW_P_-70_185_2048_1187.png",
+     "alt": "Illustrated blue cloud."
+    },
+    {
+     "src": "hd/5iP6XCZu8Dg_P_614_0_988_1365.webp",
+     "srcset": "hd/5iP6XCZu8Dg_P_614_0_988_1365.webp 1x, hd/5iP6XCZu8Dg_P_614_0_988_1365@2x.webp 2x",
+     "width": 1024,
+     "height": 1414,
+     "kind": "photo",
+     "orig": "media/5iP6XCZu8Dg_P_614_0_988_1365.jpg",
+     "alt": "A green valley below a forested mountain."
+    },
+    {
+     "src": "hd/5iryywqFjK7_P_663_0_908_1255.webp",
+     "srcset": "hd/5iryywqFjK7_P_663_0_908_1255.webp 1x, hd/5iryywqFjK7_P_663_0_908_1255@2x.webp 2x",
+     "width": 1024,
+     "height": 1413,
+     "kind": "photo",
+     "orig": "media/5iryywqFjK7_P_663_0_908_1255.jpg",
+     "alt": "Clouds over green fields."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6dwUVtfxtiX_44100_48_0.mp3",
+     "duration": 62611,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 5.26,
+       "text": "Earth, water, and air early science concepts begin with observation."
+      },
+      {
+       "start": 5.79,
+       "end": 10.61,
+       "text": "These observations should center on characteristics of different earth, water, or air phenomena"
+      },
+      {
+       "start": 10.64,
+       "end": 15.65,
+       "text": "so young children can identify and describe what they see and experience."
+      },
+      {
+       "start": 16.42,
+       "end": 20.1,
+       "text": "These classification activities involving identifying characteristics"
+      },
+      {
+       "start": 20.26,
+       "end": 26,
+       "text": "are the basis for young children’s development of earth, water, and air early science concepts."
+      },
+      {
+       "start": 26.5,
+       "end": 29.12,
+       "text": "What are characteristics of earth, water, and air then?"
+      },
+      {
+       "start": 29.95,
+       "end": 33.09,
+       "text": "Let’s do a sorting activity, something you could do with young children,"
+      },
+      {
+       "start": 33.41,
+       "end": 37.76,
+       "text": "to think about different types of earth, water, and air and how they relate to living things."
+      },
+      {
+       "start": 38.14,
+       "end": 41.38,
+       "text": "Think about how these words fit into each category."
+      },
+      {
+       "start": 42.11,
+       "end": 45.34,
+       "text": "Discussions around the characteristics of earth, water, and air"
+      },
+      {
+       "start": 45.5,
+       "end": 50.59,
+       "text": "can also prompt questions about what we as humans need from earth, water, and air."
+      },
+      {
+       "start": 51.01,
+       "end": 55.3,
+       "text": "Discussions can center around our daily experiences with earth, water, and air"
+      },
+      {
+       "start": 55.36,
+       "end": 57.76,
+       "text": "and what we notice in areas where we live"
+      },
+      {
+       "start": 58.02,
+       "end": 62.47,
+       "text": "and the different ways that we rely on, and take care of, our natural environments."
+      }
+     ],
+     "orig": "media/6dwUVtfxtiX_44100_48_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "5c0X939jlpC"
+  },
+  {
+   "id": "5p37Hmq81aZ",
+   "title": "Check for Understanding #1",
+   "lmsId": "Slide11",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Within early science, earth, water, and air refers to…",
+    "A. Physical properties of objects.",
+    "B. Non-living things in the natural environment.",
+    "C. Living things like trees that grow and change.",
+    "D. Reduce, reuse, and recycle."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "This is partially correct, but another answer fits better!"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "This is partially correct, but another answer fits better!"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6cuuPtSWoxO_44100_48_0.mp3",
+     "duration": 17184,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 7.38,
+       "text": "Before we examine earth, water, and air in early childhood classrooms, let’s stop here and check for understanding before we move on."
+      },
+      {
+       "start": 7.97,
+       "end": 12.58,
+       "text": "There are one multiple choice and two true/false questions and that make up this check."
+      },
+      {
+       "start": 13.09,
+       "end": 17.08,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      }
+     ],
+     "orig": "media/6cuuPtSWoxO_44100_48_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "5p8WtjCDGZY"
+  },
+  {
+   "id": "6CqPwbxfHfH",
+   "title": "Check for Understanding #2",
+   "lmsId": "Slide12",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "True",
+    "False",
+    "True or False?\n\nIdentifying characteristics of liquids versus solids is a concept related to earth, water, and air."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6JqgP2IRAbH"
+  },
+  {
+   "id": "6Ia8k3YwyFZ",
+   "title": "Check for Understanding #3",
+   "lmsId": "Slide13",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "True",
+    "False",
+    "True or False?\n\nLiving things rely on earth, water, and air in the natural environment."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5b9FmvcRvIA"
+  },
+  {
+   "id": "5yr0qCHoMeL",
+   "title": "In the Early Childhood Classroom",
+   "lmsId": "Slide14",
+   "text": [
+    "EARTH, WATER, AND AIR\n\nIN THE EARLY CHILDHOOD CLASSROOM",
+    "The teacher’s role in guiding young children’s attention is important to turn typical sensory experiences into intentional early science experiences.",
+    "SENSORY TABLES",
+    "DIRT",
+    "POTTING SOIL",
+    "SAND",
+    "CLAY",
+    "Teachers can guide these experiences by feeling the different textures and describing how each of these types of earth feel.",
+    "With enough rocks, children may be able to recreate a beach or riverbank and experiment with pouring water to play with water movement, just as water does in the natural world.",
+    "DISCUSSION & REFLECTION",
+    "READ ALOUDS",
+    "Look for books that focus on the natural environment",
+    "Photography books are perfect for these types of read-alouds",
+    "GROWING EXPERIMENTS",
+    "Let children combine dirt, soil, or sand, or use these separately to discover what will best support a plant’s growth."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5Ymt0ckBNTW_44100_48_0.mp3",
+     "duration": 174048,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 3.74,
+       "text": "Now that we’ve examined what earth, water, and air are in early science,"
+      },
+      {
+       "start": 3.81,
+       "end": 9.73,
+       "text": "let’s discuss how we might explore specific earth, water, and air concepts in an early childhood classroom."
+      },
+      {
+       "start": 10.4,
+       "end": 14.85,
+       "text": "While most areas of early science can be explored in several areas in a classroom,"
+      },
+      {
+       "start": 15.01,
+       "end": 21.02,
+       "text": "earth, water, and air activities in open play are primarily reserved for sensory tables where children can feel"
+      },
+      {
+       "start": 21.06,
+       "end": 24.29,
+       "text": "and experiment with different types of earth and water."
+      },
+      {
+       "start": 25.16,
+       "end": 32.42,
+       "text": "That being said, the teacher’s role in guiding young children’s attention toward the earth, water, and air concepts within these activities"
+      },
+      {
+       "start": 32.45,
+       "end": 39.47,
+       "text": "is important to turn typical sensory experiences into intentional early science experiences."
+      },
+      {
+       "start": 40.35,
+       "end": 42.27,
+       "text": "Earth and Water in Sensory Tables."
+      },
+      {
+       "start": 43.2,
+       "end": 48.06,
+       "text": "Earth and water can easily be explored indoors in sensory tables or tray."
+      },
+      {
+       "start": 48.64,
+       "end": 52.48,
+       "text": "Concepts related to earth can be explored through different types of dirt,"
+      },
+      {
+       "start": 52.74,
+       "end": 55.14,
+       "text": "potting soil, sand, or clay."
+      },
+      {
+       "start": 56.32,
+       "end": 60.1,
+       "text": "Teachers can guide these experiences by feeling the different textures and"
+      },
+      {
+       "start": 60.32,
+       "end": 62.94,
+       "text": "describing how each of these types of earth feel."
+      },
+      {
+       "start": 64.06,
+       "end": 67.97,
+       "text": "As ground in the natural environment is typically a mixture of these,"
+      },
+      {
+       "start": 68.13,
+       "end": 70.88,
+       "text": "guide children’s experimentation in mixing dirt,"
+      },
+      {
+       "start": 70.91,
+       "end": 74.88,
+       "text": "potting soil, sand, and clay together to get different consistencies."
+      },
+      {
+       "start": 75.87,
+       "end": 79.9,
+       "text": "Add water as well to see how these different natural materials blend together."
+      },
+      {
+       "start": 80.74,
+       "end": 84.83,
+       "text": "Additionally, water and rocks can be explored within a water sensory table."
+      },
+      {
+       "start": 84.96,
+       "end": 88.74,
+       "text": "With enough rocks, children may be able to recreate a beach"
+      },
+      {
+       "start": 88.9,
+       "end": 91.97,
+       "text": "or riverbank and experiment with pouring water"
+      },
+      {
+       "start": 92.1,
+       "end": 95.84,
+       "text": "to play with water movement, just as water does in the natural world."
+      },
+      {
+       "start": 96.96,
+       "end": 98.53,
+       "text": "Discussion and Reflection."
+      },
+      {
+       "start": 99.71,
+       "end": 101.25,
+       "text": "Aside from sensory tables,"
+      },
+      {
+       "start": 101.31,
+       "end": 105.28,
+       "text": "indoor discussions can center on reflecting on outdoor experiences."
+      },
+      {
+       "start": 105.41,
+       "end": 110.43,
+       "text": "Invite children to share what they noticed about things related to earth, water, and air"
+      },
+      {
+       "start": 110.5,
+       "end": 114.59,
+       "text": "they may have seen or explored on a neighborhood walk or playing at a park."
+      },
+      {
+       "start": 114.88,
+       "end": 119.95,
+       "text": "Have drawing materials available so they can draw reflections of these experiences."
+      },
+      {
+       "start": 120.61,
+       "end": 121.96,
+       "text": "Read Alouds:"
+      },
+      {
+       "start": 122.62,
+       "end": 128.9,
+       "text": "Books that pertain to the natural world are wonderful conversation starters to discuss earth, water, and air topics."
+      },
+      {
+       "start": 129.12,
+       "end": 133.54,
+       "text": "Look for books that focus on the natural environment to start these discussions."
+      },
+      {
+       "start": 134.05,
+       "end": 137.25,
+       "text": "Photography books are perfect for these types of read alouds."
+      },
+      {
+       "start": 138.24,
+       "end": 139.52,
+       "text": "Growing experiments."
+      },
+      {
+       "start": 140.54,
+       "end": 144.26,
+       "text": "Living things rely on earth, water, and air to live and grow."
+      },
+      {
+       "start": 144.83,
+       "end": 150.14,
+       "text": "Indoor experiments can be done by growing seeds or small plants in different types of dirt and soil."
+      },
+      {
+       "start": 150.91,
+       "end": 154.14,
+       "text": "Let children combine dirt, soil, or sand,"
+      },
+      {
+       "start": 154.4,
+       "end": 159.71,
+       "text": "or use these separately to discover what will best support a plant’s growth."
+      },
+      {
+       "start": 159.9,
+       "end": 163.39,
+       "text": "Or experiment with different amounts of water to let plants grow."
+      },
+      {
+       "start": 164.22,
+       "end": 167.78,
+       "text": "Or finally, control the amount of air in a plant experiment"
+      },
+      {
+       "start": 168,
+       "end": 171.33,
+       "text": "place one plant in a sealed bag or container"
+      },
+      {
+       "start": 171.42,
+       "end": 173.76,
+       "text": "and leave another out to see what will happen."
+      }
+     ],
+     "orig": "media/5Ymt0ckBNTW_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "69HJU6d8ua8",
+   "title": "Outdoor Explorations",
+   "lmsId": "Slide15",
+   "text": [
+    "EXPLORING EARTH, WATER, & AIR OUTDOORS",
+    "Think about all the natural spaces that exist in your early childhood center’s community.",
+    "Think about ways that you can observe natural phenomena and let children explore.",
+    "Consider parks and green spaces of any size for opportunities to observe the natural environment.",
+    "In the box below, make a list of all the natural spaces in your school or center’s neighborhood that could be used to observe earth, water, and air."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6CZGsyDOp6R_P_0_81_2048_1406.webp",
+     "srcset": "hd/6CZGsyDOp6R_P_0_81_2048_1406.webp 1x, hd/6CZGsyDOp6R_P_0_81_2048_1406@2x.webp 2x",
+     "width": 1024,
+     "height": 703,
+     "kind": "photo",
+     "orig": "media/6CZGsyDOp6R_P_0_81_2048_1406.jpg",
+     "alt": "A path through tall trees in a forest."
+    },
+    {
+     "src": "hd/6DpUsaVCXaH_P_0_0_1339_2048.webp",
+     "srcset": "hd/6DpUsaVCXaH_P_0_0_1339_2048.webp 1x, hd/6DpUsaVCXaH_P_0_0_1339_2048@2x.webp 2x",
+     "width": 1024,
+     "height": 1565,
+     "kind": "photo",
+     "orig": "media/6DpUsaVCXaH_P_0_0_1339_2048.jpg",
+     "alt": "A small garden pond with stepping stones."
+    },
+    {
+     "src": "hd/5p08ZWWcSiZ_P_391_0_1240_1885.webp",
+     "srcset": "hd/5p08ZWWcSiZ_P_391_0_1240_1885.webp 1x, hd/5p08ZWWcSiZ_P_391_0_1240_1885@2x.webp 2x",
+     "width": 1024,
+     "height": 1556,
+     "kind": "photo",
+     "orig": "media/5p08ZWWcSiZ_P_391_0_1240_1885.jpg",
+     "alt": "Young children in red caps walk together."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5gWKmLIlnPD_44100_48_0.mp3",
+     "duration": 86591,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 3.46,
+       "text": "In addition to exploring earth, water, and air indoors,"
+      },
+      {
+       "start": 3.68,
+       "end": 9.7,
+       "text": "outdoor play and exploration provide a wide array of opportunities for children to observe earth, water,"
+      },
+      {
+       "start": 9.73,
+       "end": 12.29,
+       "text": "and air concepts firsthand in young children’s communities,"
+      },
+      {
+       "start": 13.06,
+       "end": 18.85,
+       "text": "and allow for much larger observations of the natural environment that cannot be done within an early childhood classroom."
+      },
+      {
+       "start": 19.9,
+       "end": 24.8,
+       "text": "Think about all the natural spaces that exist in your early childhood center’s community."
+      },
+      {
+       "start": 25.86,
+       "end": 27.68,
+       "text": "Think about all the green spaces,"
+      },
+      {
+       "start": 27.94,
+       "end": 33.38,
+       "text": "natural areas, and bodies of water, no matter the size, that children might be able to observe."
+      },
+      {
+       "start": 34.14,
+       "end": 37.92,
+       "text": "If your neighborhood does not have access to large green spaces,"
+      },
+      {
+       "start": 37.98,
+       "end": 42.56,
+       "text": "think about ways that you can observe natural phenomena and let children explore."
+      },
+      {
+       "start": 43.07,
+       "end": 50.29,
+       "text": "Finding a simple dirt spot to dig in at a playground or park is plenty for children to explore the dirt and soil."
+      },
+      {
+       "start": 50.69,
+       "end": 55.71,
+       "text": "Consider parks and greenspaces of any size for opportunities to observe the natural environment."
+      },
+      {
+       "start": 56.5,
+       "end": 65.06,
+       "text": "In the box below, make a list of all the natural spaces in your school or center’s neighborhood that could be used to observe earth, water, and air."
+      },
+      {
+       "start": 65.57,
+       "end": 73.49,
+       "text": "Repeated experiences to explore and observe within these natural spaces should be the basis of children’s early science experiences around earth,"
+      },
+      {
+       "start": 73.76,
+       "end": 78.27,
+       "text": "water, and air as children have access to these things to observe over time."
+      },
+      {
+       "start": 79.23,
+       "end": 82.34,
+       "text": "Consider how you might visit these spaces throughout the year"
+      },
+      {
+       "start": 82.64,
+       "end": 86.54,
+       "text": "to observe and explore how the natural environment changes across time."
+      }
+     ],
+     "orig": "media/5gWKmLIlnPD_44100_48_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:varNatSpace",
+     "label": "Think about all the natural spaces that exist in your early childhood center’s community.",
+     "anchor": null,
+     "starter": "Think about all the natural spaces that exist in your early childhood center’s community.: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6mlbjSdAWP3",
+   "title": "Observation Activities",
+   "lmsId": "Slide16",
+   "text": [
+    "EARTH, WATER, AND AIR OBSERVATION ACTIVITIES",
+    "Let’s consider a scenario where a teacher focuses on supporting children’s reflection on earth, water, and air concepts after an outdoor experience in a nature space at a local park.",
+    "As it had rained the previous night, she asked them what they thought they would see.",
+    "Grass",
+    "Trees",
+    "Rocks",
+    "Bringing digging tools, the teacher let children observe and dig in dirt areas.",
+    "While this experience, got a little messy, it provided children with an easy way to explore earth and water concepts firsthand.",
+    "The teacher asked children to share what they had observed, focusing on how the natural environment was a little different than normal.",
+    "EARTH",
+    "WATER",
+    "AIR",
+    "These specific types of activities can focus on observation of earth, water, and air concepts and provides an opportunity for children to engage in reflection on these concepts in their classroom."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5mFhRswp1XP_P_77_157_1288_1575.webp",
+     "srcset": "hd/5mFhRswp1XP_P_77_157_1288_1575.webp 1x, hd/5mFhRswp1XP_P_77_157_1288_1575@2x.webp 2x",
+     "width": 1024,
+     "height": 1252,
+     "kind": "photo",
+     "orig": "media/5mFhRswp1XP_P_77_157_1288_1575.jpg",
+     "alt": "A toddler in a pink coat digs in garden soil."
+    },
+    {
+     "src": "hd/5gBhPbepTag_P_368_0_1240_1510.webp",
+     "srcset": "hd/5gBhPbepTag_P_368_0_1240_1510.webp 1x, hd/5gBhPbepTag_P_368_0_1240_1510@2x.webp 2x",
+     "width": 1024,
+     "height": 1245,
+     "kind": "photo",
+     "orig": "media/5gBhPbepTag_P_368_0_1240_1510.jpg",
+     "alt": "Fallen yellow leaves on a wet brick path."
+    },
+    {
+     "src": "hd/5vL2i8Gh9Z9_P_463_0_1362_1363.webp",
+     "srcset": "hd/5vL2i8Gh9Z9_P_463_0_1362_1363.webp 1x, hd/5vL2i8Gh9Z9_P_463_0_1362_1363@2x.webp 2x",
+     "width": 1024,
+     "height": 1024,
+     "kind": "photo",
+     "orig": "media/5vL2i8Gh9Z9_P_463_0_1362_1363.jpg",
+     "alt": "Rain boots splash in a puddle."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5YFAzjZG3u4_44100_48_0.mp3",
+     "duration": 102870,
+     "captions": [
+      {
+       "start": 0.54,
+       "end": 5.82,
+       "text": "As earth, water, and air concepts can include single activities or repeated observations over time,"
+      },
+      {
+       "start": 5.98,
+       "end": 10.5,
+       "text": "let’s consider a scenario where a teacher focuses on supporting children’s reflection"
+      },
+      {
+       "start": 10.66,
+       "end": 16.95,
+       "text": "on earth, water, and air concepts after an outdoor experience in a nature space at a local park."
+      },
+      {
+       "start": 17.73,
+       "end": 18.78,
+       "text": "During outdoor play,"
+      },
+      {
+       "start": 19.3,
+       "end": 23.06,
+       "text": "a preschool teacher plans a neighborhood walk that goes through a local park."
+      },
+      {
+       "start": 23.29,
+       "end": 25.44,
+       "text": "During typical visits to the park,"
+      },
+      {
+       "start": 25.79,
+       "end": 29.81,
+       "text": "children typically play on the playground, engaging in gross motor play."
+      },
+      {
+       "start": 30.21,
+       "end": 34.53,
+       "text": "For this visit, the teacher told the children that they would be going to a different area of the park."
+      },
+      {
+       "start": 34.94,
+       "end": 39.17,
+       "text": "As it had rained the previous night, she asked them what they thought they would see."
+      },
+      {
+       "start": 40.03,
+       "end": 42.75,
+       "text": "Some children shared that they would see what they normally see –"
+      },
+      {
+       "start": 42.94,
+       "end": 45.47,
+       "text": "some grass, tress, and some rocks."
+      },
+      {
+       "start": 45.97,
+       "end": 51.42,
+       "text": "Bringing digging tools, the teacher let children observe and dig in dirt areas."
+      },
+      {
+       "start": 52.16,
+       "end": 55.49,
+       "text": "Children saw big rain puddles that had formed throughout the park."
+      },
+      {
+       "start": 56.38,
+       "end": 59.84,
+       "text": "Rocks had been washed away in the dirt, and dirt spots had become muddy."
+      },
+      {
+       "start": 60.54,
+       "end": 62.66,
+       "text": "While this experience, got a little messy,"
+      },
+      {
+       "start": 62.88,
+       "end": 67.52,
+       "text": "it provided children with an easy way to explore earth and water concepts firsthand."
+      },
+      {
+       "start": 68.16,
+       "end": 72.67,
+       "text": "Upon return to the classroom, the teacher asked children to share what they had observed,"
+      },
+      {
+       "start": 72.7,
+       "end": 76.22,
+       "text": "focusing on how the natural environment was a little different than normal."
+      },
+      {
+       "start": 76.83,
+       "end": 82.21,
+       "text": "Children shared their observations and what they had noticed about these changes due to the rainfall."
+      },
+      {
+       "start": 83.04,
+       "end": 89.06,
+       "text": "While this experience can, and should, be extended to include other activities that focus on other earth, water, and air"
+      },
+      {
+       "start": 89.09,
+       "end": 91.3,
+       "text": "connections within the natural environment,"
+      },
+      {
+       "start": 91.68,
+       "end": 97.01,
+       "text": "these specific types of activities can focus on observation of earth, water, and air concepts"
+      },
+      {
+       "start": 97.22,
+       "end": 102.5,
+       "text": "and provides an opportunity for children to engage in reflection on these concepts in their classroom."
+      }
+     ],
+     "orig": "media/5YFAzjZG3u4_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "66YPPM56kaB",
+   "title": "Earth, Water, and Air Projects",
+   "lmsId": "Slide17",
+   "text": [
+    "EARTH, WATER, AND AIR PROJECTS",
+    "Long-term projects support young children’s understanding",
+    "by giving them repeated exposure to the natural environment",
+    "Think about the access that they do have within their neighborhood",
+    "The air is everywhere!",
+    "Create a plan for a large nature space",
+    "Ideas for a nature space",
+    "The teacher guides children in constructing a model of this space using the natural materials available.",
+    "Children learn through the actual explorations and hands-on activities, but also demonstrate their knowledge through advocacy efforts."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6UNRZ8oiV4N_P_0_0_2048_1227.webp",
+     "srcset": "hd/6UNRZ8oiV4N_P_0_0_2048_1227.webp 1x, hd/6UNRZ8oiV4N_P_0_0_2048_1227@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6UNRZ8oiV4N_P_0_0_2048_1227.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6356NcfkQLg_P_0_247_2048_1144.webp",
+     "srcset": "hd/6356NcfkQLg_P_0_247_2048_1144.webp 1x, hd/6356NcfkQLg_P_0_247_2048_1144@2x.webp 2x",
+     "width": 1024,
+     "height": 572,
+     "kind": "graphic",
+     "orig": "media/6356NcfkQLg_P_0_247_2048_1144.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6NJa40qKdWz_44100_48_0.mp3",
+     "duration": 220735,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 4.06,
+       "text": "Additionally, extended activities and experiences can connect earth,"
+      },
+      {
+       "start": 4.1,
+       "end": 9.02,
+       "text": "water, and air activities or observe how the natural environment can change over time."
+      },
+      {
+       "start": 9.73,
+       "end": 13.6,
+       "text": "These long-term projects can support young children’s understanding of earth,"
+      },
+      {
+       "start": 13.66,
+       "end": 18.59,
+       "text": "water, and air concepts by giving them repeated exposure to the natural environment."
+      },
+      {
+       "start": 19.68,
+       "end": 26.56,
+       "text": "Let’s examine how a teacher plans a project comparing these earth, water, and air early science concepts in the natural world."
+      },
+      {
+       "start": 26.97,
+       "end": 33.06,
+       "text": "In a preschool classroom, a teacher wants children to think about natural settings and spaces within their neighborhood."
+      },
+      {
+       "start": 33.34,
+       "end": 37.06,
+       "text": "This particular early childhood center is in an urban area"
+      },
+      {
+       "start": 37.12,
+       "end": 39.68,
+       "text": "with minimal access to open nature spaces."
+      },
+      {
+       "start": 40.64,
+       "end": 44.1,
+       "text": "There are however small nature spaces in a couple local parks."
+      },
+      {
+       "start": 44.64,
+       "end": 47.04,
+       "text": "This city also borders a large lake,"
+      },
+      {
+       "start": 47.23,
+       "end": 52.22,
+       "text": "and has a river running through it, but these are not in walking distance of the early childhood center."
+      },
+      {
+       "start": 52.9,
+       "end": 56.93,
+       "text": "While the teacher cannot create a large nature space within her community easily,"
+      },
+      {
+       "start": 57.02,
+       "end": 61.89,
+       "text": "she wants children to think about the access that they do have within their neighborhood"
+      },
+      {
+       "start": 61.95,
+       "end": 66.49,
+       "text": "to explore concepts related to earth, water, and air in early science."
+      },
+      {
+       "start": 67.23,
+       "end": 73.25,
+       "text": "She invites them to think about all the natural spaces in their neighborhood where children can observe and explore earth, water, and air."
+      },
+      {
+       "start": 73.66,
+       "end": 76.9,
+       "text": "Children, naturally, point out that the air is everywhere,"
+      },
+      {
+       "start": 76.96,
+       "end": 79.58,
+       "text": "which is true, so that things can live and grow."
+      },
+      {
+       "start": 80.26,
+       "end": 85.31,
+       "text": "The teacher guides children in creating a list of different spaces in the neighborhood that they can explore."
+      },
+      {
+       "start": 85.95,
+       "end": 88.83,
+       "text": "Children create a list and over the next couple weeks,"
+      },
+      {
+       "start": 88.86,
+       "end": 95.82,
+       "text": "the class’s neighborhood walks involve visiting each of these spaces to observe and explore concepts related to earth and water."
+      },
+      {
+       "start": 96.48,
+       "end": 100.74,
+       "text": "They see small spaces with dirt, spaces with grass and plants growing,"
+      },
+      {
+       "start": 100.96,
+       "end": 103.52,
+       "text": "and several large trees lining the streets."
+      },
+      {
+       "start": 104.03,
+       "end": 107.46,
+       "text": "Children noted a couple buildings that have small water fountains,"
+      },
+      {
+       "start": 107.55,
+       "end": 109.95,
+       "text": "but nothing that is within the natural environment."
+      },
+      {
+       "start": 111.01,
+       "end": 116.13,
+       "text": "During this time the teacher also invites children to share different nature spaces that they go to with their family."
+      },
+      {
+       "start": 117.12,
+       "end": 121.53,
+       "text": "Several children share that they visit the lake when it’s warm out and play at the beach."
+      },
+      {
+       "start": 122.05,
+       "end": 123.74,
+       "text": "After visiting these spaces,"
+      },
+      {
+       "start": 124.03,
+       "end": 129.63,
+       "text": "the teacher invites children to create a plan for a large nature space that they wish could exist in their neighborhood."
+      },
+      {
+       "start": 129.95,
+       "end": 132.42,
+       "text": "The teacher brings in natural materials:"
+      },
+      {
+       "start": 132.51,
+       "end": 138.18,
+       "text": "dirt, soil, clay, sand, and different rocks and sticks that have been collected from neighborhood walks."
+      },
+      {
+       "start": 139.01,
+       "end": 143.42,
+       "text": "Over the course of several days, children share their ideas for a nature space"
+      },
+      {
+       "start": 143.46,
+       "end": 146.46,
+       "text": "including water components like a stream and pond,"
+      },
+      {
+       "start": 146.72,
+       "end": 151.15,
+       "text": "and describe how the space should have a flat area and an area for hills."
+      },
+      {
+       "start": 151.68,
+       "end": 154.08,
+       "text": "Children at first draw their plans,"
+      },
+      {
+       "start": 154.11,
+       "end": 160.9,
+       "text": "then on a large table, the teacher guides children in constructing a model of this space using the natural materials available."
+      },
+      {
+       "start": 161.18,
+       "end": 166.27,
+       "text": "Children then take several days to construct and design their ideas for a nature space"
+      },
+      {
+       "start": 166.37,
+       "end": 170.82,
+       "text": "using the knowledge that they’ve learned about different earth, water, and air concepts."
+      },
+      {
+       "start": 171.01,
+       "end": 174.34,
+       "text": "They design a stream that flows down a hill to fill a pond."
+      },
+      {
+       "start": 174.85,
+       "end": 176.83,
+       "text": "Areas for grass and trees to grow."
+      },
+      {
+       "start": 177.38,
+       "end": 182.14,
+       "text": "They describe how animals, such as birds and squirrels can live in different areas of the space,"
+      },
+      {
+       "start": 182.46,
+       "end": 186.73,
+       "text": "and how people can make use of and enjoy the natural environment."
+      },
+      {
+       "start": 187.23,
+       "end": 191.07,
+       "text": "The teacher wraps up the project by sharing the model with other classrooms"
+      },
+      {
+       "start": 191.14,
+       "end": 193.5,
+       "text": "and the early childhood center’s administrator,"
+      },
+      {
+       "start": 193.73,
+       "end": 200.24,
+       "text": "nd guides children in writing letters to local government officials to advocate for more nature spaces throughout the city."
+      },
+      {
+       "start": 200.77,
+       "end": 206.76,
+       "text": "In this project, children learn through the actual explorations and hands-on activities,"
+      },
+      {
+       "start": 206.91,
+       "end": 210.14,
+       "text": "but also demonstrate their knowledge through advocacy efforts."
+      },
+      {
+       "start": 210.66,
+       "end": 213.6,
+       "text": "Projects like these engage children’s thinking about earth,"
+      },
+      {
+       "start": 213.66,
+       "end": 219.83,
+       "text": "water, and air early science concepts as well as the need for taking care of the natural environment."
+      }
+     ],
+     "orig": "media/6NJa40qKdWz_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6OTVeCGMyfh",
+   "title": "Check for Understanding #4",
+   "lmsId": "Slide18",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Earth, water, and air activities…",
+    "A. can happen within early childhood classrooms.",
+    "B. can be planned through outdoor explorations.",
+    "C. should focus on the natural environment.",
+    "D. all of the above"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "This is partially correct, but another answer fits better!"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "This is partially correct, but another answer fits better!"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5qCyYzr4P1I_44100_48_0.mp3",
+     "duration": 10940,
+     "captions": [
+      {
+       "start": 0.32,
+       "end": 3.01,
+       "text": "Let’s pause here for our second Check for Understanding."
+      },
+      {
+       "start": 3.46,
+       "end": 6.37,
+       "text": "There are 2 multiple choice questions about earth, water, and air."
+      },
+      {
+       "start": 6.57,
+       "end": 10.57,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      }
+     ],
+     "orig": "media/5qCyYzr4P1I_44100_48_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "5vKt0NVTPcx"
+  },
+  {
+   "id": "6hY7IRFGq6W",
+   "title": "Check for Understanding #5",
+   "lmsId": "Slide19",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "How could a teacher support children’s understanding of earth, water, and air within an early childhood classroom?",
+    "A. Instructional videos.",
+    "B. By planning regular observation and documentation of living things over time.",
+    "C. By providing natural material to explore in sensory tables.",
+    "D. By taking care of a classroom pet."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "This is partially correct, but another answer fits better!"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "This is partially correct, but another answer fits better!"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5bM3mUFM5H9"
+  },
+  {
+   "id": "5gDu4hH1ucx",
+   "title": "Let's Revisit...",
+   "lmsId": "Slide20",
+   "text": [
+    "LET’S REVISIT THE CLASSROOM EXAMPLES",
+    "The dirt feels \rdifferent than sand!",
+    "What does\rdirt do?",
+    "It’s where \rworms live!",
+    "The bottom of plants are in it!",
+    "How might you extend these experiences to develop an early science activity or project focused on earth, water, or air?",
+    "How would you extend this scenario to focus on the characteristics of the natural world and environment to intentionally draw children’s attention to earth, water, and air concepts?",
+    "What other activities might you plan to extend and connect the concepts of earth, water, and air over several days?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6SnsYncImGg_P_0_0_1341_2048.webp",
+     "srcset": "hd/6SnsYncImGg_P_0_0_1341_2048.webp 1x, hd/6SnsYncImGg_P_0_0_1341_2048@2x.webp 2x",
+     "width": 1024,
+     "height": 1563,
+     "kind": "photo",
+     "orig": "media/6SnsYncImGg_P_0_0_1341_2048.png",
+     "alt": "Illustrated tall tree."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5cVVzI6oK4e_44100_48_0.mp3",
+     "duration": 28312,
+     "captions": [],
+     "orig": "media/5cVVzI6oK4e_44100_48_0.mp3"
+    },
+    {
+     "src": "hd/6WUIe7izL8g_44100_48_0.mp3",
+     "duration": 10314,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 4.42,
+       "text": "Now that we’ve examined these early science concepts of earth, water, and air,"
+      },
+      {
+       "start": 4.58,
+       "end": 8.03,
+       "text": "let’s revisit the classroom scenario from the beginning of the module."
+      },
+      {
+       "start": 8.58,
+       "end": 9.86,
+       "text": "That scenario was:"
+      }
+     ],
+     "orig": "media/6WUIe7izL8g_44100_48_0.mp3"
+    },
+    {
+     "src": "hd/5VRNa2BSNo4_44100_48_0.mp3",
+     "duration": 67834,
+     "captions": [
+      {
+       "start": 0.29,
+       "end": 4.83,
+       "text": "In an early childhood classroom, a teacher has planned a project on plants and growing"
+      },
+      {
+       "start": 5.06,
+       "end": 10.08,
+       "text": "and set up a sensory table with potting soil instead of the sand that is usually available to children."
+      },
+      {
+       "start": 10.75,
+       "end": 15.36,
+       "text": "She adds some digging tools and gardening gloves and children play with the potting soil"
+      },
+      {
+       "start": 15.46,
+       "end": 19.07,
+       "text": "in a way similar to their typical play when sand is in the table."
+      },
+      {
+       "start": 19.71,
+       "end": 25.2,
+       "text": "Children dig, they make small mounds, and they mention that the dirt feels different than sand."
+      },
+      {
+       "start": 25.63,
+       "end": 30.3,
+       "text": "In another early childhood classroom, a teacher has planned a similar project on plants,"
+      },
+      {
+       "start": 30.66,
+       "end": 34.91,
+       "text": "but takes children outdoors to a playground to look at planting boxes that have dirt in them."
+      },
+      {
+       "start": 35.9,
+       "end": 40.9,
+       "text": "She brings digging tools and lets children dig in the dirt, in a similar way to the other teacher."
+      },
+      {
+       "start": 41.7,
+       "end": 47.37,
+       "text": "However, as children are playing, she asks them, “What does dirt do?”"
+      },
+      {
+       "start": 48.16,
+       "end": 49.82,
+       "text": "Children seem puzzled at first,"
+      },
+      {
+       "start": 50.11,
+       "end": 55.81,
+       "text": "but then start noticing worms and insects in the dirt as well as plant roots from last years’ garden."
+      },
+      {
+       "start": 56.06,
+       "end": 58.62,
+       "text": "One child says, “It’s where worms live.”"
+      },
+      {
+       "start": 59.17,
+       "end": 62.02,
+       "text": "Another child says, “And the bottom of plants are in it.”"
+      },
+      {
+       "start": 62.98,
+       "end": 66.85,
+       "text": "They continue discussing the dirt and its role within this outdoor environment."
+      }
+     ],
+     "orig": "media/5VRNa2BSNo4_44100_48_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:txtRefl251.1",
+     "label": "What does dirt do?",
+     "anchor": "What does dirt do?",
+     "starter": "What does dirt do? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:txtRefl251.2",
+     "label": "How might you extend these experiences to develop an early science activity or project focused on earth, water, or air?",
+     "anchor": "How might you extend these experiences to develop an early science activity or project focused on earth, water, or air?",
+     "starter": "How might you extend these experiences to develop an early science activity or project focused on earth, water, or air? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:txtRefl251.3",
+     "label": "How would you extend this scenario to focus on the characteristics of the natural world and environment to intentionally draw children’s attention to earth, water, and air concepts?",
+     "anchor": "How would you extend this scenario to focus on the characteristics of the natural world and environment to intentionally draw children’s attention to earth, water, and air concepts?",
+     "starter": "How would you extend this scenario to focus on the characteristics of the natural world and environment to intentionally draw children’s attention to earth, water, and air concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:txtRefl251.4",
+     "label": "What other activities might you plan to extend and connect the concepts of earth, water, and air over several days?",
+     "anchor": "What other activities might you plan to extend and connect the concepts of earth, water, and air over several days?",
+     "starter": "What other activities might you plan to extend and connect the concepts of earth, water, and air over several days? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "67cVE1mfJXN",
+   "title": "Explore Early Science Matters Lesson Plans",
+   "lmsId": "Slide21",
+   "text": [
+    "Explore Early Science Matters Lessons",
+    "When you are finished leaving a comment, return to this tab and press NEXT to continue.",
+    "Review the lesson plan titled “Evaporating Water”. (Link opens in new tab, and course will pause.) \n\nThink about what earth, water, and air concepts you might discuss with children if you implemented this lesson and examined rainfall in your classroom.\n\nShare a brief comment that shares some of your ideas around earth, water, and air in the lesson.",
+    "https://earlysciencematters.org/lessons-by-title/",
+    "(Link above opens in a new tab and the course will pause)",
+    "Browse the Lessons",
+    "Review “Evaporating Water”"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI.webp",
+     "srcset": "hd/6eiKd7kdvrI.webp 1x, hd/6eiKd7kdvrI@2x.webp 2x",
+     "width": 1024,
+     "height": 869,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI.png",
+     "alt": "Early Science Matters website lesson search page."
+    },
+    {
+     "src": "hd/6Z2b8B9E2Yz.webp",
+     "srcset": "hd/6Z2b8B9E2Yz.webp 1x, hd/6Z2b8B9E2Yz@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6Z2b8B9E2Yz.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6NWJLk45bz1_44100_48_0.mp3",
+     "duration": 54564,
+     "captions": [
+      {
+       "start": 0.48,
+       "end": 2.62,
+       "text": "Let’s visit the Early Science Matters website."
+      },
+      {
+       "start": 3.3,
+       "end": 8.22,
+       "text": "In the other courses you may have reviewed several science lessons focusing on different concepts."
+      },
+      {
+       "start": 8.51,
+       "end": 13.12,
+       "text": "Or if you’re taking these courses in order, you will explore lessons in other modules too."
+      },
+      {
+       "start": 13.92,
+       "end": 17.5,
+       "text": "This time, browse through different early science lessons"
+      },
+      {
+       "start": 17.6,
+       "end": 22.06,
+       "text": "and look for a title that you think is focused on earth, water, and air."
+      },
+      {
+       "start": 22.46,
+       "end": 29.48,
+       "text": "Explore some lesson plans and think about how earth, water, and air concepts are supported during some lessons you’ve reviewed."
+      },
+      {
+       "start": 29.69,
+       "end": 31.71,
+       "text": "Once you’ve explored a few lesson plans,"
+      },
+      {
+       "start": 31.81,
+       "end": 34.82,
+       "text": "review the lesson plan titled “Evaporating Water”"
+      },
+      {
+       "start": 35.58,
+       "end": 39.74,
+       "text": "Think about what earth, water, and air concepts you might discuss with children"
+      },
+      {
+       "start": 39.97,
+       "end": 43.62,
+       "text": "if you implemented this lesson and examined rainfall in your classroom."
+      },
+      {
+       "start": 44.58,
+       "end": 48.26,
+       "text": "At the bottom of the webpage, in the ‘Comment on this Lesson’ box,"
+      },
+      {
+       "start": 48.61,
+       "end": 54.07,
+       "text": "share a brief comment that shares some of your ideas around earth, water, and air in the lesson."
+      }
+     ],
+     "orig": "media/6NWJLk45bz1_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5Vpn0CeV0x3",
+   "title": "Explore the Early Science Matters Blog",
+   "lmsId": "Slide22",
+   "text": [
+    "Browse Blog Entries",
+    "https://earlysciencematters.org/blog/",
+    "(Link above opens in new tab and course will pause)",
+    "Find one blog entry that focused on earth, water, and air concepts that you think applies to your classroom teaching.\n\nAt the bottom of the blog entry, leave a comment sharing how you might implement these earth, water, and air approaches within your classroom.",
+    "Explore Early Science Matters Blog"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5kJUlhCPmjJ.webp",
+     "srcset": "hd/5kJUlhCPmjJ.webp 1x, hd/5kJUlhCPmjJ@2x.webp 2x",
+     "width": 1024,
+     "height": 957,
+     "kind": "photo",
+     "orig": "media/5kJUlhCPmjJ.png",
+     "alt": "Early Science Matters blog page."
+    },
+    {
+     "src": "hd/6Z2b8B9E2Yz.webp",
+     "srcset": "hd/6Z2b8B9E2Yz.webp 1x, hd/6Z2b8B9E2Yz@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6Z2b8B9E2Yz.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5eyzPt6dARB_44100_48_0.mp3",
+     "duration": 31760,
+     "captions": [
+      {
+       "start": 0.29,
+       "end": 4.64,
+       "text": "Now let’s examine earth, water, and air concepts in the Early Science Matters blog."
+      },
+      {
+       "start": 5.31,
+       "end": 8.86,
+       "text": "Go to earlysciencematters.org and click on ‘Blog’."
+      },
+      {
+       "start": 9.54,
+       "end": 14.86,
+       "text": "Take some time to review some blog posts that you think address concepts that we’ve covered in the module."
+      },
+      {
+       "start": 15.16,
+       "end": 24.12,
+       "text": "Once you have reviewed the blog, find one blog entry that focused on earth, water, and air concepts that you think applies to your classroom teaching."
+      },
+      {
+       "start": 24.24,
+       "end": 27.36,
+       "text": "At the bottom of the blog entry, leave a comment sharing"
+      },
+      {
+       "start": 27.39,
+       "end": 31.39,
+       "text": "how you might implement these earth, water, and air approaches within your classroom."
+      }
+     ],
+     "orig": "media/5eyzPt6dARB_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5jRR9mwV8L6",
+   "title": "\"Thank You, Earth\" Read-Aloud",
+   "lmsId": "Slide23",
+   "text": [
+    "Think about how this book can spark conversations about earth, water, and air concepts that we’ve covered in this module and how you might make connections to experiences young children have on a daily basis.",
+    "THANK YOU EARTH READ ALOUD",
+    "You will be able to proceed in the course when the video stops playing."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aeYpeXEgKR.webp",
+     "srcset": "hd/5aeYpeXEgKR.webp 1x, hd/5aeYpeXEgKR@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5YArG5IL52a.webp",
+     "srcset": "hd/5YArG5IL52a.webp 1x, hd/5YArG5IL52a@2x.webp 2x",
+     "width": 1000,
+     "height": 902,
+     "kind": "photo",
+     "orig": "media/5YArG5IL52a.jpg",
+     "alt": "Book cover of Thank You, Earth by April Pulley Sayre."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6amUZ8k3eGR_44100_48_0.mp3",
+     "duration": 17104,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 5.08,
+       "text": "As we just about wrap up this module, let’s read a book: Thank You Earth."
+      },
+      {
+       "start": 5.63,
+       "end": 12.04,
+       "text": "Think about how this book can spark conversations about earth, water, and air concepts that we've covered in this module"
+      },
+      {
+       "start": 12.04,
+       "end": 16.81,
+       "text": "and how you might make connections to experiences young children have on a daily basis."
+      }
+     ],
+     "orig": "media/6amUZ8k3eGR_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "60MB0Yob96C",
+   "title": "Revisit Your Ideas",
+   "lmsId": "Slide24",
+   "text": [
+    "REVISIT YOUR IDEAS",
+    "How did your initial ideas touch on earth, water, and air concepts that we covered in this module?",
+    "Are there some areas that you were unsure of but now feel a little more confident in?",
+    "What areas of earth, water, and air teaching might you be interested in learning more about?",
+    "%_player.varLetsThink06%"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aeYpeXEgKR.webp",
+     "srcset": "hd/5aeYpeXEgKR.webp 1x, hd/5aeYpeXEgKR@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6OkUUXC0w0s_44100_48_0.mp3",
+     "duration": 47772,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 6.89,
+       "text": "As we wrap up this module, let’s take a look at your initial thoughts about earth, water, and air in early science instruction."
+      },
+      {
+       "start": 7.3,
+       "end": 12.22,
+       "text": "How did your initial ideas touch on earth, water, and air concepts that we covered in this module?"
+      },
+      {
+       "start": 12.77,
+       "end": 17.64,
+       "text": "Are there some areas that you were unsure of but now feel a little more confident in?"
+      },
+      {
+       "start": 17.92,
+       "end": 22.46,
+       "text": "What areas of earth, water, and air teaching might you be interested in learning more about?"
+      },
+      {
+       "start": 22.8,
+       "end": 31.37,
+       "text": "Remember that earth, water, and air concepts can be observed or explored on a daily basis in both outdoor and indoor experiences."
+      },
+      {
+       "start": 32.13,
+       "end": 38.14,
+       "text": "While you may not plan specific earth, water, and air lessons, activities, or projects every day with young children,"
+      },
+      {
+       "start": 38.18,
+       "end": 47.45,
+       "text": "consider teachable moments throughout the day when you can spontaneously support children’s understanding of earth, water, and air science ideas."
+      }
+     ],
+     "orig": "media/6OkUUXC0w0s_44100_48_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "slide:60MB0Yob96C.1",
+     "label": "How did your initial ideas touch on earth, water, and air concepts that we covered in this module?",
+     "anchor": "How did your initial ideas touch on earth, water, and air concepts that we covered in this module?",
+     "starter": "How did your initial ideas touch on earth, water, and air concepts that we covered in this module? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "slide:60MB0Yob96C.2",
+     "label": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "anchor": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "starter": "Are there some areas that you were unsure of but now feel a little more confident in? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "slide:60MB0Yob96C.3",
+     "label": "What areas of earth, water, and air teaching might you be interested in learning more about?",
+     "anchor": "What areas of earth, water, and air teaching might you be interested in learning more about?",
+     "starter": "What areas of earth, water, and air teaching might you be interested in learning more about? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5bYNlelJFOT",
+   "title": "What Will You Do In Your Classroom?",
+   "lmsId": "Slide25",
+   "text": [
+    "What will you do in your classroom to support children’s early science understanding?",
+    "What specifically will you do within early science activities to support children’s learning of  earth, water, and air concepts?",
+    "How might your understanding of ideas guide you through science explorations and observations in your classroom?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL.webp",
+     "srcset": "hd/6ZaHtc1j7OL.webp 1x, hd/6ZaHtc1j7OL@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5rhBCYD9Cco_44100_48_0.mp3",
+     "duration": 36801,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 3.39,
+       "text": "Now that we’ve examined earth, water, and air early science concepts,"
+      },
+      {
+       "start": 3.49,
+       "end": 8.06,
+       "text": "what will you do in your classroom to support children’s early science understanding?"
+      },
+      {
+       "start": 8.51,
+       "end": 16.47,
+       "text": "What specifically will you do within early science activities to support children’s learning of earth, water, and air concepts?"
+      },
+      {
+       "start": 16.8,
+       "end": 22.78,
+       "text": "How might your understanding of ideas guide you through science explorations and observations in your classroom?"
+      },
+      {
+       "start": 23.47,
+       "end": 29.22,
+       "text": "In the box, below share a few ways in which you will put into practice the ideas from this module."
+      },
+      {
+       "start": 29.57,
+       "end": 36.57,
+       "text": "We recommend you also write these down for yourself that can be used for your own early science instructional goals."
+      }
+     ],
+     "orig": "media/5rhBCYD9Cco_44100_48_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:varRefl25.1",
+     "label": "What will you do in your classroom to support children’s early science understanding?",
+     "anchor": "What will you do in your classroom to support children’s early science understanding?",
+     "starter": "What will you do in your classroom to support children’s early science understanding? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varRefl25.2",
+     "label": "What specifically will you do within early science activities to support children’s learning of earth, water, and air concepts?",
+     "anchor": "What specifically will you do within early science activities to support children’s learning of earth, water, and air concepts?",
+     "starter": "What specifically will you do within early science activities to support children’s learning of earth, water, and air concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varRefl25.3",
+     "label": "How might your understanding of ideas guide you through science explorations and observations in your classroom?",
+     "anchor": "How might your understanding of ideas guide you through science explorations and observations in your classroom?",
+     "starter": "How might your understanding of ideas guide you through science explorations and observations in your classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6Rqbvo1dThb",
+   "title": "Final Quiz",
+   "lmsId": "Slide26",
+   "text": [
+    "FINAL QUIZ",
+    "You have just about completed this course.\n\nThere are just a few tasks left to do:\n\n\t1.\tTake the final quiz (10 questions).\n\n\t2.\tComplete the Course Evaluation.\n\n\t3.\tView your course certificate."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5ZdIovGIy0R_44100_48_0.mp3",
+     "duration": 21677,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 3.14,
+       "text": "Congratulations, you have almost completed this module."
+      },
+      {
+       "start": 3.36,
+       "end": 7.46,
+       "text": "In order to receive your certificate, you will need to complete the final quiz."
+      },
+      {
+       "start": 7.78,
+       "end": 12.1,
+       "text": "The final quiz consists of 10 questions related to the topics discussed in this module."
+      },
+      {
+       "start": 12.45,
+       "end": 15.55,
+       "text": "When you finish the quiz, complete the course evaluation."
+      },
+      {
+       "start": 16.26,
+       "end": 20.68,
+       "text": "We hope you have enjoyed this Early Science Matters course on Earth, Water, and Air."
+      }
+     ],
+     "orig": "media/5ZdIovGIy0R_44100_48_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6KuyQU0cfNT",
+   "title": "Question 1 of 10",
+   "lmsId": "Slide27",
+   "text": [
+    "Question 1 of 10:",
+    "1. Earth concepts involve both the actual ground as well as the natural environments in our world.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5d7rED5ymID"
+  },
+  {
+   "id": "5hm1cdYCROX",
+   "title": "Question 2 of 10",
+   "lmsId": "Slide28",
+   "text": [
+    "Question 2 of 10:",
+    "2. Air in early science can be discussed with children in relation to how living things use the air to live and grow.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5ZI1ritHvUC"
+  },
+  {
+   "id": "6Ox82JmUGrA",
+   "title": "Question 3 of 10",
+   "lmsId": "Slide29",
+   "text": [
+    "Question 3 of 10:",
+    "3. Earth, water, and air concepts relate to mainly the observation of living things.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "61Bl6TzOEFr"
+  },
+  {
+   "id": "5ihu0qJFKH8",
+   "title": "Question 4 of 10",
+   "lmsId": "Slide30",
+   "text": [
+    "Question 4 of 10:",
+    "4. Earth, water, and air concepts can be supported through both simple observation activities and long-term projects.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6iZ4I96KdAH"
+  },
+  {
+   "id": "66yfdcj3rqH",
+   "title": "Question 5 of 10",
+   "lmsId": "Slide31",
+   "text": [
+    "Question 5 of 10:",
+    "5. Earth, water, and air experiences and activities can easily be done in every area of a typical early childhood classroom.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6M7i3l7HVLQ"
+  },
+  {
+   "id": "6KmkXYxPqHD",
+   "title": "Question 6 of 10",
+   "lmsId": "Slide32",
+   "text": [
+    "Question 6 of 10:",
+    "6. Which of the following is an example of an earth concept that can easily be explored in an early childhood classroom?",
+    "A. Succulent plants",
+    "B. Ponds and lakes",
+    "C. Oxygen and carbon dioxide",
+    "D. Different types of rocks"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6qbz90yXcAU"
+  },
+  {
+   "id": "6MfMxeZNJ6l",
+   "title": "Question 7 of 10",
+   "lmsId": "Slide33",
+   "text": [
+    "Question 7 of 10:",
+    "7. Outdoor activities around earth, water, and air allow children to…",
+    "A. Identify and observe natural spaces.",
+    "B. Get fresh air.",
+    "C. Observe how trees and different plants grow and change with the seasons.",
+    "D. Identify different community helpers within the neighborhood."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5uRlBjHNUbM"
+  },
+  {
+   "id": "5qg6FsSI2gb",
+   "title": "Question 8 of 10",
+   "lmsId": "Slide34",
+   "text": [
+    "Question 8 of 10:",
+    "8. Which of the following is a way for children to explore earth, water, and air concepts?",
+    "A. Exploring and mixing different types of dirt and sand.",
+    "B. Observing rain puddles in a park.",
+    "C. Digging in the ground outside.",
+    "D.  All of the above"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6UPlBOVZkNG"
+  },
+  {
+   "id": "5YWUJJ7NBmp",
+   "title": "Question 9 of 10",
+   "lmsId": "Slide35",
+   "text": [
+    "Question 9 of 10:",
+    "9. How might an early childhood teacher set up activities for children’s open exploration of earth, water, or air inside an early childhood classroom?",
+    "A. By visiting local parks.",
+    "B. By creating a classroom garden space to grow indoor plants.",
+    "C. By putting books about animals in the library area.",
+    "D. By setting up sensory tables with dirt, soil, clay, or sand."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6aOpMpTBr03"
+  },
+  {
+   "id": "6PHE8RNoCO3",
+   "title": "Question 10 of 10",
+   "lmsId": "Slide36",
+   "text": [
+    "Question 10 of 10:",
+    "10. Earth, water, and air concepts should be introduced to children…",
+    "A. by doing long term projects about how plants grow.",
+    "B. with outdoor observation and exploration of natural spaces.",
+    "C. by watching videos about how the human body grows.",
+    "D. by telling them about how the sun helps plants grow."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6oMqWASgaiM"
+  },
+  {
+   "id": "69Mb4uSGoo7",
+   "title": "Results Slide",
+   "lmsId": "Slide37",
+   "text": [
+    "Results",
+    "Your Score:",
+    "%_player.6rdEa6kyj4h.$PercentScore%^%^ (%_player.6rdEa6kyj4h.$Score% points)",
+    "Passing Score:",
+    "%_player.6rdEa6kyj4h.$PassPercent%^%^ (%_player.6rdEa6kyj4h.$PassScore% points)",
+    "Result:",
+    "Here is your score on the final quiz. Your quiz score does not affect your\n\nability to claim your certificate"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "You did not pass.",
+      "Review Quiz"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Congratulations, you passed."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "5yMS2Cc846W",
+   "title": "Answer Key",
+   "lmsId": "Slide38",
+   "text": [
+    "1.  \tEarth concepts involve both the actual ground as well as the natural environments in our world.\n\n\tTrue\n\n2.  Air in early science can be discussed with children in relation to how living things use the air to live and grow.\n\n\tTrue\n\n3.   Earth, water, and air concepts relate to mainly the observation of living things.\n\n\tFalse\n\n4.  \tEarth, water, and air concepts can be supported through both simple observation activities and long-term projects.\n\n\tTrue\n\n5.   Earth, water, and air experiences and activities can easily be done in every area of a typical early childhood classroom.\n\n\tFalse",
+    "6.  \tWhich of the following is an example of an earth concept that can easily be explored in an early childhood classroom?\n\n\tD. Different types of rocks\n\n7.  Outdoor activities around earth, water, and air allow \rchildren to…\n\n       A. Identify and observe natural spaces\n\n8.  Which of the following is a way for children to explore earth, water, and air concepts?\n\n        D. All of the above\n\n9.\tHow might an early childhood teacher set up activities for children’s open exploration of earth, water, or air inside an early childhood classroom?\n\n\tD. By setting up sensory tables with dirt, soil, clay, or sand\n\n10. Earth, water, and air concepts should be introduced to children…\n\n\tB. With outdoor observation and exploration of natural spaces",
+    "ANSWER KEY"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6NVKFbtmFJX",
+   "title": "Conclusion",
+   "lmsId": "Slide39",
+   "text": [
+    "Thank you for taking this course. You must complete\n\nthe course evaluation before you receive your certificate.",
+    "CONGRATULATIONS!"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  }
+ ],
+ "quiz": [
+  {
+   "id": "5c0X939jlpC",
+   "slide": "6knISmlHCtx",
+   "section": "check",
+   "type": "matching",
+   "survey": false,
+   "prompt": "These observations should center on characteristics of different earth, water, or air phenomena so young children can identify and describe what they see and experience.",
+   "choices": [
+    {
+     "id": "choice_5bErqBn0XXk",
+     "text": "Rectangle 1 - GROUND",
+     "correct": true
+    },
+    {
+     "id": "choice_6LSnYvOEjOF",
+     "text": "Rectangle 10 - RAIN",
+     "correct": true
+    },
+    {
+     "id": "choice_5e3i5m0bq2z",
+     "text": "Rectangle 12 - BREATHE",
+     "correct": true
+    },
+    {
+     "id": "choice_6Dki9VZGqkZ",
+     "text": "Rectangle 14 - WIND",
+     "correct": true
+    },
+    {
+     "id": "choice_6l3aGOm25G1",
+     "text": "Rectangle 15 - OXYGEN",
+     "correct": true
+    },
+    {
+     "id": "choice_6FjRqZbybUJ",
+     "text": "Rectangle 16 - OCEAN",
+     "correct": true
+    },
+    {
+     "id": "choice_637kl69vGMk",
+     "text": "Rectangle 17 - DRINK",
+     "correct": true
+    },
+    {
+     "id": "choice_6rFd63ogM4b",
+     "text": "Rectangle 18 - STREAM",
+     "correct": true
+    },
+    {
+     "id": "choice_5fw2T5wu055",
+     "text": "Rectangle 19 - RIVER",
+     "correct": true
+    },
+    {
+     "id": "choice_5xiXx84esfV",
+     "text": "Rectangle 2 - ROOTS",
+     "correct": true
+    },
+    {
+     "id": "choice_6TyCnzgIjSy",
+     "text": "Rectangle 20 - DIRT",
+     "correct": true
+    },
+    {
+     "id": "choice_6K7jVMsscWx",
+     "text": "Rectangle 22 - WINDMILL",
+     "correct": true
+    },
+    {
+     "id": "choice_6hvG4DoH8nn",
+     "text": "Rectangle 3 - CLAY",
+     "correct": true
+    },
+    {
+     "id": "choice_65r4JbiRTqk",
+     "text": "Rectangle 4 - SOIL",
+     "correct": true
+    },
+    {
+     "id": "choice_6gXcMLHmIR2",
+     "text": "Rectangle 5 - SAND",
+     "correct": true
+    },
+    {
+     "id": "choice_66qR7OyoNOB",
+     "text": "Rectangle 6 - POND",
+     "correct": true
+    },
+    {
+     "id": "choice_5mfenEP7MRU",
+     "text": "Rectangle 7 - LAKE",
+     "correct": true
+    },
+    {
+     "id": "choice_5WzDMlQlFLc",
+     "text": "Rectangle 8 - ROCKS",
+     "correct": true
+    },
+    {
+     "id": "choice_5wR0P48Kg5Q",
+     "text": "Rectangle 9 - MINERALS",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You may continue.",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "5p8WtjCDGZY",
+   "slide": "5p37Hmq81aZ",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Within early science, earth, water, and air refers to…",
+   "choices": [
+    {
+     "id": "choice_6Q28izGipPq",
+     "text": "A. Physical properties of objects.",
+     "correct": false
+    },
+    {
+     "id": "choice_5rBJTrnWIzI",
+     "text": "B. Non-living things in the natural environment.",
+     "correct": true
+    },
+    {
+     "id": "choice_5WBYrnr1QBN",
+     "text": "C. Living things like trees that grow and change.",
+     "correct": false
+    },
+    {
+     "id": "choice_6UcgNaJvpXX",
+     "text": "D. Reduce, reuse, and recycle.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "This is partially correct, but another answer fits better!"
+   }
+  },
+  {
+   "id": "6JqgP2IRAbH",
+   "slide": "6CqPwbxfHfH",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "True or False?\n\nIdentifying characteristics of liquids versus solids is a concept related to earth, water, and air.",
+   "choices": [
+    {
+     "id": "choice_6rll70jQ1tm",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_5WHbSOt3lia",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "I’m sorry that answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "5b9FmvcRvIA",
+   "slide": "6Ia8k3YwyFZ",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "True or False?\n\nLiving things rely on earth, water, and air in the natural environment.",
+   "choices": [
+    {
+     "id": "choice_6Pm2lK5RjnG",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6e2k9NFy1is",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "I’m sorry that answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "5vKt0NVTPcx",
+   "slide": "6OTVeCGMyfh",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Earth, water, and air activities…",
+   "choices": [
+    {
+     "id": "choice_6jkbCoy1MaG",
+     "text": "A. can happen within early childhood classrooms.",
+     "correct": false
+    },
+    {
+     "id": "choice_6ZyHL07QJyi",
+     "text": "B. can be planned through outdoor explorations.",
+     "correct": false
+    },
+    {
+     "id": "choice_6YzJXDJCr5t",
+     "text": "C. should focus on the natural environment.",
+     "correct": false
+    },
+    {
+     "id": "choice_5cnjZoQ3yX5",
+     "text": "D. all of the above",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "This is partially correct, but another answer fits better!"
+   }
+  },
+  {
+   "id": "5bM3mUFM5H9",
+   "slide": "6hY7IRFGq6W",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "How could a teacher support children’s understanding of earth, water, and air within an early childhood classroom?",
+   "choices": [
+    {
+     "id": "choice_5qZUtOES8fH",
+     "text": "A. Instructional videos.",
+     "correct": false
+    },
+    {
+     "id": "choice_6679qSFR0hU",
+     "text": "B. By planning regular observation and documentation of living things over time.",
+     "correct": false
+    },
+    {
+     "id": "choice_5niCCkByhGW",
+     "text": "C. By providing natural material to explore in sensory tables.",
+     "correct": true
+    },
+    {
+     "id": "choice_6fIFPr5h6fz",
+     "text": "D. By taking care of a classroom pet.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "This is partially correct, but another answer fits better!"
+   }
+  },
+  {
+   "id": "5d7rED5ymID",
+   "slide": "6KuyQU0cfNT",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "1. Earth concepts involve both the actual ground as well as the natural environments in our world.",
+   "choices": [
+    {
+     "id": "choice_5lP4yTQbtaB",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_5Xe3PgmFDCi",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5ZI1ritHvUC",
+   "slide": "5hm1cdYCROX",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "2. Air in early science can be discussed with children in relation to how living things use the air to live and grow.",
+   "choices": [
+    {
+     "id": "choice_63mpw8JWiAm",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_5pujjlc2JVL",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "61Bl6TzOEFr",
+   "slide": "6Ox82JmUGrA",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "3. Earth, water, and air concepts relate to mainly the observation of living things.",
+   "choices": [
+    {
+     "id": "choice_6CzhRTFDUCd",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_5yDbAWg98Db",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6iZ4I96KdAH",
+   "slide": "5ihu0qJFKH8",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "4. Earth, water, and air concepts can be supported through both simple observation activities and long-term projects.",
+   "choices": [
+    {
+     "id": "choice_6rSxozvUh6N",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6j67MqnhgMo",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6M7i3l7HVLQ",
+   "slide": "66yfdcj3rqH",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "5. Earth, water, and air experiences and activities can easily be done in every area of a typical early childhood classroom.",
+   "choices": [
+    {
+     "id": "choice_653D2xO1u7y",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6gp7tRTO6tc",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6qbz90yXcAU",
+   "slide": "6KmkXYxPqHD",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "6. Which of the following is an example of an earth concept that can easily be explored in an early childhood classroom?",
+   "choices": [
+    {
+     "id": "choice_5yTw0eOMIt9",
+     "text": "A. Succulent plants",
+     "correct": false
+    },
+    {
+     "id": "choice_5aa6GtmQLgB",
+     "text": "B. Ponds and lakes",
+     "correct": false
+    },
+    {
+     "id": "choice_6gGRdk7Mvwb",
+     "text": "C. Oxygen and carbon dioxide",
+     "correct": false
+    },
+    {
+     "id": "choice_6Dl9khUma5V",
+     "text": "D. Different types of rocks",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5uRlBjHNUbM",
+   "slide": "6MfMxeZNJ6l",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "C. Observe how trees and different plants grow and change with the seasons.",
+   "choices": [
+    {
+     "id": "choice_6EwG5USjV8I",
+     "text": "A. Identify and observe natural spaces.",
+     "correct": true
+    },
+    {
+     "id": "choice_6o06yPr6cH9",
+     "text": "B. Get fresh air.",
+     "correct": false
+    },
+    {
+     "id": "choice_6JQjNEZzmRU",
+     "text": "C. Observe how trees and different plants grow and change with the seasons. ",
+     "correct": false
+    },
+    {
+     "id": "choice_6E4itPXk0Kf",
+     "text": "D. Identify different community helpers within the neighborhood.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6UPlBOVZkNG",
+   "slide": "5qg6FsSI2gb",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "8. Which of the following is a way for children to explore earth, water, and air concepts?",
+   "choices": [
+    {
+     "id": "choice_6muUZciDuVl",
+     "text": "A. Exploring and mixing different types of dirt and sand.",
+     "correct": false
+    },
+    {
+     "id": "choice_6dZcMD42tvH",
+     "text": "B. Observing rain puddles in a park.",
+     "correct": false
+    },
+    {
+     "id": "choice_66qcAMVMsMe",
+     "text": "C. Digging in the ground outside.",
+     "correct": false
+    },
+    {
+     "id": "choice_6nENtlj6RJZ",
+     "text": "D.  All of the above",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6aOpMpTBr03",
+   "slide": "5YWUJJ7NBmp",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "9. How might an early childhood teacher set up activities for children’s open exploration of earth, water, or air inside an early childhood classroom?",
+   "choices": [
+    {
+     "id": "choice_6Zc3t9XUmAr",
+     "text": "A. By visiting local parks.",
+     "correct": false
+    },
+    {
+     "id": "choice_67AYuspcSbZ",
+     "text": "B. By creating a classroom garden space to grow indoor plants.",
+     "correct": false
+    },
+    {
+     "id": "choice_5xQSkHpa4OO",
+     "text": "C. By putting books about animals in the library area.",
+     "correct": false
+    },
+    {
+     "id": "choice_6NmO2CKoBij",
+     "text": "D. By setting up sensory tables with dirt, soil, clay, or sand.",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6oMqWASgaiM",
+   "slide": "6PHE8RNoCO3",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "10. Earth, water, and air concepts should be introduced to children…",
+   "choices": [
+    {
+     "id": "choice_6aYE1S2Tovf",
+     "text": "A. by doing long term projects about how plants grow.",
+     "correct": false
+    },
+    {
+     "id": "choice_6BL0Kk0nujo",
+     "text": "B. with outdoor observation and exploration of natural spaces.",
+     "correct": true
+    },
+    {
+     "id": "choice_65FBt8IHpIF",
+     "text": "C. by watching videos about how the human body grows.",
+     "correct": false
+    },
+    {
+     "id": "choice_6VGs6Fri63X",
+     "text": "D. by telling them about how the sun helps plants grow.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  }
+ ],
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ },
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 24,
+   "graphic": 9,
+   "banner": 2,
+   "fragment": 8,
+   "blank": 1,
+   "audio": 27,
+   "video": 0
+  }
+ }
+}

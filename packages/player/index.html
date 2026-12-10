@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<title>Course player | Early Discovery Network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="player.css">
+</head>
+<body>
+<a class="sr-only" href="#stage">Skip to lesson</a>
+<header class="top">
+  <button type="button" class="btn" id="toggleOutline" aria-expanded="false" aria-controls="outline" style="background:#fff">Lessons</button>
+  <h1 id="courseTitle">Loading course</h1>
+  <div class="meter" role="progressbar" aria-label="Course progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="meter"><span id="meterFill" style="width:0"></span></div>
+</header>
+<div class="layout">
+  <nav id="outline" aria-label="Lesson list"><ol id="outlineList"></ol></nav>
+  <main class="stage" id="stage" tabindex="-1" aria-live="polite"></main>
+</div>
+<div class="bar" id="playerBar">
+  <button type="button" class="btn" id="prev">Back</button>
+  <div class="tools">
+    <label class="sr-only" for="rate">Playback speed</label>
+    <select id="rate" title="Playback speed"><option value=".75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select>
+    <button type="button" class="btn" id="ccBtn" aria-pressed="true">Captions on</button>
+    <button type="button" class="btn" id="hcBtn" aria-pressed="false">Contrast</button>
+    <span id="pos" aria-live="polite"></span>
+  </div>
+  <button type="button" class="btn primary" id="next">Next</button>
+</div>
+<p class="copy" id="copy"></p>
+<script src="scorm12.js"></script>
+<script src="journal.js"></script>
+<script src="player.js"></script>
+</body>
+</html>

@@ -1,0 +1,3983 @@
+{
+ "code": "ESM02",
+ "title": "Curiosity and Wonder",
+ "discipline": "science",
+ "brand": "Early Science Matters",
+ "source": {
+  "tool": "Articulate Storyline",
+  "version": "3.62.27443.0",
+  "path": "ESM02 Curiosity and Wonder NAVLOCK"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2022,
+ "license": "All rights reserved",
+ "duration": "About 25 minutes",
+ "slides": [
+  {
+   "id": "5z8NId3y2pb",
+   "title": "Title page/Sponsors",
+   "lmsId": "Slide1",
+   "text": [
+    "PROFESSIONAL DEVELOPMENT SERIES",
+    "This module contains audio.\rClosed Captions are available at bottom right.\n\nA pause button is in the player below.",
+    "Marjorie Pelino"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6nnMR3bom86_44100_160_0.mp3",
+     "duration": 11942,
+     "captions": [
+      {
+       "start": 0.42,
+       "end": 5.63,
+       "text": "The Early Science Matters professional development series is brought to you by the Caplan Foundation for Early Childhood"
+      },
+      {
+       "start": 5.92,
+       "end": 8.03,
+       "text": "and a generous donation from Marjorie Pelino,"
+      },
+      {
+       "start": 8.45,
+       "end": 10.85,
+       "text": "with support from the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/6nnMR3bom86_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6l5OlVe9sTY",
+   "title": "Welcome!",
+   "lmsId": "Slide2",
+   "text": [
+    "WELCOME!",
+    "CURIOSITY & WONDER",
+    "Review Material",
+    "Engage & Reflect",
+    "Complete Checks\n\n for Understanding",
+    "At the end of this course there is a short quiz.",
+    "Once you have passed the quiz, you will receive\n\nyour certificate of completion.",
+    "Certificate"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6nH5Uo2Zg6P_90_P_0_544_1919_710_DX832_DY832_CX654_CY242.webp",
+     "srcset": "hd/6nH5Uo2Zg6P_90_P_0_544_1919_710_DX832_DY832_CX654_CY242.webp 1x, hd/6nH5Uo2Zg6P_90_P_0_544_1919_710_DX832_DY832_CX654_CY242@2x.webp 2x",
+     "width": 1024,
+     "height": 377,
+     "kind": "photo",
+     "orig": "media/6nH5Uo2Zg6P_90_P_0_544_1919_710_DX832_DY832_CX654_CY242.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6LmMt0RGiVY_90_DX704_DY704_CX420_CY553.webp",
+     "srcset": "hd/6LmMt0RGiVY_90_DX704_DY704_CX420_CY553.webp 1x, hd/6LmMt0RGiVY_90_DX704_DY704_CX420_CY553@2x.webp 2x",
+     "width": 840,
+     "height": 1106,
+     "kind": "photo",
+     "orig": "media/6LmMt0RGiVY_90_DX704_DY704_CX420_CY553.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5cQrlzsZmFO_44100_160_0.mp3",
+     "duration": 12362,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 3.33,
+       "text": "Welcome to the Early Science Matters professional development series."
+      },
+      {
+       "start": 3.78,
+       "end": 6.98,
+       "text": "Curiosity and Wonder is the first course in an eight-part series"
+      },
+      {
+       "start": 7.1,
+       "end": 10.75,
+       "text": "designed to support early science teaching and learning for teachers of young children."
+      }
+     ],
+     "orig": "media/5cQrlzsZmFO_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6E49hoDcSU7_44100_160_0.mp3",
+     "duration": 41692,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 3.97,
+       "text": "This course is divided into sections with opportunities for you to review the material,"
+      },
+      {
+       "start": 4.03,
+       "end": 8.19,
+       "text": "engage and reflect on young children’s learning, and to complete checks for understanding."
+      },
+      {
+       "start": 9.34,
+       "end": 11.55,
+       "text": "At the end of this course, there is a short quiz."
+      },
+      {
+       "start": 12.03,
+       "end": 17.28,
+       "text": "Once you have passed the quiz, you will receive your certificate of completion and you can move on to the next course in this series."
+      },
+      {
+       "start": 17.89,
+       "end": 20.48,
+       "text": "Take a moment to grab some paper and something to write with."
+      },
+      {
+       "start": 20.83,
+       "end": 25.66,
+       "text": "You will need these for activities in this course and you might want to take notes as you move through the course."
+      },
+      {
+       "start": 26.75,
+       "end": 28.8,
+       "text": "This may also be helpful for the final quiz."
+      },
+      {
+       "start": 29.5,
+       "end": 32.64,
+       "text": "You will use the next button at the bottom right to advance through the course."
+      },
+      {
+       "start": 33.18,
+       "end": 36.35,
+       "text": "A pause button has been provided to allow you to pause for note taking."
+      }
+     ],
+     "orig": "media/6E49hoDcSU7_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "638HEZBMOEu",
+   "title": "Connecting to Other Science Matters",
+   "lmsId": "Slide3",
+   "text": [
+    "CONNECTION TO OTHER EARLY SCIENCE MODULES",
+    "GROWTH & CHANGE",
+    "FORCE & MOTION",
+    "ENGINEERING",
+    "Early childhood teachers can focus this curiosity and \n\nwonder into rich learning experiences supporting \n\nchildren’s early science learning."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5p8qPLBe5G4_90_P_0_0_942_1899_DX772_DY772_CX297_CY598.webp",
+     "srcset": "hd/5p8qPLBe5G4_90_P_0_0_942_1899_DX772_DY772_CX297_CY598.webp 1x, hd/5p8qPLBe5G4_90_P_0_0_942_1899_DX772_DY772_CX297_CY598@2x.webp 2x",
+     "width": 592,
+     "height": 1196,
+     "kind": "photo",
+     "orig": "media/5p8qPLBe5G4_90_P_0_0_942_1899_DX772_DY772_CX297_CY598.png",
+     "alt": "Illustrated teacher in a yellow jacket holding a tablet."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5twI9VtopMr_44100_160_0.mp3",
+     "duration": 49082,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 1.54,
+       "text": "As you explore this module,"
+      },
+      {
+       "start": 1.66,
+       "end": 6.18,
+       "text": "consider how Curiosity and Wonder connect to concepts that will be covered in other modules"
+      },
+      {
+       "start": 6.34,
+       "end": 10.46,
+       "text": "such as Growth and Change, Force and Motion, and Engineering"
+      },
+      {
+       "start": 10.88,
+       "end": 16.17,
+       "text": "as children show curiosity and wonder in all that happens within a young child’s life."
+      },
+      {
+       "start": 16.32,
+       "end": 24.41,
+       "text": "Curiosity and wonder are at the center of young children’s engagement with scientific explorations and general interest about how things in the world work."
+      },
+      {
+       "start": 24.58,
+       "end": 27.65,
+       "text": "A young child experiences new things every day"
+      },
+      {
+       "start": 27.9,
+       "end": 30.53,
+       "text": "things that you or I might take for granted"
+      },
+      {
+       "start": 30.78,
+       "end": 33.86,
+       "text": "like watching weather patterns change, plants grow,"
+      },
+      {
+       "start": 34.05,
+       "end": 40.51,
+       "text": "or understanding how machines like cars, trains, or buses can take people places."
+      },
+      {
+       "start": 40.64,
+       "end": 43.97,
+       "text": "Early childhood teachers can focus this curiosity and wonder"
+      },
+      {
+       "start": 44.1,
+       "end": 48.32,
+       "text": "into rich learning experiences supporting children’s early science learning."
+      }
+     ],
+     "orig": "media/5twI9VtopMr_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5u76F144RHv",
+   "title": "The Sensory Table",
+   "lmsId": "Slide4",
+   "text": [
+    "“That's not sand! What is that?”",
+    "“What do you see in there?”",
+    "In this course, we will explore how these moments to capture children’s curiosity and wonder can take place everyday."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5kYeYbSFRy3_90_P_19_-12_1364_1364_DX390_DY390_CX204_CY204.webp",
+     "srcset": "hd/5kYeYbSFRy3_90_P_19_-12_1364_1364_DX390_DY390_CX204_CY204.webp 1x, hd/5kYeYbSFRy3_90_P_19_-12_1364_1364_DX390_DY390_CX204_CY204@2x.webp 2x",
+     "width": 406,
+     "height": 408,
+     "kind": "photo",
+     "orig": "media/5kYeYbSFRy3_90_P_19_-12_1364_1364_DX390_DY390_CX204_CY204.jpg",
+     "alt": "Children dig in a sensory table filled with sand and toys."
+    },
+    {
+     "src": "hd/6mUgwntiCw0_90_P_341_0_1364_1364_DX390_DY390_CX198_CY198.webp",
+     "srcset": "hd/6mUgwntiCw0_90_P_341_0_1364_1364_DX390_DY390_CX198_CY198.webp 1x, hd/6mUgwntiCw0_90_P_341_0_1364_1364_DX390_DY390_CX198_CY198@2x.webp 2x",
+     "width": 394,
+     "height": 396,
+     "kind": "photo",
+     "orig": "media/6mUgwntiCw0_90_P_341_0_1364_1364_DX390_DY390_CX198_CY198.jpg",
+     "alt": "A child pokes molded sand shapes on a tabletop."
+    },
+    {
+     "src": "hd/65YxV2LbR6d_90_P_341_0_1364_1364_DX390_DY390_CX204_CY204.webp",
+     "srcset": "hd/65YxV2LbR6d_90_P_341_0_1364_1364_DX390_DY390_CX204_CY204.webp 1x, hd/65YxV2LbR6d_90_P_341_0_1364_1364_DX390_DY390_CX204_CY204@2x.webp 2x",
+     "width": 406,
+     "height": 408,
+     "kind": "photo",
+     "orig": "media/65YxV2LbR6d_90_P_341_0_1364_1364_DX390_DY390_CX204_CY204.jpg",
+     "alt": "A boy in glasses presses his hands into sand at a sensory table."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5hF7FAvpGZW_44100_160_0.mp3",
+     "duration": 63951,
+     "captions": [
+      {
+       "start": 0.29,
+       "end": 2.08,
+       "text": "In an early childhood classroom,"
+      },
+      {
+       "start": 2.56,
+       "end": 6.34,
+       "text": "a child approaches a sensory table filled with kinetic sand."
+      },
+      {
+       "start": 6.69,
+       "end": 11.42,
+       "text": "Earlier that morning, the teacher had replaced the regular sand that typically filled the table,"
+      },
+      {
+       "start": 11.71,
+       "end": 16.56,
+       "text": "with kinetic sand which clings together and feels different from regular sand."
+      },
+      {
+       "start": 16.7,
+       "end": 19.6,
+       "text": "The child reaches in to take a fistful of sand,"
+      },
+      {
+       "start": 19.71,
+       "end": 25.37,
+       "text": "feels the new kinetic sand and exclaims “That’s not sand! What is that?”"
+      },
+      {
+       "start": 25.63,
+       "end": 32.11,
+       "text": "She takes a closer look at the sand and observes how it behaved differently from the sand she had expected."
+      },
+      {
+       "start": 32.26,
+       "end": 37.75,
+       "text": "Her teacher notices the child examining the sand and asks,“What do you see in there?”"
+      },
+      {
+       "start": 38.08,
+       "end": 39.83,
+       "text": "Such a simple act"
+      },
+      {
+       "start": 39.97,
+       "end": 43.13,
+       "text": "swapping types of sand in the sensory table"
+      },
+      {
+       "start": 43.23,
+       "end": 46.88,
+       "text": "has sparked this child’s curiosity and wonder,"
+      },
+      {
+       "start": 47.2,
+       "end": 50.72,
+       "text": "and challenged her understanding of what sand should look and feel like,"
+      },
+      {
+       "start": 50.98,
+       "end": 54.97,
+       "text": "as well as what should happen when she makes things with sand in her play."
+      },
+      {
+       "start": 55.23,
+       "end": 58.62,
+       "text": "In this course, we will explore how these moments"
+      },
+      {
+       "start": 58.62,
+       "end": 62.97,
+       "text": "during which you can capture children's curiosity and wonder can take place everyday."
+      }
+     ],
+     "orig": "media/5hF7FAvpGZW_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5i1GxzfGBeB",
+   "title": "Learning Outcomes",
+   "lmsId": "Slide5",
+   "text": [
+    "LEARNING OUTCOMES",
+    "Identify how young children demonstrate curiosity and wonder",
+    "Explore how young children understand the world and construct new knowledge",
+    "Identify how young children’s curiosity and wonder \n\ncan guide scientific exploration and investigations",
+    "Plan meaningful scientific activities for young children based on their curiosity and wonder"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/61sgANPwuFx_90_DX394_DY394_CX291_CY283.webp",
+     "srcset": "hd/61sgANPwuFx_90_DX394_DY394_CX291_CY283.webp 1x, hd/61sgANPwuFx_90_DX394_DY394_CX291_CY283@2x.webp 2x",
+     "width": 582,
+     "height": 564,
+     "kind": "photo",
+     "orig": "media/61sgANPwuFx_90_DX394_DY394_CX291_CY283.png",
+     "alt": "Illustrated eye with a blue iris."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/634zNxN8DKm_44100_160_0.mp3",
+     "duration": 26781,
+     "captions": [
+      {
+       "start": 0.83,
+       "end": 4.26,
+       "text": "Upon completion of this course, participants should be able to:"
+      },
+      {
+       "start": 4.58,
+       "end": 9.12,
+       "text": "Identify how young children demonstrate curiosity and wonder"
+      },
+      {
+       "start": 9.34,
+       "end": 14.4,
+       "text": "Explore how young children understand the world and construct new knowledge"
+      },
+      {
+       "start": 14.88,
+       "end": 22.08,
+       "text": "Identify how young children’s curiosity and wonder can guide scientific explorations and investigations"
+      },
+      {
+       "start": 22.3,
+       "end": 27.23,
+       "text": "Plan meaningful science activities for young children based on their curiosity and wonder."
+      }
+     ],
+     "orig": "media/634zNxN8DKm_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6fxRMX8t1Ud",
+   "title": "Let's Begin!",
+   "lmsId": "Slide1",
+   "text": [
+    "LET’S BEGIN!",
+    "What things were you curious about?",
+    "What science topics sparked your interest and made you want to learn more?",
+    "How did curiosity help you find the answers to your questions?",
+    "Do you think you are curious in the same way as you were when you were a child?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6kYsUiGYym8_90_DX740_DY740_CX327_CY327.webp",
+     "srcset": "hd/6kYsUiGYym8_90_DX740_DY740_CX327_CY327.webp 1x, hd/6kYsUiGYym8_90_DX740_DY740_CX327_CY327@2x.webp 2x",
+     "width": 654,
+     "height": 654,
+     "kind": "photo",
+     "orig": "media/6kYsUiGYym8_90_DX740_DY740_CX327_CY327.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5yQUph7sRqI_44100_160_0.mp3",
+     "duration": 26701,
+     "captions": [
+      {
+       "start": 0.96,
+       "end": 5.44,
+       "text": "Before we begin, let’s examine your own curiosity and wonder."
+      },
+      {
+       "start": 5.63,
+       "end": 9.18,
+       "text": "Let’s begin by reflecting on your own learning as a young child."
+      },
+      {
+       "start": 9.31,
+       "end": 11.54,
+       "text": "Consider the following questions:"
+      },
+      {
+       "start": 11.81,
+       "end": 15.41,
+       "text": "Thinking back as early as you can about your own science learning,"
+      },
+      {
+       "start": 15.62,
+       "end": 17.94,
+       "text": "what things were you curious about?"
+      },
+      {
+       "start": 18.14,
+       "end": 22.36,
+       "text": "What science topics sparked your interest and made you want to learn more?"
+      },
+      {
+       "start": 22.59,
+       "end": 25.34,
+       "text": "How did curiosity help you find the answers to your questions?"
+      }
+     ],
+     "orig": "media/5yQUph7sRqI_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5fu9c4WcxiQ_44100_160_0.mp3",
+     "duration": 13642,
+     "captions": [
+      {
+       "start": 0.86,
+       "end": 7.42,
+       "text": "It’s easy to forget that how we express our curiosity as adults is different from how we expressed it as a child."
+      },
+      {
+       "start": 7.62,
+       "end": 13.16,
+       "text": "When thinking about the above questions, do you think you are curious in the same way as you were when you were a child?"
+      }
+     ],
+     "orig": "media/5fu9c4WcxiQ_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6mZ86KVBN3f",
+   "title": "A Recent Experience",
+   "lmsId": "Slide2",
+   "text": [
+    "Write the following:",
+    "What the topic was",
+    "The questions that arose\rout of your curiosity",
+    "How you might go about\rlearning more",
+    "CONSIDER A RECENT EXPERIENCE IN THE CLASSROOM",
+    "Consider a recent experience in the classroom, where you encountered a scientific concept you were not familiar with. In the space provided, write:",
+    "The questions that arose out of your curiosity",
+    "How you might go about learning more"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5fsO9ubwLEE_90_P_307_0_1432_1433_DX260_DY260_CX143_CY143.webp",
+     "srcset": "hd/5fsO9ubwLEE_90_P_307_0_1432_1433_DX260_DY260_CX143_CY143.webp 1x, hd/5fsO9ubwLEE_90_P_307_0_1432_1433_DX260_DY260_CX143_CY143@2x.webp 2x",
+     "width": 284,
+     "height": 286,
+     "kind": "photo",
+     "orig": "media/5fsO9ubwLEE_90_P_307_0_1432_1433_DX260_DY260_CX143_CY143.jpg",
+     "alt": "Children build shapes with straws and connectors at a table."
+    },
+    {
+     "src": "hd/5lfPec6oRen_90_P_340_0_1366_1367_DX328_DY328_CX173_CY173.webp",
+     "srcset": "hd/5lfPec6oRen_90_P_340_0_1366_1367_DX328_DY328_CX173_CY173.webp 1x, hd/5lfPec6oRen_90_P_340_0_1366_1367_DX328_DY328_CX173_CY173@2x.webp 2x",
+     "width": 344,
+     "height": 346,
+     "kind": "photo",
+     "orig": "media/5lfPec6oRen_90_P_340_0_1366_1367_DX328_DY328_CX173_CY173.jpg",
+     "alt": "A boy in safety goggles pours liquid into a measuring cylinder."
+    },
+    {
+     "src": "hd/5YkdVgNB4c0_90_P_341_0_1364_1364_DX300_DY300_CX157_CY157.webp",
+     "srcset": "hd/5YkdVgNB4c0_90_P_341_0_1364_1364_DX300_DY300_CX157_CY157.webp 1x, hd/5YkdVgNB4c0_90_P_341_0_1364_1364_DX300_DY300_CX157_CY157@2x.webp 2x",
+     "width": 312,
+     "height": 314,
+     "kind": "photo",
+     "orig": "media/5YkdVgNB4c0_90_P_341_0_1364_1364_DX300_DY300_CX157_CY157.jpg",
+     "alt": "Children color paper rocket ship cutouts on a craft table."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6KmXRrIOLRi_44100_160_0.mp3",
+     "duration": 21191,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 3.43,
+       "text": "Now, consider a recent experience in the classroom,"
+      },
+      {
+       "start": 3.58,
+       "end": 7.2,
+       "text": "where you encountered a scientific concept you were not familiar with."
+      },
+      {
+       "start": 7.39,
+       "end": 10.58,
+       "text": "In the space provided, take a few minutes and write the following:"
+      },
+      {
+       "start": 10.75,
+       "end": 13.03,
+       "text": "what the topic was,"
+      },
+      {
+       "start": 13.22,
+       "end": 14.93,
+       "text": "the questions that arose out of your curiosity,"
+      },
+      {
+       "start": 15.17,
+       "end": 17.91,
+       "text": "and how you might go about learning more."
+      },
+      {
+       "start": 17.91,
+       "end": 20.78,
+       "text": "When you are finished, click continue."
+      }
+     ],
+     "orig": "media/6KmXRrIOLRi_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6FiktRyvA8z_44100_160_0.mp3",
+     "duration": 11052,
+     "captions": [
+      {
+       "start": 0.8,
+       "end": 4.1,
+       "text": "Curiosity and wonder might come more fluidly to a young child,"
+      },
+      {
+       "start": 4.22,
+       "end": 9.7,
+       "text": "but what you just wrote about is essentially the same thing children use to learn early science concepts."
+      }
+     ],
+     "orig": "media/6FiktRyvA8z_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:TextEntry1.1",
+     "label": "What the topic was",
+     "anchor": "What the topic was",
+     "starter": "What the topic was: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry1.2",
+     "label": "The questions that arose out of your curiosity",
+     "anchor": "The questions that arose out of your curiosity",
+     "starter": "The questions that arose out of your curiosity: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry1.3",
+     "label": "How you might go about learning more",
+     "anchor": "How you might go about learning more",
+     "starter": "How you might go about learning more: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6QFPWCjpStN",
+   "title": "What are Curiosity and Wonder",
+   "lmsId": "Slide3",
+   "text": [
+    "WHAT ARE CURIOSITY AND WONDER?",
+    "CURIOSITY",
+    "WONDER",
+    "“A strong desire to know\n\nabout something.”",
+    "“To ask yourself questions or\n\nexpress a wish to know\n\nabout something.”",
+    "="
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/683umDsb6eO_90_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/683umDsb6eO_90_DX1372_DY1372_CX686_CY408.webp 1x, hd/683umDsb6eO_90_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/683umDsb6eO_90_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6BjuTgZkeGY_X_90_P_949_1150_499_491_DX1132_DY1132_CX217_CY213.webp",
+     "srcset": "hd/6BjuTgZkeGY_X_90_P_949_1150_499_491_DX1132_DY1132_CX217_CY213.webp 1x, hd/6BjuTgZkeGY_X_90_P_949_1150_499_491_DX1132_DY1132_CX217_CY213@2x.webp 2x",
+     "width": 434,
+     "height": 426,
+     "kind": "photo",
+     "orig": "media/6BjuTgZkeGY_X_90_P_949_1150_499_491_DX1132_DY1132_CX217_CY213.png",
+     "alt": "Illustrated child with curly hair and eyes closed, smiling."
+    },
+    {
+     "src": "hd/6D5n4OJjfp0_90_DX558_DY558_CX437_CY273.webp",
+     "srcset": "hd/6D5n4OJjfp0_90_DX558_DY558_CX437_CY273.webp 1x, hd/6D5n4OJjfp0_90_DX558_DY558_CX437_CY273@2x.webp 2x",
+     "width": 872,
+     "height": 546,
+     "kind": "photo",
+     "orig": "media/6D5n4OJjfp0_90_DX558_DY558_CX437_CY273.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5oYuoLzk42A_44100_160_0.mp3",
+     "duration": 29752,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 4.42,
+       "text": "What do you think of when you hear the words ‘curiosity’ and ‘wonder’?"
+      },
+      {
+       "start": 4.74,
+       "end": 8.8,
+       "text": "Are they the same thing? Are they different? How so?"
+      },
+      {
+       "start": 9.05,
+       "end": 11.74,
+       "text": "Curiosity can be defined in many different ways,"
+      },
+      {
+       "start": 12.03,
+       "end": 19.13,
+       "text": "but the most fitting definition for our purpose is “a strong desire to know about something.”"
+      },
+      {
+       "start": 19.42,
+       "end": 22.94,
+       "text": "Wonder, too, can be defined in many ways, but in early science,"
+      },
+      {
+       "start": 23.14,
+       "end": 28.95,
+       "text": "to wonder is “to ask yourself questions or express a wish to know about something.”"
+      }
+     ],
+     "orig": "media/5oYuoLzk42A_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6ZA5CpKXsAr_44100_160_0.mp3",
+     "duration": 37201,
+     "captions": [
+      {
+       "start": 0.96,
+       "end": 3.78,
+       "text": "Think of curiosity as being a general frame of mind,"
+      },
+      {
+       "start": 4.06,
+       "end": 11.4,
+       "text": "typically brought about by a direct experience that has caused us to want to know more about something particular."
+      },
+      {
+       "start": 11.62,
+       "end": 15.81,
+       "text": "Wonder is more direct – we come up with questions that we want to answer,"
+      },
+      {
+       "start": 15.9,
+       "end": 21,
+       "text": "with the goal of learning the specifics of the thing we are curious about."
+      },
+      {
+       "start": 21.25,
+       "end": 26.74,
+       "text": "In this course, curiosity and wonder can be discussed at the same time for our purpose"
+      },
+      {
+       "start": 26.94,
+       "end": 29.82,
+       "text": "an experience happens, our interest is piqued,"
+      },
+      {
+       "start": 30.3,
+       "end": 36.56,
+       "text": "we want to know more, and we want more information about specific questions that we come up with."
+      }
+     ],
+     "orig": "media/6ZA5CpKXsAr_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5pMJauJWwkm",
+   "title": "Curiosity and wonder in early childhood",
+   "lmsId": "Slide4",
+   "text": [
+    "WHAT ARE CURIOSITY AND WONDER IN EARLY CHILDHOOD?",
+    "CURIOSITY",
+    "is a way that children show us what they’re interested in",
+    "goes beyond what a child might simply like to do",
+    "Planning around things that children are curious about provides a clear way to engage and extend these interests.",
+    "Teachers can use these questions or ‘wonderings’ to plan meaningful experiences both inside & outside of \n\nthe classroom.",
+    "Lesson Plan:"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6MR8LRbUIu3_90_P_256_0_1535_1536_DX1090_DY1090_CX247_CY247.webp",
+     "srcset": "hd/6MR8LRbUIu3_90_P_256_0_1535_1536_DX1090_DY1090_CX247_CY247.webp 1x, hd/6MR8LRbUIu3_90_P_256_0_1535_1536_DX1090_DY1090_CX247_CY247@2x.webp 2x",
+     "width": 492,
+     "height": 494,
+     "kind": "photo",
+     "orig": "media/6MR8LRbUIu3_90_P_256_0_1535_1536_DX1090_DY1090_CX247_CY247.png",
+     "alt": "A faint rainbow over trees and rooftops."
+    },
+    {
+     "src": "hd/6IPznk7Wlzp_90_P_0_255_1536_1536_DX1084_DY1084_CX247_CY247.webp",
+     "srcset": "hd/6IPznk7Wlzp_90_P_0_255_1536_1536_DX1084_DY1084_CX247_CY247.webp 1x, hd/6IPznk7Wlzp_90_P_0_255_1536_1536_DX1084_DY1084_CX247_CY247@2x.webp 2x",
+     "width": 492,
+     "height": 494,
+     "kind": "photo",
+     "orig": "media/6IPznk7Wlzp_90_P_0_255_1536_1536_DX1084_DY1084_CX247_CY247.png",
+     "alt": "A toddler in a snowsuit pushes a snow shovel."
+    },
+    {
+     "src": "hd/6RdkJ95tObW_90_P_0_255_1536_1536_DX1218_DY1218_CX247_CY247.webp",
+     "srcset": "hd/6RdkJ95tObW_90_P_0_255_1536_1536_DX1218_DY1218_CX247_CY247.webp 1x, hd/6RdkJ95tObW_90_P_0_255_1536_1536_DX1218_DY1218_CX247_CY247@2x.webp 2x",
+     "width": 492,
+     "height": 494,
+     "kind": "photo",
+     "orig": "media/6RdkJ95tObW_90_P_0_255_1536_1536_DX1218_DY1218_CX247_CY247.png",
+     "alt": "Two young boys crouch on the grass to look closely at the ground."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/65CHhvlQ3R3_44100_160_0.mp3",
+     "duration": 35872,
+     "captions": [
+      {
+       "start": 0.04,
+       "end": 6.21,
+       "text": "Following children’s interests is central to meaningful early childhood curriculum and planning."
+      },
+      {
+       "start": 6.43,
+       "end": 10.26,
+       "text": "Curiosity is a way that children show us what they are interested in,"
+      },
+      {
+       "start": 10.4,
+       "end": 14.87,
+       "text": "but goes beyond something that a child might simply like to do."
+      },
+      {
+       "start": 15.01,
+       "end": 19.9,
+       "text": "Curiosity shows us that children know there is more to find out about a certain concept."
+      },
+      {
+       "start": 20.42,
+       "end": 25.24,
+       "text": "a child may be interested in cars and how toy cars might move down a ramp,"
+      },
+      {
+       "start": 25.44,
+       "end": 31.12,
+       "text": "but as they play they notice that different cars travel different distances on the same ramp."
+      },
+      {
+       "start": 31.55,
+       "end": 34.91,
+       "text": "They might wonder why this happens and continue experimenting."
+      }
+     ],
+     "orig": "media/65CHhvlQ3R3_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5vcJ2067fEu_44100_160_0.mp3",
+     "duration": 55722,
+     "captions": [
+      {
+       "start": 0.77,
+       "end": 3.87,
+       "text": "Just like we engage children by planning around children’s interests,"
+      },
+      {
+       "start": 4.1,
+       "end": 6.53,
+       "text": "planning around things that children are curious about"
+      },
+      {
+       "start": 6.62,
+       "end": 14.26,
+       "text": "provides a clear way to engage and extend these interests as young children already want to know more about this interest."
+      },
+      {
+       "start": 14.75,
+       "end": 18.73,
+       "text": "As children are supported in this, they may begin to ask questions."
+      },
+      {
+       "start": 18.98,
+       "end": 25.98,
+       "text": "Teachers can use these questions or ‘wonderings’ in planning meaningful experiences inside and outside of the classroom."
+      },
+      {
+       "start": 26.27,
+       "end": 29.63,
+       "text": "For example, with a child interested in cars and ramps,"
+      },
+      {
+       "start": 29.76,
+       "end": 31.87,
+       "text": "a teacher can plan lessons in the block area"
+      },
+      {
+       "start": 32.13,
+       "end": 37.28,
+       "text": "and structure a lesson around different ramp angles, cars, other objects that might roll,"
+      },
+      {
+       "start": 37.57,
+       "end": 43.12,
+       "text": "and provide materials to measure how far the cars or objects might roll down different ramps."
+      },
+      {
+       "start": 43.33,
+       "end": 45.82,
+       "text": "This utilizes this child's interest in cars,"
+      },
+      {
+       "start": 45.98,
+       "end": 55.6,
+       "text": "but extends this interest to guide the child towards why changes in a ramp may change how far or fast an object may roll."
+      }
+     ],
+     "orig": "media/5vcJ2067fEu_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6N1IzSizz42",
+   "title": "Incorporating curiosity and wonder",
+   "lmsId": "Slide5",
+   "text": [
+    "INCORPORATING CURIOUSITY AND WONDER",
+    "LESSON PLAN:",
+    "HANDS-ON EXPLORATION",
+    "&\n\nOBSERVATIONS"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6gX7zOo9rCl_90_P_0_0_2035_1298_DX788_DY788_CX616_CY393.webp",
+     "srcset": "hd/6gX7zOo9rCl_90_P_0_0_2035_1298_DX788_DY788_CX616_CY393.webp 1x, hd/6gX7zOo9rCl_90_P_0_0_2035_1298_DX788_DY788_CX616_CY393@2x.webp 2x",
+     "width": 1024,
+     "height": 653,
+     "kind": "photo",
+     "orig": "media/6gX7zOo9rCl_90_P_0_0_2035_1298_DX788_DY788_CX616_CY393.jpg",
+     "alt": "A child reaches into a stream of water from a play fountain."
+    },
+    {
+     "src": "hd/6bCfQTNml8d_90_P_256_0_1535_1536_DX314_DY314_CX176_CY176.webp",
+     "srcset": "hd/6bCfQTNml8d_90_P_256_0_1535_1536_DX314_DY314_CX176_CY176.webp 1x, hd/6bCfQTNml8d_90_P_256_0_1535_1536_DX314_DY314_CX176_CY176@2x.webp 2x",
+     "width": 350,
+     "height": 352,
+     "kind": "photo",
+     "orig": "media/6bCfQTNml8d_90_P_256_0_1535_1536_DX314_DY314_CX176_CY176.jpg",
+     "alt": "Puffy white clouds in a blue sky."
+    },
+    {
+     "src": "hd/5YYSD3YA6gd_90_P_0_255_1536_1536_DX298_DY298_CX176_CY176.webp",
+     "srcset": "hd/5YYSD3YA6gd_90_P_0_255_1536_1536_DX298_DY298_CX176_CY176.webp 1x, hd/5YYSD3YA6gd_90_P_0_255_1536_1536_DX298_DY298_CX176_CY176@2x.webp 2x",
+     "width": 350,
+     "height": 352,
+     "kind": "photo",
+     "orig": "media/5YYSD3YA6gd_90_P_0_255_1536_1536_DX298_DY298_CX176_CY176.jpg",
+     "alt": "A tree with orange and red fall leaves."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5X3mzXW9Rnq_44100_160_0.mp3",
+     "duration": 25312,
+     "captions": [
+      {
+       "start": 0.61,
+       "end": 3.97,
+       "text": "If we consider the broad range of what early science encompasses"
+      },
+      {
+       "start": 4.1,
+       "end": 11.04,
+       "text": "(from natural science, physical science, to observing growth and change over time and patterns in weather and seasons),"
+      },
+      {
+       "start": 11.46,
+       "end": 15.98,
+       "text": "and what activities and experiences we might plan for children in any of these areas,"
+      },
+      {
+       "start": 16.22,
+       "end": 20.64,
+       "text": "we know that science activities will include hands-on exploration and observations,"
+      },
+      {
+       "start": 20.99,
+       "end": 24.38,
+       "text": "naturally drawing children in via their natural curiosity."
+      }
+     ],
+     "orig": "media/5X3mzXW9Rnq_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6qbyCc7fzVS",
+   "title": "\"I Wonder\" Discussions",
+   "lmsId": "Slide6",
+   "text": [
+    "I wonder…"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6HN1ZUYbAtJ_90_P_0_0_1857_1424_DX404_DY404_CX306_CY235.webp",
+     "srcset": "hd/6HN1ZUYbAtJ_90_P_0_0_1857_1424_DX404_DY404_CX306_CY235.webp 1x, hd/6HN1ZUYbAtJ_90_P_0_0_1857_1424_DX404_DY404_CX306_CY235@2x.webp 2x",
+     "width": 612,
+     "height": 468,
+     "kind": "graphic",
+     "orig": "media/6HN1ZUYbAtJ_90_P_0_0_1857_1424_DX404_DY404_CX306_CY235.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5dSqj6ovhO9_90_P_341_0_1365_1365_DX450_DY450_CX236_CY236.webp",
+     "srcset": "hd/5dSqj6ovhO9_90_P_341_0_1365_1365_DX450_DY450_CX236_CY236.webp 1x, hd/5dSqj6ovhO9_90_P_341_0_1365_1365_DX450_DY450_CX236_CY236@2x.webp 2x",
+     "width": 472,
+     "height": 472,
+     "kind": "photo",
+     "orig": "media/5dSqj6ovhO9_90_P_341_0_1365_1365_DX450_DY450_CX236_CY236.jpg",
+     "alt": "Open hands hold a green caterpillar."
+    },
+    {
+     "src": "hd/6jV87RAi6Oj_90_P_577_6_1365_1365_DX450_DY450_CX236_CY236.webp",
+     "srcset": "hd/6jV87RAi6Oj_90_P_577_6_1365_1365_DX450_DY450_CX236_CY236.webp 1x, hd/6jV87RAi6Oj_90_P_577_6_1365_1365_DX450_DY450_CX236_CY236@2x.webp 2x",
+     "width": 472,
+     "height": 472,
+     "kind": "photo",
+     "orig": "media/6jV87RAi6Oj_90_P_577_6_1365_1365_DX450_DY450_CX236_CY236.jpg",
+     "alt": "A boy holds up a toy airplane outdoors."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5ueGa59nbUu_44100_160_0.mp3",
+     "duration": 38922,
+     "captions": [
+      {
+       "start": 0.54,
+       "end": 5.09,
+       "text": "Digging in dirt, observing animals and insects, exploring how things move,"
+      },
+      {
+       "start": 5.34,
+       "end": 7.42,
+       "text": "noticing different things in their neighborhoods,"
+      },
+      {
+       "start": 7.68,
+       "end": 10.86,
+       "text": "exploring how water feels and moves."
+      },
+      {
+       "start": 11.17,
+       "end": 13.22,
+       "text": "All of these things will engage children,"
+      },
+      {
+       "start": 13.28,
+       "end": 18.21,
+       "text": "and generate curiosity around the scientific concepts in each of these activities."
+      },
+      {
+       "start": 18.37,
+       "end": 24.13,
+       "text": "As a teacher, you can support children's curiosity by guiding them through 'I wonder…’ discussions"
+      },
+      {
+       "start": 24.26,
+       "end": 27.47,
+       "text": "to prompt their scientific thinking, such as:"
+      },
+      {
+       "start": 27.65,
+       "end": 31.04,
+       "text": "I wonder why the snow melts when we bring it inside."
+      },
+      {
+       "start": 31.3,
+       "end": 34.88,
+       "text": "I wonder what will happen when we mix water with sand."
+      },
+      {
+       "start": 35.15,
+       "end": 38.89,
+       "text": "I wonder what will happen to animals as it gets colder outside."
+      }
+     ],
+     "orig": "media/5ueGa59nbUu_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6HWGMzJgky5",
+   "title": "Schemas",
+   "lmsId": "Slide1",
+   "text": [
+    "HOW DO CHILDREN LEARN NEW INFORMATION?",
+    "“Cat”",
+    "An animal that is furry",
+    "Has four legs",
+    "Has a tail",
+    "Bark!",
+    "Meow!",
+    "Schema for “cat”",
+    "-furry",
+    "-four legs",
+    "-tail",
+    "-barks?",
+    "Developmental theory can help us \n\nunderstand how children may ask \n\nquestions and find answers that help \n\nthem understand science concepts.",
+    "GROW",
+    "EXPLORE",
+    "HAVE SCIENCE\n\nEXPERIENCES",
+    "Schemas:",
+    "Ideas for how something might be understood \n\nin the world.",
+    "Children construct these schemas internally.",
+    "These schemas change overtime."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6fvZZQSYuv6_90_DX390_DY390_CX253_CY306.webp",
+     "srcset": "hd/6fvZZQSYuv6_90_DX390_DY390_CX253_CY306.webp 1x, hd/6fvZZQSYuv6_90_DX390_DY390_CX253_CY306@2x.webp 2x",
+     "width": 506,
+     "height": 612,
+     "kind": "graphic",
+     "orig": "media/6fvZZQSYuv6_90_DX390_DY390_CX253_CY306.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6PKS2nxANvg_44100_160_0.mp3",
+     "duration": 101931,
+     "captions": [
+      {
+       "start": 0.58,
+       "end": 4.88,
+       "text": "So, how do children learn new information?"
+      },
+      {
+       "start": 5.22,
+       "end": 10.33,
+       "text": "Developmental theory around cognitive development can help us understand how children may ask questions"
+      },
+      {
+       "start": 10.35,
+       "end": 13.44,
+       "text": "and find answers that help them understand science concepts"
+      },
+      {
+       "start": 13.54,
+       "end": 19.45,
+       "text": "on an ongoing basis as they continue to grow, explore, and have science experiences."
+      },
+      {
+       "start": 19.78,
+       "end": 23.07,
+       "text": "Jean Piaget theorized that children develop schemas"
+      },
+      {
+       "start": 23.45,
+       "end": 27.46,
+       "text": "or ideas for how something might be understood in the world"
+      },
+      {
+       "start": 27.81,
+       "end": 29.95,
+       "text": "Children construct these schemas internally,"
+      },
+      {
+       "start": 30.53,
+       "end": 38.69,
+       "text": "and these schemas change over time as children have experiences with the world that support or challenge how they understand it."
+      },
+      {
+       "start": 38.98,
+       "end": 41.95,
+       "text": "For example, a child may have a cat at home"
+      },
+      {
+       "start": 42.27,
+       "end": 45.38,
+       "text": "and therefore will have created a schema for ‘cat’"
+      },
+      {
+       "start": 45.82,
+       "end": 51.13,
+       "text": "that involves an animal that is furry, has four legs, and has a tail."
+      },
+      {
+       "start": 51.36,
+       "end": 56.23,
+       "text": "For this child, anything that fits within these criteria is a cat."
+      },
+      {
+       "start": 56.45,
+       "end": 60.42,
+       "text": "This child sees squirrels outside and refers to them as cats"
+      },
+      {
+       "start": 60.74,
+       "end": 63.12,
+       "text": "as they fit his schema for cat."
+      },
+      {
+       "start": 63.33,
+       "end": 66.4,
+       "text": "One day, the child sees a dog that is barking."
+      },
+      {
+       "start": 66.59,
+       "end": 72.95,
+       "text": "He notices that the barking sound is distinctly different than his cat’s meowing sound."
+      },
+      {
+       "start": 73.38,
+       "end": 78.59,
+       "text": "Even though a dog is furry, has four legs, and has a tail just like the child’s cat,"
+      },
+      {
+       "start": 78.85,
+       "end": 83.93,
+       "text": "the barking sound challenges the child’s schema of cat."
+      },
+      {
+       "start": 84.1,
+       "end": 87.26,
+       "text": "Piaget theorizes that through a cognitive process,"
+      },
+      {
+       "start": 87.74,
+       "end": 92.57,
+       "text": "the child takes in this new experience and may create a new schema for ‘cat’"
+      },
+      {
+       "start": 92.7,
+       "end": 101.15,
+       "text": "and perhaps a new schema for a similar animal to a cat but that makes a different sound, thus creating new knowledge."
+      }
+     ],
+     "orig": "media/6PKS2nxANvg_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5mv1HRdrfOn",
+   "title": "Hands-On, First-Hand Experiences",
+   "lmsId": "Slide2",
+   "text": [
+    "HANDS-ON, FIRST-HAND EXPERIENCES",
+    "Science activities should be \n\nhands-on, or at least \n\nobservable first hand.",
+    "They need to have first-hand \n\nexperiences:",
+    "Engage",
+    "Observe",
+    "Manipulate",
+    "Science experiences should be grounded in what children already know.",
+    "But new enough to prompt \n\ntheir curiosity and challenge \n\nhow they understand certain science concepts.",
+    "Science activities should be connected meaningfully across days or weeks."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5uVHndG4qLg_X_90_P_0_0_2048_2048_DX142_DY142_CX111_CY111.webp",
+     "srcset": "hd/5uVHndG4qLg_X_90_P_0_0_2048_2048_DX142_DY142_CX111_CY111.webp 1x, hd/5uVHndG4qLg_X_90_P_0_0_2048_2048_DX142_DY142_CX111_CY111@2x.webp 2x",
+     "width": 222,
+     "height": 222,
+     "kind": "photo",
+     "orig": "media/5uVHndG4qLg_X_90_P_0_0_2048_2048_DX142_DY142_CX111_CY111.jpg",
+     "alt": "A girl gently holds a baby chick."
+    },
+    {
+     "src": "hd/5kuXLFbJOh0_90_P_340_0_1366_1367_DX574_DY574_CX302_CY302.webp",
+     "srcset": "hd/5kuXLFbJOh0_90_P_340_0_1366_1367_DX574_DY574_CX302_CY302.webp 1x, hd/5kuXLFbJOh0_90_P_340_0_1366_1367_DX574_DY574_CX302_CY302@2x.webp 2x",
+     "width": 602,
+     "height": 604,
+     "kind": "photo",
+     "orig": "media/5kuXLFbJOh0_90_P_340_0_1366_1367_DX574_DY574_CX302_CY302.jpg",
+     "alt": "A smiling girl cuts colored paper with scissors."
+    },
+    {
+     "src": "hd/65YxV2LbR6d_X_90_P_341_0_1364_1364_DX390_DY390_CX111_CY111.webp",
+     "srcset": "hd/65YxV2LbR6d_X_90_P_341_0_1364_1364_DX390_DY390_CX111_CY111.webp 1x, hd/65YxV2LbR6d_X_90_P_341_0_1364_1364_DX390_DY390_CX111_CY111@2x.webp 2x",
+     "width": 220,
+     "height": 222,
+     "kind": "photo",
+     "orig": "media/65YxV2LbR6d_X_90_P_341_0_1364_1364_DX390_DY390_CX111_CY111.jpg",
+     "alt": "A boy in glasses presses his hands into sand at a sensory table."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5pvvPvCUYRI_44100_160_0.mp3",
+     "duration": 31242,
+     "captions": [
+      {
+       "start": 0.48,
+       "end": 7.64,
+       "text": "How then should be plan activities for children to explore scientific concepts that not only challenge their early science understanding"
+      },
+      {
+       "start": 7.74,
+       "end": 10.84,
+       "text": "but support their innate curiosity and wonder?"
+      },
+      {
+       "start": 11.07,
+       "end": 14.05,
+       "text": "Science activities should be hands-on,"
+      },
+      {
+       "start": 14.05,
+       "end": 16.43,
+       "text": "or at least observable first hand."
+      },
+      {
+       "start": 16.67,
+       "end": 20.22,
+       "text": "In order for children to be curious about science concepts,"
+      },
+      {
+       "start": 20.7,
+       "end": 22.88,
+       "text": "they should have first-hand experiences,"
+      },
+      {
+       "start": 23,
+       "end": 29.79,
+       "text": "where they can actively engage, observe, or manipulate objects during activities inside and outside of the classroom."
+      }
+     ],
+     "orig": "media/5pvvPvCUYRI_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6YZmKnCDEZT_44100_160_0.mp3",
+     "duration": 9171,
+     "captions": [
+      {
+       "start": 0.06,
+       "end": 4.42,
+       "text": "Science activities should be connected meaningfully across days or weeks"
+      },
+      {
+       "start": 4.45,
+       "end": 8.03,
+       "text": "so children have repeated experiences around science concepts."
+      }
+     ],
+     "orig": "media/6YZmKnCDEZT_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5pU3DTLn7Zn_44100_160_0.mp3",
+     "duration": 13402,
+     "captions": [
+      {
+       "start": 0.58,
+       "end": 4.38,
+       "text": "Science experiences should be grounded in what children already know,"
+      },
+      {
+       "start": 4.67,
+       "end": 12.82,
+       "text": "something familiar that they’re interested in, but new enough to prompt their curiosity and challenge how they understand certain science concepts."
+      }
+     ],
+     "orig": "media/5pU3DTLn7Zn_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5Z0hN92DNfs",
+   "title": "What topics would children be curious about?",
+   "lmsId": "Slide3",
+   "text": [
+    "WHAT SCIENCE TOPICS WOULD CHILDREN BE CURIOUS ABOUT",
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5.",
+    "6.",
+    "Please fill in all six boxes"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408.webp 1x, hd/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "photo",
+     "orig": "media/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5smxq1iLTc9_44100_160_0.mp3",
+     "duration": 9352,
+     "captions": [
+      {
+       "start": 0.67,
+       "end": 2.14,
+       "text": "In the boxes below"
+      },
+      {
+       "start": 2.24,
+       "end": 6.31,
+       "text": "Write 6 science topics that you think children would be curious about."
+      },
+      {
+       "start": 6.46,
+       "end": 8.58,
+       "text": "Please fill in all 6 boxes."
+      }
+     ],
+     "orig": "media/5smxq1iLTc9_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList7",
+     "label": "Idea 1",
+     "anchor": null,
+     "starter": "Idea 1: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList8",
+     "label": "Idea 2",
+     "anchor": null,
+     "starter": "Idea 2: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList9",
+     "label": "Idea 3",
+     "anchor": null,
+     "starter": "Idea 3: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList10",
+     "label": "Idea 4",
+     "anchor": null,
+     "starter": "Idea 4: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList11",
+     "label": "Idea 5",
+     "anchor": null,
+     "starter": "Idea 5: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList12",
+     "label": "Idea 6",
+     "anchor": null,
+     "starter": "Idea 6: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6e9wZ8AGdqO",
+   "title": "Learning Check #1",
+   "lmsId": "Slide1",
+   "text": [
+    "CHECK FOR UNDERSTANDING #1",
+    "What types of science ideas would children be curious about?\n\n(select all that apply.)",
+    "A. Things that they know really well that they can explain if full detail.",
+    "B. Things that they have some experience with but can’t fully explain\n\nwhy something might be the way it is.",
+    "C. Things that they can experience hands-on.",
+    "D. Things that they can explore and stay engaged in over an extended\n\nperiod of time."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that’s not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/64FzAcRMvB5_44100_160_0.mp3",
+     "duration": 15652,
+     "captions": [
+      {
+       "start": 0.74,
+       "end": 4.22,
+       "text": "Let’s stop here and check for understanding before we move on."
+      },
+      {
+       "start": 4.45,
+       "end": 9.85,
+       "text": "There is one multiple choice questions and two true/false that make up this check."
+      },
+      {
+       "start": 10.08,
+       "end": 14.75,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct. Select all that apply."
+      }
+     ],
+     "orig": "media/64FzAcRMvB5_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6nJSqe4Ov92"
+  },
+  {
+   "id": "5siHrgg5W8h",
+   "title": "Learning Check #2",
+   "lmsId": "Slide2",
+   "text": [
+    "CHECK FOR UNDERSTANDING #2",
+    "True or False?",
+    "Teachers should fully understand an early science concept before planning\n\nactivities for children.",
+    "True",
+    "False"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "Very good. That answer is false. While teachers can understand early science concepts fully, it is not required to guide children’s curiosity and wonder. You can learn as you explore just like children are learning."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5YZKg9dkHal"
+  },
+  {
+   "id": "5pbFFDGfkMl",
+   "title": "Learning Check #3",
+   "lmsId": "Slide3",
+   "text": [
+    "CHECK FOR UNDERSTANDING #3",
+    "True or False?",
+    "Science learning activities should be planned around meaningful experiences\n\nthat the children are curious about.",
+    "True",
+    "False"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that answer is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that answer is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "Very good. This answer is true."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6DuJrVJ0GWN"
+  },
+  {
+   "id": "6Yc4YqXg6cF",
+   "title": "What are you curious about in Early Science",
+   "lmsId": "Slide4",
+   "text": [
+    "WHAT DO YOU WONDER?",
+    "Growth and Change",
+    "Skills, Processes, & Tools",
+    "Physical Properties",
+    "Force and Motion",
+    "Earth, Water, & Air",
+    "Weather and Seasons",
+    "Engineering",
+    "What are\n\nYOU\n\nCurious\n\nAbout?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408.webp 1x, hd/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "photo",
+     "orig": "media/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/60djVUnAbI0_90_DX350_DY350_CX275_CY275.webp",
+     "srcset": "hd/60djVUnAbI0_90_DX350_DY350_CX275_CY275.webp 1x, hd/60djVUnAbI0_90_DX350_DY350_CX275_CY275@2x.webp 2x",
+     "width": 550,
+     "height": 550,
+     "kind": "photo",
+     "orig": "media/60djVUnAbI0_90_DX350_DY350_CX275_CY275.png",
+     "alt": "Illustrated DNA double helix."
+    },
+    {
+     "src": "hd/5nCxxY5FPYc_90_DX350_DY350_CX275_CY275.webp",
+     "srcset": "hd/5nCxxY5FPYc_90_DX350_DY350_CX275_CY275.webp 1x, hd/5nCxxY5FPYc_90_DX350_DY350_CX275_CY275@2x.webp 2x",
+     "width": 550,
+     "height": 550,
+     "kind": "photo",
+     "orig": "media/5nCxxY5FPYc_90_DX350_DY350_CX275_CY275.png",
+     "alt": "Illustrated flask with pink and green liquid and a test tube."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/64NViHLQJDT_44100_160_0.mp3",
+     "duration": 34222,
+     "captions": [
+      {
+       "start": 0.67,
+       "end": 3.1,
+       "text": "As early science is a broad content area,"
+      },
+      {
+       "start": 3.26,
+       "end": 7.65,
+       "text": "you might be thinking that, in order to support young children’s curiosity and wonder,"
+      },
+      {
+       "start": 7.68,
+       "end": 10.75,
+       "text": "you must be an expert in all of these different science areas."
+      },
+      {
+       "start": 11.17,
+       "end": 14.3,
+       "text": "No! While a little science background doesn’t hurt,"
+      },
+      {
+       "start": 14.5,
+       "end": 20,
+       "text": "your own curiosity and wonder around science instruction can also guide what you plan for children"
+      },
+      {
+       "start": 20.13,
+       "end": 26.78,
+       "text": "in a way where you’re learning new science understandings and finding answers to science questions that are new to you."
+      },
+      {
+       "start": 27.04,
+       "end": 29.47,
+       "text": "Think about the science ideas that you’re curious about,"
+      },
+      {
+       "start": 29.76,
+       "end": 32.96,
+       "text": "what questions you would ask, and how you would find out those answers."
+      }
+     ],
+     "orig": "media/64NViHLQJDT_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6fvxLotiOko",
+   "title": "What areas of science can",
+   "lmsId": "Slide5",
+   "text": [
+    "WHAT AREAS OF SCIENCE CAN CHILDREN BE CURIOUS ABOUT?",
+    "FORCE & MOTION",
+    "PHYSICAL PROPERTIES",
+    "GROWTH & CHANGE",
+    "Please select a course you \n\nare curious about"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6fhdoesX0L1_90_P_0_0_2048_1746_DX770_DY770_CX591_CY504.webp",
+     "srcset": "hd/6fhdoesX0L1_90_P_0_0_2048_1746_DX770_DY770_CX591_CY504.webp 1x, hd/6fhdoesX0L1_90_P_0_0_2048_1746_DX770_DY770_CX591_CY504@2x.webp 2x",
+     "width": 1024,
+     "height": 873,
+     "kind": "photo",
+     "orig": "media/6fhdoesX0L1_90_P_0_0_2048_1746_DX770_DY770_CX591_CY504.png",
+     "alt": "Close-up of a green dandelion seed head."
+    },
+    {
+     "src": "hd/6aqWtyUTTcx_90_P_618_0_1201_1732_DX480_DY480_CX218_CY314.webp",
+     "srcset": "hd/6aqWtyUTTcx_90_P_618_0_1201_1732_DX480_DY480_CX218_CY314.webp 1x, hd/6aqWtyUTTcx_90_P_618_0_1201_1732_DX480_DY480_CX218_CY314@2x.webp 2x",
+     "width": 436,
+     "height": 628,
+     "kind": "photo",
+     "orig": "media/6aqWtyUTTcx_90_P_618_0_1201_1732_DX480_DY480_CX218_CY314.jpg",
+     "alt": "A smiling girl looks down at a tray of decorated cookies."
+    },
+    {
+     "src": "hd/5lJlFvLkcSA_90_P_0_341_1365_1365_DX236_DY236_CX124_CY124.webp",
+     "srcset": "hd/5lJlFvLkcSA_90_P_0_341_1365_1365_DX236_DY236_CX124_CY124.webp 1x, hd/5lJlFvLkcSA_90_P_0_341_1365_1365_DX236_DY236_CX124_CY124@2x.webp 2x",
+     "width": 248,
+     "height": 248,
+     "kind": "photo",
+     "orig": "media/5lJlFvLkcSA_90_P_0_341_1365_1365_DX236_DY236_CX124_CY124.jpg",
+     "alt": "Green ivy climbing a tree trunk."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6nTJ4DX61pW_44100_160_0.mp3",
+     "duration": 40152,
+     "captions": [
+      {
+       "start": 0.8,
+       "end": 4.45,
+       "text": "Early science includes many different topics that young children can explore,"
+      },
+      {
+       "start": 4.77,
+       "end": 8.51,
+       "text": "including the natural world, how things grow and change over time,"
+      },
+      {
+       "start": 8.74,
+       "end": 12.03,
+       "text": "force and motion, physical properties of objects,"
+      },
+      {
+       "start": 12.45,
+       "end": 16.76,
+       "text": "weather, seasons, and many other topics from everyday life."
+      },
+      {
+       "start": 16.84,
+       "end": 22.92,
+       "text": "That may sound like a lot, but all areas of science can rouse a young child’s curiosity and wonder,"
+      },
+      {
+       "start": 23.04,
+       "end": 28.1,
+       "text": "and the most meaningful areas are those that a child experiences to some degree in their daily lives"
+      },
+      {
+       "start": 28.58,
+       "end": 32.67,
+       "text": "and where the young child can explore these exciting concepts first-hand."
+      },
+      {
+       "start": 32.96,
+       "end": 38.91,
+       "text": "Let’s examine a few of these areas in order to see how curiosity and wonder relate to other courses in this series."
+      }
+     ],
+     "orig": "media/6nTJ4DX61pW_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6U7HhLZtRU8",
+   "title": "return page",
+   "lmsId": "Slide6",
+   "text": [
+    "FORCE & MOTION",
+    "PHYSICAL PROPERTIES",
+    "GROWTH & CHANGE",
+    "Please select another course, or click Next to continue."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6aqWtyUTTcx_90_P_618_0_1201_1732_DX480_DY480_CX221_CY319.webp",
+     "srcset": "hd/6aqWtyUTTcx_90_P_618_0_1201_1732_DX480_DY480_CX221_CY319.webp 1x, hd/6aqWtyUTTcx_90_P_618_0_1201_1732_DX480_DY480_CX221_CY319@2x.webp 2x",
+     "width": 442,
+     "height": 636,
+     "kind": "photo",
+     "orig": "media/6aqWtyUTTcx_90_P_618_0_1201_1732_DX480_DY480_CX221_CY319.jpg",
+     "alt": "A smiling girl looks down at a tray of decorated cookies."
+    },
+    {
+     "src": "hd/5VUG7f0lM24_90_P_399_5_949_1365_DX632_DY632_CX227_CY327.webp",
+     "srcset": "hd/5VUG7f0lM24_90_P_399_5_949_1365_DX632_DY632_CX227_CY327.webp 1x, hd/5VUG7f0lM24_90_P_399_5_949_1365_DX632_DY632_CX227_CY327@2x.webp 2x",
+     "width": 454,
+     "height": 654,
+     "kind": "photo",
+     "orig": "media/5VUG7f0lM24_90_P_399_5_949_1365_DX632_DY632_CX227_CY327.jpg",
+     "alt": "A laughing girl kneels on a trampoline."
+    },
+    {
+     "src": "hd/5m1wkaeemya_90_P_1338_242_677_1122_DX862_DY862_CX196_CY324.webp",
+     "srcset": "hd/5m1wkaeemya_90_P_1338_242_677_1122_DX862_DY862_CX196_CY324.webp 1x, hd/5m1wkaeemya_90_P_1338_242_677_1122_DX862_DY862_CX196_CY324@2x.webp 2x",
+     "width": 390,
+     "height": 648,
+     "kind": "photo",
+     "orig": "media/5m1wkaeemya_90_P_1338_242_677_1122_DX862_DY862_CX196_CY324.jpg",
+     "alt": "A white flower with long green leaves on a blue background."
+    }
+   ],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6ezAt62UUC3",
+   "title": "Other Modules",
+   "lmsId": "Slide7",
+   "text": [
+    "HOW MIGHT CURIOUSITY AND WONDER BE SUPPORTED",
+    "IN OTHER MODULES?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/66koqdDl77U_90_P_235_398_1531_1155_DX1788_DY1788_CX853_CY643.webp",
+     "srcset": "hd/66koqdDl77U_90_P_235_398_1531_1155_DX1788_DY1788_CX853_CY643.webp 1x, hd/66koqdDl77U_90_P_235_398_1531_1155_DX1788_DY1788_CX853_CY643@2x.webp 2x",
+     "width": 1024,
+     "height": 772,
+     "kind": "graphic",
+     "orig": "media/66koqdDl77U_90_P_235_398_1531_1155_DX1788_DY1788_CX853_CY643.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6dWKrVFCIaa_90_DX342_DY342_CX269_CY261.webp",
+     "srcset": "hd/6dWKrVFCIaa_90_DX342_DY342_CX269_CY261.webp 1x, hd/6dWKrVFCIaa_90_DX342_DY342_CX269_CY261@2x.webp 2x",
+     "width": 536,
+     "height": 522,
+     "kind": "graphic",
+     "orig": "media/6dWKrVFCIaa_90_DX342_DY342_CX269_CY261.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6awmLKnQlPG_90_DX328_DY328_CX258_CY250.webp",
+     "srcset": "hd/6awmLKnQlPG_90_DX328_DY328_CX258_CY250.webp 1x, hd/6awmLKnQlPG_90_DX328_DY328_CX258_CY250@2x.webp 2x",
+     "width": 516,
+     "height": 500,
+     "kind": "graphic",
+     "orig": "media/6awmLKnQlPG_90_DX328_DY328_CX258_CY250.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6LOpTOUtdBi_44100_160_0.mp3",
+     "duration": 19361,
+     "captions": [
+      {
+       "start": 0.61,
+       "end": 5.09,
+       "text": "How might curiosity and wonder be supported in other Early Science Matters modules"
+      },
+      {
+       "start": 5.22,
+       "end": 10.02,
+       "text": "like ‘Weather and Seasons’, ‘Earth, Water, and Air’, and ‘Engineering’?"
+      },
+      {
+       "start": 10.27,
+       "end": 11.68,
+       "text": "As you move through this series,"
+      },
+      {
+       "start": 11.78,
+       "end": 17.79,
+       "text": "we will actively consider how young children’s curiosity and wonder has application to each of these science areas."
+      }
+     ],
+     "orig": "media/6LOpTOUtdBi_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6N64ZcasAvg",
+   "title": "Force & Motion",
+   "lmsId": "Slide8",
+   "text": [
+    "FORCE & MOTION"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6dOSXufuejL_44100_160_0.mp3",
+     "duration": 19381,
+     "captions": [
+      {
+       "start": 0.51,
+       "end": 3.09,
+       "text": "Force and Motion."
+      },
+      {
+       "start": 3.33,
+       "end": 6.66,
+       "text": "You can incorporate Force and Motion into early childhood education"
+      },
+      {
+       "start": 6.72,
+       "end": 9.3,
+       "text": "by experimenting with how objects move."
+      },
+      {
+       "start": 9.5,
+       "end": 12.9,
+       "text": "For example, you can set up experimental play with balls,"
+      },
+      {
+       "start": 13.09,
+       "end": 19.22,
+       "text": "toy cars, blocks and different types of ramps, rough and smooth, steep and gentle."
+      }
+     ],
+     "orig": "media/6dOSXufuejL_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6dGmQZczzR8",
+   "title": "Physical Properties",
+   "lmsId": "Slide9",
+   "text": [
+    "PHYSICAL PROPERTIES"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5WPnIBVVzK0_90_P_0_0_2048_1304_DX216_DY216_CX104_CY66.webp",
+     "srcset": "hd/5WPnIBVVzK0_90_P_0_0_2048_1304_DX216_DY216_CX104_CY66.webp 1x, hd/5WPnIBVVzK0_90_P_0_0_2048_1304_DX216_DY216_CX104_CY66@2x.webp 2x",
+     "width": 206,
+     "height": 132,
+     "kind": "photo",
+     "orig": "media/5WPnIBVVzK0_90_P_0_0_2048_1304_DX216_DY216_CX104_CY66.png",
+     "alt": "Illustrated striped egg."
+    },
+    {
+     "src": "hd/6mUrCcd9wgN_X_90_P_0_0_1447_1448_DX448_DY448_CX248_CY248.webp",
+     "srcset": "hd/6mUrCcd9wgN_X_90_P_0_0_1447_1448_DX448_DY448_CX248_CY248.webp 1x, hd/6mUrCcd9wgN_X_90_P_0_0_1447_1448_DX448_DY448_CX248_CY248@2x.webp 2x",
+     "width": 494,
+     "height": 496,
+     "kind": "photo",
+     "orig": "media/6mUrCcd9wgN_X_90_P_0_0_1447_1448_DX448_DY448_CX248_CY248.jpg",
+     "alt": "Children play with a bead maze toy."
+    },
+    {
+     "src": "hd/5VMKWiVGtVU_90_P_0_0_1308_1515_DX294_DY294_CX92_CY107.webp",
+     "srcset": "hd/5VMKWiVGtVU_90_P_0_0_1308_1515_DX294_DY294_CX92_CY107.webp 1x, hd/5VMKWiVGtVU_90_P_0_0_1308_1515_DX294_DY294_CX92_CY107@2x.webp 2x",
+     "width": 184,
+     "height": 214,
+     "kind": "photo",
+     "orig": "media/5VMKWiVGtVU_90_P_0_0_1308_1515_DX294_DY294_CX92_CY107.png",
+     "alt": "Wooden toy car."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6CLgvXMuiA4_44100_160_0.mp3",
+     "duration": 24871,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 1.81,
+       "text": "Physical Properties."
+      },
+      {
+       "start": 1.89,
+       "end": 5.63,
+       "text": "How objects look and feel can certainly engage children’s curiosity"
+      },
+      {
+       "start": 5.79,
+       "end": 10.43,
+       "text": "and generate specific questions as they examine how physical properties might change."
+      },
+      {
+       "start": 10.62,
+       "end": 16.23,
+       "text": "Having children generate questions and make predictions during cooking activities can prompt children’s curiosity,"
+      },
+      {
+       "start": 16.61,
+       "end": 19.58,
+       "text": "and Exploring how different objects feel in a ‘feely box’"
+      },
+      {
+       "start": 19.71,
+       "end": 24.71,
+       "text": "can also prompt children’s thinking about what different objects might feel like based on their appearance."
+      }
+     ],
+     "orig": "media/6CLgvXMuiA4_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "64AqE3OKoE4",
+   "title": "Gowth and Change",
+   "lmsId": "Slide10",
+   "text": [
+    "GROWTH & CHANGE"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6X3ezeVmHxD_90_P_205_0_1749_1365_DX624_DY624_CX418_CY326.webp",
+     "srcset": "hd/6X3ezeVmHxD_90_P_205_0_1749_1365_DX624_DY624_CX418_CY326.webp 1x, hd/6X3ezeVmHxD_90_P_205_0_1749_1365_DX624_DY624_CX418_CY326@2x.webp 2x",
+     "width": 836,
+     "height": 652,
+     "kind": "photo",
+     "orig": "media/6X3ezeVmHxD_90_P_205_0_1749_1365_DX624_DY624_CX418_CY326.jpg",
+     "alt": "Seedlings growing in a raised garden bed."
+    },
+    {
+     "src": "hd/5njkKuDa2tO_90_P_150_0_1744_1367_DX624_DY624_CX417_CY327.webp",
+     "srcset": "hd/5njkKuDa2tO_90_P_150_0_1744_1367_DX624_DY624_CX417_CY327.webp 1x, hd/5njkKuDa2tO_90_P_150_0_1744_1367_DX624_DY624_CX417_CY327@2x.webp 2x",
+     "width": 834,
+     "height": 654,
+     "kind": "photo",
+     "orig": "media/5njkKuDa2tO_90_P_150_0_1744_1367_DX624_DY624_CX417_CY327.jpg",
+     "alt": "Adults walk with young children in red caps along a tree-lined road."
+    },
+    {
+     "src": "hd/5q3BbixxAwS_90_P_408_0_1230_1637_DX520_DY520_CX245_CY326.webp",
+     "srcset": "hd/5q3BbixxAwS_90_P_408_0_1230_1637_DX520_DY520_CX245_CY326.webp 1x, hd/5q3BbixxAwS_90_P_408_0_1230_1637_DX520_DY520_CX245_CY326@2x.webp 2x",
+     "width": 490,
+     "height": 652,
+     "kind": "photo",
+     "orig": "media/5q3BbixxAwS_90_P_408_0_1230_1637_DX520_DY520_CX245_CY326.jpg",
+     "alt": "Potted plants in a metal bucket by a window."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6RbStBwzzVC_44100_160_0.mp3",
+     "duration": 40492,
+     "captions": [
+      {
+       "start": 0.54,
+       "end": 3.2,
+       "text": "Growth and Change."
+      },
+      {
+       "start": 3.52,
+       "end": 5.57,
+       "text": "While growth and change occurs over time,"
+      },
+      {
+       "start": 5.89,
+       "end": 10.78,
+       "text": "there are simple activities you can do that can be integrated into classroom routines."
+      },
+      {
+       "start": 10.98,
+       "end": 14.88,
+       "text": "You may have an indoor garden, or sprout seedlings for an outdoor garden,"
+      },
+      {
+       "start": 15.17,
+       "end": 19.3,
+       "text": "and children’s curiosity about what will happen as the seeds or plants grow"
+      },
+      {
+       "start": 19.42,
+       "end": 23.1,
+       "text": "can be observed each day and documented over time,"
+      },
+      {
+       "start": 23.23,
+       "end": 29.89,
+       "text": "and this marvelous demonstration of growth and change will spark their curiosity and cause them to wonder."
+      },
+      {
+       "start": 30.18,
+       "end": 37.76,
+       "text": "Additionally, you can help young children notice things that grow and change in their everyday surroundings through regular neighborhood observation walks"
+      },
+      {
+       "start": 37.94,
+       "end": 40.45,
+       "text": "incorporated into your everyday routines."
+      }
+     ],
+     "orig": "media/6RbStBwzzVC_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6l2xzyMJaxP",
+   "title": "Cycles of Inquiry",
+   "lmsId": "Slide1",
+   "text": [
+    "CURIOSITY AND WONDER IN CYCLES OF INQUIRY",
+    "?",
+    "Observation",
+    "Exploration",
+    "Investigation",
+    "CURIOSITY",
+    "WONDER",
+    "Observe",
+    "Identify",
+    "Plan",
+    "Create",
+    "Test",
+    "Analyze",
+    "Re-Test",
+    "Conclude"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5crm6ZZiZi0_90_P_0_0_682_409_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5crm6ZZiZi0_90_P_0_0_682_409_DX1366_DY1366_CX683_CY409.webp 1x, hd/5crm6ZZiZi0_90_P_0_0_682_409_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 614,
+     "kind": "graphic",
+     "orig": "media/5crm6ZZiZi0_90_P_0_0_682_409_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6hS4X2yRPHN_90_DX318_DY318_CX250_CY250.webp",
+     "srcset": "hd/6hS4X2yRPHN_90_DX318_DY318_CX250_CY250.webp 1x, hd/6hS4X2yRPHN_90_DX318_DY318_CX250_CY250@2x.webp 2x",
+     "width": 500,
+     "height": 500,
+     "kind": "graphic",
+     "orig": "media/6hS4X2yRPHN_90_DX318_DY318_CX250_CY250.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5Ynf3LB3ShA_44100_160_0.mp3",
+     "duration": 55041,
+     "captions": [
+      {
+       "start": 1.28,
+       "end": 6.69,
+       "text": "While we will explore science cycles of inquiry in the Beginning Skills, Processes, and Tools module,"
+      },
+      {
+       "start": 6.72,
+       "end": 12.28,
+       "text": "let’s briefly consider curiosity and wonder within science cycles of inquiry."
+      },
+      {
+       "start": 12.48,
+       "end": 15.94,
+       "text": "Cycles of inquiry center on answering children’s questions"
+      },
+      {
+       "start": 16.03,
+       "end": 20.61,
+       "text": "and then helping them explore these questions through extended, hands-on activities"
+      },
+      {
+       "start": 20.7,
+       "end": 27.38,
+       "text": "that include observation, exploration, and investigation of a scientific concept."
+      },
+      {
+       "start": 27.68,
+       "end": 30.88,
+       "text": "Curiosity and wonder are at the center of this process"
+      },
+      {
+       "start": 31.14,
+       "end": 35.71,
+       "text": "as this entire cycle should be driven by children’s curiosity of a science concept"
+      },
+      {
+       "start": 36.13,
+       "end": 39.1,
+       "text": "and the questions that they wonder about."
+      },
+      {
+       "start": 39.36,
+       "end": 44.04,
+       "text": "Wonder is a powerful way to generate inquiry-based investigations."
+      },
+      {
+       "start": 44.22,
+       "end": 50.96,
+       "text": "Pradzinski’s model of cycles of inquiry explicitly connects ‘Wonder’ to each step of the inquiry process,"
+      },
+      {
+       "start": 51.2,
+       "end": 54.37,
+       "text": "with each step further feeding back into the child’s wonder."
+      }
+     ],
+     "orig": "media/5Ynf3LB3ShA_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "60Qi7J3V7sv",
+   "title": "Examine Children's Curiosity",
+   "lmsId": "Slide2",
+   "text": [
+    "LET’S EXAMINE CHILDREN’S CURIOSITY",
+    "Ask yourself:",
+    "What they might be curious about?",
+    "What questions they might have\n\nin these scenarios?",
+    "What activities might you plan \n\naround them?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6RdkJ95tObW_90_P_0_255_1536_1536_DX1218_DY1218_CX393_CY393.webp",
+     "srcset": "hd/6RdkJ95tObW_90_P_0_255_1536_1536_DX1218_DY1218_CX393_CY393.webp 1x, hd/6RdkJ95tObW_90_P_0_255_1536_1536_DX1218_DY1218_CX393_CY393@2x.webp 2x",
+     "width": 784,
+     "height": 786,
+     "kind": "photo",
+     "orig": "media/6RdkJ95tObW_90_P_0_255_1536_1536_DX1218_DY1218_CX393_CY393.png",
+     "alt": "Two young boys crouch on the grass to look closely at the ground."
+    },
+    {
+     "src": "hd/6MR8LRbUIu3_90_P_256_0_1535_1536_DX1090_DY1090_CX393_CY393.webp",
+     "srcset": "hd/6MR8LRbUIu3_90_P_256_0_1535_1536_DX1090_DY1090_CX393_CY393.webp 1x, hd/6MR8LRbUIu3_90_P_256_0_1535_1536_DX1090_DY1090_CX393_CY393@2x.webp 2x",
+     "width": 784,
+     "height": 786,
+     "kind": "photo",
+     "orig": "media/6MR8LRbUIu3_90_P_256_0_1535_1536_DX1090_DY1090_CX393_CY393.png",
+     "alt": "A faint rainbow over trees and rooftops."
+    },
+    {
+     "src": "hd/6IPznk7Wlzp_90_P_0_255_1536_1536_DX1084_DY1084_CX393_CY393.webp",
+     "srcset": "hd/6IPznk7Wlzp_90_P_0_255_1536_1536_DX1084_DY1084_CX393_CY393.webp 1x, hd/6IPznk7Wlzp_90_P_0_255_1536_1536_DX1084_DY1084_CX393_CY393@2x.webp 2x",
+     "width": 784,
+     "height": 786,
+     "kind": "photo",
+     "orig": "media/6IPznk7Wlzp_90_P_0_255_1536_1536_DX1084_DY1084_CX393_CY393.png",
+     "alt": "A toddler in a snowsuit pushes a snow shovel."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6Yd7g55XLfv_44100_160_0.mp3",
+     "duration": 34222,
+     "captions": [
+      {
+       "start": 0.61,
+       "end": 3.71,
+       "text": "Let's examine some photos of children exploring the world"
+      },
+      {
+       "start": 3.9,
+       "end": 9.16,
+       "text": "and ask yourself what they might be curious about and what questions they might have in these scenarios."
+      },
+      {
+       "start": 9.38,
+       "end": 12.35,
+       "text": "And what activities you might plan around them."
+      },
+      {
+       "start": 12.67,
+       "end": 15.36,
+       "text": "The child's questions might be scientific in nature,"
+      },
+      {
+       "start": 15.65,
+       "end": 18.44,
+       "text": "aligning to different early science topic areas,"
+      },
+      {
+       "start": 18.72,
+       "end": 25.25,
+       "text": "or they could be eventually lead to science wonder while incorporating other areas of the curriculum in an integrated manner."
+      },
+      {
+       "start": 25.47,
+       "end": 27.53,
+       "text": "There are no wrong answers here!"
+      },
+      {
+       "start": 27.74,
+       "end": 33.84,
+       "text": "If it helps, imagine children you know and have taught as you examine the following photos and scenarios."
+      }
+     ],
+     "orig": "media/6Yd7g55XLfv_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6IxIZqi41BM",
+   "title": "Photo Demonstration #1",
+   "lmsId": "Slide3",
+   "text": [
+    "PHOTO #1",
+    "Why do you think the children \n\nexhibited curiosity in this \n\nsituation?",
+    "What questions do you think\n\nthey had?",
+    "What does the setting tell you\n\nabout the experiences they are\n\nhaving?",
+    "How might you plan experiences\n\nbased around this curiosity and \n\nwonder?",
+    "Why do you think the children exhibited curiosity in this situation?\n\nWhat questions do you think they had?\n\nWhat does the setting tell you about the experiences they are having? \n\nHow might you plan experiences based around this curiosity & wonder?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6RdkJ95tObW_90_P_155_475_1380_1373_DX1218_DY1218_CX643_CY640.webp",
+     "srcset": "hd/6RdkJ95tObW_90_P_155_475_1380_1373_DX1218_DY1218_CX643_CY640.webp 1x, hd/6RdkJ95tObW_90_P_155_475_1380_1373_DX1218_DY1218_CX643_CY640@2x.webp 2x",
+     "width": 1024,
+     "height": 1017,
+     "kind": "photo",
+     "orig": "media/6RdkJ95tObW_90_P_155_475_1380_1373_DX1218_DY1218_CX643_CY640.png",
+     "alt": "Two young boys crouch on the grass to look closely at the ground."
+    },
+    {
+     "src": "hd/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408.webp",
+     "srcset": "hd/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408.webp 1x, hd/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/64C5KVM9oeD_44100_160_0.mp3",
+     "duration": 62462,
+     "captions": [
+      {
+       "start": 0.9,
+       "end": 3.66,
+       "text": "What do you think these children are observing in this photo?"
+      },
+      {
+       "start": 3.87,
+       "end": 9.3,
+       "text": "These children, a 5-year old and a 3-year old, were playing outside in a large field."
+      },
+      {
+       "start": 9.54,
+       "end": 15.76,
+       "text": "As they were running through the grass they noticed small, wet areas of the field that had water puddled in certain spots."
+      },
+      {
+       "start": 16,
+       "end": 20.83,
+       "text": "They stopped and took a closer look as their feet had sunk slightly into some mud."
+      },
+      {
+       "start": 21.15,
+       "end": 24.03,
+       "text": "As they took a closer look, they saw something unexpected"
+      },
+      {
+       "start": 24.51,
+       "end": 26.99,
+       "text": "a small, dark brown frog."
+      },
+      {
+       "start": 27.23,
+       "end": 34.86,
+       "text": "They stopped and shifted their attention from the mud and puddles to the frog as they observed it moving around cautiously."
+      },
+      {
+       "start": 35.01,
+       "end": 38.86,
+       "text": "Why do you think children exhibited curiosity about in this situation?"
+      },
+      {
+       "start": 39.07,
+       "end": 43.36,
+       "text": "After observing the frog for a bit, what questions do you think they had?"
+      },
+      {
+       "start": 43.68,
+       "end": 48.2,
+       "text": "What does the setting tell you about the experiences that they are having?"
+      },
+      {
+       "start": 48.45,
+       "end": 55.36,
+       "text": "How might you as an early childhood teacher plan experiences based around this curiosity and wonder?"
+      },
+      {
+       "start": 55.78,
+       "end": 61.97,
+       "text": "Write down a few thoughts answering these questions in the box on your screen. When you're finished click continue."
+      }
+     ],
+     "orig": "media/64C5KVM9oeD_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:TextEntry.1",
+     "label": "Why do you think the children exhibited curiosity in this situation?",
+     "anchor": "Why do you think the children exhibited curiosity in this situation?",
+     "starter": "Why do you think the children exhibited curiosity in this situation? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry.2",
+     "label": "What questions do you think they had?",
+     "anchor": "What questions do you think they had?",
+     "starter": "What questions do you think they had? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry.3",
+     "label": "What does the setting tell you about the experiences they are having?",
+     "anchor": "What does the setting tell you about the experiences they are having?",
+     "starter": "What does the setting tell you about the experiences they are having? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry.4",
+     "label": "How might you plan experiences based around this curiosity & wonder?",
+     "anchor": "How might you plan experiences based around this curiosity & wonder?",
+     "starter": "How might you plan experiences based around this curiosity & wonder? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6fpOo0gNs1i",
+   "title": "Photo Demonstration #2",
+   "lmsId": "Slide4",
+   "text": [
+    "PHOTO #2",
+    "What do you think the children\n\nunderstood about this situation?",
+    "What might they be curious about?",
+    "What specific questions might \n\nthey have about this photograph \n\nif they looked at it later?",
+    "How might an early childhood\n\nteacher expand on the children’s \n\ncuriosity and wonder and plan \n\nengaging science activities \n\nto answer questions that the \n\nchildren have?",
+    "What do you think the children understood about this situation?\n\nWhat might they be curious about?\n\nWhat specific questions might they have about this photograph if they looked at it later?\n\nHow might an early childhood teacher expand on children’s curiosity and wonder, and plan engaging science activities to answer questions?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6MR8LRbUIu3_90_P_510_0_1537_1536_DX1090_DY1090_CX643_CY642.webp",
+     "srcset": "hd/6MR8LRbUIu3_90_P_510_0_1537_1536_DX1090_DY1090_CX643_CY642.webp 1x, hd/6MR8LRbUIu3_90_P_510_0_1537_1536_DX1090_DY1090_CX643_CY642@2x.webp 2x",
+     "width": 1024,
+     "height": 1022,
+     "kind": "photo",
+     "orig": "media/6MR8LRbUIu3_90_P_510_0_1537_1536_DX1090_DY1090_CX643_CY642.png",
+     "alt": "A faint rainbow over trees and rooftops."
+    },
+    {
+     "src": "hd/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408.webp",
+     "srcset": "hd/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408.webp 1x, hd/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/60HaMLABLCT_44100_160_0.mp3",
+     "duration": 64211,
+     "captions": [
+      {
+       "start": 0.8,
+       "end": 3.08,
+       "text": "Let’s take a look at another photo."
+      },
+      {
+       "start": 3.26,
+       "end": 7.17,
+       "text": "Prior to the photo being taken, children had been playing in their classroom,"
+      },
+      {
+       "start": 7.46,
+       "end": 11.42,
+       "text": "since during their normal outdoor time it had been raining heavily."
+      },
+      {
+       "start": 11.65,
+       "end": 14.69,
+       "text": "The Children had been making comments about why it was raining so much"
+      },
+      {
+       "start": 14.78,
+       "end": 19.1,
+       "text": "and what it might feel like if they were outside during these heavy rains."
+      },
+      {
+       "start": 19.26,
+       "end": 22.88,
+       "text": "Quite quickly, the rain subsided and the sun came out."
+      },
+      {
+       "start": 23.07,
+       "end": 27.07,
+       "text": "The Children, eager to go outside as they missed their normal outdoor time,"
+      },
+      {
+       "start": 27.58,
+       "end": 31.54,
+       "text": "rushed to the windows and saw rainbows beginning to emerge."
+      },
+      {
+       "start": 31.9,
+       "end": 37.66,
+       "text": "The teacher began a brief discussion about what the children observed and took this photo."
+      },
+      {
+       "start": 37.76,
+       "end": 40.93,
+       "text": "What do you think children understood about this situation?"
+      },
+      {
+       "start": 41.15,
+       "end": 43.49,
+       "text": "What might they be curious about?"
+      },
+      {
+       "start": 43.68,
+       "end": 48.74,
+       "text": "What specific questions might they have about this photograph if they looked at it later?"
+      },
+      {
+       "start": 48.96,
+       "end": 53.25,
+       "text": "How might an early childhood teacher expand on children’s curiosity and wonder"
+      },
+      {
+       "start": 53.57,
+       "end": 58,
+       "text": "and plan engaging science activities to answer questions that children have?"
+      },
+      {
+       "start": 58.34,
+       "end": 61.86,
+       "text": "Write down a few thoughts answering these questions in the box on your screen."
+      },
+      {
+       "start": 61.99,
+       "end": 63.62,
+       "text": "Click continue when you are finished."
+      }
+     ],
+     "orig": "media/60HaMLABLCT_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList1.1",
+     "label": "What might they be curious about?",
+     "anchor": "What might they be curious about?",
+     "starter": "What might they be curious about? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList1.2",
+     "label": "What do you think the children understood about this situation?",
+     "anchor": "What do you think the children understood about this situation?",
+     "starter": "What do you think the children understood about this situation? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList1.3",
+     "label": "What specific questions might they have about this photograph if they looked at it later?",
+     "anchor": "What specific questions might they have about this photograph if they looked at it later?",
+     "starter": "What specific questions might they have about this photograph if they looked at it later? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList1.4",
+     "label": "How might an early childhood teacher expand on children’s curiosity and wonder, and plan engaging science activities to answer questions?",
+     "anchor": "How might an early childhood teacher expand on children’s curiosity and wonder, and plan engaging science activities to answer questions?",
+     "starter": "How might an early childhood teacher expand on children’s curiosity and wonder, and plan engaging science activities to answer questions? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6RWhWqtRJSu",
+   "title": "Photo Demonstration #3",
+   "lmsId": "Slide5",
+   "text": [
+    "PHOTO #3",
+    "What is this child curious about?",
+    "What questions might he have\n\nthat can be explored both inside\n\nand outside the classroom?",
+    "How might an early childhood\n\nteacher expand on children’s \n\ncuriosity and wonder and plan engaging science activities to answer questions that children have?",
+    "What is this child curious about?\n\nWhat questions might he have that can be explored both inside and \routside the classroom?\n\nHow might an early childhood teacher expand on children’s curiosity\rand wonder, and plan engaging science activities to answer questions?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6IPznk7Wlzp_90_P_0_90_1536_1543_DX1084_DY1084_CX640_CY643.webp",
+     "srcset": "hd/6IPznk7Wlzp_90_P_0_90_1536_1543_DX1084_DY1084_CX640_CY643.webp 1x, hd/6IPznk7Wlzp_90_P_0_90_1536_1543_DX1084_DY1084_CX640_CY643@2x.webp 2x",
+     "width": 1024,
+     "height": 1030,
+     "kind": "photo",
+     "orig": "media/6IPznk7Wlzp_90_P_0_90_1536_1543_DX1084_DY1084_CX640_CY643.png",
+     "alt": "A toddler in a snowsuit pushes a snow shovel."
+    },
+    {
+     "src": "hd/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408.webp",
+     "srcset": "hd/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408.webp 1x, hd/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6eXztoEeUl6_90_DX1210_DY1210_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6AJnJ5vUs1n_44100_160_0.mp3",
+     "duration": 53521,
+     "captions": [
+      {
+       "start": 0.7,
+       "end": 2.84,
+       "text": "Let’s look at one final photo."
+      },
+      {
+       "start": 3.01,
+       "end": 5.81,
+       "text": "Here a child is outdoors after snowfall,"
+      },
+      {
+       "start": 6.05,
+       "end": 10.07,
+       "text": "clearing a section of the sidewalk outside of the school’s playground."
+      },
+      {
+       "start": 10.24,
+       "end": 15.12,
+       "text": "Children have been taking turns with a shovel to clear the sidewalk with the teacher’s guidance."
+      },
+      {
+       "start": 15.33,
+       "end": 17.82,
+       "text": "The child notices that the shovel pushes the snow"
+      },
+      {
+       "start": 17.95,
+       "end": 22.12,
+       "text": "and ‘becomes big’ on the shovel as he moves the shovel forward."
+      },
+      {
+       "start": 22.37,
+       "end": 28.9,
+       "text": "He also observes that a little bit of ‘white’ is left on the sidewalk despite his best efforts"
+      },
+      {
+       "start": 29.22,
+       "end": 31.59,
+       "text": "What is this child curious about?"
+      },
+      {
+       "start": 31.81,
+       "end": 37.35,
+       "text": "What questions might he have that could be explored both inside and outside the classroom?"
+      },
+      {
+       "start": 37.57,
+       "end": 41.89,
+       "text": "How might an early childhood teacher expand on children’s curiosity and wonder"
+      },
+      {
+       "start": 42.08,
+       "end": 46.62,
+       "text": "and plan engaging science activities to answer questions that children have?"
+      },
+      {
+       "start": 46.85,
+       "end": 50.38,
+       "text": "Write down a few thoughts answering these questions in the box on your screen"
+      },
+      {
+       "start": 50.66,
+       "end": 52.16,
+       "text": "Click continue when you've finished."
+      }
+     ],
+     "orig": "media/6AJnJ5vUs1n_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList2.1",
+     "label": "What is this child curious about?",
+     "anchor": "What is this child curious about?",
+     "starter": "What is this child curious about? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList2.2",
+     "label": "What questions might he have that can be explored both inside and outside the classroom?",
+     "anchor": "What questions might he have that can be explored both inside and outside the classroom?",
+     "starter": "What questions might he have that can be explored both inside and outside the classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList2.3",
+     "label": "How might an early childhood teacher expand on children’s curiosity and wonder, and plan engaging science activities to answer questions?",
+     "anchor": "How might an early childhood teacher expand on children’s curiosity and wonder, and plan engaging science activities to answer questions?",
+     "starter": "How might an early childhood teacher expand on children’s curiosity and wonder, and plan engaging science activities to answer questions? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5hYk9zLUMip",
+   "title": "Learning Check #4",
+   "lmsId": "Slide6",
+   "text": [
+    "CHECK FOR UNDERSTANDING #4",
+    "Children’s curiosity and wonder…",
+    "A. …can distract children from what they should be learning.",
+    "B. …shouldn’t change what teachers already have planned.",
+    "C. …can become a way to engage children in science learning.",
+    "D. …can be too difficult to understand."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Select another answer."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Select another answer."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct. Curiosity and wonder can be the basis for young children’s science learning."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/64Yd1cA0EfN_44100_160_0.mp3",
+     "duration": 10451,
+     "captions": [
+      {
+       "start": 0.61,
+       "end": 2.62,
+       "text": "Here is our second Check for Understanding."
+      },
+      {
+       "start": 2.98,
+       "end": 9.8,
+       "text": "There are 2 multiple choice questions. Make your choice by clicking on the answer and click submit to see if you are correct."
+      }
+     ],
+     "orig": "media/64Yd1cA0EfN_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6UbnyGv1REi"
+  },
+  {
+   "id": "6dogvawAgLg",
+   "title": "Learning Check #5",
+   "lmsId": "Slide7",
+   "text": [
+    "CHECK FOR UNDERSTANDING #5",
+    "What science activities might children demonstrate curiosity and\n\nwonder about?",
+    "A. Cars and Ramps",
+    "B. Observing plant growth",
+    "C. Nature walks",
+    "D. All of the above"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "While correct on its own, is there a better answer? Try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "While correct on its own, is there a better answer? Try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct! All of these science activities can generate children’s curiosity and wonder."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5cU7LMJv9Rb"
+  },
+  {
+   "id": "6Oor4Y9LkoG",
+   "title": "Ten Tips",
+   "lmsId": "Slide1",
+   "text": [
+    "10 TIPS TO SUPPORT SCIENCE LEARNING",
+    "Click to Read Article",
+    "Think about what we’ve covered around curiosity and wonder. Of these 10 tips and science activity examples, which are grounded in children’s curiosity and wonder?",
+    "Please note: The link will open a new tab.\n\nWhen you are finished reading, return here and click Next to continue."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "1.Value your child’s questions.",
+      "2. Explore and find the answers together.",
+      "3. Give children time and space to explore.",
+      "4. Accept that explorations are often messy.",
+      "5. Learn from mistakes together.",
+      "6. Invite curiosity.",
+      "7. Support further exploration.",
+      "8. Encourage children to record their observations.",
+      "9. Make good use of your electronic devices.",
+      "10. Use items you have at home to experiment and explore"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/5crm6ZZiZi0_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5crm6ZZiZi0_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/5crm6ZZiZi0_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5crm6ZZiZi0_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6NtuSBRonpd_44100_160_0.mp3",
+     "duration": 17871,
+     "captions": [
+      {
+       "start": 0.77,
+       "end": 5.9,
+       "text": "Let’s take a look at a short article from the National Association for the Education of Young Children."
+      },
+      {
+       "start": 6.08,
+       "end": 11.36,
+       "text": "As you read through this short article, think about what we’ve covered around curiosity and wonder."
+      },
+      {
+       "start": 11.55,
+       "end": 17.6,
+       "text": "Of these 10 tips and science activity examples, which ones are grounded in children’s curiosity and wonder?"
+      }
+     ],
+     "orig": "media/6NtuSBRonpd_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "61jhksWuuZa",
+   "title": "Find a lesson",
+   "lmsId": "Slide2",
+   "text": [
+    "FIND A LESSON",
+    "Link below opens in new tab.\n\nWhen you are finished, return to this tab and press NEXT to continue.\n\nhttps://earlysciencematters.org/find-a-lesson/",
+    "Review a curiosity and wonder lesson plan and comment on it in the comments section at the bottom of the page."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI_90_DX800_DY800_CX628_CY533.webp",
+     "srcset": "hd/6eiKd7kdvrI_90_DX800_DY800_CX628_CY533.webp 1x, hd/6eiKd7kdvrI_90_DX800_DY800_CX628_CY533@2x.webp 2x",
+     "width": 1024,
+     "height": 870,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI_90_DX800_DY800_CX628_CY533.png",
+     "alt": "Early Science Matters website lesson search page."
+    },
+    {
+     "src": "hd/5rc4gOdgm5x_90_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5rc4gOdgm5x_90_DX1366_DY1366_CX683_CY409.webp 1x, hd/5rc4gOdgm5x_90_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5rc4gOdgm5x_90_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6PAYwQKG6hw_90_DX638_DY638_CX346_CY163.webp",
+     "srcset": "hd/6PAYwQKG6hw_90_DX638_DY638_CX346_CY163.webp 1x, hd/6PAYwQKG6hw_90_DX638_DY638_CX346_CY163@2x.webp 2x",
+     "width": 690,
+     "height": 326,
+     "kind": "photo",
+     "orig": "media/6PAYwQKG6hw_90_DX638_DY638_CX346_CY163.png",
+     "alt": "Early Science Matters logo with a sun, rabbit, leaf and snowflake."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5Xv825RMPAg_44100_160_0.mp3",
+     "duration": 46111,
+     "captions": [
+      {
+       "start": 0.74,
+       "end": 4.1,
+       "text": "Now, let’s visit the Early Science Matters website."
+      },
+      {
+       "start": 4.19,
+       "end": 9.28,
+       "text": "In the other courses you may have reviewed several science lessons focusing on different concepts."
+      },
+      {
+       "start": 9.38,
+       "end": 14.28,
+       "text": "Or if you’re taking these courses in order, you will explore lessons in other modules too."
+      },
+      {
+       "start": 14.53,
+       "end": 17.57,
+       "text": "This time, browse through different early science lessons"
+      },
+      {
+       "start": 17.82,
+       "end": 22.12,
+       "text": "and look for a title that you think is focused on children’s curiosity and wonder."
+      },
+      {
+       "start": 22.36,
+       "end": 27.74,
+       "text": "Review the lesson and think about how children’s curiosity and wonder can be piqued during this lesson,"
+      },
+      {
+       "start": 28.48,
+       "end": 36.5,
+       "text": "and how an early childhood teacher might expand on the curiosity and wonder that might arise during children’s participation in this lesson."
+      },
+      {
+       "start": 36.86,
+       "end": 40.22,
+       "text": "At the bottom of the webpage, in the ‘Comment on this Lesson’ box,"
+      },
+      {
+       "start": 40.64,
+       "end": 45.22,
+       "text": "share a brief comment that shares some of your ideas around curiosity and wonder within the lesson."
+      }
+     ],
+     "orig": "media/5Xv825RMPAg_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "65RTqYqvH7l",
+   "title": "Return to the beginning",
+   "lmsId": "Slide3",
+   "text": [
+    "LET’S RETURN TO THE BEGINNING",
+    "METHOD 1",
+    "METHOD 2",
+    "METHOD 3"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408.webp 1x, hd/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "photo",
+     "orig": "media/60fdhMlPVwh_90_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6b6kVH59FNU_44100_160_0.mp3",
+     "duration": 44672,
+     "captions": [
+      {
+       "start": 0.67,
+       "end": 5.88,
+       "text": "Now let’s return to the science concept that you were curious about from the beginning of this module."
+      },
+      {
+       "start": 6.21,
+       "end": 8.21,
+       "text": "Take a look at what you wrote."
+      },
+      {
+       "start": 8.38,
+       "end": 14.88,
+       "text": "Now that you know that you don’t need to be a science expert in order to teach engaging science lessons to young children,"
+      },
+      {
+       "start": 15.14,
+       "end": 21.23,
+       "text": "think about how young children might also show curiosity and wonder about this science concept."
+      },
+      {
+       "start": 21.47,
+       "end": 26.24,
+       "text": "Think about how you might consider your own curiosity as well as young children’s curiosity"
+      },
+      {
+       "start": 26.34,
+       "end": 31.7,
+       "text": "as you explore this science concept together in an early childhood classroom."
+      },
+      {
+       "start": 32.06,
+       "end": 34.68,
+       "text": "Click continue when you are ready to move on."
+      },
+      {
+       "start": 35.27,
+       "end": 44.29,
+       "text": "Now, in the boxes on screen, write 3 ways in which you could explore that science concept with children to expand on this curiosity and wonder."
+      }
+     ],
+     "orig": "media/6b6kVH59FNU_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList4",
+     "label": "Idea 1",
+     "anchor": null,
+     "starter": "Idea 1: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList5",
+     "label": "Idea 2",
+     "anchor": null,
+     "starter": "Idea 2: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList6",
+     "label": "Idea 3",
+     "anchor": null,
+     "starter": "Idea 3: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry1.1",
+     "label": "What the topic was",
+     "anchor": "What the topic was",
+     "starter": "What the topic was: ",
+     "multiline": true,
+     "revisit": true,
+     "required": false
+    },
+    {
+     "id": "var:TextEntry1.2",
+     "label": "The questions that arose out of your curiosity",
+     "anchor": "The questions that arose out of your curiosity",
+     "starter": "The questions that arose out of your curiosity: ",
+     "multiline": true,
+     "revisit": true,
+     "required": false
+    },
+    {
+     "id": "var:TextEntry1.3",
+     "label": "How you might go about learning more",
+     "anchor": "How you might go about learning more",
+     "starter": "How you might go about learning more: ",
+     "multiline": true,
+     "revisit": true,
+     "required": false
+    }
+   ]
+  },
+  {
+   "id": "66Ei1JAliKD",
+   "title": "Final Quiz",
+   "lmsId": "Slide4",
+   "text": [
+    "FINAL QUIZ",
+    "You have just about completed this course.\n\nThere are just a few tasks left to do:\n\n\t1.\tTake the final quiz (10 questions).\n\n\t2.\tComplete the Course Evaluation.\n\n\t3.\tView your course certificate."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5iSO57ykUeM_44100_160_0.mp3",
+     "duration": 21472,
+     "captions": [
+      {
+       "start": 0.61,
+       "end": 3.52,
+       "text": "Congratulations, you have almost completed this module."
+      },
+      {
+       "start": 4,
+       "end": 7.3,
+       "text": "In order to receive your certificate you will need to complete the final quiz."
+      },
+      {
+       "start": 7.78,
+       "end": 13.02,
+       "text": "The final quiz consists of 10 questions related to the topics discussed in this module."
+      },
+      {
+       "start": 13.28,
+       "end": 16,
+       "text": "When you finish the quiz, complete the course evaluation."
+      },
+      {
+       "start": 16.58,
+       "end": 20.67,
+       "text": "We hope you have enjoyed this Early Science Matters course on Curiosity and Wonder."
+      }
+     ],
+     "orig": "media/5iSO57ykUeM_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6EgRyWANcz1",
+   "title": "Question 1 of 10",
+   "lmsId": "Slide5",
+   "text": [
+    "Question 1 of 10:",
+    "1. Curiosity and wonder have no relation to Science instruction.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6oIppWQTDYr"
+  },
+  {
+   "id": "6iUIBXfmY9j",
+   "title": "Question 2 of 10",
+   "lmsId": "Slide6",
+   "text": [
+    "Question 2 of 10:",
+    "2. Young children’s natural curiosity and wonder can provide early childhood teachers with ideas to engage children in early science learning.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6CSeIfUjs9Y"
+  },
+  {
+   "id": "6GIPxNyi7Mn",
+   "title": "Question 3 of 10",
+   "lmsId": "Slide7",
+   "text": [
+    "Question 3 of 10:",
+    "3. Science activities should be hands-on, or at least first hand experiences.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "63lQixxjBBR"
+  },
+  {
+   "id": "60DJFVNM2Av",
+   "title": "Question 4 of 10",
+   "lmsId": "Slide8",
+   "text": [
+    "Question 4 of 10:",
+    "4.Young children’s attention spans are very short, so science activities should not be connected meaningfully across days or weeks because children can’t remember concepts beyond a day or two.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6PT8yfsAt79"
+  },
+  {
+   "id": "5xpvKKdpe9f",
+   "title": "Question 5 of 10",
+   "lmsId": "Slide9",
+   "text": [
+    "Question 5 of 10:",
+    "5. Piaget’s developmental theory provides insight into how children think and can inform how early childhood teachers plan science experiences.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5tFXUrBtQ2y"
+  },
+  {
+   "id": "5zdGwr8Xpqz",
+   "title": "Question 6 of 10",
+   "lmsId": "Slide10",
+   "text": [
+    "Question 6 of 10:",
+    "6. What early science areas might young children be curious about?\n\n            (Select one)",
+    "A. Weather and seasons",
+    "B. How things grow and change",
+    "C. Physical properties of objects",
+    "D. All of the above"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6PTL9SZ8xvy"
+  },
+  {
+   "id": "5wQsTUTCHcq",
+   "title": "Question 7 of 10",
+   "lmsId": "Slide11",
+   "text": [
+    "Question 7 of 10:",
+    "7. How can early childhood teachers find out what children are curious about? (Select one)",
+    "A. By following a pre-planned science curriculum",
+    "B. By looking up science activities on the internet",
+    "C. By observing children to see what they get excited about",
+    "D. By telling children what they should be curious about"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5f5rvdCY25P"
+  },
+  {
+   "id": "6C9PO1pMkgg",
+   "title": "Question 8 of 10",
+   "lmsId": "Slide12",
+   "text": [
+    "Question 8 of 10:",
+    "8. How can early childhood teachers extend children’s curiosity and wonder? (Select one)",
+    "A. By looking up science activities on the Internet",
+    "B. By planning activities that are new, but familiar to things that children have shown interest in",
+    "C. By following a pre-planned science curriculum",
+    "D. Young children’s curiosity and wonder should not be extended"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "64YZQzFCfl1"
+  },
+  {
+   "id": "5XDNTq6ukDE",
+   "title": "Question 9 of 10",
+   "lmsId": "Slide13",
+   "text": [
+    "Question 9 of 10:",
+    "9. How might an early childhood teacher support children’s wonder? (Select one)",
+    "A. By using flashcards",
+    "B. By telling them what to wonder about",
+    "C. By guiding them in posing questions around science concepts that they are interested in",
+    "D. By setting up a science corner"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5zYtW8k4Qhu"
+  },
+  {
+   "id": "6N1AMzWR1Zd",
+   "title": "Question 10 of 10",
+   "lmsId": "Slide14",
+   "text": [
+    "Question 10 of 10:",
+    "10. Why is curiosity and wonder connected to early science? \n\n            (Select one)",
+    "A. Because curiosity and wonder can prompt scientific investigations to find out something that is unknown",
+    "B. Because early science is too difficult for children to understand",
+    "C. Because young children don’t know very much yet",
+    "D. It is not connected"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5qsuYjXeIhc"
+  },
+  {
+   "id": "5UpTWRREewi",
+   "title": "Results Slide",
+   "lmsId": "Slide15",
+   "text": [
+    "Results",
+    "Your Score:",
+    "%_player.6nw9K2zySMz.$PercentScore%^%^ (%_player.6nw9K2zySMz.$Score% points)",
+    "Passing Score:",
+    "%_player.6nw9K2zySMz.$PassPercent%^%^ (%_player.6nw9K2zySMz.$PassScore% points)",
+    "Result:"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "You did not pass."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Congratulations, you passed."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6A52kIuRsZP",
+   "title": "Answer Key",
+   "lmsId": "Slide16",
+   "text": [
+    "1.  Curiosity and wonder have no relation to Science instruction. \n\n\tFalse\n\n2.\tYoung children’s natural curiosity and wonder can provide early childhood teachers with ideas to engage children in early science learning.\n\n\tTrue\n\n3.\tScience activities should be hands-on, or at least first hand experiences.\n\n\tTrue\n\n4.\tYoung children’s attention spans are very short, so science activities should not be connected meaningfully across days or weeks because children can’t remember concepts beyond a day or two.\n\n\tFalse\n\n5.\tPiaget’s developmental theory provides insight into how children think and can inform how early childhood teachers plan science experiences.\n\n\tTrue",
+    "6.\tWhat early science areas might young children be curious about?\n\n\tAll of the above\n\n7.\tHow can early childhood teachers find out what children are curious about? \n\n\tBy observing children to see what they get excited about\n\n8.\tHow can early childhood teachers extend children’s curiosity and wonder? \n\n\tBy planning activities that are new, but familiar to things that children have shown interest in\n\n9.\tHow might an early childhood teacher support children’s wonder? \n\n\tBy guiding them in posing questions around science concepts that they are interested in\n\n10. Why is curiosity and wonder connected to early science? \n\n\tBecause curiosity and wonder can prompt scientific investigations to find out something that is unknown",
+    "ANSWER KEY"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "5sDhPMgF59o",
+   "title": "Congratulations!",
+   "lmsId": "Slide17",
+   "text": [
+    "Thank you for taking this course. You must complete\n\nthe course evaluation before you receive your certificate.",
+    "CONGRATULATIONS!"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  }
+ ],
+ "quiz": [
+  {
+   "id": "6nJSqe4Ov92",
+   "slide": "6e9wZ8AGdqO",
+   "section": "check",
+   "type": "multipleresponse",
+   "survey": false,
+   "prompt": "B. Things that they have some experience with but can’t fully explain\n\nwhy something might be the way it is.",
+   "choices": [
+    {
+     "id": "choice_67Ux3HB2Yar",
+     "text": "A. Things that they know really well that they can explain if full detail.",
+     "correct": false
+    },
+    {
+     "id": "choice_5oOIRNOSdnV",
+     "text": "B. Things that they have some experience with but can’t fully explain\nwhy something might be the way it is. ",
+     "correct": true
+    },
+    {
+     "id": "choice_60EqaJl4KSG",
+     "text": "C. Things that they can experience hands-on.  ",
+     "correct": true
+    },
+    {
+     "id": "choice_6PLqWZ4FR4F",
+     "text": "D. Things that they can explore and stay engaged in over an extended\nperiod of time. ",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's correct!",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "5YZKg9dkHal",
+   "slide": "5siHrgg5W8h",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Teachers should fully understand an early science concept before planning\n\nactivities for children.",
+   "choices": [
+    {
+     "id": "choice_6ZZNgbvGTXo",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_5uTfQ1iaWJv",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Very good. That answer is false. While teachers can understand early science concepts fully, it is not required to guide children’s curiosity and wonder. You can learn as you explore just like children are learning.",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "6DuJrVJ0GWN",
+   "slide": "5pbFFDGfkMl",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Science learning activities should be planned around meaningful experiences\n\nthat the children are curious about.",
+   "choices": [
+    {
+     "id": "choice_5b2IZEOiYbx",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_5nw5iAnNzcL",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Very good. This answer is true.",
+    "incorrect": "I’m sorry, that answer is not correct. Please try again."
+   }
+  },
+  {
+   "id": "6UbnyGv1REi",
+   "slide": "5hYk9zLUMip",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "D. …can be too difficult to understand.",
+   "choices": [
+    {
+     "id": "choice_5tEIzVcyQZ7",
+     "text": "A. …can distract children from what they should be learning.",
+     "correct": false
+    },
+    {
+     "id": "choice_5oex7kHDhFk",
+     "text": "B. …shouldn’t change what teachers already have planned.",
+     "correct": false
+    },
+    {
+     "id": "choice_6g14wWhaNlu",
+     "text": "C. …can become a way to engage children in science learning.",
+     "correct": true
+    },
+    {
+     "id": "choice_5sWnAnbEIWT",
+     "text": "D. …can be too difficult to understand. ",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct. Curiosity and wonder can be the basis for young children’s science learning.",
+    "incorrect": "I’m sorry, that is not correct. Select another answer."
+   }
+  },
+  {
+   "id": "5cU7LMJv9Rb",
+   "slide": "6dogvawAgLg",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "What science activities might children demonstrate curiosity and\n\nwonder about?",
+   "choices": [
+    {
+     "id": "choice_648zy3GhD7q",
+     "text": "A. Cars and Ramps",
+     "correct": false
+    },
+    {
+     "id": "choice_5e1vCu6rl61",
+     "text": "B. Observing plant growth",
+     "correct": false
+    },
+    {
+     "id": "choice_6Hqe7FdWhRD",
+     "text": "C. Nature walks",
+     "correct": false
+    },
+    {
+     "id": "choice_6ZOkQpu9YyE",
+     "text": "D. All of the above",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct! All of these science activities can generate children’s curiosity and wonder.",
+    "incorrect": "While correct on its own, is there a better answer? Try again."
+   }
+  },
+  {
+   "id": "6oIppWQTDYr",
+   "slide": "6EgRyWANcz1",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "1. Curiosity and wonder have no relation to Science instruction.",
+   "choices": [
+    {
+     "id": "choice_64oEUtMHD2s",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_5tpx3QJSuzB",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6CSeIfUjs9Y",
+   "slide": "6iUIBXfmY9j",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "2. Young children’s natural curiosity and wonder can provide early childhood teachers with ideas to engage children in early science learning.",
+   "choices": [
+    {
+     "id": "choice_6gwyySRsm2w",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_5eczbPv2fjO",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "63lQixxjBBR",
+   "slide": "6GIPxNyi7Mn",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "3. Science activities should be hands-on, or at least first hand experiences.",
+   "choices": [
+    {
+     "id": "choice_6Mo4k9bTHZz",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6Zkkegdb6Zc",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6PT8yfsAt79",
+   "slide": "60DJFVNM2Av",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "4.Young children’s attention spans are very short, so science activities should not be connected meaningfully across days or weeks because children can’t remember concepts beyond a day or two.",
+   "choices": [
+    {
+     "id": "choice_6Pgh5v2193H",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_61vgMQHq9Iw",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5tFXUrBtQ2y",
+   "slide": "5xpvKKdpe9f",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "5. Piaget’s developmental theory provides insight into how children think and can inform how early childhood teachers plan science experiences.",
+   "choices": [
+    {
+     "id": "choice_5wGmz924edE",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6mhJAfgSwD5",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6PTL9SZ8xvy",
+   "slide": "5zdGwr8Xpqz",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "6. What early science areas might young children be curious about?\n\n            (Select one)",
+   "choices": [
+    {
+     "id": "choice_6Hdwsa9AT19",
+     "text": "A. Weather and seasons",
+     "correct": false
+    },
+    {
+     "id": "choice_5puFssI8bcS",
+     "text": "B. How things grow and change",
+     "correct": false
+    },
+    {
+     "id": "choice_6jN7cFvqu7S",
+     "text": "C. Physical properties of objects",
+     "correct": false
+    },
+    {
+     "id": "choice_5g0cz6vA1cy",
+     "text": "D. All of the above",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5f5rvdCY25P",
+   "slide": "5wQsTUTCHcq",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "7. How can early childhood teachers find out what children are curious about? (Select one)",
+   "choices": [
+    {
+     "id": "choice_5v9HmOyFoRR",
+     "text": "A. By following a pre-planned science curriculum",
+     "correct": false
+    },
+    {
+     "id": "choice_62CNtNsAw59",
+     "text": "B. By looking up science activities on the internet",
+     "correct": false
+    },
+    {
+     "id": "choice_6kGZ21UZyKq",
+     "text": "C. By observing children to see what they get excited about",
+     "correct": true
+    },
+    {
+     "id": "choice_5qlWiLBn0oC",
+     "text": "D. By telling children what they should be curious about",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "64YZQzFCfl1",
+   "slide": "6C9PO1pMkgg",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "8. How can early childhood teachers extend children’s curiosity and wonder? (Select one)",
+   "choices": [
+    {
+     "id": "choice_5Z3F2MXiq3R",
+     "text": "A. By looking up science activities on the Internet",
+     "correct": false
+    },
+    {
+     "id": "choice_6epmCeDPvAx",
+     "text": "B. By planning activities that are new, but familiar to things that children have shown interest in",
+     "correct": true
+    },
+    {
+     "id": "choice_5kDTp6FcLZ4",
+     "text": "C. By following a pre-planned science curriculum",
+     "correct": false
+    },
+    {
+     "id": "choice_63jP5rUp3Zm",
+     "text": "D. Young children’s curiosity and wonder should not be extended",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5zYtW8k4Qhu",
+   "slide": "5XDNTq6ukDE",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "9. How might an early childhood teacher support children’s wonder? (Select one)",
+   "choices": [
+    {
+     "id": "choice_6ctUbrZwYmh",
+     "text": "A. By using flashcards",
+     "correct": false
+    },
+    {
+     "id": "choice_69TLwSyEM8y",
+     "text": "B. By telling them what to wonder about",
+     "correct": false
+    },
+    {
+     "id": "choice_5tKv6PXkTtK",
+     "text": "C. By guiding them in posing questions around science concepts that they are interested in",
+     "correct": true
+    },
+    {
+     "id": "choice_5YMHe8z07MC",
+     "text": "D. By setting up a science corner",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5qsuYjXeIhc",
+   "slide": "6N1AMzWR1Zd",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "10. Why is curiosity and wonder connected to early science? \n\n            (Select one)",
+   "choices": [
+    {
+     "id": "choice_6Cq5iSMiwwL",
+     "text": "A. Because curiosity and wonder can prompt scientific investigations to find out something that is unknown",
+     "correct": true
+    },
+    {
+     "id": "choice_6R7aAfXurXZ",
+     "text": "B. Because early science is too difficult for children to understand",
+     "correct": false
+    },
+    {
+     "id": "choice_5fFBO5JiQQq",
+     "text": "C. Because young children don’t know very much yet",
+     "correct": false
+    },
+    {
+     "id": "choice_6EJqCiJDj2w",
+     "text": "D. It is not connected",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  }
+ ],
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 47,
+   "graphic": 12,
+   "banner": 2,
+   "fragment": 6,
+   "blank": 4,
+   "audio": 38,
+   "video": 0
+  }
+ },
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ }
+}

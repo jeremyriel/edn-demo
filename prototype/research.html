@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research mock | Early Discovery Network</title>
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+</head>
+<body data-page="research">
+<main id="main">
+  <div class="page-head"><div class="wrap"><h1>Researcher workspace mock</h1><p>Consented participants only. Every export uses coded IDs.</p></div></div>
+  <section class="block"><div class="wrap grid g4 stats">
+    <div class="panel"><div class="stat">1,284</div><p>Consented participants (sample)</p></div>
+    <div class="panel"><div class="stat">412</div><p>Took every course in a discipline</p></div>
+    <div class="panel"><div class="stat">+18%</div><p>Mean pre to post gain (sample)</p></div>
+    <div class="panel"><div class="stat">86%</div><p>Completion rate (sample)</p></div>
+  </div></section>
+  <section class="block" style="padding-top:0"><div class="wrap dash">
+    <div class="panel">
+      <h2>Build an export</h2>
+      <fieldset><legend>Tables</legend>
+        <label class="check"><input type="checkbox" checked> Participants (coded ID, role, setting, region)</label>
+        <label class="check"><input type="checkbox" checked> Enrolments and completions</label>
+        <label class="check"><input type="checkbox" checked> Quiz attempts and item responses</label>
+        <label class="check"><input type="checkbox" checked> Surveys (pre, post, pop-up, reflection)</label>
+        <label class="check"><input type="checkbox"> Clickstream events (xAPI statements)</label>
+      </fieldset>
+      <label for="r-scope">Scope</label>
+      <select id="r-scope"><option>All consented participants</option><option>Early Science Matters full sequence</option><option>Early Math Counts full sequence</option></select>
+      <label for="r-fmt">Format</label>
+      <select id="r-fmt"><option>CSV bundle with codebook</option><option>SPSS (.sav)</option><option>Stata (.dta)</option><option>R data (.rds)</option><option>Parquet</option></select>
+      <label class="check" style="margin-top:12px"><input type="checkbox" checked> Drop free-text fields with possible names</label>
+      <label class="check"><input type="checkbox" checked> Coarsen dates to week</label>
+      <button class="btn btn-primary" type="button" style="margin-top:12px" onclick="EDN.toast('The live site queues the export and logs the request.')">Request export</button>
+    </div>
+    <aside class="panel">
+      <h2>Variable builder</h2>
+      <p>Combine clickstream events into new measures.</p>
+      <label for="v-name">Variable name</label><input id="v-name" type="text" value="revisit_rate_quiz_fail">
+      <label for="v-def">Definition</label>
+      <textarea id="v-def">COUNT(event = slide_viewed AND after(quiz_failed) AND within(48h)) / COUNT(quiz_failed)</textarea>
+      <p class="hint">Saved variables join the codebook with their formula and version.</p>
+      <button class="btn btn-ghost btn-sm" type="button" onclick="EDN.toast('Variable saved to the codebook.')">Save variable</button>
+    </aside>
+  </div></section>
+</main>
+<script src="assets/edn.js"></script>
+</body>
+</html>

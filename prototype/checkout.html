@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | Early Discovery Network</title>
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+</head>
+<body data-page="checkout">
+<main id="main">
+  <div class="page-head"><div class="wrap"><h1>Checkout</h1><p>Payments run through Stripe. EDN never stores card numbers.</p></div></div>
+  <section class="block"><div class="wrap dash">
+    <div class="panel">
+      <h2>Your order</h2>
+      <table><thead><tr><th scope="col">Item</th><th scope="col">Hours</th><th scope="col">Price</th></tr></thead><tbody id="lines"></tbody></table>
+      <label for="promo">Promo code</label>
+      <div style="display:flex;gap:10px"><input id="promo" type="text" placeholder="Try SPRING25" autocomplete="off"><button class="btn btn-ghost" type="button" id="apply">Apply</button></div>
+      <p id="promoMsg" role="status" aria-live="polite" class="hint"></p>
+      <h3 style="margin-top:24px">Who is this for?</h3>
+      <label class="check"><input type="radio" name="who" checked> Me</label>
+      <label class="check"><input type="radio" name="who"> My team (center seats)</label>
+    </div>
+    <aside class="panel">
+      <h2>Total</h2>
+      <div class="stat" id="total"></div>
+      <p class="hint" id="saveNote"></p>
+      <button type="button" class="btn btn-primary" id="pay" style="width:100%">Pay with Stripe</button>
+      <p class="hint">The live site opens the secure Stripe page in this step. This prototype skips payment.</p>
+      <div class="badge-row" style="margin-top:12px"><span class="tag">Card</span><span class="tag">Apple Pay</span><span class="tag">Google Pay</span><span class="tag">Invoice for centers</span></div>
+    </aside>
+  </div></section>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+(function () {
+  const $ = s => document.querySelector(s);
+  const id = new URLSearchParams(location.search).get("item") || "ESM05";
+  const b = EDN_BUNDLES.find(x => x.id === id);
+  const c = EDN_COURSES.find(x => x.id === id);
+  const item = b || c;
+  const items = b ? (b.items === "all" ? EDN_COURSES.map(x => x.id) : b.items) : [c.id];
+  const full = items.reduce((s, i) => s + EDN_COURSES.find(x => x.id === i).price, 0);
+  let price = item.sale || item.price, discount = 0;
+  function draw() {
+    $("#lines").innerHTML = `<tr><td>${item.title}${b ? `<br><span class="hint">${items.length} courses</span>` : ""}</td><td>${item.hours}</td><td>$${price}</td></tr>` +
+      (discount ? `<tr><td>Promo SPRING25</td><td></td><td>-$${discount.toFixed(2)}</td></tr>` : "");
+    $("#total").textContent = "$" + (price - discount).toFixed(2);
+    $("#saveNote").textContent = full > price - discount ? `You save $${(full - price + discount).toFixed(2)} compared with single courses.` : "";
+  }
+  $("#apply").onclick = () => {
+    if ($("#promo").value.trim().toUpperCase() === "SPRING25") { discount = Math.round(price * 25) / 100; $("#promoMsg").textContent = "Promo applied. You get 25 percent off."; }
+    else { discount = 0; $("#promoMsg").textContent = "That code did not work. Check the spelling and try again."; }
+    draw();
+  };
+  $("#pay").onclick = () => {
+    const enrolled = new Set(EDN.store.get("enrolled", ["ESM01", "ESM05"]));
+    items.forEach(i => enrolled.add(i)); EDN.store.set("enrolled", [...enrolled]);
+    EDN.toast("Payment complete. Your courses are ready.");
+    setTimeout(() => location.href = "dashboard.html", 1400);
+  };
+  draw();
+})();
+</script>
+</body>
+</html>

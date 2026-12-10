@@ -1,0 +1,3839 @@
+{
+ "code": "ESM07",
+ "title": "Growth and Change",
+ "discipline": "science",
+ "brand": "Early Science Matters",
+ "source": {
+  "tool": "Articulate Storyline",
+  "version": "3.67.28569.0",
+  "path": "ESM07 Growth and Change"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2022,
+ "license": "All rights reserved",
+ "duration": "About 26 minutes",
+ "slides": [
+  {
+   "id": "5oBKfl5ZPtf",
+   "title": "Title Page/Sponsors",
+   "lmsId": "Slide1",
+   "text": [
+    "PROFESSIONAL DEVELOPMENT SERIES",
+    "Marjorie Pelino",
+    "This module contains audio.\rClosed Captions are available at bottom right\rA pause button is in the player below."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6X5mG3WrSvd_44100_128_0.mp3",
+     "duration": 11621,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 2.75,
+       "text": "The Early Science Matters professional development series"
+      },
+      {
+       "start": 2.88,
+       "end": 5.73,
+       "text": "is brought to you by the Caplan Foundation for Early Childhood"
+      },
+      {
+       "start": 5.95,
+       "end": 8.06,
+       "text": "and a generous donation from Marjorie Pelino,"
+      },
+      {
+       "start": 8.54,
+       "end": 10.53,
+       "text": "with support from the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/6X5mG3WrSvd_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5jqEvp0F2iI",
+   "title": "Welcome!",
+   "lmsId": "Slide2",
+   "text": [
+    "Early Science Matters Professional Development Series",
+    "1. Curiosity and Wonder",
+    "2. Engineering",
+    "3. Beginning Skills, \n\n    Processes and Tools",
+    "4. Weather and Seasons",
+    "5. Force and Motion",
+    "6. Physical Properties",
+    "7. Growth and Change",
+    "8. Earth, Water and Air",
+    "Review Material",
+    "Engage & Reflect",
+    "Complete Checks\n\n for Understanding",
+    "At the end of this course there is a short quiz.",
+    "Once you have completed the quiz, you will receive\n\nyour certificate of completion.",
+    "Certificate"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6nH5Uo2Zg6P_P_0_544_1919_710.webp",
+     "srcset": "hd/6nH5Uo2Zg6P_P_0_544_1919_710.webp 1x, hd/6nH5Uo2Zg6P_P_0_544_1919_710@2x.webp 2x",
+     "width": 1024,
+     "height": 378,
+     "kind": "photo",
+     "orig": "media/6nH5Uo2Zg6P_P_0_544_1919_710.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6LmMt0RGiVY.webp",
+     "srcset": "hd/6LmMt0RGiVY.webp 1x, hd/6LmMt0RGiVY@2x.webp 2x",
+     "width": 1024,
+     "height": 1348,
+     "kind": "photo",
+     "orig": "media/6LmMt0RGiVY.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6SZVV5RecsI_44100_128_0.mp3",
+     "duration": 39652,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 3.26,
+       "text": "Welcome to the Early Science Matters professional development series."
+      },
+      {
+       "start": 3.49,
+       "end": 6.78,
+       "text": "Growth and Change is the seventh course in a nine-part series"
+      },
+      {
+       "start": 6.91,
+       "end": 10.59,
+       "text": "designed to support early science teaching and learning for teachers of young children."
+      },
+      {
+       "start": 11.17,
+       "end": 15.23,
+       "text": "This course is divided into sections with opportunities for you to review the material,"
+      },
+      {
+       "start": 15.58,
+       "end": 18.05,
+       "text": "engage and reflect on young children’s learning,"
+      },
+      {
+       "start": 18.24,
+       "end": 20.03,
+       "text": "and to complete checks for understanding."
+      },
+      {
+       "start": 20.61,
+       "end": 22.62,
+       "text": "At the end of this course, there is a short quiz."
+      },
+      {
+       "start": 23.01,
+       "end": 26.53,
+       "text": "Once you have completed the quiz, you will receive your certificate of completion"
+      },
+      {
+       "start": 26.78,
+       "end": 28.96,
+       "text": "and you can move on to the next course in this series."
+      },
+      {
+       "start": 29.73,
+       "end": 32.45,
+       "text": "Take a moment to grab some paper and something to write with."
+      },
+      {
+       "start": 32.74,
+       "end": 36.64,
+       "text": "You will need these for activities and you may want to take notes as you move through the course."
+      },
+      {
+       "start": 36.96,
+       "end": 39.63,
+       "text": "This may also be helpful for the final quiz."
+      }
+     ],
+     "orig": "media/6SZVV5RecsI_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6JC9AlOtwrx",
+   "title": "Connections to Other Modules",
+   "lmsId": "Slide3",
+   "text": [
+    "CONNECTION TO OTHER EARLY SCIENCE MODULES",
+    "Earth, Water, and Air",
+    "Curiosity\r and Wonder",
+    "Weather\n\nand Seasons",
+    "GROWTH\n\nand CHANGE"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6VJ2zLnYdBR_P_0_0_1433_1930.webp",
+     "srcset": "hd/6VJ2zLnYdBR_P_0_0_1433_1930.webp 1x, hd/6VJ2zLnYdBR_P_0_0_1433_1930@2x.webp 2x",
+     "width": 1024,
+     "height": 1379,
+     "kind": "photo",
+     "orig": "media/6VJ2zLnYdBR_P_0_0_1433_1930.png",
+     "alt": "Illustrated green tree."
+    },
+    {
+     "src": "hd/5rxSStEoyxs_P_0_0_1224_1722.webp",
+     "srcset": "hd/5rxSStEoyxs_P_0_0_1224_1722.webp 1x, hd/5rxSStEoyxs_P_0_0_1224_1722@2x.webp 2x",
+     "width": 1024,
+     "height": 1441,
+     "kind": "photo",
+     "orig": "media/5rxSStEoyxs_P_0_0_1224_1722.png",
+     "alt": "Illustrated tree with a slanted trunk."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6D4sGl5qs06_44100_128_0.mp3",
+     "duration": 31011,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 1.66,
+       "text": "As you explore this module,"
+      },
+      {
+       "start": 1.98,
+       "end": 6.14,
+       "text": "consider how Growth and Change are connected to other concepts that will be covered in other modules."
+      },
+      {
+       "start": 6.72,
+       "end": 10.08,
+       "text": "Consider how Growth and Change are connected to Earth, Water, and Air,"
+      },
+      {
+       "start": 10.27,
+       "end": 13.09,
+       "text": "Curiosity and Wonder, Weather and Seasons,"
+      },
+      {
+       "start": 13.31,
+       "end": 15.49,
+       "text": "and other Early Science Matters modules."
+      },
+      {
+       "start": 16.19,
+       "end": 21.12,
+       "text": "Growth and change concepts can be explored by children every day as they observe things,"
+      },
+      {
+       "start": 21.22,
+       "end": 26.43,
+       "text": "including themselves, that may grow and change both in their classrooms and in the natural world."
+      },
+      {
+       "start": 26.65,
+       "end": 30.65,
+       "text": "These observations can be the focus of early science explorations."
+      }
+     ],
+     "orig": "media/6D4sGl5qs06_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6GyWla1ctiy",
+   "title": "What Grows?",
+   "lmsId": "Slide4",
+   "text": [
+    "In an Early Childhood Classroom…",
+    "Plant Sprouting",
+    "Which of these two classrooms allows children to explore early science concepts related to growth and change?",
+    "What might children in either of these classrooms observe and discuss related to these growth and change concepts?",
+    "In this module, we’ll examine…",
+    "How experiences in both of these classrooms have the potential to explore growth and change concepts",
+    "How growth and change activities can lead to rich early science learning opportunities",
+    "How teachers can engage and support children’s understanding of growth and change science concepts"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/68l9MGV3b17_P_425_0_814_1267.webp",
+     "srcset": "hd/68l9MGV3b17_P_425_0_814_1267.webp 1x, hd/68l9MGV3b17_P_425_0_814_1267@2x.webp 2x",
+     "width": 1024,
+     "height": 1593,
+     "kind": "photo",
+     "orig": "media/68l9MGV3b17_P_425_0_814_1267.jpg",
+     "alt": "A meadow of yellow flowers with trees under a blue sky."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5fNYz5HgG5e_44100_128_0.mp3",
+     "duration": 90281,
+     "captions": [
+      {
+       "start": 0.42,
+       "end": 4.26,
+       "text": "In an early childhood classroom, a teacher has set up a science area"
+      },
+      {
+       "start": 4.32,
+       "end": 7.23,
+       "text": "which includes several small objects for children to observe."
+      },
+      {
+       "start": 7.78,
+       "end": 9.98,
+       "text": "These items include several different sticks,"
+      },
+      {
+       "start": 10.14,
+       "end": 12.35,
+       "text": "pine cones, rocks, and shells"
+      },
+      {
+       "start": 12.54,
+       "end": 16.26,
+       "text": "s well as several clear acrylic blocks with different insect specimens."
+      },
+      {
+       "start": 16.74,
+       "end": 22.11,
+       "text": "These items are available for children to explore independently throughout the day without direct teacher guidance."
+      },
+      {
+       "start": 22.62,
+       "end": 24.58,
+       "text": "In another early childhood classroom,"
+      },
+      {
+       "start": 24.7,
+       "end": 27.78,
+       "text": "a teacher decides to to do a project about seeds with the children."
+      },
+      {
+       "start": 28.06,
+       "end": 32,
+       "text": "a teacher decides to to do a project about seeds with the children."
+      },
+      {
+       "start": 32.38,
+       "end": 35.49,
+       "text": "She gathers several different types of beans for children to sprout"
+      },
+      {
+       "start": 35.52,
+       "end": 36.9,
+       "text": "and observe over time."
+      },
+      {
+       "start": 37.86,
+       "end": 40.96,
+       "text": "She guides children in observing and documenting the bean."
+      },
+      {
+       "start": 41.76,
+       "end": 44.51,
+       "text": "Children place the bean on a damp paper towel"
+      },
+      {
+       "start": 44.64,
+       "end": 48.93,
+       "text": "inside a clear plastic bag and place them by a window with natural light."
+      },
+      {
+       "start": 49.15,
+       "end": 52.38,
+       "text": "Each day, the teacher invites children to observe the bean"
+      },
+      {
+       "start": 52.45,
+       "end": 56.06,
+       "text": "as it sprouts and to document what they observe with a drawing."
+      },
+      {
+       "start": 56.7,
+       "end": 58.3,
+       "text": "Which of these two classrooms"
+      },
+      {
+       "start": 58.46,
+       "end": 62.85,
+       "text": "allows children to explore early science concepts related to growth and change?"
+      },
+      {
+       "start": 63.52,
+       "end": 69.09,
+       "text": "What might children in either of these classrooms observe and discuss related to these growth and change concepts?"
+      },
+      {
+       "start": 69.82,
+       "end": 74.59,
+       "text": "In this module, we’ll examine how experiences in both of these classrooms"
+      },
+      {
+       "start": 74.75,
+       "end": 77.7,
+       "text": "have the potential to explore growth and change concepts."
+      },
+      {
+       "start": 78.82,
+       "end": 81.6,
+       "text": "We’ll also examine how growth and change activities"
+      },
+      {
+       "start": 81.63,
+       "end": 84.48,
+       "text": "can lead to rich early science learning opportunities,"
+      },
+      {
+       "start": 84.74,
+       "end": 89.7,
+       "text": "and how teachers can engage and support children’s understanding of growth and change science concepts."
+      }
+     ],
+     "orig": "media/5fNYz5HgG5e_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6WhX0HLFrCE",
+   "title": "Learning Outcomes",
+   "lmsId": "Slide5",
+   "text": [
+    "Identify how growth and change are connected to early science learning",
+    "LEARNING OUTCOMES",
+    "Examine how to incorporate ideas of growth and change in different areas of an early childhood environment",
+    "Explore how to engage young children’s scientific thinking through growth and change explorations",
+    "Plan meaningful science activities around growth and change concepts"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6OJUgYyCpEv.webp",
+     "srcset": "hd/6OJUgYyCpEv.webp 1x, hd/6OJUgYyCpEv@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/64YPdy0d9t7_44100_128_0.mp3",
+     "duration": 23691,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 3.52,
+       "text": "Upon completion of this course, participants should be able to:"
+      },
+      {
+       "start": 3.81,
+       "end": 7.2,
+       "text": "Identify how growth and change are connected to early science learning."
+      },
+      {
+       "start": 7.78,
+       "end": 13.31,
+       "text": "Examine how to incorporate ideas of growth and change in different areas of an early childhood environment."
+      },
+      {
+       "start": 13.89,
+       "end": 18.82,
+       "text": "Explore how to engage young children’s scientific thinking through growth and change explorations."
+      },
+      {
+       "start": 19.26,
+       "end": 23.42,
+       "text": "Plan meaningful science activities around growth and change concepts."
+      }
+     ],
+     "orig": "media/64YPdy0d9t7_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "69AR4FgewC6",
+   "title": "Let’s Think!",
+   "lmsId": "Slide1",
+   "text": [
+    "LET’S THINK!",
+    "What area of science do you think growth is related to?",
+    "How might growth be an early science concept that can be taught within an early childhood classroom?",
+    "How might a child explore growth in an early childhood classroom?",
+    "How do you think change is related to early science instruction?",
+    "What common experiences might a young child have with change that can be used to support science learning?",
+    "What are your experiences with these early science concepts of growth and change?",
+    "Where in your classroom might you support young children’s development of these early science concepts of growth and change?",
+    "What area of science do you think growth is related to? \n\nHow might growth be an early science concept that can be taught within an early childhood classroom? \n\nHow might a child explore growth in an early childhood classroom?\n\nHow do you think change is related to early science instruction? \n\nWhat common experiences might a young child have with change that support science learning?\n\nWhat are your experiences with these early science concepts of growth and change? \n\nWhere in your classroom might you support young children’s development of these early science concepts of growth and change?",
+    "%_player.Sec2LetsThink%",
+    "text entry variable tester:\n\n%_player.Sec2LetsThink%"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5WRJ4R4RnQn_P_355_0_1692_2048.webp",
+     "srcset": "hd/5WRJ4R4RnQn_P_355_0_1692_2048.webp 1x, hd/5WRJ4R4RnQn_P_355_0_1692_2048@2x.webp 2x",
+     "width": 1024,
+     "height": 1239,
+     "kind": "photo",
+     "orig": "media/5WRJ4R4RnQn_P_355_0_1692_2048.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6ZaHtc1j7OL.webp",
+     "srcset": "hd/6ZaHtc1j7OL.webp 1x, hd/6ZaHtc1j7OL@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5htZL3mS3Qm_44100_128_0.mp3",
+     "duration": 49242,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 5.41,
+       "text": "Before we begin, let’s think about the early science ideas we will explore within this module."
+      },
+      {
+       "start": 5.95,
+       "end": 9.06,
+       "text": "What area of science do you think growth is related to?"
+      },
+      {
+       "start": 9.47,
+       "end": 14.69,
+       "text": "How might growth be an early science concept that can be taught within an early childhood classroom?"
+      },
+      {
+       "start": 15.23,
+       "end": 18.78,
+       "text": "How might a child explore growth in an early childhood classroom?"
+      },
+      {
+       "start": 19.68,
+       "end": 24.22,
+       "text": "What about change? How do you think change is related to early science instruction?"
+      },
+      {
+       "start": 24.54,
+       "end": 28.42,
+       "text": "What common experiences might a young child have with change"
+      },
+      {
+       "start": 28.54,
+       "end": 32.38,
+       "text": "that can be used to support science learning in an early childhood classroom?"
+      },
+      {
+       "start": 32.96,
+       "end": 37.66,
+       "text": "And finally, what are your experiences with these early science concepts of growth and change?"
+      },
+      {
+       "start": 37.95,
+       "end": 43.71,
+       "text": "Where in your classroom might you support young children’s development of these early science concepts of growth and change?"
+      },
+      {
+       "start": 44.16,
+       "end": 48.86,
+       "text": "In the box on screen, write your ideas of growth and change in early science."
+      }
+     ],
+     "orig": "media/5htZL3mS3Qm_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:Sec2LetsThink.1",
+     "label": "What area of science do you think growth is related to?",
+     "anchor": "What area of science do you think growth is related to?",
+     "starter": "What area of science do you think growth is related to? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.2",
+     "label": "How might growth be an early science concept that can be taught within an early childhood classroom?",
+     "anchor": "How might growth be an early science concept that can be taught within an early childhood classroom?",
+     "starter": "How might growth be an early science concept that can be taught within an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.3",
+     "label": "How might a child explore growth in an early childhood classroom?",
+     "anchor": "How might a child explore growth in an early childhood classroom?",
+     "starter": "How might a child explore growth in an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.4",
+     "label": "How do you think change is related to early science instruction?",
+     "anchor": "How do you think change is related to early science instruction?",
+     "starter": "How do you think change is related to early science instruction? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.5",
+     "label": "What common experiences might a young child have with change that can be used to support science learning?",
+     "anchor": "What common experiences might a young child have with change that can be used to support science learning?",
+     "starter": "What common experiences might a young child have with change that can be used to support science learning? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.6",
+     "label": "What are your experiences with these early science concepts of growth and change?",
+     "anchor": "What are your experiences with these early science concepts of growth and change?",
+     "starter": "What are your experiences with these early science concepts of growth and change? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.7",
+     "label": "Where in your classroom might you support young children’s development of these early science concepts of growth and change?",
+     "anchor": "Where in your classroom might you support young children’s development of these early science concepts of growth and change?",
+     "starter": "Where in your classroom might you support young children’s development of these early science concepts of growth and change? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.8",
+     "label": "What common experiences might a young child have with change that support science learning?",
+     "anchor": "What common experiences might a young child have with change that support science learning?",
+     "starter": "What common experiences might a young child have with change that support science learning? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6BYYUkhNi95",
+   "title": "What are Growth and Change?",
+   "lmsId": "Slide2",
+   "text": [
+    "LIFE SCIENCES",
+    "GROW",
+    "CHANGE",
+    "BEHAVE",
+    "Growth and change is best begun with observation activities",
+    "DEVELOPMENTAL",
+    "Living\n\nvs\n\nNon-living",
+    "Once children understand characteristics of living things, concepts related to what living things need to survive can be explored.",
+    "Observations that take place over time can occur that include actual observations of how living things grow and change, with these observations taking place over days, weeks, or even months."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6OXpV4WLKSu_P_0_0_1188_1659.webp",
+     "srcset": "hd/6OXpV4WLKSu_P_0_0_1188_1659.webp 1x, hd/6OXpV4WLKSu_P_0_0_1188_1659@2x.webp 2x",
+     "width": 1024,
+     "height": 1430,
+     "kind": "photo",
+     "orig": "media/6OXpV4WLKSu_P_0_0_1188_1659.png",
+     "alt": "Illustrated smiling girl in a blue dress."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5k2vCxmb6hv_44100_128_0.mp3",
+     "duration": 124632,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 4.42,
+       "text": "Growth and change, for the purposes of examining early science concepts,"
+      },
+      {
+       "start": 4.7,
+       "end": 6.56,
+       "text": "relate to the life sciences."
+      },
+      {
+       "start": 7.01,
+       "end": 11.74,
+       "text": "his means that these growth and change concepts primarily deal with how living things grow,"
+      },
+      {
+       "start": 12.03,
+       "end": 14.56,
+       "text": "change, and behave across time."
+      },
+      {
+       "start": 15.01,
+       "end": 18.5,
+       "text": "In early science, we can consider both growth and change"
+      },
+      {
+       "start": 18.66,
+       "end": 22.08,
+       "text": "that young children can observe in living things in their environment"
+      },
+      {
+       "start": 22.27,
+       "end": 25.22,
+       "text": "as well as the growth and change that occurs within themselves."
+      },
+      {
+       "start": 25.57,
+       "end": 31.23,
+       "text": "While we will see that early science experiments and explorations can occur with growth and change concepts,"
+      },
+      {
+       "start": 31.36,
+       "end": 35.04,
+       "text": "growth and change is best begun with observation activities."
+      },
+      {
+       "start": 35.52,
+       "end": 39.2,
+       "text": "In order for a child to understand concepts related to living things,"
+      },
+      {
+       "start": 39.46,
+       "end": 41.22,
+       "text": "they must first observe them."
+      },
+      {
+       "start": 41.76,
+       "end": 46.38,
+       "text": "These observations are the introduction into science concepts related to growth and change."
+      },
+      {
+       "start": 47.78,
+       "end": 50.85,
+       "text": "What then are growth and change early science concepts?"
+      },
+      {
+       "start": 51.23,
+       "end": 54.69,
+       "text": "These early science concepts can be seen as developmental,"
+      },
+      {
+       "start": 55.26,
+       "end": 57.66,
+       "text": "where simple concepts build upon each other"
+      },
+      {
+       "start": 58.02,
+       "end": 61.67,
+       "text": "in order for children to begin to explore and understand"
+      },
+      {
+       "start": 61.89,
+       "end": 67.55,
+       "text": "more complex science concepts related to how living things grow and change over time."
+      },
+      {
+       "start": 68.06,
+       "end": 70.82,
+       "text": "These concepts, related to the life sciences,"
+      },
+      {
+       "start": 71.3,
+       "end": 73.47,
+       "text": "begin with what it means to grow and change."
+      },
+      {
+       "start": 74.05,
+       "end": 77.82,
+       "text": "While these might seem like simple vocabulary terms for adults,"
+      },
+      {
+       "start": 78.14,
+       "end": 81.09,
+       "text": "young children should understand what it means to grow"
+      },
+      {
+       "start": 81.22,
+       "end": 83.36,
+       "text": "and how things may change over time"
+      },
+      {
+       "start": 83.94,
+       "end": 88.83,
+       "text": "As growth and change refer to living things, concepts related to what makes something"
+      },
+      {
+       "start": 88.86,
+       "end": 91.36,
+       "text": "As growth and change refer to living things, concepts related to what makes something"
+      },
+      {
+       "start": 91.39,
+       "end": 94.62,
+       "text": "versus a rock, can also be explored with young children."
+      },
+      {
+       "start": 95.2,
+       "end": 98.3,
+       "text": "Once children understand characteristics of living things,"
+      },
+      {
+       "start": 98.66,
+       "end": 103.24,
+       "text": "concepts related to what living things need to survive can be explored."
+      },
+      {
+       "start": 103.65,
+       "end": 107.33,
+       "text": "And finally, observations that take place over time can occur that"
+      },
+      {
+       "start": 107.39,
+       "end": 111.04,
+       "text": "include actual observations of how living things grow and change,"
+      },
+      {
+       "start": 111.33,
+       "end": 115.98,
+       "text": "with these observations taking place over days, weeks, or even months."
+      },
+      {
+       "start": 116.38,
+       "end": 119.04,
+       "text": "Let’s examine these concepts of growth and change further"
+      },
+      {
+       "start": 119.17,
+       "end": 124.43,
+       "text": "and explore how young children might experience these concepts within an early childhood classroom."
+      }
+     ],
+     "orig": "media/5k2vCxmb6hv_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5jJ4Z1U1z04",
+   "title": "Growth and Change Concepts",
+   "lmsId": "Slide3",
+   "text": [
+    "Growth",
+    "?",
+    "=",
+    "Change",
+    "An increase in size or shape over time",
+    "Continued maturation of a living thing",
+    "Changes in physical appearance over time",
+    "Changes that occur other than the\n\ngrowth of a living thing",
+    "LIVING\n\nTHINGS",
+    "Provide opportunities to \n\nobserve and discuss \n\ngrowth and change over time"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5czEB1sN1Y8_44100_128_0.mp3",
+     "duration": 95431,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 5.06,
+       "text": "When we consider living things, growth and change may seem synonymous,"
+      },
+      {
+       "start": 5.28,
+       "end": 6.66,
+       "text": "and while they are similar"
+      },
+      {
+       "start": 6.82,
+       "end": 11.84,
+       "text": "they do refer to different ways in which living things demonstrate different characteristics across time."
+      },
+      {
+       "start": 12.42,
+       "end": 14.5,
+       "text": "For our purposes in early science,"
+      },
+      {
+       "start": 14.62,
+       "end": 19.17,
+       "text": "growth refers to an increase in size or shape over time,"
+      },
+      {
+       "start": 19.68,
+       "end": 22.27,
+       "text": "or the continued maturation of a living thing,"
+      },
+      {
+       "start": 22.4,
+       "end": 24.51,
+       "text": "such as a tree that grows from a seed"
+      },
+      {
+       "start": 24.74,
+       "end": 28.51,
+       "text": "into a sapling and then continues into a fully developed tree."
+      },
+      {
+       "start": 29.28,
+       "end": 32.61,
+       "text": "Within early science, change is bit more complex"
+      },
+      {
+       "start": 32.86,
+       "end": 36,
+       "text": "and refers to changes in physical appearances over time."
+      },
+      {
+       "start": 36.51,
+       "end": 39.3,
+       "text": "While this could include changes related to growth,"
+      },
+      {
+       "start": 39.65,
+       "end": 41.79,
+       "text": "it can also include cyclical changes,"
+      },
+      {
+       "start": 41.95,
+       "end": 44.35,
+       "text": "like when a tree loses its leaves during fall,"
+      },
+      {
+       "start": 44.64,
+       "end": 47.71,
+       "text": "when a tree branch might break and fall due to a windstorm,"
+      },
+      {
+       "start": 47.9,
+       "end": 51.6,
+       "text": "or when a tree’s lifespan has ended and it begins to decay."
+      },
+      {
+       "start": 52.22,
+       "end": 54.94,
+       "text": "To simplify these terms for use with children,"
+      },
+      {
+       "start": 55.23,
+       "end": 59.1,
+       "text": "it may be helpful to consider the early science term ‘change’"
+      },
+      {
+       "start": 59.55,
+       "end": 63.88,
+       "text": "as changes that occur other than the growth of a living thing."
+      },
+      {
+       "start": 64.22,
+       "end": 68.45,
+       "text": "Changes can occur naturally as expected such as when an annual plant"
+      },
+      {
+       "start": 68.51,
+       "end": 71.78,
+       "text": "goes to seed and then dies at the end of a growing season,"
+      },
+      {
+       "start": 72.16,
+       "end": 74.21,
+       "text": "or could happen suddenly due to weather"
+      },
+      {
+       "start": 74.34,
+       "end": 77.54,
+       "text": "or human action, such as picking a flower that is in bloom."
+      },
+      {
+       "start": 78.18,
+       "end": 81.66,
+       "text": "These concepts of growth and change can be applied to any living thing."
+      },
+      {
+       "start": 82.11,
+       "end": 85.63,
+       "text": "To support children’s understanding of living things and the life sciences,"
+      },
+      {
+       "start": 85.98,
+       "end": 92.76,
+       "text": "it is important to provide opportunities to observe and discuss growth and change over time to provide children with experiences that"
+      },
+      {
+       "start": 92.81,
+       "end": 94.91,
+       "text": "highlight characteristics of living things."
+      }
+     ],
+     "orig": "media/5czEB1sN1Y8_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5W49zob6ulg",
+   "title": "Living and Non-Living Things",
+   "lmsId": "Slide4",
+   "text": [
+    "What are characteristics of living things?",
+    "Living things grow and change over time",
+    "They rely on specific environmental factors to continue to live and grow",
+    "LIVING",
+    "NON-LIVING",
+    "Sorting Activity",
+    "Drag objects to correct spot",
+    "These changes occur, transforming something we might consider living into a nonliving thing that we see daily within our lives."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/5wWr9VoendS_P_300_196_1516_1083.webp",
+     "srcset": "hd/5wWr9VoendS_P_300_196_1516_1083.webp 1x, hd/5wWr9VoendS_P_300_196_1516_1083@2x.webp 2x",
+     "width": 1024,
+     "height": 731,
+     "kind": "photo",
+     "orig": "media/5wWr9VoendS_P_300_196_1516_1083.jpg",
+     "alt": "Model of a white house with a green roof and measurement lines."
+    },
+    {
+     "src": "hd/6kNalnAXwkT_X_P_0_0_976_1220.webp",
+     "srcset": "hd/6kNalnAXwkT_X_P_0_0_976_1220.webp 1x, hd/6kNalnAXwkT_X_P_0_0_976_1220@2x.webp 2x",
+     "width": 1024,
+     "height": 1280,
+     "kind": "photo",
+     "orig": "media/6kNalnAXwkT_X_P_0_0_976_1220.png",
+     "alt": "Illustrated girl in round glasses scratching her head."
+    },
+    {
+     "src": "hd/60R7DR0yAfG_P_0_966_736_482.webp",
+     "srcset": "hd/60R7DR0yAfG_P_0_966_736_482.webp 1x, hd/60R7DR0yAfG_P_0_966_736_482@2x.webp 2x",
+     "width": 1024,
+     "height": 670,
+     "kind": "photo",
+     "orig": "media/60R7DR0yAfG_P_0_966_736_482.png",
+     "alt": "Illustrated braided loaf of bread."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5nG6so2zjkP_44100_128_0.mp3",
+     "duration": 68082,
+     "captions": [
+      {
+       "start": 0.29,
+       "end": 2.82,
+       "text": "In addition to characteristics about living things,"
+      },
+      {
+       "start": 2.85,
+       "end": 8.86,
+       "text": "it is helpful to consider the differences between living and nonliving things in order to draw attention to"
+      },
+      {
+       "start": 8.9,
+       "end": 10.69,
+       "text": "why something is considered living."
+      },
+      {
+       "start": 11.65,
+       "end": 13.95,
+       "text": "What are characteristics of living things then?"
+      },
+      {
+       "start": 14.69,
+       "end": 17.98,
+       "text": "Living things grow and change over time."
+      },
+      {
+       "start": 18.14,
+       "end": 22.27,
+       "text": "They rely on specific environmental factors to continue to live and grow."
+      },
+      {
+       "start": 22.59,
+       "end": 25.86,
+       "text": "Let’s do a sorting activity, something you could do with young children,"
+      },
+      {
+       "start": 26.24,
+       "end": 28.8,
+       "text": "to think about things that are living or nonliving."
+      },
+      {
+       "start": 29.47,
+       "end": 32.54,
+       "text": "Discussions around living and nonliving characteristics can"
+      },
+      {
+       "start": 32.58,
+       "end": 36.38,
+       "text": "also can prompt questions about changes that occur to living things"
+      },
+      {
+       "start": 36.48,
+       "end": 40.99,
+       "text": "that make them no longer living. This isn’t necessarily conversations about death"
+      },
+      {
+       "start": 41.06,
+       "end": 42.56,
+       "text": "or  the end of a lifespan,"
+      },
+      {
+       "start": 42.85,
+       "end": 47.04,
+       "text": "but rather about how we rely on certain living things in our environment"
+      },
+      {
+       "start": 47.2,
+       "end": 51.41,
+       "text": "after their lifespan is over, such as trees and plants."
+      },
+      {
+       "start": 51.74,
+       "end": 54.85,
+       "text": "Some trees can become lumber for the wood that is used to create"
+      },
+      {
+       "start": 54.91,
+       "end": 56.51,
+       "text": "buildings that provide homes."
+      },
+      {
+       "start": 57.06,
+       "end": 59.39,
+       "text": "Some plants may become food for us to eat."
+      },
+      {
+       "start": 60.03,
+       "end": 64.19,
+       "text": "These changes occur, transforming something we might consider living"
+      },
+      {
+       "start": 64.22,
+       "end": 67.71,
+       "text": "into a nonliving thing that we see daily within our lives."
+      }
+     ],
+     "orig": "media/5nG6so2zjkP_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6daYiOaY7qO"
+  },
+  {
+   "id": "6ZuMXCPeNL5",
+   "title": "Which one will grow?",
+   "lmsId": "Slide5",
+   "text": [
+    "Which One Will Grow?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/651sWliTHiG.webp",
+     "srcset": "hd/651sWliTHiG.webp 1x, hd/651sWliTHiG@2x.webp 2x",
+     "width": 1024,
+     "height": 1160,
+     "kind": "photo",
+     "orig": "media/651sWliTHiG.jpg",
+     "alt": "Book cover of Do You Know Which Ones Will Grow? by Susan Shea and Tom Slaughter."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6GgrRVCAPTl_44100_128_0.mp3",
+     "duration": 33462,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 2.66,
+       "text": "While discussions about the differences between living"
+      },
+      {
+       "start": 2.69,
+       "end": 7.58,
+       "text": "nonliving things can be based around observations and experiences within the classroom,"
+      },
+      {
+       "start": 8.19,
+       "end": 10.78,
+       "text": "consider how book discussions might serve as"
+      },
+      {
+       "start": 10.82,
+       "end": 15.06,
+       "text": "prompts to address concepts around living and nonliving things."
+      },
+      {
+       "start": 15.2,
+       "end": 18.43,
+       "text": "Let’s take a look at a book, Do You Know Which Ones Will Grow?,"
+      },
+      {
+       "start": 18.82,
+       "end": 22.37,
+       "text": "and think about how this book addresses concepts of growth and change."
+      },
+      {
+       "start": 22.78,
+       "end": 23.97,
+       "text": "After watching the video,"
+      },
+      {
+       "start": 24.35,
+       "end": 28.32,
+       "text": "use the box that appears on screen to write some ideas for what you would do"
+      },
+      {
+       "start": 28.35,
+       "end": 33.29,
+       "text": "after this read aloud to guide children’s understanding of living versus nonliving things."
+      }
+     ],
+     "orig": "media/6GgrRVCAPTl_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:BookIdeasTEuser",
+     "label": "Which One Will Grow?",
+     "anchor": "Which One Will Grow?",
+     "starter": "Which One Will Grow? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5usd4k6iyIH",
+   "title": "What living things need to grow",
+   "lmsId": "Slide6",
+   "text": [
+    "What Living Things Need to Grow"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/63kwnkKB0Vb.webp",
+     "srcset": "hd/63kwnkKB0Vb.webp 1x, hd/63kwnkKB0Vb@2x.webp 2x",
+     "width": 718,
+     "height": 1938,
+     "kind": "photo",
+     "orig": "media/63kwnkKB0Vb.png",
+     "alt": "Illustrated tall tree."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6ozmxHEEzuB_44100_128_0.mp3",
+     "duration": 59451,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 2.53,
+       "text": "Now that we’ve considered the differences between living"
+      },
+      {
+       "start": 2.59,
+       "end": 5.82,
+       "text": "and nonliving things, a focus on living things"
+      },
+      {
+       "start": 5.89,
+       "end": 8.32,
+       "text": "can provide children with opportunities to observe"
+      },
+      {
+       "start": 8.38,
+       "end": 11.97,
+       "text": "and identify a wide array of different living things"
+      },
+      {
+       "start": 12.13,
+       "end": 16.53,
+       "text": "that require different things in order to continue to live and thrive."
+      },
+      {
+       "start": 16.93,
+       "end": 20.86,
+       "text": "With this approach, we can provide young children with the begin stages"
+      },
+      {
+       "start": 20.9,
+       "end": 24.45,
+       "text": "of how the living world is classified in a scientific sense."
+      },
+      {
+       "start": 25.09,
+       "end": 31.1,
+       "text": "While we may not necessarily begin classifying species according to class or family"
+      },
+      {
+       "start": 31.14,
+       "end": 35.17,
+       "text": "like scientists do, we can begin with discussions about what living things need to live."
+      },
+      {
+       "start": 36.06,
+       "end": 38.62,
+       "text": "The easiest and most direct connection"
+      },
+      {
+       "start": 38.78,
+       "end": 41.6,
+       "text": "would be identifying what we, as human beings,"
+      },
+      {
+       "start": 41.73,
+       "end": 43.87,
+       "text": "need in order to continue to live."
+      },
+      {
+       "start": 44.45,
+       "end": 47.07,
+       "text": "You may focus on food and water in discussions"
+      },
+      {
+       "start": 47.1,
+       "end": 49.38,
+       "text": "and compare that with trees and plants,"
+      },
+      {
+       "start": 49.54,
+       "end": 52.58,
+       "text": "identifying similarities, such as the need for water, but"
+      },
+      {
+       "start": 53.06,
+       "end": 58.91,
+       "text": "differences such as how trees and plants need sunlight for their energy instead of the food that we eat and digest."
+      }
+     ],
+     "orig": "media/6ozmxHEEzuB_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6hlYlAh3KIu",
+   "title": "Classification activities",
+   "lmsId": "Slide7",
+   "text": [
+    "Classification Activities",
+    "Identify similarities and differences",
+    "These comparisons can lead to endless discussions about these characteristics both inside and outside of the classroom."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6fZoAvVEUjY_P_0_0_1103_1237.webp",
+     "srcset": "hd/6fZoAvVEUjY_P_0_0_1103_1237.webp 1x, hd/6fZoAvVEUjY_P_0_0_1103_1237@2x.webp 2x",
+     "width": 1024,
+     "height": 1148,
+     "kind": "photo",
+     "orig": "media/6fZoAvVEUjY_P_0_0_1103_1237.jpg",
+     "alt": "A large tree on a hill in the fog."
+    },
+    {
+     "src": "hd/62PaQBUpaGT_P_548_135_1036_1167.webp",
+     "srcset": "hd/62PaQBUpaGT_P_548_135_1036_1167.webp 1x, hd/62PaQBUpaGT_P_548_135_1036_1167@2x.webp 2x",
+     "width": 1024,
+     "height": 1154,
+     "kind": "photo",
+     "orig": "media/62PaQBUpaGT_P_548_135_1036_1167.jpg",
+     "alt": "A green iguana on a log."
+    },
+    {
+     "src": "hd/5lZz9ayok4I_P_561_134_925_1068.webp",
+     "srcset": "hd/5lZz9ayok4I_P_561_134_925_1068.webp 1x, hd/5lZz9ayok4I_P_561_134_925_1068@2x.webp 2x",
+     "width": 1024,
+     "height": 1183,
+     "kind": "photo",
+     "orig": "media/5lZz9ayok4I_P_561_134_925_1068.jpg",
+     "alt": "Two evergreen trees in falling snow."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/62LO9RJCayc_44100_128_0.mp3",
+     "duration": 51071,
+     "captions": [
+      {
+       "start": 0.32,
+       "end": 3.33,
+       "text": "These conversations around living things’ basic needs"
+      },
+      {
+       "start": 3.52,
+       "end": 6.4,
+       "text": "can evolve into simple classification activities"
+      },
+      {
+       "start": 6.5,
+       "end": 8.58,
+       "text": "comparing different types of living things."
+      },
+      {
+       "start": 9.12,
+       "end": 15.14,
+       "text": "You might observe photos of reptiles and mammals and identify similarities and differences between these groups,"
+      },
+      {
+       "start": 15.17,
+       "end": 20.22,
+       "text": "or different types of trees such as evergreen trees versus leafy trees."
+      },
+      {
+       "start": 20.83,
+       "end": 23.71,
+       "text": "These comparisons can lead to endless discussions about"
+      },
+      {
+       "start": 23.81,
+       "end": 27.17,
+       "text": "these characteristics both inside and outside the classroom."
+      },
+      {
+       "start": 27.74,
+       "end": 31.39,
+       "text": "A class pet fish can lead to discussions about the fish’s need"
+      },
+      {
+       "start": 31.49,
+       "end": 33.95,
+       "text": "to live in water while we live on land,"
+      },
+      {
+       "start": 34.5,
+       "end": 38.14,
+       "text": "or how a fish swims to move and we have legs that we use to move."
+      },
+      {
+       "start": 38.62,
+       "end": 42.3,
+       "text": "These classification activities involving identifying characteristics"
+      },
+      {
+       "start": 42.56,
+       "end": 45.7,
+       "text": "are the basis for observing potential changes over time,"
+      },
+      {
+       "start": 45.9,
+       "end": 50.56,
+       "text": "such as young children’s own growth or how that pet fish might grow over time."
+      }
+     ],
+     "orig": "media/62LO9RJCayc_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5n5jRuzwGpk",
+   "title": "Check for Understanding #1",
+   "lmsId": "Slide1",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Within early science, growth is:",
+    "A. Any type of change that occurs",
+    "B. Change that occurs due to human intervention",
+    "C. An increase in size or shape over time",
+    "D. how a living thing needs certain things to thrive"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5a91qGfPm5l_44100_128_0.mp3",
+     "duration": 16541,
+     "captions": [
+      {
+       "start": 0.32,
+       "end": 3.74,
+       "text": "Before we examine growth and change in early childhood classrooms,"
+      },
+      {
+       "start": 3.94,
+       "end": 7.04,
+       "text": "let’s stop here and check for understanding before we move on."
+      },
+      {
+       "start": 7.78,
+       "end": 11.74,
+       "text": "There are one multiple choice and two true/false questions that make up this check."
+      },
+      {
+       "start": 12.1,
+       "end": 16.1,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      }
+     ],
+     "orig": "media/5a91qGfPm5l_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6LDI99GPQBF"
+  },
+  {
+   "id": "6aqoH5IKXk8",
+   "title": "Check for Understanding #2",
+   "lmsId": "Slide2",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "True",
+    "False",
+    "True or False?\n\nIdentifying characteristics between living and nonliving things is a concept related to growth and change."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6oOl9AxY80p"
+  },
+  {
+   "id": "6dWFE8VTzhC",
+   "title": "Check for Understanding #3",
+   "lmsId": "Slide3",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Classifying characteristics of living things can be the basis for observing how living things change over time.",
+    "True",
+    "False",
+    "True or False?"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that answer is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that answer is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6KOsSRThmM8"
+  },
+  {
+   "id": "6NEVUjfM8Lr",
+   "title": "Growth and Change in Different Things",
+   "lmsId": "Slide1",
+   "text": [
+    "CLICK ON EACH ICON TO LEARN MORE!",
+    "%_player.4_1allVisited%"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Furry",
+      "Long ears"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/6idMX1KoEiv_P_515_369_1098_1102.webp",
+     "srcset": "hd/6idMX1KoEiv_P_515_369_1098_1102.webp 1x, hd/6idMX1KoEiv_P_515_369_1098_1102@2x.webp 2x",
+     "width": 1024,
+     "height": 1028,
+     "kind": "photo",
+     "orig": "media/6idMX1KoEiv_P_515_369_1098_1102.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6SyfMXJFpAv_44100_128_0.mp3",
+     "duration": 10451,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 4.06,
+       "text": "Now that we’ve examined what growth and change are in early science,"
+      },
+      {
+       "start": 4.32,
+       "end": 8.06,
+       "text": "let’s discuss how we might explore specific growth and change concepts"
+      },
+      {
+       "start": 8.13,
+       "end": 9.66,
+       "text": "in an early childhood classroom."
+      }
+     ],
+     "orig": "media/6SyfMXJFpAv_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/61VARDLcXj4_44100_128_0.mp3",
+     "duration": 14862,
+     "captions": [
+      {
+       "start": 0.61,
+       "end": 2.21,
+       "text": "Within your own center building,"
+      },
+      {
+       "start": 2.53,
+       "end": 8.22,
+       "text": "consider what other areas of the building might allow for continued growth and change observations and activities."
+      },
+      {
+       "start": 8.43,
+       "end": 14.25,
+       "text": "You may visit other classrooms or office areas to observe other pets or plants that might be growing in the building."
+      }
+     ],
+     "orig": "media/61VARDLcXj4_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/6jKWxEdG8AH_44100_128_0.mp3",
+     "duration": 14031,
+     "captions": [],
+     "orig": "media/6jKWxEdG8AH_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/5hstgIKCefW_44100_128_0.mp3",
+     "duration": 19771,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 2.56,
+       "text": "Growth and change in pets and insects:"
+      },
+      {
+       "start": 3.14,
+       "end": 8.29,
+       "text": "caring for classroom-friendly pets that you might have in your classroom, or getting a pet for your classroom,"
+      },
+      {
+       "start": 9.06,
+       "end": 13.41,
+       "text": "observing characteristics of the pet and discussions about what the pet needs to grow,"
+      },
+      {
+       "start": 13.62,
+       "end": 19.6,
+       "text": "using caterpillar kits to observe and document changes in the caterpillar/butterfly website."
+      }
+     ],
+     "orig": "media/5hstgIKCefW_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/5Uwmv6TW1ly_44100_128_0.mp3",
+     "duration": 15262,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 2.59,
+       "text": "Growth and change in plants in the classroom:"
+      },
+      {
+       "start": 3.36,
+       "end": 6.66,
+       "text": "caring for plants in the classroom that are able to grow year round,"
+      },
+      {
+       "start": 7.04,
+       "end": 11.33,
+       "text": "creating an area for new plants and growing plants from seeds or seedlings,"
+      },
+      {
+       "start": 11.78,
+       "end": 14.82,
+       "text": "observing plants growth through drawings across the school year."
+      }
+     ],
+     "orig": "media/5Uwmv6TW1ly_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/66DPATiZqT9_44100_128_0.mp3",
+     "duration": 14392,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 2.18,
+       "text": "Growth within young children themselves:"
+      },
+      {
+       "start": 2.82,
+       "end": 4.83,
+       "text": "measuring height across the school year,"
+      },
+      {
+       "start": 5.18,
+       "end": 9.12,
+       "text": "drawing feet or hand outlines and making comparisons among children,"
+      },
+      {
+       "start": 9.24,
+       "end": 14.22,
+       "text": "during mealtimes discussing how food and water are needed for children to continue to grow."
+      }
+     ],
+     "orig": "media/66DPATiZqT9_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6GSJdvl9NP8",
+   "title": "Exploring Growth and Change Outdoors",
+   "lmsId": "Slide2",
+   "text": [],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5pwwKO0GU61_P_71_0_1976_1408.webp",
+     "srcset": "hd/5pwwKO0GU61_P_71_0_1976_1408.webp 1x, hd/5pwwKO0GU61_P_71_0_1976_1408@2x.webp 2x",
+     "width": 1024,
+     "height": 729,
+     "kind": "photo",
+     "orig": "media/5pwwKO0GU61_P_71_0_1976_1408.jpg",
+     "alt": "A teacher and children look through binoculars outdoors."
+    },
+    {
+     "src": "hd/6QrI74484Lj_P_62_0_1985_1365.webp",
+     "srcset": "hd/6QrI74484Lj_P_62_0_1985_1365.webp 1x, hd/6QrI74484Lj_P_62_0_1985_1365@2x.webp 2x",
+     "width": 1024,
+     "height": 704,
+     "kind": "photo",
+     "orig": "media/6QrI74484Lj_P_62_0_1985_1365.jpg",
+     "alt": "A hopscotch grid painted on a school blacktop."
+    },
+    {
+     "src": "hd/62qKK1m7YPj_P_0_0_1985_1365.webp",
+     "srcset": "hd/62qKK1m7YPj_P_0_0_1985_1365.webp 1x, hd/62qKK1m7YPj_P_0_0_1985_1365@2x.webp 2x",
+     "width": 1024,
+     "height": 704,
+     "kind": "photo",
+     "orig": "media/62qKK1m7YPj_P_0_0_1985_1365.jpg",
+     "alt": "Open hands hold a green caterpillar."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/64tW3H8uzIi_44100_128_0.mp3",
+     "duration": 53922,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 2.72,
+       "text": "In addition to exploring growth and change indoors,"
+      },
+      {
+       "start": 3.14,
+       "end": 9.15,
+       "text": "outdoor play and exploration provide a wide array of opportunities for children to observe growth and change"
+      },
+      {
+       "start": 9.18,
+       "end": 12.13,
+       "text": "concepts firsthand in young children’s communities,"
+      },
+      {
+       "start": 12.35,
+       "end": 17.76,
+       "text": "and allow for much larger observations of living things that cannot be done within an early childhood classroom."
+      },
+      {
+       "start": 18.37,
+       "end": 22.59,
+       "text": "Think about all the living things that exist in your early childhood center’s community."
+      },
+      {
+       "start": 23.17,
+       "end": 27.04,
+       "text": "Think about all the trees and plants that children might be able to observe."
+      },
+      {
+       "start": 27.71,
+       "end": 29.98,
+       "text": "If your neighborhood does not have trees growing,"
+      },
+      {
+       "start": 30.24,
+       "end": 34.02,
+       "text": "think about what plants might naturally grow that children might observe."
+      },
+      {
+       "start": 34.62,
+       "end": 38.59,
+       "text": "Consider parks and green spaces for opportunities to observe living things."
+      },
+      {
+       "start": 39.1,
+       "end": 41.54,
+       "text": "In addition to trees and plants, think about what"
+      },
+      {
+       "start": 41.57,
+       "end": 45.34,
+       "text": "types of animals and insects children might see on a neighborhood walk."
+      },
+      {
+       "start": 45.82,
+       "end": 46.94,
+       "text": "In the box on screen,"
+      },
+      {
+       "start": 47.17,
+       "end": 53.57,
+       "text": "make a list of all the living things in your school or center’s neighborhood that could be used to observe how things grow and change."
+      }
+     ],
+     "orig": "media/64tW3H8uzIi_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:ExploreTEuser",
+     "label": "Exploring Growth and Change Outdoors",
+     "anchor": null,
+     "starter": "Exploring Growth and Change Outdoors: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5nyDhR4kYdc",
+   "title": "Observations in the Classroom",
+   "lmsId": "Slide3",
+   "text": [
+    "Living vs Non-living",
+    "Move around the classroom and find something that is living that can grow and change.",
+    "Succulents\n\nHerbs\n\nBush \n\nTree\n\nFish",
+    "Describe what these things need to grow",
+    "How do you think these things will grow and change?",
+    "This specific activity can focus on observation of living things and provides an opportunity for children to engage in scientific thinking and processes around growth and change concepts."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5hQsvJz8Oqr_P_0_0_1765_1494.webp",
+     "srcset": "hd/5hQsvJz8Oqr_P_0_0_1765_1494.webp 1x, hd/5hQsvJz8Oqr_P_0_0_1765_1494@2x.webp 2x",
+     "width": 1024,
+     "height": 867,
+     "kind": "photo",
+     "orig": "media/5hQsvJz8Oqr_P_0_0_1765_1494.png",
+     "alt": "Illustrated boy holding a paper boat."
+    },
+    {
+     "src": "hd/5qhg4lFcURI_X_P_0_0_1308_1542.webp",
+     "srcset": "hd/5qhg4lFcURI_X_P_0_0_1308_1542.webp 1x, hd/5qhg4lFcURI_X_P_0_0_1308_1542@2x.webp 2x",
+     "width": 1024,
+     "height": 1207,
+     "kind": "photo",
+     "orig": "media/5qhg4lFcURI_X_P_0_0_1308_1542.png",
+     "alt": "Illustrated girl waving."
+    },
+    {
+     "src": "hd/6ZQtKJZfTnp_P_149_0_1425_1363.webp",
+     "srcset": "hd/6ZQtKJZfTnp_P_149_0_1425_1363.webp 1x, hd/6ZQtKJZfTnp_P_149_0_1425_1363@2x.webp 2x",
+     "width": 1024,
+     "height": 979,
+     "kind": "photo",
+     "orig": "media/6ZQtKJZfTnp_P_149_0_1425_1363.jpg",
+     "alt": "A purple lilac bush in bloom by a brick wall."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/66JXV62bbIG_44100_128_0.mp3",
+     "duration": 85842,
+     "captions": [
+      {
+       "start": 0.32,
+       "end": 5.76,
+       "text": "As growth and change concepts can include single activities or repeated observations over time,"
+      },
+      {
+       "start": 6.14,
+       "end": 10.62,
+       "text": "let’s consider a scenario where a teacher focuses on children’s observation of living"
+      },
+      {
+       "start": 10.78,
+       "end": 12.67,
+       "text": "vs nonliving things in the classroom."
+      },
+      {
+       "start": 13.82,
+       "end": 16,
+       "text": "During circle time in a preschool classroom,"
+      },
+      {
+       "start": 16.26,
+       "end": 18.85,
+       "text": "a teacher reads the book Do You Know Which Ones Will Grow?"
+      },
+      {
+       "start": 19.58,
+       "end": 22.98,
+       "text": "After reading this book she invites children to move around the classroom"
+      },
+      {
+       "start": 23.01,
+       "end": 25.98,
+       "text": "and find something that is living that can grow and change."
+      },
+      {
+       "start": 26.98,
+       "end": 29.76,
+       "text": "Within her classroom, she has several plants growing"
+      },
+      {
+       "start": 30.05,
+       "end": 33.82,
+       "text": "including different succulent plants and several herb plants in a classroom garden."
+      },
+      {
+       "start": 34.88,
+       "end": 40.35,
+       "text": "The classroom also has photographs of different plants and trees that have been observed within neighborhood walks."
+      },
+      {
+       "start": 40.86,
+       "end": 44.1,
+       "text": "Additionally, the classroom has a fish tank with several fish."
+      },
+      {
+       "start": 44.8,
+       "end": 48.16,
+       "text": "Children walk around the classroom and find something that is living"
+      },
+      {
+       "start": 48.32,
+       "end": 52,
+       "text": "and then return to the circle time rug and tell the teacher what they found."
+      },
+      {
+       "start": 52.64,
+       "end": 56.35,
+       "text": "As children return, the teacher creates a list of the living things."
+      },
+      {
+       "start": 56.9,
+       "end": 60.51,
+       "text": "She then invites children to describe what these things need to grow"
+      },
+      {
+       "start": 60.61,
+       "end": 65.44,
+       "text": "and then asks them to predict how these things will continue to grow and change."
+      },
+      {
+       "start": 66.43,
+       "end": 72.35,
+       "text": "While this activity can, and should, be extended to include other activities that focus on what living things are"
+      },
+      {
+       "start": 72.48,
+       "end": 74.3,
+       "text": "and what they need to grow,"
+      },
+      {
+       "start": 74.5,
+       "end": 78.5,
+       "text": "this specific activity can focus on observation of living things"
+      },
+      {
+       "start": 78.56,
+       "end": 85.63,
+       "text": "and provides an opportunity for children to engage in scientific thinking and processes around growth and change concepts."
+      }
+     ],
+     "orig": "media/66JXV62bbIG_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6BS8WuUqZEn",
+   "title": "Growth and Change Projects",
+   "lmsId": "Slide4",
+   "text": [
+    "These long-term projects can support young children’s understanding of growth and change concepts by giving them repeated exposure to how things grow and change.",
+    "Project:\n\nComparing how different things grow and change uniquely",
+    "Spring",
+    "Summer",
+    "What’s the difference between living and non-living things?",
+    "How can living things grow and change?",
+    "Plant journal",
+    "Week #2",
+    "Alongside these daily observations and discussions, the teacher utilizes children themselves in observations in order to make comparisons to how children are growing and changing over time.",
+    "While each of the aspects of these projects can be done separately, the teacher in this scenario brought comparisons of living things to the forefront to intentionally focus on growth and change science concepts."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5hQsvJz8Oqr_P_0_0_1765_1494.webp",
+     "srcset": "hd/5hQsvJz8Oqr_P_0_0_1765_1494.webp 1x, hd/5hQsvJz8Oqr_P_0_0_1765_1494@2x.webp 2x",
+     "width": 1024,
+     "height": 867,
+     "kind": "photo",
+     "orig": "media/5hQsvJz8Oqr_P_0_0_1765_1494.png",
+     "alt": "Illustrated boy holding a paper boat."
+    },
+    {
+     "src": "hd/5xJ8n5mC9EM_X_P_0_0_1414_1097.webp",
+     "srcset": "hd/5xJ8n5mC9EM_X_P_0_0_1414_1097.webp 1x, hd/5xJ8n5mC9EM_X_P_0_0_1414_1097@2x.webp 2x",
+     "width": 1024,
+     "height": 795,
+     "kind": "photo",
+     "orig": "media/5xJ8n5mC9EM_X_P_0_0_1414_1097.png",
+     "alt": "Illustrated girl winking with arms open."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5fadtNtmAib_44100_128_0.mp3",
+     "duration": 155722,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 6.37,
+       "text": "Additionally, extended activities and experiences can connect growth and change activities or observe how certain living"
+      },
+      {
+       "start": 6.4,
+       "end": 8,
+       "text": "things grow over time."
+      },
+      {
+       "start": 8.7,
+       "end": 14.72,
+       "text": "These long-term projects can support young children’s understanding of growth and change concepts by giving them"
+      },
+      {
+       "start": 14.75,
+       "end": 17.41,
+       "text": "repeated exposure to how things grow and change."
+      },
+      {
+       "start": 18.27,
+       "end": 20.61,
+       "text": "Let’s examine how a teacher plans a project"
+      },
+      {
+       "start": 20.67,
+       "end": 23.74,
+       "text": "comparing how different living things grow and change uniquely."
+      },
+      {
+       "start": 24.7,
+       "end": 26.02,
+       "text": "In a preschool classroom,"
+      },
+      {
+       "start": 26.43,
+       "end": 30.62,
+       "text": "a teacher typically does a project on seeds and plant growth in the early spring"
+      },
+      {
+       "start": 30.98,
+       "end": 34.4,
+       "text": "and a project on caterpillars and butterflies in the early summer."
+      },
+      {
+       "start": 35.33,
+       "end": 38.05,
+       "text": "This year, she wants to focus children’s learning"
+      },
+      {
+       "start": 38.3,
+       "end": 41.5,
+       "text": "n how living things grow and change in different ways."
+      },
+      {
+       "start": 42.24,
+       "end": 45.5,
+       "text": "In order to do this, she plans to combine her projects"
+      },
+      {
+       "start": 45.57,
+       "end": 50.27,
+       "text": "so children can observe and make comparisons to the different types of growth and change."
+      },
+      {
+       "start": 51.1,
+       "end": 54.59,
+       "text": "After discussing the difference between living and nonliving things,"
+      },
+      {
+       "start": 54.85,
+       "end": 60.03,
+       "text": "the teacher invites children to share what they know about how living things can grow and change"
+      },
+      {
+       "start": 60.29,
+       "end": 62.98,
+       "text": "before introducing different seeds that can be grown."
+      },
+      {
+       "start": 63.65,
+       "end": 67.23,
+       "text": "She begins the overall project focusing on planting seeds,"
+      },
+      {
+       "start": 67.42,
+       "end": 70.24,
+       "text": "which will take more time to grow into small plants"
+      },
+      {
+       "start": 70.34,
+       "end": 72.86,
+       "text": "than the caterpillar transformation into a butterfly."
+      },
+      {
+       "start": 73.66,
+       "end": 76.67,
+       "text": "She creates plant journals for the first week of the project"
+      },
+      {
+       "start": 76.9,
+       "end": 79.07,
+       "text": "and invites children to draw what they see"
+      },
+      {
+       "start": 79.26,
+       "end": 81.79,
+       "text": "in planting pots where seeds have been planted,"
+      },
+      {
+       "start": 81.95,
+       "end": 84.64,
+       "text": "and to make predictions about what will happen next."
+      },
+      {
+       "start": 85.34,
+       "end": 88.19,
+       "text": "In the second week, she introduces caterpillars,"
+      },
+      {
+       "start": 88.42,
+       "end": 91.42,
+       "text": "inviting children to make observations about the caterpillars."
+      },
+      {
+       "start": 92.03,
+       "end": 95.23,
+       "text": "Next, she invites children to make observations in a journal"
+      },
+      {
+       "start": 95.42,
+       "end": 97.95,
+       "text": "about both the caterpillars and the plants."
+      },
+      {
+       "start": 98.27,
+       "end": 100.77,
+       "text": "She asks them to draw what they observe"
+      },
+      {
+       "start": 101.12,
+       "end": 103.81,
+       "text": "and make predictions about how the plants will grow and"
+      },
+      {
+       "start": 104.03,
+       "end": 108.77,
+       "text": "how the caterpillars might grow, and any similarities or differences between the two."
+      },
+      {
+       "start": 109.47,
+       "end": 112.22,
+       "text": "As the plants continue to grow in a predictable pattern,"
+      },
+      {
+       "start": 112.48,
+       "end": 116.26,
+       "text": "the teacher draws attention to how the caterpillars begin their transformation."
+      },
+      {
+       "start": 117.02,
+       "end": 120.03,
+       "text": "Along side these daily observations and discussions,"
+      },
+      {
+       "start": 120.26,
+       "end": 126.27,
+       "text": "The teacher utilizes children themselves in observations in order to make comparisons to how children are growing"
+      },
+      {
+       "start": 126.3,
+       "end": 127.78,
+       "text": "and changing over time."
+      },
+      {
+       "start": 128.77,
+       "end": 132.03,
+       "text": "At the end of the project, as butterflies have emerged"
+      },
+      {
+       "start": 132.06,
+       "end": 135.36,
+       "text": "and plants have grown, the teacher plans a celebration"
+      },
+      {
+       "start": 135.58,
+       "end": 140.99,
+       "text": "and invites family members to the classroom so children can share what they’ve learned about growth and change concepts"
+      },
+      {
+       "start": 141.22,
+       "end": 143.04,
+       "text": "and to release butterflies outdoors."
+      },
+      {
+       "start": 143.97,
+       "end": 147.3,
+       "text": "While each of the aspects of these projects can be done separately,"
+      },
+      {
+       "start": 147.52,
+       "end": 152,
+       "text": "the teacher in this scenario brought comparisons of living things to the forefront"
+      },
+      {
+       "start": 152.11,
+       "end": 155.67,
+       "text": "to intentionally focus on growth and change science concepts."
+      }
+     ],
+     "orig": "media/5fadtNtmAib_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5fF47rKxS0V",
+   "title": "Check for Understanding #4",
+   "lmsId": "Slide1",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Growth and change activities…",
+    "A. …can happen within early childhood  classrooms.",
+    "B. …can be planned through outdoor explorations.",
+    "C. …can include other classrooms or places through an early childhood center building",
+    "D. All of the above"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "This is partially correct, but another answer fits better!"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "This is partially correct, but another answer fits better!"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5t4WW6rTCkg_44100_128_0.mp3",
+     "duration": 11262,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 2.98,
+       "text": "Let’s pause here for our second Check for Understanding."
+      },
+      {
+       "start": 3.49,
+       "end": 6.59,
+       "text": "There are 2 multiple choice questions about physical properties."
+      },
+      {
+       "start": 6.88,
+       "end": 10.66,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      }
+     ],
+     "orig": "media/5t4WW6rTCkg_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6QRlKrwrBgP"
+  },
+  {
+   "id": "62jXdaL5kG4",
+   "title": "Check for Understanding #5",
+   "lmsId": "Slide2",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "How could a teacher support children’s understanding of how living things grow?",
+    "A. Instructional videos",
+    "B. By planning regular observation and documentation of living things over time",
+    "C. A field trip to the zoo",
+    "D. By collecting nonliving nature objects"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is not correct, please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is not correct, please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6r4ZgQmYhhG"
+  },
+  {
+   "id": "6ZAugtwnwwH",
+   "title": "Let's Revisit the Classroom Example",
+   "lmsId": "Slide1",
+   "text": [
+    "%_player.Sec6RevText%",
+    "Plant Sprouting",
+    "How might you extend these experiences to develop an early science activity or project focused on growth and change?",
+    "How would you extend this scenario to focus on the characteristics of living things to intentionally draw children’s attention to growth and change concepts?",
+    "What other activities might you plan to extend and connect the concepts of growth and change over several days?",
+    "How would you extend this scenario to focus on the characteristics of living things to draw children’s attention to growth and change concepts?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/68l9MGV3b17_P_425_0_814_1267.webp",
+     "srcset": "hd/68l9MGV3b17_P_425_0_814_1267.webp 1x, hd/68l9MGV3b17_P_425_0_814_1267@2x.webp 2x",
+     "width": 1024,
+     "height": 1593,
+     "kind": "photo",
+     "orig": "media/68l9MGV3b17_P_425_0_814_1267.jpg",
+     "alt": "A meadow of yellow flowers with trees under a blue sky."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6HpqMN6aQpZ_44100_128_0.mp3",
+     "duration": 81632,
+     "captions": [
+      {
+       "start": 0.45,
+       "end": 2.08,
+       "text": "In an early childhood classroom,"
+      },
+      {
+       "start": 2.34,
+       "end": 7.78,
+       "text": "a teacher has set up a science area in the classroom which includes several small objects for children to observe."
+      },
+      {
+       "start": 8.29,
+       "end": 10.5,
+       "text": "These items include several different sticks,"
+      },
+      {
+       "start": 10.69,
+       "end": 13.25,
+       "text": "pine cones, rocks, and shells"
+      },
+      {
+       "start": 13.54,
+       "end": 16.83,
+       "text": "as well as several clear acrylic blocks with different insect specimens."
+      },
+      {
+       "start": 17.5,
+       "end": 23.01,
+       "text": "These items are available for children to explore independently throughout the day without direct teacher guidance."
+      },
+      {
+       "start": 24.38,
+       "end": 30.34,
+       "text": "In another early childhood classroom, a teacher decides to do a project about seeds with children during the spring time"
+      },
+      {
+       "start": 30.56,
+       "end": 33.28,
+       "text": "as many plants and trees have begun to grow outside."
+      },
+      {
+       "start": 33.63,
+       "end": 38.18,
+       "text": "She gathers several different types of beans for children to sprout and observe over time."
+      },
+      {
+       "start": 38.24,
+       "end": 41.41,
+       "text": "She guides children in observing and documenting the bean. Children place the bean"
+      },
+      {
+       "start": 42.08,
+       "end": 45.95,
+       "text": "on a damp paper towel inside a clear plastic bag"
+      },
+      {
+       "start": 46.05,
+       "end": 48.32,
+       "text": "and place them by a window with natural light."
+      },
+      {
+       "start": 49.12,
+       "end": 53.18,
+       "text": "Each day, the teacher invites children to observe the bean as it sprouts and"
+      },
+      {
+       "start": 53.31,
+       "end": 55.49,
+       "text": "document what they observe with a drawing."
+      },
+      {
+       "start": 56.32,
+       "end": 63.08,
+       "text": "How might you extend these experiences to develop an early science activity or project focused on growth and change?"
+      },
+      {
+       "start": 63.46,
+       "end": 71.14,
+       "text": "How would you extend this scenario to focus on the characteristics of living things to intentionally draw children’s attention to growth and change concepts?"
+      },
+      {
+       "start": 71.71,
+       "end": 73.7,
+       "text": "What other activities might you plan"
+      },
+      {
+       "start": 73.92,
+       "end": 77.95,
+       "text": "to extend and connect the concepts of growth and change over several days?"
+      },
+      {
+       "start": 78.12,
+       "end": 81.58,
+       "text": "Write down some of your ideas in the box on screen:"
+      }
+     ],
+     "orig": "media/6HpqMN6aQpZ_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/6IX1tyoQmwX_44100_128_0.mp3",
+     "duration": 7992,
+     "captions": [],
+     "orig": "media/6IX1tyoQmwX_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:TE_Revisit_user.1",
+     "label": "How might you extend these experiences to develop an early science activity or project focused on growth and change?",
+     "anchor": "How might you extend these experiences to develop an early science activity or project focused on growth and change?",
+     "starter": "How might you extend these experiences to develop an early science activity or project focused on growth and change? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TE_Revisit_user.2",
+     "label": "How would you extend this scenario to focus on the characteristics of living things to intentionally draw children’s attention to growth and change concepts?",
+     "anchor": "How would you extend this scenario to focus on the characteristics of living things to intentionally draw children’s attention to growth and change concepts?",
+     "starter": "How would you extend this scenario to focus on the characteristics of living things to intentionally draw children’s attention to growth and change concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TE_Revisit_user.3",
+     "label": "What other activities might you plan to extend and connect the concepts of growth and change over several days?",
+     "anchor": "What other activities might you plan to extend and connect the concepts of growth and change over several days?",
+     "starter": "What other activities might you plan to extend and connect the concepts of growth and change over several days? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TE_Revisit_user.4",
+     "label": "How would you extend this scenario to focus on the characteristics of living things to draw children’s attention to growth and change concepts?",
+     "anchor": "How would you extend this scenario to focus on the characteristics of living things to draw children’s attention to growth and change concepts?",
+     "starter": "How would you extend this scenario to focus on the characteristics of living things to draw children’s attention to growth and change concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6RBHkoKyj6l",
+   "title": "Explore Early Science Matters Lessons",
+   "lmsId": "Slide2",
+   "text": [
+    "When you are finished, return to this tab and press NEXT to continue.\n\n https://earlysciencematters.org/lessons/classroom-garden/\n\n(Link above opens in new tab and course will pause)",
+    "Review the lesson plan titled “Classroom Garden.” Think about what growth and change concepts you might discuss with children if you implemented this lesson and created a garden in your classroom.\n\nWrite a brief comment that shares some of your ideas around growth and change within the lesson.",
+    "https://earlysciencematters.org/lessons-by-title/",
+    "(Link above opens in new tab and course will pause)",
+    "Browse the Lessons",
+    "Review “Classroom Garden”"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI.webp",
+     "srcset": "hd/6eiKd7kdvrI.webp 1x, hd/6eiKd7kdvrI@2x.webp 2x",
+     "width": 1024,
+     "height": 869,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI.png",
+     "alt": "Early Science Matters website lesson search page."
+    },
+    {
+     "src": "hd/6Z2b8B9E2Yz.webp",
+     "srcset": "hd/6Z2b8B9E2Yz.webp 1x, hd/6Z2b8B9E2Yz@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6Z2b8B9E2Yz.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5mPJQrZUmey_44100_128_0.mp3",
+     "duration": 49291,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 2.34,
+       "text": "Let’s visit the Early Science Matters website."
+      },
+      {
+       "start": 2.75,
+       "end": 7.58,
+       "text": "In the other courses you may have reviewed several science lessons focusing on different concepts."
+      },
+      {
+       "start": 7.9,
+       "end": 10.3,
+       "text": "Or if you’re taking these courses in order,"
+      },
+      {
+       "start": 10.5,
+       "end": 12.99,
+       "text": "you will explore lessons in other modules too."
+      },
+      {
+       "start": 13.54,
+       "end": 17.02,
+       "text": "This time, browse through different early science lessons"
+      },
+      {
+       "start": 17.34,
+       "end": 20.8,
+       "text": "and look for a title that you think is focused on growth and change."
+      },
+      {
+       "start": 21.06,
+       "end": 27.3,
+       "text": "Review the lesson and think about how growth and changes concepts are supported during this lesson."
+      },
+      {
+       "start": 27.68,
+       "end": 29.66,
+       "text": "Once you’ve explored a few lesson plans,"
+      },
+      {
+       "start": 29.86,
+       "end": 32.8,
+       "text": "review the lesson plan titled “Classroom Garden”"
+      },
+      {
+       "start": 33.47,
+       "end": 38.24,
+       "text": "Think about what growth and change concepts you might discuss with children if you implemented this lesson"
+      },
+      {
+       "start": 38.3,
+       "end": 40.06,
+       "text": "and created a garden in your classroom."
+      },
+      {
+       "start": 40.83,
+       "end": 44.03,
+       "text": "At the bottom of the webpage, in the ‘Comment on this Lesson’ box,"
+      },
+      {
+       "start": 44.16,
+       "end": 48.51,
+       "text": "share a brief comment that shares some of your ideas around growth and change within the lesson."
+      }
+     ],
+     "orig": "media/5mPJQrZUmey_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6C3guEBIjec",
+   "title": "Explore the Blog",
+   "lmsId": "Slide3",
+   "text": [
+    "Find one blog entry that focused on growth and change concepts that you think applies to your classroom teaching.\n\nAt the bottom of the blog entry, leave a comment sharing how you might implement these growth and change approaches within your classroom.",
+    "https://earlysciencematters.org/blog/",
+    "Explore Early Science Matters Blog",
+    "(Link above opens in new tab and course will pause)"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI.webp",
+     "srcset": "hd/6eiKd7kdvrI.webp 1x, hd/6eiKd7kdvrI@2x.webp 2x",
+     "width": 1024,
+     "height": 869,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI.png",
+     "alt": "Early Science Matters website lesson search page."
+    },
+    {
+     "src": "hd/6Z2b8B9E2Yz.webp",
+     "srcset": "hd/6Z2b8B9E2Yz.webp 1x, hd/6Z2b8B9E2Yz@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6Z2b8B9E2Yz.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6lC2AWQagPA_44100_128_0.mp3",
+     "duration": 31031,
+     "captions": [
+      {
+       "start": 0.06,
+       "end": 4.29,
+       "text": "Now let’s examine growth and change concepts in the Early Science Matters blog."
+      },
+      {
+       "start": 4.7,
+       "end": 9.12,
+       "text": "Go to earlysciencematters.org and click on ‘Blog’."
+      },
+      {
+       "start": 9.31,
+       "end": 15.33,
+       "text": "Take some time to review some blog posts that you think address concepts that we’ve covered in the module around growth and change."
+      },
+      {
+       "start": 16.13,
+       "end": 19.26,
+       "text": "Once you have reviewed the blog, find one blog entry"
+      },
+      {
+       "start": 19.33,
+       "end": 23.74,
+       "text": "that focused on growth and change concepts that you think applies to your classroom teaching."
+      },
+      {
+       "start": 24.19,
+       "end": 25.76,
+       "text": "At the bottom of the blog entry,"
+      },
+      {
+       "start": 26.21,
+       "end": 30.82,
+       "text": "leave a comment sharing how you might implement these growth and change approaches within your classroom."
+      }
+     ],
+     "orig": "media/6lC2AWQagPA_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5vEtNIVoYvd",
+   "title": "Revisit Initial Ideas About Growth and Change",
+   "lmsId": "Slide4",
+   "text": [
+    "How did your initial ideas touch on growth and change concepts that we covered in this module?",
+    "Are there some areas that you were unsure of but now feel a little more confident in?",
+    "What areas of growth and change teaching might you be interested in learning more about?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aeYpeXEgKR.webp",
+     "srcset": "hd/5aeYpeXEgKR.webp 1x, hd/5aeYpeXEgKR@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5nEMCxJsIPV_44100_128_0.mp3",
+     "duration": 40571,
+     "captions": [
+      {
+       "start": 0.58,
+       "end": 1.98,
+       "text": "As we wrap up this module,"
+      },
+      {
+       "start": 2.05,
+       "end": 6.3,
+       "text": "let’s take a look at your initial thoughts about growth and change in early science instruction."
+      },
+      {
+       "start": 6.85,
+       "end": 11.42,
+       "text": "How did your initial ideas touch on growth and change concepts that we covered in this module?"
+      },
+      {
+       "start": 12.1,
+       "end": 16.57,
+       "text": "Are there some areas that you were unsure of but now feel a little more confident in?"
+      },
+      {
+       "start": 16.96,
+       "end": 21.22,
+       "text": "What areas of growth and change teaching might you be interested in learning more about?"
+      },
+      {
+       "start": 21.73,
+       "end": 26.85,
+       "text": "Remember that growth and change concepts can be observed or explored on a daily basis."
+      },
+      {
+       "start": 27.42,
+       "end": 33.02,
+       "text": "While you may not plan specific growth and change lessons, activities, or projects every day with young children,"
+      },
+      {
+       "start": 33.63,
+       "end": 35.74,
+       "text": "consider teach-able moments throughout the day"
+      },
+      {
+       "start": 35.88,
+       "end": 39.88,
+       "text": "when you can spontaneously support children’s understanding of growth and change ideas."
+      }
+     ],
+     "orig": "media/5nEMCxJsIPV_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList5.1",
+     "label": "How did your initial ideas touch on growth and change concepts that we covered in this module?",
+     "anchor": "How did your initial ideas touch on growth and change concepts that we covered in this module?",
+     "starter": "How did your initial ideas touch on growth and change concepts that we covered in this module? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList5.2",
+     "label": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "anchor": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "starter": "Are there some areas that you were unsure of but now feel a little more confident in? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList5.3",
+     "label": "What areas of growth and change teaching might you be interested in learning more about?",
+     "anchor": "What areas of growth and change teaching might you be interested in learning more about?",
+     "starter": "What areas of growth and change teaching might you be interested in learning more about? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5zXkorE1ulN",
+   "title": "What Will You Do in Your Classroom?",
+   "lmsId": "Slide5",
+   "text": [
+    "What will you do in your classroom to support children’s understanding of  growth and change?",
+    "What specifically will you do within early science activities to support children’s learning on  growth and change concepts?",
+    "How might your understanding of ideas guide you through science explorations and observations in your classroom?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL.webp",
+     "srcset": "hd/6ZaHtc1j7OL.webp 1x, hd/6ZaHtc1j7OL@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5WZ17FY0193_44100_128_0.mp3",
+     "duration": 35341,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 3.39,
+       "text": "Now that we’ve examined growth and change early science concepts,"
+      },
+      {
+       "start": 3.65,
+       "end": 8.22,
+       "text": "what will you do in your classroom to support children’s understanding of growth and change?"
+      },
+      {
+       "start": 9.25,
+       "end": 15.26,
+       "text": "What specifically will you do within early science activities to support children’s learning of growth and change concepts?"
+      },
+      {
+       "start": 16.45,
+       "end": 22.27,
+       "text": "How might your understanding of ideas guide you through science explorations and observations in your classroom?"
+      },
+      {
+       "start": 22.94,
+       "end": 23.81,
+       "text": "In the box,"
+      },
+      {
+       "start": 23.87,
+       "end": 28.13,
+       "text": "share a few ways in which you will put into practice the ideas from this module."
+      },
+      {
+       "start": 28.58,
+       "end": 31.36,
+       "text": "We recommend you also write these down for yourself"
+      },
+      {
+       "start": 31.57,
+       "end": 35.29,
+       "text": "so that they can be used for your own early science instructional goals."
+      }
+     ],
+     "orig": "media/5WZ17FY0193_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList4.1",
+     "label": "What will you do in your classroom to support children’s understanding of growth and change?",
+     "anchor": "What will you do in your classroom to support children’s understanding of growth and change?",
+     "starter": "What will you do in your classroom to support children’s understanding of growth and change? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList4.2",
+     "label": "What specifically will you do within early science activities to support children’s learning on growth and change concepts?",
+     "anchor": "What specifically will you do within early science activities to support children’s learning on growth and change concepts?",
+     "starter": "What specifically will you do within early science activities to support children’s learning on growth and change concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList4.3",
+     "label": "How might your understanding of ideas guide you through science explorations and observations in your classroom?",
+     "anchor": "How might your understanding of ideas guide you through science explorations and observations in your classroom?",
+     "starter": "How might your understanding of ideas guide you through science explorations and observations in your classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5guTsr0ZjpK",
+   "title": "Final Quiz",
+   "lmsId": "Slide1",
+   "text": [
+    "FINAL QUIZ",
+    "You have just about completed this course.\n\nThere are just a few tasks left to do:\n\n\t1.\tTake the final quiz (10 questions).\n\n\t2.\tComplete the Course Evaluation.\n\n\t3.\tView your course certificate."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6OCSl5osBSd_44100_128_0.mp3",
+     "duration": 20402,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 3.2,
+       "text": "Congratulations, you have almost completed this module."
+      },
+      {
+       "start": 3.81,
+       "end": 7.26,
+       "text": "In order to receive your certificate, you will need to complete the final quiz."
+      },
+      {
+       "start": 7.87,
+       "end": 12.32,
+       "text": "The final quiz consists of 10 questions related to the topics discussed in this module."
+      },
+      {
+       "start": 12.7,
+       "end": 15.55,
+       "text": "When you finish the quiz, complete the course evaluation."
+      },
+      {
+       "start": 15.76,
+       "end": 19.75,
+       "text": "We hope that you enjoyed this Early Science Matters course on Growth and Change."
+      }
+     ],
+     "orig": "media/6OCSl5osBSd_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "68vnLccZCoD",
+   "title": "Question 1 of 10",
+   "lmsId": "Slide2",
+   "text": [
+    "Question 1 of 10:",
+    "1. Growth involves changes that occur due to weather or human action.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6X0GyByYQIC"
+  },
+  {
+   "id": "5WdntIuuPbw",
+   "title": "Question 2 of 10",
+   "lmsId": "Slide3",
+   "text": [
+    "Question 2 of 10:",
+    "2. Change in early science refers to any type of change other than typical growth.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6LbQisEkzCc"
+  },
+  {
+   "id": "65ycm5LV0mD",
+   "title": "Question 3 of 10",
+   "lmsId": "Slide4",
+   "text": [
+    "Question 3 of 10:",
+    "3. Growth and change concepts can be explored by observing and comparing different nonliving objects.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5s1JFu1V2GS"
+  },
+  {
+   "id": "6LIyLAHLbE8",
+   "title": "Question 4 of 10",
+   "lmsId": "Slide5",
+   "text": [
+    "Question 4 of 10:",
+    "4. Growth and change concepts can be supported through both simple observation activities and long term projects.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6dzgCTWaOCc"
+  },
+  {
+   "id": "6V7wS2u3foG",
+   "title": "Question 5 of 10",
+   "lmsId": "Slide6",
+   "text": [
+    "Question 5 of 10:",
+    "5. Early science processes such as observation and documentation are essential to support children’s development of growth and change concepts.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6AESVCGh3Xg"
+  },
+  {
+   "id": "6HN4Psn5EVl",
+   "title": "Question 6 of 10",
+   "lmsId": "Slide7",
+   "text": [
+    "Question 6 of 10:",
+    "6.Which of the following is NOT a living thing that can easily be explored in an early childhood classroom?",
+    "A. Succulent plants",
+    "B. Farm animals",
+    "C. Herb plants",
+    "D. Goldfish"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6FuSwz3Eg29"
+  },
+  {
+   "id": "6VnlQ82UCj3",
+   "title": "Question 7 of 10",
+   "lmsId": "Slide8",
+   "text": [
+    "Question 7 of 10:",
+    "7. Outdoor activities around growth and change allow children to…",
+    "A. Explore the different ways their bodies move.",
+    "B. Get fresh air.",
+    "C. Observe how trees and different plants grow and change with the seasons.",
+    "D. Identify different community helpers within the neighborhood."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6jCo2SX69Lv"
+  },
+  {
+   "id": "6qmFbt5hUuo",
+   "title": "Question 8 of 10",
+   "lmsId": "Slide9",
+   "text": [
+    "Question 8 of 10:",
+    "8. Which of the following is a way for children to explore growth concepts?",
+    "A. Observing classroom pets over time.",
+    "B. Predicting what will happen when the seeds are planted",
+    "C. Discussing different things that children need in order to grow.",
+    "D.  All of the above"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "625Rybyyhpb"
+  },
+  {
+   "id": "5ylgpTQ3hRV",
+   "title": "Question 9 of 10",
+   "lmsId": "Slide10",
+   "text": [
+    "Question 9 of 10:",
+    "9. How might an early childhood teacher create a space where children can observe growth and change concepts daily?",
+    "A. By showing them fast-motion videos of plants growing.",
+    "B. By creating a classroom garden space to grow indoor plants.",
+    "C. By putting books about animals in the library area.",
+    "D. By allowing them to use magnifying glasses to observe acrylic insect specimens in the science corner."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5nol27jaWnf"
+  },
+  {
+   "id": "5tokJzSNE4U",
+   "title": "Question 10 of 10",
+   "lmsId": "Slide11",
+   "text": [
+    "Question 10 of 10:",
+    "10. Growth and change concepts should be introduced to children…",
+    "A. by doing long term projects about metamorphosis changes.",
+    "B. with simple discussions of what living and non-living things are.",
+    "C. by watching videos about how the human body grows.",
+    "D. only when they are older so they can understand."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5uIXwyORxLJ"
+  },
+  {
+   "id": "5aZipvi2F8c",
+   "title": "Results Slide",
+   "lmsId": "Slide12",
+   "text": [
+    "Results",
+    "Your Score:",
+    "%_player.6lHcFk9Y8ED.$PercentScore%^%^ (%_player.6lHcFk9Y8ED.$Score% points)",
+    "Passing Score:",
+    "%_player.6lHcFk9Y8ED.$PassPercent%^%^ (%_player.6lHcFk9Y8ED.$PassScore% points)",
+    "Result:",
+    "Here is your score on the final quiz. Your quiz score does not affect your\n\nability to claim your certificate"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "You did not pass.",
+      "Review Quiz"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Congratulations, you passed."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6bGTgHYPStj",
+   "title": "Answer Key",
+   "lmsId": "Slide13",
+   "text": [
+    "1.  Growth involves changes that occur due to weather or human action.\n\n\tFalse\n\n2.  Change in early science refers to any type of change other than typical growth.\n\n\tTrue\n\n3.   Growth and change concepts can be explored by observing and comparing different nonliving objects.\n\n\tFalse\n\n4.  Growth and change concepts can be supported through both simple observation activities and long term. \n\n\tTrue\n\n5.   Early science processes such as observation and documentation are essential to support children’s development of growth and change concepts.\n\n\tTrue",
+    "6.  Which of the following is NOT a living thing that can easily be explored in an early childhood classroom?\n\n\tB. Farm animals\n\n7.  Outdoor activities around growth and change allow \rchildren to…\n\n       C. Observe how trees and different plants grow and change with the seasons \n\n8.  Which of the following is a way for children to explore growth concepts?\n\n        D. All of the above\n\n9.\tHow might an early childhood teacher create a space where children can observe growth and change concepts daily?\n\n\tB. By creating a classroom garden space to grow indoor plants\n\n10. Growth and change concepts should be introduced to children…\n\n\tB. With simple discussions of what living and non-living things are",
+    "ANSWER KEY"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6bgxVDGk0RT",
+   "title": "Conclusion",
+   "lmsId": "Slide14",
+   "text": [
+    "Thank you for taking this course. You must complete\n\nthe course evaluation before you receive your certificate.",
+    "CONGRATULATIONS!"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  }
+ ],
+ "quiz": [
+  {
+   "id": "6daYiOaY7qO",
+   "slide": "5W49zob6ulg",
+   "section": "check",
+   "type": "matching",
+   "survey": false,
+   "prompt": "These changes occur, transforming something we might consider living into a nonliving thing that we see daily within our lives.",
+   "choices": [
+    {
+     "id": "choice_5W0YE3y7QW2",
+     "text": "Bottle - Group",
+     "correct": true
+    },
+    {
+     "id": "choice_5qlbEzckVno",
+     "text": "Butterfly - Group",
+     "correct": true
+    },
+    {
+     "id": "choice_6nA51hQkUBo",
+     "text": "Camera - Group",
+     "correct": true
+    },
+    {
+     "id": "choice_5yCQCypIdGC",
+     "text": "Car - Group",
+     "correct": true
+    },
+    {
+     "id": "choice_6jQpDpzj0jh",
+     "text": "Fish - Group",
+     "correct": true
+    },
+    {
+     "id": "choice_6AD7nXTnrKR",
+     "text": "Flower - Group",
+     "correct": true
+    },
+    {
+     "id": "choice_6iPSdbAlm7N",
+     "text": "Pencil - Group",
+     "correct": true
+    },
+    {
+     "id": "choice_6GZ4fbjhxCO",
+     "text": "Tree - Group",
+     "correct": true
+    },
+    {
+     "id": "choice_6ViHMGDfdc6",
+     "text": "Woman - Group",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "6LDI99GPQBF",
+   "slide": "5n5jRuzwGpk",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Within early science, growth is:",
+   "choices": [
+    {
+     "id": "choice_5WaBtgb2T0X",
+     "text": "A. Any type of change that occurs",
+     "correct": false
+    },
+    {
+     "id": "choice_5ovzRxXx03D",
+     "text": "B. Change that occurs due to human intervention",
+     "correct": false
+    },
+    {
+     "id": "choice_5kPe6xs5xiO",
+     "text": "C. An increase in size or shape over time",
+     "correct": true
+    },
+    {
+     "id": "choice_5o2W64iYkyP",
+     "text": "D. how a living thing needs certain things to thrive",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "6oOl9AxY80p",
+   "slide": "6aqoH5IKXk8",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "True or False?\n\nIdentifying characteristics between living and nonliving things is a concept related to growth and change.",
+   "choices": [
+    {
+     "id": "choice_5r2y3mksMCH",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_5cbRCTbLCVY",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "I’m sorry that answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "6KOsSRThmM8",
+   "slide": "6dWFE8VTzhC",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Classifying characteristics of living things can be the basis for observing how living things change over time.",
+   "choices": [
+    {
+     "id": "choice_5uJNGRB9gYo",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6pOuBtgkTlc",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "I’m sorry, that answer is not correct. Please try again."
+   }
+  },
+  {
+   "id": "6QRlKrwrBgP",
+   "slide": "5fF47rKxS0V",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Growth and change activities…",
+   "choices": [
+    {
+     "id": "choice_6Q5rsRAyvkS",
+     "text": "A. …can happen within early childhood  classrooms.",
+     "correct": false
+    },
+    {
+     "id": "choice_6c8GpGgROyg",
+     "text": "B. …can be planned through outdoor explorations.",
+     "correct": false
+    },
+    {
+     "id": "choice_5lRvaFZTTBH",
+     "text": "C. …can include other classrooms or places through an early childhood center building",
+     "correct": false
+    },
+    {
+     "id": "choice_5wHO5lO1cR5",
+     "text": "D. All of the above",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "This is partially correct, but another answer fits better!"
+   }
+  },
+  {
+   "id": "6r4ZgQmYhhG",
+   "slide": "62jXdaL5kG4",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "How could a teacher support children’s understanding of how living things grow?",
+   "choices": [
+    {
+     "id": "choice_6o17Flc34R4",
+     "text": "A. Instructional videos",
+     "correct": false
+    },
+    {
+     "id": "choice_6bPzIdeeeFj",
+     "text": "B. By planning regular observation and documentation of living things over time",
+     "correct": true
+    },
+    {
+     "id": "choice_6eF9aigHfhQ",
+     "text": "C. A field trip to the zoo",
+     "correct": false
+    },
+    {
+     "id": "choice_5jEV8npdDIJ",
+     "text": "D. By collecting nonliving nature objects",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "That is not correct, please try again."
+   }
+  },
+  {
+   "id": "6X0GyByYQIC",
+   "slide": "68vnLccZCoD",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "1. Growth involves changes that occur due to weather or human action.",
+   "choices": [
+    {
+     "id": "choice_6dsguBG0xVP",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6GkJQIagNmZ",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6LbQisEkzCc",
+   "slide": "5WdntIuuPbw",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "2. Change in early science refers to any type of change other than typical growth.",
+   "choices": [
+    {
+     "id": "choice_6gkCIxuYJwN",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6lOpH0UXfBM",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5s1JFu1V2GS",
+   "slide": "65ycm5LV0mD",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "3. Growth and change concepts can be explored by observing and comparing different nonliving objects.",
+   "choices": [
+    {
+     "id": "choice_5vCrKyhr2GE",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_5WBvg15Pryg",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6dzgCTWaOCc",
+   "slide": "6LIyLAHLbE8",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "4. Growth and change concepts can be supported through both simple observation activities and long term projects.",
+   "choices": [
+    {
+     "id": "choice_64eBvmOQhoK",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_5zAjRDKsIEJ",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6AESVCGh3Xg",
+   "slide": "6V7wS2u3foG",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "5. Early science processes such as observation and documentation are essential to support children’s development of growth and change concepts.",
+   "choices": [
+    {
+     "id": "choice_6Ayg2OJqHl6",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_5WVtnrcYRyv",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6FuSwz3Eg29",
+   "slide": "6HN4Psn5EVl",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "6.Which of the following is NOT a living thing that can easily be explored in an early childhood classroom?",
+   "choices": [
+    {
+     "id": "choice_6ULtGQK2VBF",
+     "text": "A. Succulent plants",
+     "correct": false
+    },
+    {
+     "id": "choice_5XxJhFpFKnz",
+     "text": "B. Farm animals",
+     "correct": true
+    },
+    {
+     "id": "choice_6ja5JH34pAd",
+     "text": "C. Herb plants",
+     "correct": false
+    },
+    {
+     "id": "choice_6K0pZwNoHhS",
+     "text": "D. Goldfish",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6jCo2SX69Lv",
+   "slide": "6VnlQ82UCj3",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "C. Observe how trees and different plants grow and change with the seasons.",
+   "choices": [
+    {
+     "id": "choice_5y9n4tWqe1N",
+     "text": "A. Explore the different ways their bodies move.",
+     "correct": false
+    },
+    {
+     "id": "choice_6TD9bGbbykM",
+     "text": "B. Get fresh air.",
+     "correct": false
+    },
+    {
+     "id": "choice_6JQT7opqagw",
+     "text": "C. Observe how trees and different plants grow and change with the seasons. ",
+     "correct": true
+    },
+    {
+     "id": "choice_5dO3mgl0SlK",
+     "text": "D. Identify different community helpers within the neighborhood.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "625Rybyyhpb",
+   "slide": "6qmFbt5hUuo",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "8. Which of the following is a way for children to explore growth concepts?",
+   "choices": [
+    {
+     "id": "choice_5eJpM05FDpC",
+     "text": "A. Observing classroom pets over time. ",
+     "correct": false
+    },
+    {
+     "id": "choice_6rJYPvAGaYY",
+     "text": "B. Predicting what will happen when the seeds are planted",
+     "correct": false
+    },
+    {
+     "id": "choice_6P9PYdbXgYD",
+     "text": "C. Discussing different things that children need in order to grow. ",
+     "correct": false
+    },
+    {
+     "id": "choice_5w36D6YtiXW",
+     "text": "D.  All of the above",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5nol27jaWnf",
+   "slide": "5ylgpTQ3hRV",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "9. How might an early childhood teacher create a space where children can observe growth and change concepts daily?",
+   "choices": [
+    {
+     "id": "choice_6edN02slz8f",
+     "text": "A. By showing them fast-motion videos of plants growing.",
+     "correct": false
+    },
+    {
+     "id": "choice_5qAv6hz429e",
+     "text": "B. By creating a classroom garden space to grow indoor plants.",
+     "correct": true
+    },
+    {
+     "id": "choice_5dbv7QX3dOx",
+     "text": "C. By putting books about animals in the library area.",
+     "correct": false
+    },
+    {
+     "id": "choice_6jLZRA3SJQD",
+     "text": "D. By allowing them to use magnifying glasses to observe acrylic insect specimens in the science corner.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5uIXwyORxLJ",
+   "slide": "5tokJzSNE4U",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "10. Growth and change concepts should be introduced to children…",
+   "choices": [
+    {
+     "id": "choice_5W0cY31tRTf",
+     "text": "A. by doing long term projects about metamorphosis changes. ",
+     "correct": false
+    },
+    {
+     "id": "choice_6SM8Z142zHu",
+     "text": "B. with simple discussions of what living and non-living things are.",
+     "correct": true
+    },
+    {
+     "id": "choice_6rOHMmYHGnn",
+     "text": "C. by watching videos about how the human body grows.",
+     "correct": false
+    },
+    {
+     "id": "choice_5eC4kCxNWJg",
+     "text": "D. only when they are older so they can understand.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  }
+ ],
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ },
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 24,
+   "graphic": 4,
+   "banner": 3,
+   "fragment": 11,
+   "blank": 2,
+   "audio": 30,
+   "video": 0
+  }
+ }
+}

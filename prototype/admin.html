@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin mock | Early Discovery Network</title>
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+<style>.switch{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #e3e5ea}.switch label{margin:0}.switch input{width:24px;height:24px}</style>
+</head>
+<body data-page="admin">
+<main id="main">
+  <div class="page-head"><div class="wrap"><h1>Site administration mock</h1><p>These screens preview the local_edn plugin settings inside Moodle.</p></div></div>
+  <section class="block"><div class="wrap grid g2">
+    <div class="panel">
+      <h2>Participant features</h2>
+      <div class="switch"><label for="a-consent">Research consent step after sign up</label><input type="checkbox" id="a-consent"></div>
+      <div class="switch"><label for="a-popup">Pop-up session surveys</label><input type="checkbox" id="a-popup"></div>
+      <div class="switch"><label for="a-every">Show a pop-up survey every Nth visit</label><select id="a-every" style="width:auto"><option>2</option><option>3</option><option>5</option><option>10</option></select></div>
+      <div class="switch"><label for="a-tour">First-time tour for new users</label><input type="checkbox" id="a-tour"></div>
+      <div class="switch"><label for="a-sms">Text message channel</label><input type="checkbox" id="a-sms" checked></div>
+      <h3 style="margin-top:20px">Consent form</h3>
+      <label for="a-pdf">IRB-approved consent PDF</label><input id="a-pdf" type="file" accept="application/pdf">
+      <label for="a-ver">Consent form version</label><input id="a-ver" type="text" value="Draft 0.1">
+      <label for="a-prot">IRB protocol number</label><input id="a-prot" type="text" value="TBD">
+      <button class="btn btn-primary" type="button" id="aSave" style="margin-top:14px">Save settings</button>
+    </div>
+    <div class="panel">
+      <h2>Course settings</h2>
+      <label for="c-sel">Course</label><select id="c-sel"></select>
+      <div class="grid g2">
+        <div><label for="c-year">Copyright year</label><input id="c-year" type="text" inputmode="numeric"></div>
+        <div><label for="c-lic">License</label><select id="c-lic"><option>All rights reserved</option><option>CC BY-NC 4.0 (open course only)</option><option>CC BY 4.0 (open course only)</option></select></div>
+        <div><label for="c-hrs">PD hours</label><input id="c-hrs" type="text" inputmode="decimal"></div>
+        <div><label for="c-price">Price (USD)</label><input id="c-price" type="text" inputmode="decimal"></div>
+        <div><label for="c-gw">Gateways course code</label><input id="c-gw" type="text" placeholder="TBD"></div>
+        <div><label for="c-isbe">ISBE activity ID</label><input id="c-isbe" type="text" placeholder="TBD"></div>
+      </div>
+      <label for="c-mode">Access</label>
+      <select id="c-mode"><option>Self-paced, no end date</option><option>Facilitated cohort with start and end dates</option><option>Free</option></select>
+      <p class="hint">The copyright line on the course page and certificate reads from these fields.</p>
+    </div>
+  </div></section>
+  <section class="block alt"><div class="wrap grid g2">
+    <div class="panel">
+      <h2>Sales and promo codes</h2>
+      <table><thead><tr><th scope="col">Code</th><th scope="col">Discount</th><th scope="col">Window</th><th scope="col">Applies to</th></tr></thead><tbody>
+        <tr><td>SPRING25</td><td>25%</td><td>Mar 1 to Mar 31</td><td>All paid items</td></tr>
+        <tr><td>BACK2SCHOOL</td><td>20%</td><td>Aug 1 to Sep 15</td><td>Bundles</td></tr>
+        <tr><td>Sale price</td><td>$19</td><td>Dec 1 to Dec 31</td><td>Growth and Change, Measurement</td></tr>
+      </tbody></table>
+      <p class="hint">Stripe promotion codes and enrolment cost windows run these sales.</p>
+    </div>
+    <div class="panel">
+      <h2>Bundles</h2>
+      <ul id="bundles" style="padding-left:18px"></ul>
+      <p class="hint">A bundle purchase enrolls the learner in every listed course through meta links.</p>
+    </div>
+  </div></section>
+  <section class="block"><div class="wrap">
+    <h2>Nudges and messages</h2>
+    <table><thead><tr><th scope="col">Rule</th><th scope="col">Trigger</th><th scope="col">Channel</th><th scope="col">Message</th><th scope="col">On</th></tr></thead><tbody id="rules"></tbody></table>
+  </div></section>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+(function () {
+  const $ = s => document.querySelector(s);
+  const a = EDN.admin;
+  $("#a-consent").checked = a.consent; $("#a-popup").checked = a.popupSurvey; $("#a-every").value = String(a.surveyEvery);
+  $("#a-tour").checked = EDN.store.get("tourEnabled", true);
+  $("#aSave").onclick = () => {
+    EDN.saveAdmin({ consent: $("#a-consent").checked, popupSurvey: $("#a-popup").checked, surveyEvery: +$("#a-every").value });
+    EDN.store.set("tourEnabled", $("#a-tour").checked);
+    EDN.toast("Settings saved.");
+  };
+  $("#c-sel").innerHTML = EDN_COURSES.map(c => `<option value="${c.id}">${c.id} ${c.title}</option>`).join("");
+  const fill = () => { const c = EDN_COURSES.find(x => x.id === $("#c-sel").value); $("#c-year").value = c.year; $("#c-hrs").value = c.hours; $("#c-price").value = c.price; };
+  $("#c-sel").onchange = fill; fill();
+  $("#bundles").innerHTML = EDN_BUNDLES.map(b => `<li>${b.title}: $${b.price}${b.sale ? ` (sale $${b.sale})` : ""}, ${b.items === "all" ? "all courses" : b.items.length + " courses"}</li>`).join("");
+  const rules = [
+    ["Welcome", "Account created", "Email", "Welcome and how to start your free course", true],
+    ["First nudge", "No activity for 7 days", "Email and text", "Your course is waiting. Pick up on page 3.", true],
+    ["Second nudge", "No activity for 21 days", "Email", "Five minutes today keeps your progress going.", true],
+    ["Almost there", "Course 80 percent complete", "In-app", "Two lessons left until your certificate.", true],
+    ["Quiz support", "Final quiz below 80 percent twice", "Email", "Here are the lessons to review before your next try.", true],
+    ["Celebrate", "Certificate earned", "Email and in-app", "Congratulations. Your hours are ready to send.", true],
+    ["Next step", "3 days after a certificate", "Email", "Teachers who liked this course also took Patterns.", true],
+    ["New course", "New course published", "Email to opted-in users", "Matched to topics each learner likes.", false]
+  ];
+  $("#rules").innerHTML = rules.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td><input type="checkbox" aria-label="${r[0]} on" ${r[4] ? "checked" : ""}></td></tr>`).join("");
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1833 @@
+{
+ "code": "EMC04",
+ "title": "Geometry",
+ "discipline": "math",
+ "brand": "Early Math Counts",
+ "source": {
+  "tool": "Articulate Storyline 360 source",
+  "path": "Geometry.story"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2024,
+ "license": "All rights reserved",
+ "slides": [
+  {
+   "id": "R6a5301tmjJb",
+   "title": "Attention Please",
+   "scene": "Main",
+   "text": [
+    "Attention, Please",
+    "Before you begin…\nMake sure your sound is ON\rand your volume is UP.",
+    "Attention, Please"
+   ],
+   "notes": [
+    "May I have your attention please.  Before you begin, make sure your sound is ON and your volume is Up."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5roiHTj3S4g.mp3",
+     "captions": [],
+     "orig": "media/R5roiHTj3S4g.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5jO1kafT1fO",
+   "title": "MATH Sponsors",
+   "scene": "Main",
+   "text": [
+    "Math At Home:\rMath Access for Teachers and Home Care Providers\r A Developmentally Appropriate Free Access Online Professional Development Site In Math Literacy For Family Child Care Providers"
+   ],
+   "notes": [
+    "Math at Home is brought to you by a generous donation from the Chicago Mercantile Exchange Group Foundation and support from the University of Illinois at Chicago."
+   ],
+   "images": [
+    {
+     "src": "hd/R6Ri2nt6oGNS.webp",
+     "srcset": "hd/R6Ri2nt6oGNS.webp 1x, hd/R6Ri2nt6oGNS@2x.webp 2x",
+     "width": 1024,
+     "height": 547,
+     "kind": "photo",
+     "orig": "media/R6Ri2nt6oGNS.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6fGAfNhBC6c.mp3",
+     "captions": [],
+     "orig": "media/R6fGAfNhBC6c.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R61s9KbIdtgS",
+   "title": "Welcome",
+   "scene": "Main",
+   "text": [
+    "Shapes\rand Spaces",
+    "Course # 4\n1-Hour Training"
+   ],
+   "notes": [
+    "Welcome to Math at Home’s early childhood professional development program.  My name is Jennifer Asimow and I will be your facilitator for this course. Shapes and Spaces is the fourth  course in an eight-part series designed to support math competencies in teachers of young children.  This course is divided into sections with opportunities for you to review the material and check for understanding. At the end, there is a short, self-correcting quiz.  Once you pass the quiz, you will receive your certificate of completion and you can move on to Course #5. Take moment now to get some paper and something to write with as you might want to take notes as you move through the program.  These will also help you complete the quiz at the end."
+   ],
+   "images": [
+    {
+     "src": "hd/R6atraOWP4uo.webp",
+     "srcset": "hd/R6atraOWP4uo.webp 1x, hd/R6atraOWP4uo@2x.webp 2x",
+     "width": 490,
+     "height": 222,
+     "kind": "photo",
+     "orig": "media/R6atraOWP4uo.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6WlvfND1ssA.webp",
+     "srcset": "hd/R6WlvfND1ssA.webp 1x, hd/R6WlvfND1ssA@2x.webp 2x",
+     "width": 626,
+     "height": 330,
+     "kind": "photo",
+     "orig": "media/R6WlvfND1ssA.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6kzMyQ86O1J.webp",
+     "srcset": "hd/R6kzMyQ86O1J.webp 1x, hd/R6kzMyQ86O1J@2x.webp 2x",
+     "width": 288,
+     "height": 312,
+     "kind": "photo",
+     "orig": "media/R6kzMyQ86O1J.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6E1W9D9wCjV.mp3",
+     "captions": [],
+     "orig": "media/R6E1W9D9wCjV.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6F3Hhq4mtuR",
+   "title": "Scope and Rationale",
+   "scene": "Main",
+   "text": [
+    "Geometry for young children involves:\nShapes\nSizes\nPosition in space\nDirection\nMovement",
+    "Picture source: http://www.preschoolmom.com/Themes/Shapes.html"
+   ],
+   "notes": [
+    "The Shapes and Spaces course focuses on the math concept of geometry.  Geometry for young children involves understandings about shapes, sizes, position in space, direction, and movement.   Shapes and spatial reasoning are fundamental to children’s awareness of themselves and the world around them.  Historically, geometry was one a major content area taught to young children.  Different size blocks, balls, cubes, tubes were the standard teaching materials.   But over the years the geometric focus in early childhood classrooms has been reduced to mostly identifying and naming shapes.  And yes, identifying and naming shapes is important, but you will learn that early geometry is so much more than a poster that labels common shapes."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6CAdpGFCoB6.mp3",
+     "captions": [],
+     "orig": "media/R6CAdpGFCoB6.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5o6M8vGbK1D",
+   "title": "Rationale  for Geometry",
+   "scene": "Main",
+   "text": [
+    "Importance of Geometry",
+    "Scope and Rationale",
+    "According to the National Council of Teachers of Mathematics (2006), the mathematical content areas that are most important in the early childhood classroom are number and operations and geometry.",
+    "Picture source: http://www.gametime.com/store/"
+   ],
+   "notes": [
+    "The National Council of Teacher’s of Mathematics states that after number and operations, geometry should be the most emphasized math content area in early childhood. .   Some studies have shown that early spatial reasoning predicts later creativity and innovation.  More importantly children are naturally interested in shapes and spatial relationships as a means to understanding their world.  As teachers we need to take advantage of that natural curiosity to support children’s learning."
+   ],
+   "images": [
+    {
+     "src": "hd/R6dLirJFrK54.webp",
+     "srcset": "hd/R6dLirJFrK54.webp 1x, hd/R6dLirJFrK54@2x.webp 2x",
+     "width": 624,
+     "height": 626,
+     "kind": "photo",
+     "orig": "media/R6dLirJFrK54.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6cFBAwC01kH.mp3",
+     "captions": [],
+     "orig": "media/R6cFBAwC01kH.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6L01EUvqjLn",
+   "title": "Learning Outcomes",
+   "scene": "Main",
+   "text": [
+    "Upon completion of this course, participants should be able to:\nDefine geometry for young children.\nExplain 3 foundational concepts about shapes.\nIdentify components of spatial reasoning.\nDescribe developmental levels of geometric thinking.\nPlan for supporting geometry in the classroom"
+   ],
+   "notes": [
+    "Once you have completed Course #4 –  Shapes and Spaces, you will be able to 1) Define geometry for young children, 2) Explain 3 foundational concepts about shapes, 3) identify components of spatial reasoning and related vocabulary, 4. Describe the three developmental levels of geometric thinking.  And 5), you will be able to plan for supporting children geometrical thinking in your classroom.\nAt certain points in the course, you will have an opportunity to Check Your Understandings by answering a few questions based on the content that has been covered.  If you struggle with any of these questions, you can go back over the content as many times as needed until you feel confident that you have met the learning outcomes for this course."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5lMVNsmGRgp.mp3",
+     "captions": [],
+     "orig": "media/R5lMVNsmGRgp.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6TueLW4QHbj",
+   "title": "Overview of Geometry",
+   "scene": "Main",
+   "text": [
+    "Increase Your Knowledge",
+    "Click the box for a video about geometry.",
+    "What is geometry?\nGeometry is the language of shapes and spatial reasoning."
+   ],
+   "notes": [
+    "In this overview about Geometry from the Math at Home site, the narrator provides some suggestions for what to teach children about shapes and spatial awareness and ways you can do it in your classroom.  What do you think she means by the “language of shapes?”  She also reminds us of how we use our spatial reasoning skills to help us do a variety of activities throughout our day. When you have finished watching the video, exit out of the site and return to our program."
+   ],
+   "images": [
+    {
+     "src": "hd/R5pHZQN6XuLt.webp",
+     "srcset": "hd/R5pHZQN6XuLt.webp 1x, hd/R5pHZQN6XuLt@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R5pHZQN6XuLt.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6PyY0icikAL.mp3",
+     "captions": [],
+     "orig": "media/R6PyY0icikAL.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5pgQxbJ2ISt",
+   "title": "Concepts of Shapes",
+   "scene": "Main",
+   "text": [
+    "Shape Concepts",
+    "Shapes can be combined and separated to create new shapes.",
+    "Foundational Concepts\rof Shapes",
+    "Fundamental ideas about shapes:\nShapes have attributes.\nShapes can be two dimensional or three dimensional."
+   ],
+   "notes": [
+    "Let’s visit some fundamental ideas about shapes.  The first is that shapes have specific attributes and properties. That is a shape may have straight or curved line, 3 corners, or perhaps 4 sides. Attributes allow us to recognize, compare, and classify shapes.   Next, teachers of young children need to distinguish between 2 dimensional shapes and 3 dimensional solids and help children see the similarities and differences. And the last important concept when learning about shapes, is that shapes can be combined or separated to create new shapes.  Let’s investigate each of these ideas."
+   ],
+   "images": [
+    {
+     "src": "hd/R5WpLKiijbjT.webp",
+     "srcset": "hd/R5WpLKiijbjT.webp 1x, hd/R5WpLKiijbjT@2x.webp 2x",
+     "width": 1024,
+     "height": 765,
+     "kind": "photo",
+     "orig": "media/R5WpLKiijbjT.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6it5bioixKw.mp3",
+     "captions": [],
+     "orig": "media/R6it5bioixKw.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6WrlY7JzBus",
+   "title": "Attributes of Shapes",
+   "scene": "Main",
+   "text": [
+    "Shape Concepts",
+    "Foundational Concepts\rof Shapes: Attributes",
+    "Attributes are characteristics that we use to define and name shapes. They allow us to compare shapes.",
+    "Fundamental ideas about shapes:\nShapes have attributes.\nShapes can be two dimensional or three dimensional.\nShapes can be combined and separated to create new shapes.",
+    "Picture source: http://playinglearningandgrowing.blogspot.com/2008/10/science-activity-nature-feely-box.html",
+    "Show Examples"
+   ],
+   "notes": [
+    "The attributes of a shape are what we use to define them.  For example, a square has four corners and four equal, straight sides whereas a triangle has three corners and three straight sides.  Notice how important it is to be accurate and descriptive about the language used to describe attributes.  A curved line can never be part of a square or a triangle, yet on the on the other hand triangles do not need equal sides to still be triangles.  Even an upside down triangle is still a triangle.    We also use attributes to compare shapes.  Think of the attributes of a rectangle and then compare them to a square.  What is the difference?\nChildren are much more likely to learn the attributes of a shape such as three sides and three angles by feeling, manipulating and handling the shape rather than simply hearing verbal definitions or looking at pictures,  One activity that supports children’ understandings of the  attributes of shapes is to use a a “feely” box. As children reach into the box and feel the shapes, ask questions like how many sides do you feel or are the sides straight or curved?  Another idea is to place a 3D shape on the table and see if children can match the shape in the “feely” box."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6QT7TlBqtyd.mp3",
+     "captions": [],
+     "orig": "media/R6QT7TlBqtyd.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6LI7Qk1sMkp",
+   "title": "Let’s Visit a Classroom",
+   "scene": "Main",
+   "text": [
+    "Click the icon to watch a classroom lesson focusing on the attributes of shapes.",
+    "Pay close attention to the kinds of questions the teacher asks the children. Listen to the children.  What do they know about shapes? What are they still confused about?"
+   ],
+   "notes": [
+    "Let’s take a visit to a preschool classroom to see how a teacher might focus a lesson on attributes of shapes.  Pay close attention to the kinds of questions the teacher asks children.  How is she focusing on attributes of shapes rather than just identifying and labeling?  Listen to what the children are saying.  What does it tell you about what they know and understand?  What might they still be confused about?"
+   ],
+   "images": [
+    {
+     "src": "hd/R6d0yMiguV9l.webp",
+     "srcset": "hd/R6d0yMiguV9l.webp 1x, hd/R6d0yMiguV9l@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6d0yMiguV9l.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6FSEsw39bKz.mp3",
+     "captions": [],
+     "orig": "media/R6FSEsw39bKz.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6VYH9nEhwM2",
+   "title": "Dimensions of Shapes",
+   "scene": "Main",
+   "text": [
+    "Shape Concepts",
+    "Foundational Concepts\rof Shapes: Dimensions",
+    "Two dimensional (2D) shapes are flat.  They have only two dimensions: height and width. Examples include circles, squares, and triangles.\nThree dimensional (3D) shapes have an added dimension: depth.  Examples include spheres, cubes, and cylinders.",
+    "Fundamental ideas about shapes:\nShapes have attributes.\nShapes can be two dimensional or three dimensional.\nShapes can be combined and separated to create new shapes.",
+    "Picture source: http://littlewondersschool.com/painting-with-colored-blocks/",
+    "Show Examples"
+   ],
+   "notes": [
+    "Most of us can easily recognize and label two dimensional shapes, such as square, octagon, circle and 3 dimensional shapes such as sphere, cylinder, cube.  But we rarely think much about the relationships between 2 and 3 dimensional shapes.  Two dimension shapes are flat shapes, they have just two dimensions length and  breadth.  Whereas 3 dimensional shapes have 3 dimensions height, width, and depth.  The unit blocks and other building materials often found in the preschool classroom are 3 dimensional shapes. The depth to these shapes allows for small hands to handle, stack, and build structures.  The ability to handle and manipulate these materials make them excellent tools for learning about shapes.   The flat side, called a face in formal geometry, of 3D shapes are two-dimensional shapes.  Notice the cube, a 3D shape that the little girl is holding in her hand.  She is about to dip the cube in paint and stamp it onto the paper.  What shape do you think will show up on the paper?  Try this activity with the children in your care."
+   ],
+   "images": [
+    {
+     "src": "hd/R6r36ia5y6Ts.webp",
+     "srcset": "hd/R6r36ia5y6Ts.webp 1x, hd/R6r36ia5y6Ts@2x.webp 2x",
+     "width": 1024,
+     "height": 1027,
+     "kind": "photo",
+     "orig": "media/R6r36ia5y6Ts.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6r36ia5y6Ts.webp",
+     "srcset": "hd/R6r36ia5y6Ts.webp 1x, hd/R6r36ia5y6Ts@2x.webp 2x",
+     "width": 1024,
+     "height": 1027,
+     "kind": "photo",
+     "orig": "media/R6r36ia5y6Ts.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R5fJAyxbrSHu.webp",
+     "srcset": "hd/R5fJAyxbrSHu.webp 1x, hd/R5fJAyxbrSHu@2x.webp 2x",
+     "width": 1024,
+     "height": 767,
+     "kind": "photo",
+     "orig": "media/R5fJAyxbrSHu.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5syT3beodCu.mp3",
+     "captions": [],
+     "orig": "media/R5syT3beodCu.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6iN5DCPp6fk",
+   "title": "Combining and Separating Shapes",
+   "scene": "Main",
+   "text": [
+    "Shape Concepts",
+    "Fundamental ideas about shapes:\nShapes have attributes.\nShapes can be two dimensional or three dimensional.\nShapes can be combined and separated to create new shapes.",
+    "Foundational Concepts: Combining and Separating",
+    "Show More Examples",
+    "Separating (decomposing) a shape can create new shapes.",
+    "Combining (composing) two shapes can create a new shape."
+   ],
+   "notes": [
+    "The third fundamental idea teachers should help young children see and understand is that shapes can be combined or separated to create new shapes.  Combining is called composing, a concept young children will need to understand  when learning about addition, for example 3 + 4 combine to make 7. Separating is called decomposing, the concept children will need to understand when learning how to subtraction and divide.  We can decompose seven into 3 and 4.  But before children engage in those kinds of calculations, they need to see how shapes compose and decompose to make new shapes.  Notice how two triangles combined together make a square and how a rectangle can be separated (decomposed) to make 2 squares."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6TJnwmEm7LM.mp3",
+     "captions": [],
+     "orig": "media/R6TJnwmEm7LM.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5Wdj9TWRXq0",
+   "title": "Check for Understanding 1",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [
+    "Here is our first Check for Understanding.  There are 3 questions that make up this check.  Make your choice by clicking on the answer and submitting to see if you are correct.  Once you have answered all 3 questions correctly, you can move on."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6hitxNkXRVk.mp3",
+     "captions": [],
+     "orig": "media/R6hitxNkXRVk.mp3"
+    },
+    {
+     "src": "hd/R6iDUVtAmOxB.mp3",
+     "captions": [],
+     "orig": "media/R6iDUVtAmOxB.wav"
+    },
+    {
+     "src": "hd/R5zTYsGf4dc7.mp3",
+     "captions": [],
+     "orig": "media/R5zTYsGf4dc7.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5Wdj9TWRXq0"
+  },
+  {
+   "id": "R6mhSOXhIGJn",
+   "title": "Check for Understanding 2",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [
+    "Here is our first Check for Understanding.  There are 3 questions that make up this check.  Make your choice by clicking on the answer and submitting to see if you are correct.  Once you have answered all 3 questions correctly, you can move on."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5Z8IFjs4VMO.mp3",
+     "captions": [],
+     "orig": "media/R5Z8IFjs4VMO.mp3"
+    },
+    {
+     "src": "hd/R6MW0YT9VU6j.mp3",
+     "captions": [],
+     "orig": "media/R6MW0YT9VU6j.wav"
+    },
+    {
+     "src": "hd/R5wzImQMgdtH.mp3",
+     "captions": [],
+     "orig": "media/R5wzImQMgdtH.mp3"
+    }
+   ],
+   "video": [],
+   "question": "R6mhSOXhIGJn"
+  },
+  {
+   "id": "R6XrwEYwWP6A",
+   "title": "Check for Understanding 3",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "Combining and separating shapes to create new shapes is connected to addition and subtraction."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5nrgqebWRZ7.mp3",
+     "captions": [],
+     "orig": "media/R5nrgqebWRZ7.mp3"
+    },
+    {
+     "src": "hd/R5xRCOwfI0jW.mp3",
+     "captions": [],
+     "orig": "media/R5xRCOwfI0jW.wav"
+    },
+    {
+     "src": "hd/R5zTYsGf4dc7.mp3",
+     "captions": [],
+     "orig": "media/R5zTYsGf4dc7.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6XrwEYwWP6A"
+  },
+  {
+   "id": "R5vQ9y6hOG6A",
+   "title": "Spatial Reasoning",
+   "scene": "Main",
+   "text": [
+    "Picture source:  http://www.pbs.org/parents/",
+    "Having spatial awareness means being aware of objects in the space around you.",
+    "Spatial\rAwareness",
+    "Spatial\rReasoning",
+    "Spatial\rOrientation",
+    "Spatial\rVisualization",
+    "Signs of spatial awareness in newborns include:\nTurning their heads towards a familiar voice\nGazing towards the sunlight\nInfants show spatial awareness by reaching for toys, food, familiar people, etc."
+   ],
+   "notes": [
+    "Spatial awareness begins at birth.  Newborns turn their heads towards a familiar voice or gaze towards the sunlight.  Infants reach for toys, food, familiar people.  These bodily movements help them develop spatial orientation, and a sense of how space is organized in their world.  At the same time they are developing spatial visualization, or mental maps of their world.  Spatial visualization is what provides the preschooler with the ability to picture in their heads what size and shape block they need to complete their tower.  Spatial reasoning involves the two components of spatial orientation and spatial visualization."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6UAqHoJ3BFM.mp3",
+     "captions": [],
+     "orig": "media/R6UAqHoJ3BFM.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6THyzi259kv",
+   "title": "Spatial Reasoning 2",
+   "scene": "Main",
+   "text": [
+    "Spatial Reasoning",
+    "Spatial Reasoning (cont.)",
+    "Spatial reasoning involves understanding:\nDifferences in size and shape\nDistances from one point to another\nPlacement of objects in relationship to one another"
+   ],
+   "notes": [
+    "The combination of the two components - spatial orientation and spatial visualization- allow children to “mathematize” their spatial knowledge.  They begin to think about and understand differences in size and shape, the distances from one point to another, and the placement of objects in relation to themselves and other objects.  The stronger a child’s spatial skills are the more adept they will be at visualization.  Being able to create mental pictures in your head is critical to solving more complex problems.  Take a look at Nico’s map.  How might creating treasure maps with young children support their spatial reasoning?"
+   ],
+   "images": [
+    {
+     "src": "hd/R6nuvAw45LDh.webp",
+     "srcset": "hd/R6nuvAw45LDh.webp 1x, hd/R6nuvAw45LDh@2x.webp 2x",
+     "width": 1024,
+     "height": 764,
+     "kind": "graphic",
+     "orig": "media/R6nuvAw45LDh.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5y9XG7HDxuN.mp3",
+     "captions": [],
+     "orig": "media/R5y9XG7HDxuN.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6ShlwLztEaf",
+   "title": "Vocabulary",
+   "scene": "Main",
+   "text": [
+    "Spatial Reasoning",
+    "Supporting children’s spatial orientation vocabulary is critical to their development of spatial reasoning.  Examples of vocabulary include:\nDistance: Near and far\nPosition: On, next-to, between, under, over, inside, behind\nDirection: Forward, backwards, up, down",
+    "Spatial Reasoning: Vocabulary",
+    "Click the link for a related video."
+   ],
+   "notes": [
+    "Supporting children’s spatial orientation vocabulary is critical to their development of spatial reasoning.  Find ways throughout your day to incorporate words related to distance, for example on a walk around the neighborhood point out things that are far away and things that are nearby.   While children are building with blocks describe their structures or pose questions using positional vocabulary, such as :are you going to put that block on top or next to the other block?  Engage children in movement activities where they move their bodies forward and then backward or lift their arms up and then down.\nClick on the link for lyrics to one of my favorite movement activities where children put their body parts in and out and turn themselves about.  As children act out the movements they also begin to pay attention to their own bodies in space."
+   ],
+   "images": [
+    {
+     "src": "hd/R6NrkswBDCUO.webp",
+     "srcset": "hd/R6NrkswBDCUO.webp 1x, hd/R6NrkswBDCUO@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6NrkswBDCUO.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5xErO4htg92.mp3",
+     "captions": [],
+     "orig": "media/R5xErO4htg92.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5sKQNseATB0",
+   "title": "MATH Lesson",
+   "scene": "Main",
+   "text": [
+    "Lesson Plans",
+    "Click the link below for a lesson that supports the development of spatial reasoning.\nAfter reviewing the lesson, please submit a few comments about the lesson in the “Comments” section of the lesson.",
+    "Find a MATH Lesson"
+   ],
+   "notes": [
+    "Lets visit a lesson from the Math at Home site.  What spatial orientation vocabulary do you notice in this lesson.  If you were to try this lesson what additions might you make to it to reflect the space in your environment?  Add your ideas in the comment box and be sure to include your name."
+   ],
+   "images": [
+    {
+     "src": "hd/R6SaFlkBarsj.webp",
+     "srcset": "hd/R6SaFlkBarsj.webp 1x, hd/R6SaFlkBarsj@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6SaFlkBarsj.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6IETktUzDog.mp3",
+     "captions": [],
+     "orig": "media/R6IETktUzDog.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6N0UPbVA0kb",
+   "title": "Developmental Levels of Geometric Thinking",
+   "scene": "Main",
+   "text": [
+    "Developmental Levels",
+    "Level\r0",
+    "Children learn to recognize geometric figures such as squares and circles by their holistic physical appearance. For example, a given figure is a circle because it “looks like a clock.” Children at this level do not think about the attributes or properties of shapes.",
+    "Level\r1",
+    "Children begin to learn isolated characteristics or attributes of the shapes, such as “a square has four equal sides.”",
+    "Level\r2",
+    "Children establish relationships between the attributes of shapes. For example, children at this level can determine that a square is a rectangle because it has all of a rectangle’s properties."
+   ],
+   "notes": [
+    "As you were looking at the lesson “over, under, and through” you were likely also thinking of adaptations you would make to match the developmental levels of the children you teach.  Children’s developmental levels vary across age and individual and cultural differences as well as contexts, for example some children will do something at home, but not yet at school or vice versa.  Yet, it still is important to pay attention to generalities related children’s development in different areas.  For geometry, we rely mostly on Pierre van Heile’s levels of geometric thinking.  Level 0 is visual, Level 1 is descriptive, and level three is analytical.  Take a look at this chart to read more detailed descriptions of each level."
+   ],
+   "images": [
+    {
+     "src": "hd/R5b83sv0pXQo.webp",
+     "srcset": "hd/R5b83sv0pXQo.webp 1x, hd/R5b83sv0pXQo@2x.webp 2x",
+     "width": 460,
+     "height": 344,
+     "kind": "photo",
+     "orig": "media/R5b83sv0pXQo.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6gKJnWkZw1B.mp3",
+     "captions": [],
+     "orig": "media/R6gKJnWkZw1B.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R69ATluTtleG",
+   "title": "Developmental Level 0",
+   "scene": "Main",
+   "text": [
+    "Developmental Levels of Geometric Thinking",
+    "Developmental Levels",
+    "Level\r0",
+    "Children learn to recognize geometric figures such as squares and circles by their holistic physical appearance. For example, a given figure is a circle because it “looks like a clock.” Children at this level do not think about the attributes or properties of shapes.",
+    "Level\r1",
+    "Children begin to learn isolated characteristics or attributes of the shapes, such as “a square has four equal sides.”",
+    "Level\r2",
+    "Children establish relationships between the attributes of shapes. For example, children at this level can determine that a square is a rectangle because it has all of a rectangle’s properties."
+   ],
+   "notes": [
+    "At level 0, children identify shapes based on their physical appearance. This why some children may not identify a triangle as a triangle if it is upside down or not an equilateral triangle with three equal sides.    In the  classroom video viewed earlier we saw how the teacher intentionally shifted children’s thinking from identification based on appearance to consideration of the attributes.  A triangle has three sides, and three angles (or points).  Regardless of which way you turn it, it is still a triangle.  Supporting children’s shift from level 0 to level 1 requires that children have multiple opportunities to handle and manipulate shapes. A poster of shapes on the wall will only reinforce level 0 type of thinking.  Children need more than a visual to understand attributes and characteristics."
+   ],
+   "images": [
+    {
+     "src": "hd/R612L8GrxzBQ.webp",
+     "srcset": "hd/R612L8GrxzBQ.webp 1x, hd/R612L8GrxzBQ@2x.webp 2x",
+     "width": 460,
+     "height": 344,
+     "kind": "photo",
+     "orig": "media/R612L8GrxzBQ.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R68eZNZDcsaY.mp3",
+     "captions": [],
+     "orig": "media/R68eZNZDcsaY.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6RHFTVMXm1Y",
+   "title": "Developmental Level 1",
+   "scene": "Main",
+   "text": [
+    "Developmental Levels of Geometric Thinking",
+    "Developmental Levels",
+    "Level\r0",
+    "Children learn to recognize geometric figures such as squares and circles by their holistic physical appearance. For example, a given figure is a circle because it “looks like a clock.” Children at this level do not think about the attributes or properties of shapes.",
+    "Level\r1",
+    "Children begin to learn isolated characteristics or attributes of the shapes, such as “a square has four equal sides.”",
+    "Level\r2",
+    "Children establish relationships between the attributes of shapes. For example, children at this level can determine that a square is a rectangle because it has all of a rectangle’s properties."
+   ],
+   "notes": [
+    "At level 1, children move beyond visual cues only for the identification of shapes.  They begin to identify and represent shapes at a “descriptive” level on the basis of their attributes and characteristics. They use language to describe shapes and identify objects in their environment, for example “it’s round like pancake.”  At this level they may begin creating shapes based on attributes. Encouraging children to match and compare shapes rather only labeling and identifying will help them develop the language and understandings they need to move into level 1."
+   ],
+   "images": [
+    {
+     "src": "hd/R65sAgR8JO99.webp",
+     "srcset": "hd/R65sAgR8JO99.webp 1x, hd/R65sAgR8JO99@2x.webp 2x",
+     "width": 644,
+     "height": 370,
+     "kind": "photo",
+     "orig": "media/R65sAgR8JO99.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6PlxRgAoVXR.webp",
+     "srcset": "hd/R6PlxRgAoVXR.webp 1x, hd/R6PlxRgAoVXR@2x.webp 2x",
+     "width": 460,
+     "height": 344,
+     "kind": "photo",
+     "orig": "media/R6PlxRgAoVXR.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6MvjdwPuXv4.webp",
+     "srcset": "hd/R6MvjdwPuXv4.webp 1x, hd/R6MvjdwPuXv4@2x.webp 2x",
+     "width": 334,
+     "height": 328,
+     "kind": "photo",
+     "orig": "media/R6MvjdwPuXv4.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6dkZoY8WcoQ.mp3",
+     "captions": [],
+     "orig": "media/R6dkZoY8WcoQ.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5gsVQrap4Hd",
+   "title": "Developmental Level 2",
+   "scene": "Main",
+   "text": [
+    "Developmental Levels of Geometric Thinking",
+    "Developmental Levels",
+    "Level\r0",
+    "Children learn to recognize geometric figures such as squares and circles by their holistic physical appearance. For example, a given figure is a circle because it “looks like a clock.” Children at this level do not think about the attributes or properties of shapes.",
+    "Level\r1",
+    "Children begin to learn isolated characteristics or attributes of the shapes, such as “a square has four equal sides.”",
+    "Level\r2",
+    "Children establish relationships between the attributes of shapes. For example, children at this level can determine that a square is a rectangle because it has all of a rectangle’s properties."
+   ],
+   "notes": [
+    "At level 2, children progress to more formal kinds of geometric thinking based logical reasoning abilities.  At this level they can make comparisons among shapes based on their attributes.  For example children, can determine that a square is a rectangle because it has all of a rectangle’s properties.  Most children in at the preschool age will be at level 0, but with the right guidance and support they are moving towards level 1."
+   ],
+   "images": [
+    {
+     "src": "hd/R63NQvvx1h3v.webp",
+     "srcset": "hd/R63NQvvx1h3v.webp 1x, hd/R63NQvvx1h3v@2x.webp 2x",
+     "width": 460,
+     "height": 344,
+     "kind": "photo",
+     "orig": "media/R63NQvvx1h3v.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5meziGU6Nua.mp3",
+     "captions": [],
+     "orig": "media/R5meziGU6Nua.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6hG3GPvbMyq",
+   "title": "Check for Understanding 4",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "Children’s spatial awareness begins to develop in preschool."
+   ],
+   "notes": [
+    "Here is our second Check for Understanding.  There are 3 statements that are either True or False make up this check.  Make your choice by clicking on the answer and submitting to see if you are correct.  Once you have answered all 3 questions correctly, you can move on."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6o2MB4zEG16.mp3",
+     "captions": [],
+     "orig": "media/R6o2MB4zEG16.mp3"
+    },
+    {
+     "src": "hd/R5Ut0GusHXH7.mp3",
+     "captions": [],
+     "orig": "media/R5Ut0GusHXH7.wav"
+    },
+    {
+     "src": "hd/R5zTYsGf4dc7.mp3",
+     "captions": [],
+     "orig": "media/R5zTYsGf4dc7.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6hG3GPvbMyq"
+  },
+  {
+   "id": "R5trUn4lZnY3",
+   "title": "Check for Understanding 5",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "“Between,” “under,” and “backwards” are examples of spatial orientation vocabulary."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6Gk2uCRtC5l.mp3",
+     "captions": [],
+     "orig": "media/R6Gk2uCRtC5l.wav"
+    },
+    {
+     "src": "hd/R6kI0EV8ORrF.mp3",
+     "captions": [],
+     "orig": "media/R6kI0EV8ORrF.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5trUn4lZnY3"
+  },
+  {
+   "id": "R5keWwmQKVwD",
+   "title": "Check for Understanding 5",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "At Level 1 of geometric thinking, children are able to describe isolated attributes of shapes."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5bBAdeNl0FS.mp3",
+     "captions": [],
+     "orig": "media/R5bBAdeNl0FS.wav"
+    },
+    {
+     "src": "hd/R5XjJqjtQb6o.mp3",
+     "captions": [],
+     "orig": "media/R5XjJqjtQb6o.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5keWwmQKVwD"
+  },
+  {
+   "id": "R6HVV7qMfgbO",
+   "title": "Meet an Expert",
+   "scene": "Main",
+   "text": [
+    "Click the icon for a related video.  (The video will open in a new browser window.)",
+    "While watching the video, pay attention to the:\nChoice of materials\nTypes of questions asked\nUse of vocabulary and gesture"
+   ],
+   "notes": [
+    "Let’s visit a classroom lesson again and hear from Early Math expert, Jennifer McCray of the Erikson Institute Early Math Collaborative.  Dr. McCray describes how the teacher supports the children’s development of  geometrical thinking through the choice of materials, the kinds of questions asked, and the vocabulary and gestures used. Click on the link to view the video. Once you have finished, exit the site and return to our program."
+   ],
+   "images": [
+    {
+     "src": "hd/R6NrkswBDCUO.webp",
+     "srcset": "hd/R6NrkswBDCUO.webp 1x, hd/R6NrkswBDCUO@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6NrkswBDCUO.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6pMz3zUtk7E.mp3",
+     "captions": [],
+     "orig": "media/R6pMz3zUtk7E.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6eaw9MfHrEj",
+   "title": "MATH Blog",
+   "scene": "Main",
+   "text": [
+    "Visit the Math at Home Blog",
+    "Get in on the Discussion",
+    "Click the icon to the right to visit the Math at Home blog.  (The blog will open in a new browser window.)",
+    "Search the blog for a post focusing on shapes or spatial reasoning.\nGet in on the discussion by responding to the blog post."
+   ],
+   "notes": [
+    "Lets take one more visit to the Math at Home site.  This time you’ll go to the Math at Home Blog.  The blog has 100s of posts related to early math.  It also provides an opportunity to engage in an online community and discussion about different early math topics.  Check it out, see if you can find a post related this course’s focus on shapes and spatial awareness.  Then join in the discussion, share a new insight you may have learned from participating in this course."
+   ],
+   "images": [
+    {
+     "src": "hd/R6p4Dld7UkQ9.webp",
+     "srcset": "hd/R6p4Dld7UkQ9.webp 1x, hd/R6p4Dld7UkQ9@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6p4Dld7UkQ9.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6rfeaKpDQ2t.mp3",
+     "captions": [],
+     "orig": "media/R6rfeaKpDQ2t.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5ybOWJj8Mrp",
+   "title": "Quiz Introduction",
+   "scene": "Quiz",
+   "text": [
+    "Final Quiz",
+    "You have just about completed this course.  There are just a few tasks left to do:\nComplete the final quiz (16 questions, coming up next).\nComplete the course evaluation.\nView your certificate.",
+    "Final Quiz"
+   ],
+   "notes": [
+    "Congratulations.  You have almost completed this course. In order to receive your certificate you will need to complete the final quiz.  The final quiz consists of questions related to the topics discussed in this course.  When you finish the quiz, complete the course evaluation. You can then view your certificate of completion. We hope you have enjoyed Shapes and Spaces."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5tOIhIG961E.mp3",
+     "captions": [],
+     "orig": "media/R5tOIhIG961E.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6j4jzgsXfJs",
+   "title": "Final Quiz",
+   "scene": "Quiz",
+   "text": [],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R6GZsbgcS5wC",
+   "title": "Results",
+   "scene": "Quiz",
+   "text": [
+    "Quiz Results",
+    "Thank you.  We hope that you have enjoyed Shapes and Spaces.\nPlease return to the main course page."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6HMyxRYce3T"
+  },
+  {
+   "id": "R6bSA8YvHRMP",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6bSA8YvHRMP"
+  },
+  {
+   "id": "R6FtXzO71iY5",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6FtXzO71iY5"
+  },
+  {
+   "id": "R687H2QUAGDe",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R687H2QUAGDe"
+  },
+  {
+   "id": "R5fp0Degfzdy",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5fp0Degfzdy"
+  },
+  {
+   "id": "R5X3Tiup7tVr",
+   "title": "When children crawl",
+   "scene": "Final Quiz",
+   "text": [
+    "Check for Understanding",
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5X3Tiup7tVr"
+  },
+  {
+   "id": "R5tm2s4n8w9H",
+   "title": "Using gestures is",
+   "scene": "Final Quiz",
+   "text": [
+    "Check for Understanding",
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5tm2s4n8w9H"
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5rSDnE6ABus"
+  },
+  {
+   "id": "R6QJhUYx2zTY",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6QJhUYx2zTY"
+  },
+  {
+   "id": "R6MiSswBxmKF",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6MiSswBxmKF"
+  },
+  {
+   "id": "R5W6YTceOtHR",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5W6YTceOtHR"
+  },
+  {
+   "id": "R6nic713Tmai",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6nic713Tmai"
+  },
+  {
+   "id": "R6jWi2DZOshk",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6jWi2DZOshk"
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5v5d14bmQ5a"
+  },
+  {
+   "id": "R6CYHdxLJJSF",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6CYHdxLJJSF"
+  },
+  {
+   "id": "R5ZPSVG9uD5m",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5ZPSVG9uD5m"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "R5Wdj9TWRXq0",
+   "slide": "R5Wdj9TWRXq0",
+   "section": "check",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Which statement is true about teaching geometry?",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "It is the second most important subject area of early math.",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "It is new to the early math curriculum.",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "It is best taught in first or second grade.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Excellent- According to the NCTM, geometry is second only to Number Sense and awareness.",
+    "incorrect": "That answer is incorrect.  Click “Try Again” to go back and reread the question and submit another choice."
+   }
+  },
+  {
+   "id": "R6mhSOXhIGJn",
+   "slide": "R6mhSOXhIGJn",
+   "section": "check",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "The best way to help children learn about shapes is to:",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Show them pictures of shapes.",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "Tell them about the attributes of shapes.",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Let them handle and manipulate shapes.",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Very good.  Young children learn best when handling and manipulating objects.",
+    "incorrect": "That answer is incorrect.  Click “Try Again” to go back and reread the question and submit another choice."
+   }
+  },
+  {
+   "id": "R6XrwEYwWP6A",
+   "slide": "R6XrwEYwWP6A",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Correct.  Connecting and separating shapes to make new shapes is related to learning addition and subtraction.",
+    "incorrect": "I’m sorry that answer is incorrect.  Combining and separating shapes is called composing and decomposing."
+   }
+  },
+  {
+   "id": "R6hG3GPvbMyq",
+   "slide": "R6hG3GPvbMyq",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Excellent. That answer is false.  Children’s spatial awareness begins long before preschool.",
+    "incorrect": "I’m sorry.  That is incorrect. Children’s spatial awareness begins long before preschool."
+   }
+  },
+  {
+   "id": "R5trUn4lZnY3",
+   "slide": "R5trUn4lZnY3",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Very good.  Between, under and backwards are all examples of spatial orientation vocabulary.",
+    "incorrect": "I’m sorry that answer in incorrect. Between, under and backwards are all examples of spatial orientation vocabulary."
+   }
+  },
+  {
+   "id": "R5keWwmQKVwD",
+   "slide": "R5keWwmQKVwD",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Excellent.  That answer is true.  At Level 1, children are able to describe the attributes of shapes.",
+    "incorrect": "I’m sorry.  That answer is incorrect. At Level 1, children are able to describe the attributes of shapes."
+   }
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "slide": "R6HMyxRYce3T",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Geometry for young children is about shapes and spatial reasoning.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6bSA8YvHRMP",
+   "slide": "R6bSA8YvHRMP",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Combining shapes to create new shapes is connected to addition.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6FtXzO71iY5",
+   "slide": "R6FtXzO71iY5",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Separating shapes into smaller shapes is connected to subtraction.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R687H2QUAGDe",
+   "slide": "R687H2QUAGDe",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "The goal of the preschool geometry curriculum should be to get children to Level 2 of van Heile’s geometric thinking.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R5fp0Degfzdy",
+   "slide": "R5fp0Degfzdy",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "At Level 1 of van Heile’s geometric thinking, children are able to describe isolated attributes of shapes.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R5X3Tiup7tVr",
+   "slide": "R5X3Tiup7tVr",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "When infants crawl around exploring their environment, they are doing geometry.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R5tm2s4n8w9H",
+   "slide": "R5tm2s4n8w9H",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Using gestures is a good way to help English language learners  learn about attributes of shapes.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "slide": "R5rSDnE6ABus",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "A sphere is an example of a(n) ___________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "attribute of a ball",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "3 dimensional shape",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "2 dimensional shape",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is 3 dimensional shape."
+   }
+  },
+  {
+   "id": "R6QJhUYx2zTY",
+   "slide": "R6QJhUYx2zTY",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Spatial awareness begins at __________.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "birth",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "toddlerhood",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "preschool years",
+     "correct": false
+    },
+    {
+     "id": "c3",
+     "text": "primary grades",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is birth."
+   }
+  },
+  {
+   "id": "R6MiSswBxmKF",
+   "slide": "R6MiSswBxmKF",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "When children say a given figure is a circle because it looks like a plate, they are operating at which level of  van Heile’s geometric thinking?",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Level 0",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Level 1",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Level 2",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is Level 0."
+   }
+  },
+  {
+   "id": "R5W6YTceOtHR",
+   "slide": "R5W6YTceOtHR",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Which items are most useful for teaching children about shapes?",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "posters with colorful pictures of shapes",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "different sized blocks",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "cars and trucks",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is different sized blocks."
+   }
+  },
+  {
+   "id": "R6nic713Tmai",
+   "slide": "R6nic713Tmai",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "The best way for teachers to help children learn about shapes is to:",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Show children pictures of shapes.",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "Tell children about the attributes of shapes.",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Encourage children to handle and manipulate 3D shapes.",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is Handle and manipulate 3D shapes."
+   }
+  },
+  {
+   "id": "R6jWi2DZOshk",
+   "slide": "R6jWi2DZOshk",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Creating maps with preschoolers supports their spatial reasoning because:",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Maps have a compass rose of north, south, east, and west.",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "Children like searching for treasure and maps provide a concrete pathway",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Children visualize distances from one point to another.",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is Children visualize distances from one point to another."
+   }
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "slide": "R5v5d14bmQ5a",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "3D shapes are different from 2D shapes because they __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "are bigger",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "are flat",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "have depth",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is have depth."
+   }
+  },
+  {
+   "id": "R6CYHdxLJJSF",
+   "slide": "R6CYHdxLJJSF",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "As adults, we use our spatial reasoning skills when we __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "park our car.",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "bag our groceries",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "dance with a partner",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are park our car, bag our groceries, and dance with a partner."
+   }
+  },
+  {
+   "id": "R5ZPSVG9uD5m",
+   "slide": "R5ZPSVG9uD5m",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Which term is an example of spatial orientation vocabulary?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "between",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "on top",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "far",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are far, on top, and between,"
+   }
+  }
+ ],
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ },
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 37,
+   "graphic": 1,
+   "banner": 9,
+   "fragment": 0,
+   "blank": 0,
+   "audio": 37,
+   "video": 0
+  }
+ }
+}

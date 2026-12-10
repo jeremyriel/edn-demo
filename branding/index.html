@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Early Discovery Network Brand Browser</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="gf" rel="stylesheet" href="">
+<script src="brand-data.js"></script>
+<style>
+  :root { --ui: #1f2430; --ui-soft: #f3f4f7; --line: #d5d8e0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Lexend, system-ui, sans-serif; color: var(--ui); background: var(--ui-soft); }
+  a { color: inherit; }
+  .skip { position: absolute; left: -999px; } .skip:focus { left: 8px; top: 8px; background: #fff; padding: 8px; z-index: 9; }
+  header.app { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 12px 20px; background: #fff; border-bottom: 1px solid var(--line); }
+  header.app h1 { font-size: 1.1rem; margin: 0; }
+  .tabs button, .btn-ui { font: inherit; border: 1px solid var(--line); background: #fff; padding: 8px 14px; border-radius: 999px; cursor: pointer; }
+  .tabs button[aria-pressed="true"] { background: var(--ui); color: #fff; border-color: var(--ui); }
+  main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; min-height: calc(100vh - 62px); }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  aside { background: #fff; border-right: 1px solid var(--line); padding: 16px; overflow: auto; max-height: calc(100vh - 62px); }
+  @media (max-width: 900px) { aside { max-height: none; } }
+  aside h2 { font-size: .95rem; margin: 16px 0 8px; }
+  label.f { display: block; font-size: .85rem; margin: 10px 0 4px; }
+  select, input[type=search] { width: 100%; font: inherit; padding: 8px; border: 1px solid #8a90a0; border-radius: 8px; background: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 10px; }
+  .tile { border: 2px solid var(--line); border-radius: 12px; padding: 8px; background: #fff; cursor: pointer; text-align: left; font: inherit; position: relative; }
+  .tile[aria-current="true"] { border-color: var(--ui); box-shadow: 0 0 0 3px #ffd166; }
+  .tile .mini { display: flex; align-items: center; gap: 6px; height: 54px; border-radius: 8px; padding: 6px; }
+  .tile .mini svg { width: 40px; height: 40px; flex: none; }
+  .tile .mini span { font-size: .78rem; line-height: 1.05; }
+  .tile small { display: block; font-size: .72rem; margin-top: 6px; color: #4a5060; }
+  .tile .fav { position: absolute; top: 4px; right: 8px; font-size: .9rem; }
+  :focus-visible { outline: 3px solid #1a5fd0; outline-offset: 2px; }
+  section.stage { padding: 20px; overflow: auto; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+  .meta h2 { margin: 0 12px 0 0; font-size: 1.2rem; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip { width: 46px; text-align: center; font-size: .62rem; }
+  .chip i { display: block; height: 30px; border-radius: 8px; border: 1px solid #0002; }
+  .contrast { font-size: .8rem; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+  .contrast b { font-weight: 600; }
+  .pass { color: #116329; } .fail { color: #a40e26; }
+
+  /* Brand preview uses CSS variables set from the chosen combo. */
+  .brand { --ink:#000; --primary:#000; --secondary:#000; --accent:#000; --sky:#000; --paper:#fff; --soft:#eee; --hf: Lexend; --bf: Lexend; --hw: 700;
+           font-family: var(--bf), sans-serif; color: var(--ink); }
+  .brand h1, .brand h2, .brand h3, .brand .wm { font-family: var(--hf), sans-serif; font-weight: var(--hw); }
+  .previews { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; }
+  @media (max-width: 1200px) { .previews { grid-template-columns: 1fr; } }
+  .card { background: #fff; border-radius: 16px; border: 1px solid var(--line); overflow: hidden; }
+  .card > h3.lbl { font-family: Lexend, sans-serif; font-weight: 600; font-size: .8rem; letter-spacing: .04em; text-transform: uppercase; margin: 0; padding: 8px 12px; background: var(--ui-soft); border-bottom: 1px solid var(--line); color: #3b4150; }
+  .site-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; background: var(--paper); border-bottom: 4px solid var(--accent); }
+  .site-head nav { display: flex; gap: 16px; font-size: .9rem; }
+  .lockup { display: flex; align-items: center; gap: 10px; }
+  .lockup svg { width: 52px; height: 52px; }
+  .lockup .wm { font-size: 1.15rem; line-height: 1.05; color: var(--ink); }
+  .lockup .wm em { font-style: normal; color: var(--primary); display: block; }
+  .lockup.stack { flex-direction: column; text-align: center; gap: 4px; }
+  .lockup.badge { background: var(--primary); padding: 6px 14px 6px 6px; border-radius: 999px; }
+  .lockup.badge svg { background: var(--paper); border-radius: 50%; padding: 4px; }
+  .lockup.badge .wm, .lockup.badge .wm em { color: var(--paper); }
+  .hero { position: relative; padding: 36px 28px 44px; background: var(--soft); overflow: hidden; }
+  .hero h1 { font-size: clamp(1.6rem, 3vw, 2.5rem); margin: 0 0 10px; max-width: 18ch; line-height: 1.1; }
+  .hero p { max-width: 46ch; margin: 0 0 18px; line-height: 1.5; }
+  .btn { display: inline-block; padding: 12px 20px; border-radius: 999px; font-weight: 700; text-decoration: none; margin-right: 8px; border: 0; font-family: var(--hf), sans-serif; }
+  .btn.p { background: var(--primary); color: var(--on-primary); }
+  .btn.s { background: var(--paper); color: var(--ink); border: 2px solid var(--ink); }
+  .hero .shape { position: absolute; border-radius: 50%; opacity: .9; animation: float 6s ease-in-out infinite; }
+  @keyframes float { 50% { transform: translateY(-12px) rotate(8deg); } }
+  @media (prefers-reduced-motion: reduce) { .hero .shape { animation: none; } }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 18px; background: var(--paper); }
+  @media (max-width: 700px) { .cards { grid-template-columns: 1fr; } }
+  .course { border-radius: 14px; background: #fff; border: 1px solid #0001; overflow: hidden; }
+  .course .band { height: 64px; display: flex; align-items: center; padding: 0 12px; gap: 8px; color: #fff; font-weight: 700; font-size: .8rem; }
+  .course .body { padding: 10px 12px 14px; font-size: .85rem; }
+  .course h3 { margin: 0 0 6px; font-size: 1rem; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 999px; background: var(--soft); font-size: .72rem; margin-right: 4px; color: var(--ink); }
+  .cert { aspect-ratio: 11/8.5; margin: 14px; background: #fff; border: 10px solid var(--primary); outline: 3px solid var(--accent); outline-offset: -18px; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; }
+  .cert .t { font-family: var(--hf), sans-serif; font-weight: var(--hw); font-size: 1.05rem; color: var(--primary); letter-spacing: .06em; text-transform: uppercase; }
+  .cert .n { font-family: var(--hf), sans-serif; font-size: 1.4rem; margin: 6px 0; border-bottom: 2px solid var(--accent); padding: 0 14px 4px; }
+  .cert p { font-size: .7rem; margin: 3px 0; }
+  .cert .hrs { position: absolute; right: 16px; bottom: 16px; width: 58px; height: 58px; border-radius: 50%; background: var(--secondary); color: var(--on-secondary); display: grid; place-items: center; font-size: .62rem; font-weight: 700; line-height: 1; }
+  .cert .hrs b { font-size: 1.1rem; display: block; }
+  .cert svg.seal { position: absolute; left: 16px; bottom: 14px; width: 46px; height: 46px; }
+  .phone { width: 250px; margin: 14px auto; border: 10px solid #222; border-radius: 34px; overflow: hidden; background: var(--paper); }
+  .phone .bar { display: flex; justify-content: space-between; align-items: center; padding: 10px; background: var(--primary); color: var(--on-primary); }
+  .phone .bar svg { width: 30px; height: 30px; background: var(--paper); border-radius: 8px; }
+  .phone .p { padding: 12px; font-size: .8rem; }
+  .prog { height: 10px; background: var(--soft); border-radius: 99px; overflow: hidden; margin: 6px 0 12px; }
+  .prog i { display: block; height: 100%; width: 62%; background: var(--secondary); }
+  .sub { display: flex; gap: 12px; padding: 14px; flex-wrap: wrap; background: var(--paper); }
+  .sub .lockup { flex: 1 1 200px; border: 1px dashed #0003; border-radius: 12px; padding: 10px; }
+  .big-logo { display: grid; place-items: center; padding: 20px; gap: 10px; background: var(--paper); }
+  .big-logo svg { width: 160px; height: 160px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+  .favlist { font-size: .85rem; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<a class="skip" href="#stage">Skip to preview</a>
+<header class="app">
+  <h1>Early Discovery Network Brand Browser <a href="header-options.html" style="font-size:.8rem;font-weight:600;margin-left:10px">Header options</a></h1>
+  <div class="tabs" role="group" aria-label="Browse mode">
+    <button type="button" id="modeCurated" aria-pressed="true">Curated combos</button>
+    <button type="button" id="modeMix" aria-pressed="false">Mix your own</button>
+    <button type="button" id="modeFavs" aria-pressed="false">Favorites</button>
+  </div>
+</header>
+<main>
+  <aside aria-label="Combo picker">
+    <div id="curatedPanel">
+      <label class="f" for="q">Filter combos</label>
+      <input id="q" type="search" placeholder="Try kite, lagoon or Fredoka">
+      <p id="count" class="sr" aria-live="polite"></p>
+      <div class="grid" id="grid"></div>
+    </div>
+    <div id="mixPanel" hidden>
+      <h2>Mix your own</h2>
+      <label class="f" for="selLogo">Logo mark</label><select id="selLogo"></select>
+      <label class="f" for="selFont">Font pairing</label><select id="selFont"></select>
+      <label class="f" for="selPal">Color palette</label><select id="selPal"></select>
+      <label class="f" for="selLay">Lockup layout</label>
+      <select id="selLay"><option value="inline">Inline</option><option value="stack">Stacked</option><option value="badge">Badge</option></select>
+      <p style="font-size:.85rem">The mix space holds 12 marks, 8 font pairs, 8 palettes and 3 layouts for 2,304 options.</p>
+    </div>
+    <div id="favPanel" hidden>
+      <h2>Favorites</h2>
+      <div class="favlist" id="favList"></div>
+    </div>
+  </aside>
+  <section class="stage" id="stage" tabindex="-1" aria-label="Brand preview">
+    <div class="meta">
+      <h2 id="comboTitle">Combo</h2>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="actions">
+      <button class="btn-ui" type="button" id="favBtn">Add to favorites</button>
+      <button class="btn-ui" type="button" id="exportBtn">Export selection JSON</button>
+      <button class="btn-ui" type="button" id="svgBtn">Download logo SVG</button>
+      <button class="btn-ui" type="button" id="prevBtn">Previous</button>
+      <button class="btn-ui" type="button" id="nextBtn">Next</button>
+    </div>
+    <div class="contrast" id="contrast" aria-live="polite"></div>
+    <div class="brand" id="brand">
+      <div class="previews">
+        <div>
+          <div class="card">
+            <h3 class="lbl">Website header and hero</h3>
+            <div class="site-head"><div class="lockup" id="lock1"></div>
+              <nav aria-label="Sample navigation"><span>Courses</span><span>About</span><span>Help</span></nav></div>
+            <div class="hero">
+              <span class="shape" style="width:90px;height:90px;right:6%;top:14%;background:var(--accent)"></span>
+              <span class="shape" style="width:50px;height:50px;right:22%;top:58%;background:var(--sky);animation-delay:-2s"></span>
+              <span class="shape" style="width:34px;height:34px;right:9%;top:66%;background:var(--secondary);animation-delay:-4s"></span>
+              <h1>Big ideas for little scientists and mathematicians</h1>
+              <p>Earn Gateways and ISBE hours with playful courses built for early childhood teachers.</p>
+              <a class="btn p" href="#stage">Find a course</a><a class="btn s" href="#stage">Take the tour</a>
+            </div>
+            <div class="cards">
+              <div class="course"><div class="band" style="background:var(--primary);color:var(--on-primary)">Early Science Matters</div>
+                <div class="body"><h3>Force and Motion</h3><span class="tag">2 hours</span><span class="tag">Self-paced</span></div></div>
+              <div class="course"><div class="band" style="background:var(--secondary);color:var(--on-secondary)">Early Math Counts</div>
+                <div class="body"><h3>Patterns</h3><span class="tag">2 hours</span><span class="tag">Free</span></div></div>
+              <div class="course"><div class="band" style="background:var(--ink);color:var(--paper)">Bundle</div>
+                <div class="body"><h3>All Science Pass</h3><span class="tag">9 courses</span><span class="tag">Save 30%</span></div></div>
+            </div>
+          </div>
+          <div class="card" style="margin-top:16px">
+            <h3 class="lbl">Sub-brand lockups under the umbrella</h3>
+            <div class="sub" id="subs"></div>
+          </div>
+        </div>
+        <div>
+          <div class="card"><h3 class="lbl">Logo mark</h3><div class="big-logo" id="big"></div></div>
+          <div class="card" style="margin-top:16px"><h3 class="lbl">Certificate</h3>
+            <div class="cert">
+              <div class="t">Certificate of Completion</div>
+              <p>Early Discovery Network certifies that</p>
+              <div class="n">Jordan Rivera</div>
+              <p>completed Early Science Matters: Force and Motion</p>
+              <p>Gateways to Opportunity and ISBE professional development</p>
+              <p>December 9, 2026 &middot; Certificate ID EDN-ESM05-00421</p>
+              <svg class="seal" viewBox="0 0 120 120" id="seal" aria-hidden="true"></svg>
+              <div class="hrs"><span><b>2.0</b>hours</span></div>
+            </div>
+          </div>
+          <div class="card" style="margin-top:16px"><h3 class="lbl">Mobile app view</h3>
+            <div class="phone"><div class="bar"><svg viewBox="0 0 120 120" id="phoneLogo" aria-hidden="true"></svg><span>My Learning</span><span aria-hidden="true">&#9776;</span></div>
+              <div class="p"><strong>Patterns</strong><div class="prog" role="img" aria-label="62 percent complete"><i></i></div>
+              <strong>Growth and Change</strong><div class="prog" role="img" aria-label="62 percent complete"><i></i></div>
+              <a class="btn p" href="#stage" style="font-size:.8rem;padding:8px 14px">Resume</a></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+(function () {
+  const P = EDN_PALETTES, F = EDN_FONTS, L = EDN_LOGOS, C = EDN_COMBOS;
+  const byId = (arr, id) => arr.find(x => x.id === id);
+  const $ = id => document.getElementById(id);
+  let mode = "curated", idx = 0, mix = { palette: P[0].id, font: F[0].id, logo: L[0].id, layout: "inline" };
+  const favs = new Set(JSON.parse(localStorage.getItem("ednFavs") || "[]"));
+
+  /* Load every font once so thumbnails render true to type. */
+  $("gf").href = "https://fonts.googleapis.com/css2?" + F.map(f => "family=" + f.gf).join("&") + "&display=swap";
+
+  function lum(hex) {
+    const c = [1, 3, 5].map(i => parseInt(hex.substr(i, 2), 16) / 255).map(v => v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4));
+    return .2126 * c[0] + .7152 * c[1] + .0722 * c[2];
+  }
+  function ratio(a, b) { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); }
+  function onColor(bg, p) { return ratio(bg, "#ffffff") >= ratio(bg, p.ink) ? "#ffffff" : p.ink; }
+  function svg(logo, p, label) {
+    return `<svg viewBox="0 0 120 120" role="img" aria-label="${label || logo.name + " logo mark"}">${logo.svg(p)}</svg>`;
+  }
+  function lockup(logo, p, layout, line1, line2) {
+    return `<div class="lockup ${layout}">${svg(logo, p)}<span class="wm">${line1}<em>${line2}</em></span></div>`;
+  }
+  function current() {
+    if (mode === "mix") return Object.assign({ id: "Mix" }, mix);
+    return C[idx];
+  }
+  function comboName(c) {
+    const p = byId(P, c.palette), f = byId(F, c.font), l = byId(L, c.logo);
+    return `${c.id} ${l.name} in ${p.name} with ${f.head}`;
+  }
+  function render() {
+    const c = current(), p = byId(P, c.palette), f = byId(F, c.font), l = byId(L, c.logo);
+    const b = $("brand").style;
+    ["ink", "primary", "secondary", "accent", "sky", "paper", "soft"].forEach(k => b.setProperty("--" + k, p[k]));
+    b.setProperty("--on-primary", onColor(p.primary, p));
+    b.setProperty("--on-secondary", onColor(p.secondary, p));
+    b.setProperty("--hf", `"${f.head}"`); b.setProperty("--bf", `"${f.body}"`); b.setProperty("--hw", f.weight);
+    $("comboTitle").textContent = comboName(c);
+    $("lock1").outerHTML = `<div id="lock1">${lockup(l, p, c.layout, "Early Discovery", "Network")}</div>`;
+    $("big").innerHTML = svg(l, p) + `<p style="margin:0;font-size:.85rem;max-width:30ch;text-align:center">${l.idea}</p>`;
+    $("seal").innerHTML = l.svg(p); $("phoneLogo").innerHTML = l.svg(p);
+    const esm = Object.assign({}, p, { primary: "#2f7d32", secondary: "#6a3d9a", accent: "#ffc94a", sky: "#478bca" });
+    const emc = Object.assign({}, p, { primary: "#c75100", secondary: "#c1272d", accent: "#ffb703", sky: "#0077b6" });
+    $("subs").innerHTML = lockup(l, p, "inline", "Early Discovery", "Network") +
+      lockup(l, esm, "inline", "Early Science", "Matters") + lockup(l, emc, "inline", "Early Math", "Counts");
+    $("chips").innerHTML = ["ink", "primary", "secondary", "accent", "sky", "paper", "soft"].map(k =>
+      `<span class="chip"><i style="background:${p[k]}"></i>${k}<br>${p[k]}</span>`).join("");
+    const checks = [
+      ["Body ink on paper", p.ink, p.paper, 4.5], ["Primary text on paper", p.primary, p.paper, 4.5],
+      ["Button text on primary", onColor(p.primary, p), p.primary, 4.5], ["Text on secondary", onColor(p.secondary, p), p.secondary, 4.5],
+      ["Ink on accent", p.ink, p.accent, 4.5], ["Ink on soft", p.ink, p.soft, 4.5]];
+    $("contrast").innerHTML = "<b>WCAG 2.1 AA contrast.</b> " + checks.map(([n, a, bg, min]) => {
+      const r = ratio(a, bg); return `<span class="${r >= min ? "pass" : "fail"}">${n} ${r.toFixed(1)}:1 ${r >= min ? "passes" : "needs large text"}</span>`;
+    }).join(" &middot; ") + `. <span>${p.note}</span>`;
+    $("favBtn").textContent = favs.has(c.id) && mode !== "mix" ? "Remove from favorites" : "Add to favorites";
+    document.querySelectorAll(".tile").forEach(t => t.setAttribute("aria-current", String(t.dataset.i == idx && mode === "curated")));
+  }
+  function tiles() {
+    const q = $("q").value.trim().toLowerCase();
+    const list = C.map((c, i) => [c, i]).filter(([c]) => !q || comboName(c).toLowerCase().includes(q));
+    $("grid").innerHTML = list.map(([c, i]) => {
+      const p = byId(P, c.palette), f = byId(F, c.font), l = byId(L, c.logo);
+      return `<button type="button" class="tile" data-i="${i}" aria-label="${comboName(c)}">
+        <span class="fav" aria-hidden="true">${favs.has(c.id) ? "&#9733;" : ""}</span>
+        <span class="mini" style="background:${p.paper};border-bottom:4px solid ${p.accent}">${svg(l, p, "")}
+        <span style="font-family:'${f.head}';font-weight:${f.weight};color:${p.ink}">Early Discovery<br><span style="color:${p.primary}">Network</span></span></span>
+        <small>${c.id} &middot; ${p.name}</small></button>`;
+    }).join("");
+    $("count").textContent = list.length + " combos shown";
+    document.querySelectorAll(".tile").forEach(t => t.onclick = () => { idx = +t.dataset.i; render(); });
+  }
+  function favList() {
+    const items = C.filter(c => favs.has(c.id));
+    $("favList").innerHTML = items.length ? items.map(c => `<p><button class="btn-ui" type="button" data-id="${c.id}">${comboName(c)}</button></p>`).join("")
+      : "<p>Add combos to favorites to compare them here.</p>";
+    $("favList").querySelectorAll("button").forEach(b => b.onclick = () => { idx = C.findIndex(c => c.id === b.dataset.id); setMode("curated"); });
+  }
+  function setMode(m) {
+    mode = m;
+    $("modeCurated").setAttribute("aria-pressed", m === "curated"); $("modeMix").setAttribute("aria-pressed", m === "mix"); $("modeFavs").setAttribute("aria-pressed", m === "favs");
+    $("curatedPanel").hidden = m === "mix" || m === "favs"; $("mixPanel").hidden = m !== "mix"; $("favPanel").hidden = m !== "favs";
+    if (m === "favs") { favList(); mode = "curated"; }
+    tiles(); render();
+  }
+  function fill(sel, arr, key) { $(sel).innerHTML = arr.map(x => `<option value="${x.id}">${x.name}</option>`).join(""); $(sel).onchange = e => { mix[key] = e.target.value; render(); }; }
+  fill("selLogo", L, "logo"); fill("selFont", F, "font"); fill("selPal", P, "palette");
+  $("selLay").onchange = e => { mix.layout = e.target.value; render(); };
+  $("modeCurated").onclick = () => setMode("curated"); $("modeMix").onclick = () => setMode("mix"); $("modeFavs").onclick = () => setMode("favs");
+  $("q").oninput = tiles;
+  $("prevBtn").onclick = () => { idx = (idx - 1 + C.length) % C.length; render(); };
+  $("nextBtn").onclick = () => { idx = (idx + 1) % C.length; render(); };
+  $("favBtn").onclick = () => {
+    const c = current(); if (mode === "mix") { alertless("Mix picks are saved through Export."); return; }
+    favs.has(c.id) ? favs.delete(c.id) : favs.add(c.id);
+    localStorage.setItem("ednFavs", JSON.stringify([...favs])); tiles(); render();
+  };
+  function alertless(msg) { $("contrast").textContent = msg; }
+  function download(name, text, type) {
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click();
+  }
+  $("exportBtn").onclick = () => {
+    const c = current();
+    download("edn-brand-" + c.id + ".json", JSON.stringify({ combo: c, palette: byId(P, c.palette), font: byId(F, c.font), logo: byId(L, c.logo).name, favorites: [...favs] }, null, 2), "application/json");
+  };
+  $("svgBtn").onclick = () => {
+    const c = current();
+    download("edn-logo-" + c.id + ".svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">${byId(L, c.logo).svg(byId(P, c.palette))}</svg>`, "image/svg+xml");
+  };
+  document.addEventListener("keydown", e => { if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+    if (e.key === "ArrowRight") $("nextBtn").click(); if (e.key === "ArrowLeft") $("prevBtn").click(); });
+  setMode("curated");
+})();
+</script>
+</body>
+</html>

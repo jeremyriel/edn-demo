@@ -1,0 +1,3674 @@
+{
+ "code": "ESM06",
+ "title": "Physical Properties",
+ "discipline": "science",
+ "brand": "Early Science Matters",
+ "source": {
+  "tool": "Articulate Storyline",
+  "version": "3.67.28569.0",
+  "path": "ESM06 Physical Properties A-06"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2022,
+ "license": "All rights reserved",
+ "duration": "About 18 minutes",
+ "slides": [
+  {
+   "id": "5giAWIUNtdt",
+   "title": "Title Page/Sponsors",
+   "lmsId": "Slide1",
+   "text": [
+    "PROFESSIONAL DEVELOPMENT SERIES",
+    "Marjorie Pelino",
+    "This module contains audio.\rClosed Captions are available at bottom right\rA pause button is in the player below."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6BOK8d3YXuM_44100_128_0.mp3",
+     "duration": 11911,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 2.82,
+       "text": "The Early Science Matters professional development series is"
+      },
+      {
+       "start": 2.91,
+       "end": 5.73,
+       "text": "brought to you by the Caplan Foundation for Early Childhood and a generous donation from Marjorie Pelino"
+      },
+      {
+       "start": 6.14,
+       "end": 8.26,
+       "text": "and a generous donation from Marjorie Pelino"
+      },
+      {
+       "start": 8.62,
+       "end": 11.88,
+       "text": "with support from the University of Illinois at Chicago"
+      }
+     ],
+     "orig": "media/6BOK8d3YXuM_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5Y4Z1qhKzXl",
+   "title": "Welcome!",
+   "lmsId": "Slide2",
+   "text": [
+    "Early Science Matters Professional Development Series",
+    "1. Curiosity and Wonder",
+    "2. Engineering",
+    "3. Beginning Skills, \n\n    Processes and Tools",
+    "4. Weather and Seasons",
+    "5. Force and Motion",
+    "6. Physical Properties",
+    "7. Growth and Change",
+    "8. Earth, Water and Air",
+    "PHYSICAL PROPERTIES",
+    "Review Material",
+    "Engage & Reflect",
+    "Complete Checks\n\n for Understanding",
+    "At the end of this course there is a short quiz.",
+    "Once you have completed the quiz, you will receive\n\nyour certificate of completion.",
+    "Certificate"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6nH5Uo2Zg6P_P_0_544_1919_710.webp",
+     "srcset": "hd/6nH5Uo2Zg6P_P_0_544_1919_710.webp 1x, hd/6nH5Uo2Zg6P_P_0_544_1919_710@2x.webp 2x",
+     "width": 1024,
+     "height": 378,
+     "kind": "photo",
+     "orig": "media/6nH5Uo2Zg6P_P_0_544_1919_710.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6LmMt0RGiVY.webp",
+     "srcset": "hd/6LmMt0RGiVY.webp 1x, hd/6LmMt0RGiVY@2x.webp 2x",
+     "width": 1024,
+     "height": 1348,
+     "kind": "photo",
+     "orig": "media/6LmMt0RGiVY.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5wvCrZlcvXf_44100_128_0.mp3",
+     "duration": 38841,
+     "captions": [
+      {
+       "start": 0.03,
+       "end": 3.26,
+       "text": "Welcome to the Early Science Matters professional development series."
+      },
+      {
+       "start": 3.74,
+       "end": 9.76,
+       "text": "Physical Properties is the sixth course in a nine-part series designed to support early science teaching and"
+      },
+      {
+       "start": 9.79,
+       "end": 11.36,
+       "text": "learning for teachers of young children."
+      },
+      {
+       "start": 11.65,
+       "end": 16.16,
+       "text": "This course is divided into sections with opportunities for you to review the material,"
+      },
+      {
+       "start": 16.54,
+       "end": 19.01,
+       "text": "engage and reflect on young children’s learning,"
+      },
+      {
+       "start": 19.2,
+       "end": 21.02,
+       "text": "and to complete checks for understanding."
+      },
+      {
+       "start": 21.48,
+       "end": 24.16,
+       "text": "At the end of this course, there is a short quiz."
+      },
+      {
+       "start": 24.7,
+       "end": 28.51,
+       "text": "Once you have completed the quiz, you will receive your certificate of completion"
+      },
+      {
+       "start": 28.86,
+       "end": 31.1,
+       "text": "and you can move on to the next course in this series."
+      },
+      {
+       "start": 31.46,
+       "end": 34.34,
+       "text": "Take a moment to grab some paper and something to write with."
+      },
+      {
+       "start": 34.81,
+       "end": 38.8,
+       "text": "You will need these for activities in this course and you may wish to take notes"
+      }
+     ],
+     "orig": "media/5wvCrZlcvXf_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5rcNqp0Ey2o",
+   "title": "Connections to Other Modules",
+   "lmsId": "Slide3",
+   "text": [
+    "CONNECTION TO OTHER EARLY SCIENCE MODULES",
+    "Earth, Water, and Air",
+    "Force and\rMotion",
+    "Engineering",
+    "PHYSICAL \rPROPERTIES"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aeYpeXEgKR.webp",
+     "srcset": "hd/5aeYpeXEgKR.webp 1x, hd/5aeYpeXEgKR@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6ddRuUoFbaX.webp",
+     "srcset": "hd/6ddRuUoFbaX.webp 1x, hd/6ddRuUoFbaX@2x.webp 2x",
+     "width": 1024,
+     "height": 770,
+     "kind": "photo",
+     "orig": "media/6ddRuUoFbaX.png",
+     "alt": "Illustrated yellow school building."
+    },
+    {
+     "src": "hd/5hSRJt5OIM2_X.webp",
+     "srcset": "hd/5hSRJt5OIM2_X.webp 1x, hd/5hSRJt5OIM2_X@2x.webp 2x",
+     "width": 1024,
+     "height": 1520,
+     "kind": "photo",
+     "orig": "media/5hSRJt5OIM2_X.png",
+     "alt": "Illustrated girl with glasses in a lab coat."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6Kd5kiL2dXY_44100_128_0.mp3",
+     "duration": 31711,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 1.66,
+       "text": "As you explore this module,"
+      },
+      {
+       "start": 1.92,
+       "end": 6.56,
+       "text": "consider how Physical Properties are connected to other concepts that will be covered in other modules."
+      },
+      {
+       "start": 7.42,
+       "end": 10.94,
+       "text": "Consider how Physical Properties are connected to Earth, Water, and Air,"
+      },
+      {
+       "start": 11.36,
+       "end": 16.34,
+       "text": "Force and Motion, Engineering, and other Early Science Matters modules."
+      },
+      {
+       "start": 16.51,
+       "end": 21.38,
+       "text": "Physical Properties concepts are all around children every day in early childhood classrooms,"
+      },
+      {
+       "start": 21.7,
+       "end": 26.74,
+       "text": "as children observe things in their classrooms as well as things in the natural world,"
+      },
+      {
+       "start": 27.07,
+       "end": 31.26,
+       "text": "Each of these things can be the focus of early science explorations."
+      }
+     ],
+     "orig": "media/6Kd5kiL2dXY_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6YUDfG47jSX",
+   "title": "Sensory Tables",
+   "lmsId": "Slide4",
+   "text": [
+    "In an Early Childhood Classroom…",
+    "This is just like at the beach!",
+    "Now it’s really\rlike the beach because it’s wet!",
+    "It feels different now!",
+    "What exactly do you think children have discovered in this scenario?",
+    "What might they continue \rto explore?",
+    "Children are exploring properties of physical objects, the sand and the water, and how these properties may change when combined.",
+    "In this module, we’ll examine…",
+    "How these experiences with physical properties can lead to rich early science learning opportunities",
+    "How teachers can engage and support children’s understanding of the different physical properties of objects and how they may or may not change"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aeYpeXEgKR.webp",
+     "srcset": "hd/5aeYpeXEgKR.webp 1x, hd/5aeYpeXEgKR@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/617TOnniCl3_44100_128_0.mp3",
+     "duration": 83041,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 2.59,
+       "text": "In an early childhood classroom during choice time,"
+      },
+      {
+       "start": 3.04,
+       "end": 5.06,
+       "text": "children are playing at sensory tables"
+      },
+      {
+       "start": 5.5,
+       "end": 8.1,
+       "text": "one filled with sand and the other filled with water."
+      },
+      {
+       "start": 8.58,
+       "end": 12.93,
+       "text": "Children at the sand table are using shovels to scoop sand and fill up buckets."
+      },
+      {
+       "start": 13.31,
+       "end": 16.86,
+       "text": "At the water table, children are playing with toy boats and measuring cups."
+      },
+      {
+       "start": 17.18,
+       "end": 20.16,
+       "text": "One child feels the sand with her hands and says,"
+      },
+      {
+       "start": 20.22,
+       "end": 21.86,
+       "text": "“This is just like at the beach!”"
+      },
+      {
+       "start": 22.5,
+       "end": 24.61,
+       "text": "She then fills up a measuring cup full of water"
+      },
+      {
+       "start": 24.67,
+       "end": 29.09,
+       "text": "and pours it onto the sand saying, “Now it’s really like the beach because it’s wet!”"
+      },
+      {
+       "start": 29.57,
+       "end": 33.47,
+       "text": "Other children protest, saying that the sand is now ruined because it has water,"
+      },
+      {
+       "start": 33.92,
+       "end": 36.96,
+       "text": "but then they touch the sand and say, “It feels different now!”"
+      },
+      {
+       "start": 37.76,
+       "end": 40.42,
+       "text": "Children then notice that the sand sticks together"
+      },
+      {
+       "start": 40.54,
+       "end": 44.99,
+       "text": "and they can build taller mounds. Excitedly they tell a teacher what they’ve discovered."
+      },
+      {
+       "start": 45.25,
+       "end": 48.42,
+       "text": "What exactly do you think children have discovered in this scenario?"
+      },
+      {
+       "start": 48.9,
+       "end": 50.69,
+       "text": "What might they continue to explore?"
+      },
+      {
+       "start": 51.23,
+       "end": 54.05,
+       "text": "Children are exploring properties of physical objects,"
+      },
+      {
+       "start": 54.24,
+       "end": 58.43,
+       "text": "the sand and the water, and how these properties may change when combined."
+      },
+      {
+       "start": 58.91,
+       "end": 64.03,
+       "text": "This exploration is rooted in early science concepts related to the physical properties of objects"
+      },
+      {
+       "start": 64.19,
+       "end": 67.46,
+       "text": "and how these explorations can support children’s early science learning."
+      },
+      {
+       "start": 68.19,
+       "end": 75.35,
+       "text": "In this module, we’ll examine how these experiences with physical properties can lead to rich early science learning opportunities,"
+      },
+      {
+       "start": 75.55,
+       "end": 81.57,
+       "text": "and how teachers can engage and support children’s understanding of the different physical properties of objects"
+      },
+      {
+       "start": 81.6,
+       "end": 82.85,
+       "text": "and how they may or may not change."
+      }
+     ],
+     "orig": "media/617TOnniCl3_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6mnn9Ybw18i",
+   "title": "Learning Outcomes",
+   "lmsId": "Slide5",
+   "text": [
+    "Identify how physical properties are connected to early science learning",
+    "LEARNING OUTCOMES",
+    "Explore how to engage young children’s scientific thinking through physical properties explorations",
+    "Examine how to incorporate physical properties concepts in different areas of the early childhood environment, including indoor and outdoor materials",
+    "Plan meaningful science activities around physical properties concepts"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6OJUgYyCpEv.webp",
+     "srcset": "hd/6OJUgYyCpEv.webp 1x, hd/6OJUgYyCpEv@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5fNKe1XW1wd.webp",
+     "srcset": "hd/5fNKe1XW1wd.webp 1x, hd/5fNKe1XW1wd@2x.webp 2x",
+     "width": 824,
+     "height": 800,
+     "kind": "graphic",
+     "orig": "media/5fNKe1XW1wd.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5VlSqwEaF0M_44100_128_0.mp3",
+     "duration": 26722,
+     "captions": [
+      {
+       "start": 0.42,
+       "end": 3.71,
+       "text": "Upon completion of this course, participants should be able to:"
+      },
+      {
+       "start": 4.19,
+       "end": 7.84,
+       "text": "Identify how physical properties are connected to early science learning."
+      },
+      {
+       "start": 8.61,
+       "end": 16.64,
+       "text": "Examine how to incorporate physical properties concepts in different areas of an early childhood environment, including indoor and outdoor materials."
+      },
+      {
+       "start": 17.15,
+       "end": 22.18,
+       "text": "Explore how to engage young children’s scientific thinking through physical properties explorations."
+      },
+      {
+       "start": 22.46,
+       "end": 26.46,
+       "text": "Plan meaningful science activities around physical properties concepts."
+      }
+     ],
+     "orig": "media/5VlSqwEaF0M_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6kPdq7vFXrm",
+   "title": "Let’s Think!",
+   "lmsId": "Slide1",
+   "text": [
+    "LET’S THINK!",
+    "What do you think physical properties are?",
+    "Can you think of some specific physical properties concepts?",
+    "How might these physical properties concepts be part of early science?",
+    "How might they be taught within an early childhood classroom?",
+    "How might a child explore physical properties daily in an early childhood classroom?",
+    "What materials do you already have in your classroom that you think can support children’s understanding of physical properties concepts?",
+    "How might children explore physical properties outside of an early childhood classroom?",
+    "What are your experiences with these early science concepts of physical properties?",
+    "What do you think physical properties are? \n\nCan you think of some specific physical properties concepts? \n\nHow might these physical properties concepts be part of early science? \n\nHow might they be taught within an early childhood classroom? \n\nHow might a child explore physical properties daily within an early childhood classroom? \n\nWhat materials do you already have in your classroom that you think can support children’s understanding of physical properties concepts? \n\nHow might children explore physical properties outside of an early childhood classroom? \n\nWhat are your experiences with these early science concepts of physical properties?",
+    "%_player.Sec2LetsThink%"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL.webp",
+     "srcset": "hd/6ZaHtc1j7OL.webp 1x, hd/6ZaHtc1j7OL@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6aaBCNpyYyV_44100_128_0.mp3",
+     "duration": 50962,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 5.5,
+       "text": "Before we begin, let’s think about the early science ideas we will explore within this module."
+      },
+      {
+       "start": 6.05,
+       "end": 8.22,
+       "text": "What do you think physical properties are?"
+      },
+      {
+       "start": 8.7,
+       "end": 12,
+       "text": "Can you think of some specific physical properties concepts?"
+      },
+      {
+       "start": 12.61,
+       "end": 16.78,
+       "text": "How might these physical properties concepts be part of early science?"
+      },
+      {
+       "start": 17.18,
+       "end": 19.94,
+       "text": "How might they be taught in an early childhood classroom?"
+      },
+      {
+       "start": 20.64,
+       "end": 25.09,
+       "text": "How might a child explore physical properties daily in an early childhood classroom?"
+      },
+      {
+       "start": 25.54,
+       "end": 31.55,
+       "text": "What materials do you already have in your classroom that you think can support children’s understanding of physical properties concepts?"
+      },
+      {
+       "start": 31.58,
+       "end": 37.12,
+       "text": "How might children explore physical properties outside of an early childhood classroom?"
+      },
+      {
+       "start": 37.54,
+       "end": 43.49,
+       "text": "And finally, what are your experiences with these early science concepts of physical properties?"
+      },
+      {
+       "start": 43.87,
+       "end": 48.22,
+       "text": "In the box below, write your ideas of physical properties in early science."
+      },
+      {
+       "start": 48.64,
+       "end": 50.75,
+       "text": "When you're finished click the submit button."
+      }
+     ],
+     "orig": "media/6aaBCNpyYyV_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:Sec2LetsThink.1",
+     "label": "What do you think physical properties are?",
+     "anchor": "What do you think physical properties are?",
+     "starter": "What do you think physical properties are? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.2",
+     "label": "Can you think of some specific physical properties concepts?",
+     "anchor": "Can you think of some specific physical properties concepts?",
+     "starter": "Can you think of some specific physical properties concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.3",
+     "label": "How might these physical properties concepts be part of early science?",
+     "anchor": "How might these physical properties concepts be part of early science?",
+     "starter": "How might these physical properties concepts be part of early science? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.4",
+     "label": "How might they be taught within an early childhood classroom?",
+     "anchor": "How might they be taught within an early childhood classroom?",
+     "starter": "How might they be taught within an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.5",
+     "label": "How might a child explore physical properties daily in an early childhood classroom?",
+     "anchor": "How might a child explore physical properties daily in an early childhood classroom?",
+     "starter": "How might a child explore physical properties daily in an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.6",
+     "label": "What materials do you already have in your classroom that you think can support children’s understanding of physical properties concepts?",
+     "anchor": "What materials do you already have in your classroom that you think can support children’s understanding of physical properties concepts?",
+     "starter": "What materials do you already have in your classroom that you think can support children’s understanding of physical properties concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.7",
+     "label": "How might children explore physical properties outside of an early childhood classroom?",
+     "anchor": "How might children explore physical properties outside of an early childhood classroom?",
+     "starter": "How might children explore physical properties outside of an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.8",
+     "label": "What are your experiences with these early science concepts of physical properties?",
+     "anchor": "What are your experiences with these early science concepts of physical properties?",
+     "starter": "What are your experiences with these early science concepts of physical properties? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec2LetsThink.9",
+     "label": "How might a child explore physical properties daily within an early childhood classroom?",
+     "anchor": "How might a child explore physical properties daily within an early childhood classroom?",
+     "starter": "How might a child explore physical properties daily within an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6ZQEVv0spgj",
+   "title": "What are Physical Properties?",
+   "lmsId": "Slide2",
+   "text": [],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5uhRjV2Oluw_P_68_94_1895_850.webp",
+     "srcset": "hd/5uhRjV2Oluw_P_68_94_1895_850.webp 1x, hd/5uhRjV2Oluw_P_68_94_1895_850@2x.webp 2x",
+     "width": 1024,
+     "height": 459,
+     "kind": "photo",
+     "orig": "media/5uhRjV2Oluw_P_68_94_1895_850.jpg",
+     "alt": "Illustrated group of four smiling children."
+    },
+    {
+     "src": "hd/5aeYpeXEgKR.webp",
+     "srcset": "hd/5aeYpeXEgKR.webp 1x, hd/5aeYpeXEgKR@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5qHkv5I7voh_44100_128_0.mp3",
+     "duration": 64421,
+     "captions": [
+      {
+       "start": 0.51,
+       "end": 3.55,
+       "text": "Physical properties include a broad range of science disciplines"
+      },
+      {
+       "start": 3.65,
+       "end": 6.05,
+       "text": "that examines all physical objects in our world."
+      },
+      {
+       "start": 6.66,
+       "end": 10.69,
+       "text": "In this sense, physical properties can be explored with any physical object."
+      },
+      {
+       "start": 11.07,
+       "end": 13.31,
+       "text": "This includes things that might be found in nature,"
+      },
+      {
+       "start": 13.7,
+       "end": 18.14,
+       "text": "common everyday objects, and in the ways different objects might be combined together."
+      },
+      {
+       "start": 18.82,
+       "end": 22.14,
+       "text": "Like the scenario involving sensory tables with water and sand,"
+      },
+      {
+       "start": 22.53,
+       "end": 27.07,
+       "text": "children’s explorations of physical properties can happen spontaneously throughout the day."
+      },
+      {
+       "start": 27.56,
+       "end": 33.54,
+       "text": "For instance, when children wash their hands, they may notice how water moves fluidly across their fingers"
+      },
+      {
+       "start": 33.7,
+       "end": 35.58,
+       "text": "and easily goes down the sink drain."
+      },
+      {
+       "start": 36.58,
+       "end": 39.39,
+       "text": "They may notice how wooden blocks feel hard and smooth"
+      },
+      {
+       "start": 39.58,
+       "end": 41.44,
+       "text": "while foam blocks might feel squishy."
+      },
+      {
+       "start": 42.08,
+       "end": 45.66,
+       "text": "At meal times they might notice what happens if they mix all their food together,"
+      },
+      {
+       "start": 45.98,
+       "end": 48.32,
+       "text": "or if they add solid food to milk or water"
+      },
+      {
+       "start": 48.96,
+       "end": 53.79,
+       "text": "while teachers might not encourage this, we know this happens all the time during meals with young children!"
+      },
+      {
+       "start": 54.21,
+       "end": 57.86,
+       "text": "While these concepts can be explored in an early childhood classroom,"
+      },
+      {
+       "start": 58.05,
+       "end": 64.07,
+       "text": "these same properties of physical objects can be explored outdoors through observation and documentation."
+      }
+     ],
+     "orig": "media/5qHkv5I7voh_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "61OWcNbsJsw",
+   "title": "Physcial Property Concepts",
+   "lmsId": "Slide3",
+   "text": [
+    "Physical Property Concepts",
+    "States of Matter",
+    "Textures",
+    "Colors & Visual \n\nAppearances",
+    "Combining Materials",
+    "Changes in \rPhysical Properties",
+    "Chemical Changes",
+    "Click on each rectangle to learn more!",
+    "%_player.concComplete%",
+    "%_player.concVisited%"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "CHEMICAL CHANGES",
+      "Chemical changes can alter the physical properties of an object or material.",
+      "This chemical change can be observed and described by young children in different cooking activities that may occur within an early childhood classroom."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "COMBINING MATERIALS",
+      "Temporary\n\nChange",
+      "When different materials are combined, different changes can occur depending on the specific materials.",
+      "Permanent\n\nChange"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Combining Materials",
+      "Did the physical properties of the sand change?",
+      "CHANGES IN \rPHYSICAL PROPERTIES"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "COLOR &\n\nVISUAL PROPERTIES",
+      "Observe",
+      "Classify",
+      "Compare",
+      "Transparency",
+      "Opacity",
+      "While moleculary these are complex ideas, these are easily observable properties that children can see in an early childhood classroom.",
+      "Children can observe whether an object has a shiny surface or a dull surface and can explore how light reacts to different objects’ surfaces."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "TEXTURES",
+      "Focus on observable factors of objects, specifically through sight and feel and supporting children’s classification of these objects based on specific properties.",
+      "Smooth",
+      "Rough",
+      "Soft",
+      "Hard",
+      "Fluffy",
+      "Prickly",
+      "Slimy",
+      "Gritty",
+      "Squishy"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "STATES OF MATTER",
+      "Solid",
+      "Liquid",
+      "Gaseous",
+      "These states relate to how particles within the objects are connected to each other.",
+      "Supporting children’s understanding of the properties of different states can help them understanding the differences between solids and liquids.",
+      "Gases are less concrete as an observable state for young children",
+      "But can be observed with teacher supervision.",
+      "Beyond the basic states of matter, different aspects of density and feel can support children’s understanding of different states.",
+      "Is playdough a solid or a liquid?",
+      "Drawing attention to specific observable properties and physical feel can support children’s understanding of these different states of matter."
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/6AMq2aFM4sn_P_0_0_2000_1507.webp",
+     "srcset": "hd/6AMq2aFM4sn_P_0_0_2000_1507.webp 1x, hd/6AMq2aFM4sn_P_0_0_2000_1507@2x.webp 2x",
+     "width": 1024,
+     "height": 771,
+     "kind": "photo",
+     "orig": "media/6AMq2aFM4sn_P_0_0_2000_1507.png",
+     "alt": "Illustrated hedgehog in a knit hat."
+    },
+    {
+     "src": "hd/5ibvuwtaqXR_P_0_31_1396_2016.webp",
+     "srcset": "hd/5ibvuwtaqXR_P_0_31_1396_2016.webp 1x, hd/5ibvuwtaqXR_P_0_31_1396_2016@2x.webp 2x",
+     "width": 1024,
+     "height": 1479,
+     "kind": "photo",
+     "orig": "media/5ibvuwtaqXR_P_0_31_1396_2016.jpg",
+     "alt": "A boy smiles beside a plate of play dough food."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5gkeUxF1e8L_44100_128_0.mp3",
+     "duration": 29101,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 4.7,
+       "text": "What exactly are physical properties concepts that we might explore with young children?"
+      },
+      {
+       "start": 5.28,
+       "end": 8.42,
+       "text": "We’ll examine physical properties as states of matter,"
+      },
+      {
+       "start": 8.71,
+       "end": 12.1,
+       "text": "textures, colors and visual appearances,"
+      },
+      {
+       "start": 12.74,
+       "end": 15.58,
+       "text": "as well as what occurs when these objects are combined"
+      },
+      {
+       "start": 15.68,
+       "end": 18.27,
+       "text": "and change through physical or chemical means."
+      },
+      {
+       "start": 19.3,
+       "end": 22.5,
+       "text": "Let’s examine each of these physical properties concepts further"
+      },
+      {
+       "start": 22.62,
+       "end": 28.64,
+       "text": "and explore how young children might experience these concepts in a typical day in an early childhood classroom."
+      }
+     ],
+     "orig": "media/5gkeUxF1e8L_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/5s10gwiurDC_44100_128_0.mp3",
+     "duration": 75181,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 3.71,
+       "text": "While simply mixing materials together, like two paint colors,"
+      },
+      {
+       "start": 3.74,
+       "end": 5.54,
+       "text": "can create a new material,"
+      },
+      {
+       "start": 6.02,
+       "end": 10.87,
+       "text": "chemical changes can alter the physical properties of an object or material."
+      },
+      {
+       "start": 11.23,
+       "end": 14.98,
+       "text": "We’re not suggesting mixing harsh chemicals in an early childhood classroom,"
+      },
+      {
+       "start": 15.39,
+       "end": 20.45,
+       "text": "but let’s think about something that might occur within an early childhood classroom – cooking!"
+      },
+      {
+       "start": 20.7,
+       "end": 25.6,
+       "text": "When heat is added in things that are cooked or baked, the chemical composition changes."
+      },
+      {
+       "start": 26.3,
+       "end": 30.18,
+       "text": "Let’s consider pancakes that might be prepared as a special treat in the classroom."
+      },
+      {
+       "start": 30.57,
+       "end": 34.59,
+       "text": "A teacher guides children as they add pancake ingredients into a bowl,"
+      },
+      {
+       "start": 34.91,
+       "end": 36.22,
+       "text": "mixing pancake batter."
+      },
+      {
+       "start": 36.96,
+       "end": 42.85,
+       "text": "While this mixture of flour and liquids involves combining and mixing ingredients to make a new material,"
+      },
+      {
+       "start": 43.04,
+       "end": 47.81,
+       "text": "the pancake batter, which has different physical properties than the individual ingredients,"
+      },
+      {
+       "start": 48.26,
+       "end": 51.39,
+       "text": "another change occurs when the pancakes are cooked on a skillet."
+      },
+      {
+       "start": 52.29,
+       "end": 55.58,
+       "text": "The heat causes the batter to chemically change its composition,"
+      },
+      {
+       "start": 55.9,
+       "end": 59.01,
+       "text": "changing the wet batter into a fluffy pancake."
+      },
+      {
+       "start": 59.68,
+       "end": 67.14,
+       "text": "Once a pancake is made, we can’t separate it into individual ingredients again as the structure of the pancake has changed from the original batter."
+      },
+      {
+       "start": 67.49,
+       "end": 69.54,
+       "text": "This chemical change can be observed"
+      },
+      {
+       "start": 69.76,
+       "end": 74.91,
+       "text": "and described by young children in different cooking activities that may occur in an early childhood classroom."
+      }
+     ],
+     "orig": "media/5s10gwiurDC_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/69hl6WiLmpW_44100_128_0.mp3",
+     "duration": 74552,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 6.24,
+       "text": "When different materials are combined, different changes can occur depending on the specific materials."
+      },
+      {
+       "start": 6.75,
+       "end": 8.29,
+       "text": "Let’s think about the sand again."
+      },
+      {
+       "start": 9.06,
+       "end": 13.57,
+       "text": "While water added to dry sand changes the feel and look of the sand,"
+      },
+      {
+       "start": 14.11,
+       "end": 18.02,
+       "text": "is the wet sand now permanently wet? Of course not!"
+      },
+      {
+       "start": 18.3,
+       "end": 20.9,
+       "text": "We know that if left as it is, uncovered,"
+      },
+      {
+       "start": 21.22,
+       "end": 27.23,
+       "text": "wet sand in a sensory table will eventually dry and now feel and look like dry sand again."
+      },
+      {
+       "start": 27.87,
+       "end": 30.27,
+       "text": "The water and sand have mixed together,"
+      },
+      {
+       "start": 30.4,
+       "end": 33.73,
+       "text": "but not bonded together in order to create a new material."
+      },
+      {
+       "start": 34.3,
+       "end": 40.03,
+       "text": "We know that this is only a temporary change and the water will evaporate leaving just the dry sand."
+      },
+      {
+       "start": 40.38,
+       "end": 47.66,
+       "text": "Now let’s think about another common material in an early childhood classroom that often gets mixed together: paint."
+      },
+      {
+       "start": 47.83,
+       "end": 50.24,
+       "text": "When two colors of paint are mixed together,"
+      },
+      {
+       "start": 50.4,
+       "end": 55.26,
+       "text": "will they, like sand and water, eventually separate into the two original colors?"
+      },
+      {
+       "start": 55.74,
+       "end": 57.47,
+       "text": "Again, of course not!"
+      },
+      {
+       "start": 57.82,
+       "end": 63.27,
+       "text": "The paint colors have mixed together, forming a new material in a new paint color."
+      },
+      {
+       "start": 63.62,
+       "end": 65.98,
+       "text": "We can add different colors together"
+      },
+      {
+       "start": 66.05,
+       "end": 68.19,
+       "text": "to achieve a new color we might want,"
+      },
+      {
+       "start": 68.42,
+       "end": 73.92,
+       "text": "but the color pigments have now mixed together and cannot be separated like water and sand."
+      }
+     ],
+     "orig": "media/69hl6WiLmpW_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/6ixABGZvwq9_44100_128_0.mp3",
+     "duration": 45091,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 3.69,
+       "text": "In addition to observing and describing physical properties of objects,"
+      },
+      {
+       "start": 3.76,
+       "end": 6.89,
+       "text": "these physical properties can change through different ways."
+      },
+      {
+       "start": 7.04,
+       "end": 12.9,
+       "text": "This could be a physical change, such as ice melting into water or water being boiled into vapor,"
+      },
+      {
+       "start": 13.22,
+       "end": 16.93,
+       "text": "but also changes that occur through combining materials in different ways."
+      },
+      {
+       "start": 17.44,
+       "end": 20,
+       "text": "Think about the scenario at the beginning of this module."
+      },
+      {
+       "start": 20.38,
+       "end": 25.42,
+       "text": "When the child added water to the sand, did the physical properties of the sand change?"
+      },
+      {
+       "start": 25.82,
+       "end": 28.16,
+       "text": "Think about the texture, the feel,"
+      },
+      {
+       "start": 28.42,
+       "end": 31.3,
+       "text": "the look of wet sand that is different than dry sand."
+      },
+      {
+       "start": 32.03,
+       "end": 35.17,
+       "text": "Each of these types of sand appear and feel different,"
+      },
+      {
+       "start": 35.49,
+       "end": 36.93,
+       "text": "yet they are still sand."
+      },
+      {
+       "start": 37.57,
+       "end": 40.38,
+       "text": "These changes that occur within physical properties"
+      },
+      {
+       "start": 40.61,
+       "end": 44.93,
+       "text": "can be temporary or permanent depending on the type of change that occurs."
+      }
+     ],
+     "orig": "media/6ixABGZvwq9_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/63sxBHzUDOz_44100_128_0.mp3",
+     "duration": 85762,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 4.16,
+       "text": "In addition to feeling objects, observing objects only through sight"
+      },
+      {
+       "start": 4.26,
+       "end": 6.94,
+       "text": "allows children to observe, classify,"
+      },
+      {
+       "start": 6.98,
+       "end": 9.34,
+       "text": "and compare the visual properties of objects,"
+      },
+      {
+       "start": 9.79,
+       "end": 14.3,
+       "text": "These visual properties are a physical property concept in early science."
+      },
+      {
+       "start": 14.85,
+       "end": 18.78,
+       "text": "When we think about visual properties that young children might describe objects as,"
+      },
+      {
+       "start": 19.17,
+       "end": 22.98,
+       "text": "color is typically how children might describe and compare objects."
+      },
+      {
+       "start": 23.62,
+       "end": 26.05,
+       "text": "Color most certainly is a visual property,"
+      },
+      {
+       "start": 26.21,
+       "end": 29.7,
+       "text": "but there are additional visual properties that objects can have."
+      },
+      {
+       "start": 30.27,
+       "end": 33.09,
+       "text": "The transparency or opacity of an object"
+      },
+      {
+       "start": 33.22,
+       "end": 35.2,
+       "text": "is a visually observable property,"
+      },
+      {
+       "start": 35.49,
+       "end": 40.74,
+       "text": "where light can travel through or be blocked by objects based on their physical properties."
+      },
+      {
+       "start": 41.63,
+       "end": 43.26,
+       "text": "In an early childhood classroom,"
+      },
+      {
+       "start": 43.52,
+       "end": 47.39,
+       "text": "teachers can gather objects that have differing opacity and transparency"
+      },
+      {
+       "start": 47.42,
+       "end": 52.48,
+       "text": "and use flashlights or lamps to observe how light travels through (transparent),"
+      },
+      {
+       "start": 52.8,
+       "end": 56.03,
+       "text": "or is blocked (opaque), by different objects."
+      },
+      {
+       "start": 57.02,
+       "end": 60.1,
+       "text": "While at the molecular level, these are complex ideas,"
+      },
+      {
+       "start": 60.12,
+       "end": 65.08,
+       "text": "these are easily observable properties that children can see in an early childhood classroom."
+      },
+      {
+       "start": 65.86,
+       "end": 71.18,
+       "text": "In addition, an object’s ability to reflect light can be observed easily by young children."
+      },
+      {
+       "start": 71.49,
+       "end": 73.98,
+       "text": "Again, like transparency and opacity,"
+      },
+      {
+       "start": 74.05,
+       "end": 76.42,
+       "text": "these are complex ideas at a molecular level,"
+      },
+      {
+       "start": 76.74,
+       "end": 80.61,
+       "text": "however children can observe whether an object has a shiny surface"
+      },
+      {
+       "start": 80.83,
+       "end": 85.53,
+       "text": "or a dull surface and can explore how light reacts to different objects' surfaces."
+      }
+     ],
+     "orig": "media/63sxBHzUDOz_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/5ZwyNuWBmGe_44100_128_0.mp3",
+     "duration": 54262,
+     "captions": [
+      {
+       "start": 0.32,
+       "end": 6.34,
+       "text": "Beyond specific states of matter, physical properties concepts within an early childhood classroomcan focus on observable"
+      },
+      {
+       "start": 6.37,
+       "end": 15.98,
+       "text": "factors of objects, specifically through sight and feel and supporting children’s classification of these objects based on specific properties."
+      },
+      {
+       "start": 16.3,
+       "end": 23.94,
+       "text": "Textures of different objects provide children with opportunities to use their sense of touch to classify the physical properties of objects."
+      },
+      {
+       "start": 24.01,
+       "end": 26.98,
+       "text": "These textures can include objects that are smooth,"
+      },
+      {
+       "start": 27.17,
+       "end": 33.2,
+       "text": "rough, soft, hard, fluffy, prickly, slimy, gritty, or squishy."
+      },
+      {
+       "start": 33.57,
+       "end": 36.51,
+       "text": "There are so many words that can describe different textures!"
+      },
+      {
+       "start": 37.02,
+       "end": 40.13,
+       "text": "Each of these correspond to a physical property of an object,"
+      },
+      {
+       "start": 40.32,
+       "end": 44.13,
+       "text": "with some objects exhibiting multiple properties relating to textures."
+      },
+      {
+       "start": 44.8,
+       "end": 46.43,
+       "text": "In an early childhood classroom,"
+      },
+      {
+       "start": 46.56,
+       "end": 50.14,
+       "text": "teachers can ask children how something might feel before they touch it"
+      },
+      {
+       "start": 50.69,
+       "end": 53.73,
+       "text": "to support children’s understanding of different texture words."
+      }
+     ],
+     "orig": "media/5ZwyNuWBmGe_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/5at1bbdSpBx_44100_128_0.mp3",
+     "duration": 78811,
+     "captions": [
+      {
+       "start": 0.32,
+       "end": 4.61,
+       "text": "Physical properties involve many variables to observe and describe objects,"
+      },
+      {
+       "start": 4.77,
+       "end": 8.03,
+       "text": "but a basic variable is an objects state of matter."
+      },
+      {
+       "start": 8.99,
+       "end": 16.21,
+       "text": "The states of matter that can be explored in an early childhood classroom include solid, liquid, and gaseous forms."
+      },
+      {
+       "start": 16.64,
+       "end": 21.15,
+       "text": "These states relate to how particles within the objects are connected to each other."
+      },
+      {
+       "start": 21.76,
+       "end": 26.43,
+       "text": "When you think of science materials, or any materials really, in an early childhood classroom,"
+      },
+      {
+       "start": 26.69,
+       "end": 28.8,
+       "text": "you’ll likely think of solid materials,"
+      },
+      {
+       "start": 29.38,
+       "end": 33.79,
+       "text": "however supporting children’s understanding of the properties of different states"
+      },
+      {
+       "start": 34.02,
+       "end": 37.09,
+       "text": "can help them understand the differences between solids and liquids."
+      },
+      {
+       "start": 37.66,
+       "end": 40.74,
+       "text": "Gases, while filling an early childhood classroom,"
+      },
+      {
+       "start": 40.8,
+       "end": 43.71,
+       "text": "are less concrete as an observable state for young children"
+      },
+      {
+       "start": 44.29,
+       "end": 50.08,
+       "text": "but can be observed during teacher-supervised activities such as observing water vapor from heated water."
+      },
+      {
+       "start": 50.98,
+       "end": 59.02,
+       "text": "Beyond the basic states of matter, different aspects of density and feel can support children’s understanding of different states."
+      },
+      {
+       "start": 59.46,
+       "end": 60.61,
+       "text": "Think about playdough."
+      },
+      {
+       "start": 61.18,
+       "end": 63.42,
+       "text": "Is playdough a solid or liquid?"
+      },
+      {
+       "start": 64.06,
+       "end": 67.97,
+       "text": "It’s a specific type of solid, where particles can flow fluidly,"
+      },
+      {
+       "start": 68.22,
+       "end": 70.69,
+       "text": "creating the squishing and forming properties."
+      },
+      {
+       "start": 71.33,
+       "end": 75.49,
+       "text": "Drawing attention to specific observable properties and physical feel"
+      },
+      {
+       "start": 75.61,
+       "end": 78.76,
+       "text": "can support children’s understanding of these different states of matter."
+      }
+     ],
+     "orig": "media/5at1bbdSpBx_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6AvEVsmTKXG",
+   "title": "Check for Understanding #1",
+   "lmsId": "Slide1",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Which type of physical property describes how an object blocks light from shining through it:",
+    "A. Gravity",
+    "B. Opacity",
+    "C. Centripetal force",
+    "D. Buoyancy"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct! Opacity is the amount that an object blocks light from shining through it."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6atL7ZwgIJN_44100_128_0.mp3",
+     "duration": 20351,
+     "captions": [
+      {
+       "start": 0.42,
+       "end": 4.96,
+       "text": "Before we examine teaching physical properties concepts in early childhood classrooms,"
+      },
+      {
+       "start": 5.63,
+       "end": 8.67,
+       "text": "let’s stop here and check for understanding before we move on."
+      },
+      {
+       "start": 9.6,
+       "end": 14.5,
+       "text": "There is one multiple choice question and two true/false questions that make up this check."
+      },
+      {
+       "start": 14.88,
+       "end": 18.59,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      },
+      {
+       "start": 18.83,
+       "end": 20.31,
+       "text": "Select all that apply."
+      }
+     ],
+     "orig": "media/6atL7ZwgIJN_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6YIw6Cgopdy"
+  },
+  {
+   "id": "5pQDNkRtx4A",
+   "title": "Check for Understanding #2",
+   "lmsId": "Slide2",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "True",
+    "False",
+    "True or False?\n\nMixing sand and water results in a permanent change to their physical properties."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6YU9Vc0WBQx"
+  },
+  {
+   "id": "64pSQGcj09R",
+   "title": "Check for Understanding #3",
+   "lmsId": "Slide3",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "States of matter that can be explored within an early childhood classroom include solids, liquids, and gases.",
+    "True",
+    "False",
+    "True or False?"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that answer is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that answer is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6XkpruzkHbB"
+  },
+  {
+   "id": "5nJHcLwrNds",
+   "title": "Physical Properties in Early Childhood Classroom Areas",
+   "lmsId": "Slide1",
+   "text": [
+    "Physical Properties in \rEarly Childhood Classroom Areas",
+    "SENSORY TABLES",
+    "BLOCK AREA",
+    "ART AREA",
+    "DISCOVERY AREA",
+    "%_player.areasVis%",
+    "%_player.areasComp%",
+    "Click on each rectangle \n\nto learn more!"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Consider how tools like magnifying glasses, flashlights, or cameras can be used to focus children’s attention on physical properties of different objects.",
+      "Think intentionally about how found nature objects might be used and made available for children to explore physical properties concepts.",
+      "Please choose another area"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Different artistic materials can prompt children’s thought processes about physical properties, not only in mixing materials, but also reflective properties and textures that art materials have.",
+      "Please choose another area"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Please choose another area"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Sand, dirt, water, and other sensory materials can be the basis of children’s description of how these materials feel and what they’re able to do with the material based on the physical properties",
+      "Please choose another area"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/6oq023cY4qI_P_0_0_1674_1152.webp",
+     "srcset": "hd/6oq023cY4qI_P_0_0_1674_1152.webp 1x, hd/6oq023cY4qI_P_0_0_1674_1152@2x.webp 2x",
+     "width": 1024,
+     "height": 704,
+     "kind": "graphic",
+     "orig": "media/6oq023cY4qI_P_0_0_1674_1152.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6JW2aVvggAj_44100_128_0.mp3",
+     "duration": 11571,
+     "captions": [],
+     "orig": "media/6JW2aVvggAj_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/6B7QadaDsQb_44100_128_0.mp3",
+     "duration": 34192,
+     "captions": [],
+     "orig": "media/6B7QadaDsQb_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/66KUwsHNWb9_44100_128_0.mp3",
+     "duration": 53422,
+     "captions": [],
+     "orig": "media/66KUwsHNWb9_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/60OlWLRXAVR_44100_128_0.mp3",
+     "duration": 52041,
+     "captions": [],
+     "orig": "media/60OlWLRXAVR_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/5x9y5dlDK5M_44100_128_0.mp3",
+     "duration": 34321,
+     "captions": [],
+     "orig": "media/5x9y5dlDK5M_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5ZRweluAvKF",
+   "title": "Physical Properties: Vocabulary Activity",
+   "lmsId": "Slide2",
+   "text": [
+    "Using targeted, intentional vocabulary supports children’s understanding of the underlying science concepts of objects’ or materials’ physical properties.",
+    "Knowing not only specific vocabulary, but the connection to these concepts is necessary in engaging children in these conversations",
+    "Drag the vocabulary words to the correct science concept",
+    "Reflection",
+    "Transparency",
+    "Texture",
+    "Density",
+    "Fuzzy",
+    "Shiny",
+    "Cloudy",
+    "Squishy",
+    "Dull",
+    "Heavy",
+    "Translucent",
+    "Smooth"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/6ccV116YnGH_X_P_111_0_1322_1513.webp",
+     "srcset": "hd/6ccV116YnGH_X_P_111_0_1322_1513.webp 1x, hd/6ccV116YnGH_X_P_111_0_1322_1513@2x.webp 2x",
+     "width": 1024,
+     "height": 1171,
+     "kind": "photo",
+     "orig": "media/6ccV116YnGH_X_P_111_0_1322_1513.jpg",
+     "alt": "A teacher and toddlers play with stacking toys at a table."
+    },
+    {
+     "src": "hd/6QTrPUIrJCv_P_221_0_1193_1365.webp",
+     "srcset": "hd/6QTrPUIrJCv_P_221_0_1193_1365.webp 1x, hd/6QTrPUIrJCv_P_221_0_1193_1365@2x.webp 2x",
+     "width": 1024,
+     "height": 1171,
+     "kind": "photo",
+     "orig": "media/6QTrPUIrJCv_P_221_0_1193_1365.jpg",
+     "alt": "A teacher and a boy draw on paper on the floor."
+    },
+    {
+     "src": "hd/6qEEE997Jsp_P_384_0_1183_1354.webp",
+     "srcset": "hd/6qEEE997Jsp_P_384_0_1183_1354.webp 1x, hd/6qEEE997Jsp_P_384_0_1183_1354@2x.webp 2x",
+     "width": 1024,
+     "height": 1172,
+     "kind": "photo",
+     "orig": "media/6qEEE997Jsp_P_384_0_1183_1354.jpg",
+     "alt": "A laughing girl raises her arms over a pile of blocks."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6F5D9m6RR4d_44100_128_0.mp3",
+     "duration": 36681,
+     "captions": [
+      {
+       "start": 0.74,
+       "end": 7.94,
+       "text": "Conversations during observations with children are the basis for supporting children’s development of concepts about physical properties."
+      },
+      {
+       "start": 8.51,
+       "end": 14.21,
+       "text": "Using targeted, intentional vocabulary supports children’s understanding of the underlying science concepts"
+      },
+      {
+       "start": 14.27,
+       "end": 16.99,
+       "text": "of objects’ or materials’ physical properties."
+      },
+      {
+       "start": 17.63,
+       "end": 20.03,
+       "text": "Knowing not only specific vocabulary,"
+      },
+      {
+       "start": 20.22,
+       "end": 25.47,
+       "text": "but the connection to these concepts is necessary in engaging children in these conversations."
+      },
+      {
+       "start": 26.05,
+       "end": 31.07,
+       "text": "Let’s play a matching game with vocabulary associated with concepts of physical properties."
+      },
+      {
+       "start": 31.57,
+       "end": 36.36,
+       "text": "Match the descriptive words with the science concept that you think is connected to the word."
+      }
+     ],
+     "orig": "media/6F5D9m6RR4d_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "5a27BB7PEAK"
+  },
+  {
+   "id": "67Ro637ttHY",
+   "title": "Exploring Physical Properties Outdoors",
+   "lmsId": "Slide3",
+   "text": [
+    "Just like there are endless options in exploring physical properties within an early childhood classroom, extensions and explorations in outdoor spaces can easily focus on physical properties concepts."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6VJ2zLnYdBR_P_0_0_1433_1973.webp",
+     "srcset": "hd/6VJ2zLnYdBR_P_0_0_1433_1973.webp 1x, hd/6VJ2zLnYdBR_P_0_0_1433_1973@2x.webp 2x",
+     "width": 1024,
+     "height": 1409,
+     "kind": "photo",
+     "orig": "media/6VJ2zLnYdBR_P_0_0_1433_1973.png",
+     "alt": "Illustrated green tree."
+    },
+    {
+     "src": "hd/5rxSStEoyxs_P_0_0_1224_2008.webp",
+     "srcset": "hd/5rxSStEoyxs_P_0_0_1224_2008.webp 1x, hd/5rxSStEoyxs_P_0_0_1224_2008@2x.webp 2x",
+     "width": 1024,
+     "height": 1680,
+     "kind": "photo",
+     "orig": "media/5rxSStEoyxs_P_0_0_1224_2008.png",
+     "alt": "Illustrated tree with a slanted trunk."
+    },
+    {
+     "src": "hd/6mRhGssEfEV_P_283_0_1231_1364.webp",
+     "srcset": "hd/6mRhGssEfEV_P_283_0_1231_1364.webp 1x, hd/6mRhGssEfEV_P_283_0_1231_1364@2x.webp 2x",
+     "width": 1024,
+     "height": 1135,
+     "kind": "photo",
+     "orig": "media/6mRhGssEfEV_P_283_0_1231_1364.jpg",
+     "alt": "A child in a yellow raincoat and boots stands in a puddle."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/657CrhdHFFv_44100_128_0.mp3",
+     "duration": 61881,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 6.37,
+       "text": "Just as all materials and objects in an early childhood classroom can be discussed in terms of their physical properties,"
+      },
+      {
+       "start": 6.66,
+       "end": 10.78,
+       "text": "outdoor explorations can also involve aspects of physical properties,"
+      },
+      {
+       "start": 11.17,
+       "end": 13.66,
+       "text": "from feeling different types of natural objects,"
+      },
+      {
+       "start": 14.05,
+       "end": 17.18,
+       "text": "to observing different textures on houses and buildings,"
+      },
+      {
+       "start": 17.44,
+       "end": 20.67,
+       "text": "to how different ground surfaces allow children to move around."
+      },
+      {
+       "start": 21.22,
+       "end": 26.43,
+       "text": "These physical properties concepts can be further extended into classroom activities ,and vice versa."
+      },
+      {
+       "start": 26.61,
+       "end": 29.44,
+       "text": "To examine the reflective properties of objects,"
+      },
+      {
+       "start": 29.47,
+       "end": 31.78,
+       "text": "go for a neighborhood walk on a sunny day"
+      },
+      {
+       "start": 31.87,
+       "end": 36.49,
+       "text": "and observe how different objects reflect sunlight compared to objects that do not."
+      },
+      {
+       "start": 36.99,
+       "end": 39.07,
+       "text": "When observing different textures outdoors,"
+      },
+      {
+       "start": 39.3,
+       "end": 43.49,
+       "text": "invite children to guess how different textures on trees and plants might feel."
+      },
+      {
+       "start": 44.35,
+       "end": 49.28,
+       "text": "Ask children to hypothesize how dirt or grass might feel or look after a rainfall."
+      },
+      {
+       "start": 50.14,
+       "end": 55.1,
+       "text": "Just like there are endless options in exploring physical properties in an early childhood classroom,"
+      },
+      {
+       "start": 55.42,
+       "end": 61.68,
+       "text": "extensions and explorations in outdoor spaces can easily focus on physical properties concepts."
+      }
+     ],
+     "orig": "media/657CrhdHFFv_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "61RVynZIlOk",
+   "title": "Check for Understanding #4",
+   "lmsId": "Slide1",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Which of the following words describes texture properties of an object?",
+    "A. Shiny",
+    "B. Translucent",
+    "C. Hard",
+    "D. Rough"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Select another answer."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Select another answer."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5t4WW6rTCkg_44100_128_0.mp3",
+     "duration": 11262,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 2.98,
+       "text": "Let’s pause here for our second Check for Understanding."
+      },
+      {
+       "start": 3.49,
+       "end": 6.59,
+       "text": "There are 2 multiple choice questions about physical properties."
+      },
+      {
+       "start": 6.88,
+       "end": 10.66,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      }
+     ],
+     "orig": "media/5t4WW6rTCkg_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "60vLsJp7gYS"
+  },
+  {
+   "id": "5wtwZKQKaAy",
+   "title": "Check for Understanding #5",
+   "lmsId": "Slide2",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "What area in a typical early childhood classroom allows children to mix materials, feel textures, and explore a wide array of physical properties concepts?",
+    "A. Library Area",
+    "B. Art Area",
+    "C. Manipulatives Area",
+    "D. Puzzles and Games"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is not correct, please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is not correct, please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct!"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6fE1rRIcgvB"
+  },
+  {
+   "id": "618iuI8fWKh",
+   "title": "Let's Revisit the Classroom Example",
+   "lmsId": "Slide1",
+   "text": [
+    "How might you use one of these experiences to develop and early science activity focused on force and motion?\n\nHow might you extend this scenario to incorporate specific force and motion concepts and implement them to intentionally draw children’s attention to these force and motion concepts?\n\nWhat other activities might you plan to extend and connect the concepts of force and motion over several days?",
+    "Let’s Revisit the Classroom…",
+    "How might you use one of these experiences to develop an early science activity focused on the physical properties of water and sand that the children have discovered?",
+    "How would you extend this scenario to incorporate intentional physical properties vocabulary and concepts?",
+    "What other activities might you plan to extend and connect these physical properties concepts over several days?",
+    "%_player.Sec6RevText%",
+    "This is just like at the beach!",
+    "Now it’s really\rlike the beach because it’s wet!",
+    "It feels different now!"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL.webp",
+     "srcset": "hd/6ZaHtc1j7OL.webp 1x, hd/6ZaHtc1j7OL@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/5aeYpeXEgKR.webp",
+     "srcset": "hd/5aeYpeXEgKR.webp 1x, hd/5aeYpeXEgKR@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6eJDQuoZipa_44100_128_0.mp3",
+     "duration": 9142,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 4.1,
+       "text": "Now that we’ve examined these early science concepts of physical properties,"
+      },
+      {
+       "start": 4.16,
+       "end": 9.02,
+       "text": "let’s revisit the classroom scenario from the beginning of the module. That scenario was:"
+      }
+     ],
+     "orig": "media/6eJDQuoZipa_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/5uG26lPTiIg_44100_128_0.mp3",
+     "duration": 45242,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 2.59,
+       "text": "In an early childhood classroom during choice time,"
+      },
+      {
+       "start": 3.04,
+       "end": 5.09,
+       "text": "children are playing at sensory tables"
+      },
+      {
+       "start": 5.5,
+       "end": 8.16,
+       "text": "one filled with sand and the other filled with water."
+      },
+      {
+       "start": 8.58,
+       "end": 12.99,
+       "text": "Children in the sand table are use shovels to scoop sand and fill up buckets."
+      },
+      {
+       "start": 13.31,
+       "end": 16.86,
+       "text": "At the water table, children are playing with toy boats and measuring cups."
+      },
+      {
+       "start": 17.18,
+       "end": 20.19,
+       "text": "One child feels the sand with her hands and says,"
+      },
+      {
+       "start": 20.22,
+       "end": 21.92,
+       "text": "“This is just like at the beach!”"
+      },
+      {
+       "start": 22.5,
+       "end": 26.66,
+       "text": "She then fills up a measuring cup full of water and pours it onto the sand saying,"
+      },
+      {
+       "start": 26.94,
+       "end": 29.15,
+       "text": "“Now it’s really like the beach because it’s wet!”"
+      },
+      {
+       "start": 29.44,
+       "end": 33.57,
+       "text": "Other children protest, saying that the sand is now ruined because it has water,"
+      },
+      {
+       "start": 33.92,
+       "end": 37.09,
+       "text": "but then they touch the sand and say, “It feels different now!”"
+      },
+      {
+       "start": 37.76,
+       "end": 40.48,
+       "text": "Children then notice that the sand sticks together"
+      },
+      {
+       "start": 40.54,
+       "end": 45.06,
+       "text": "and they can build taller mounds. Excitedly they tell a teacher what they’ve discovered."
+      }
+     ],
+     "orig": "media/5uG26lPTiIg_44100_128_0.mp3"
+    },
+    {
+     "src": "hd/6XM7az2OzjL_44100_128_0.mp3",
+     "duration": 29021,
+     "captions": [
+      {
+       "start": 0.45,
+       "end": 6.46,
+       "text": "How might you use one of these experiences to develop an early science activity focused on the physical properties of water and"
+      },
+      {
+       "start": 6.5,
+       "end": 8.67,
+       "text": "sand that the children have discovered?"
+      },
+      {
+       "start": 9.15,
+       "end": 16.16,
+       "text": "How would you extend this scenario to incorporate intentional physical properties vocabulary and concepts?"
+      },
+      {
+       "start": 16.45,
+       "end": 22.43,
+       "text": "What other activities might you plan to extend and connect these physical properties concepts over several days?"
+      },
+      {
+       "start": 23.38,
+       "end": 26.02,
+       "text": "Write down some of your ideas in the box below:"
+      },
+      {
+       "start": 26.13,
+       "end": 29,
+       "text": "When you are finished click submit to continue."
+      }
+     ],
+     "orig": "media/6XM7az2OzjL_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:Sec6RevText.1",
+     "label": "How might you use one of these experiences to develop and early science activity focused on force and motion?",
+     "anchor": "How might you use one of these experiences to develop and early science activity focused on force and motion?",
+     "starter": "How might you use one of these experiences to develop and early science activity focused on force and motion? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec6RevText.2",
+     "label": "How might you extend this scenario to incorporate specific force and motion concepts and implement them to intentionally draw children’s attention to these force and motion concepts?",
+     "anchor": "How might you extend this scenario to incorporate specific force and motion concepts and implement them to intentionally draw children’s attention to these force and motion concepts?",
+     "starter": "How might you extend this scenario to incorporate specific force and motion concepts and implement them to intentionally draw children’s attention to these force and motion concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec6RevText.3",
+     "label": "What other activities might you plan to extend and connect the concepts of force and motion over several days?",
+     "anchor": "What other activities might you plan to extend and connect the concepts of force and motion over several days?",
+     "starter": "What other activities might you plan to extend and connect the concepts of force and motion over several days? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec6RevText.4",
+     "label": "How might you use one of these experiences to develop an early science activity focused on the physical properties of water and sand that the children have discovered?",
+     "anchor": "How might you use one of these experiences to develop an early science activity focused on the physical properties of water and sand that the children have discovered?",
+     "starter": "How might you use one of these experiences to develop an early science activity focused on the physical properties of water and sand that the children have discovered? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec6RevText.5",
+     "label": "How would you extend this scenario to incorporate intentional physical properties vocabulary and concepts?",
+     "anchor": "How would you extend this scenario to incorporate intentional physical properties vocabulary and concepts?",
+     "starter": "How would you extend this scenario to incorporate intentional physical properties vocabulary and concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec6RevText.6",
+     "label": "What other activities might you plan to extend and connect these physical properties concepts over several days?",
+     "anchor": "What other activities might you plan to extend and connect these physical properties concepts over several days?",
+     "starter": "What other activities might you plan to extend and connect these physical properties concepts over several days? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6jMCicbRpE4",
+   "title": "Scenario 1 – Feely Box",
+   "lmsId": "Slide2",
+   "text": [
+    "How would you implement this activity to support children’s understanding of different textures and associated vocabulary?",
+    "What might you do to support children’s comparisons of different textures?",
+    "What might you do to extend this activity and further explore texture?",
+    "FEELY BOX",
+    "To focus children’s understanding of different vocabulary words associated with texture, the teacher gathers several objects with distinctly different textures to use for this activity.",
+    "How would you implement this activity to support children’s understanding of different textures and associated vocabulary?\n\nWhat might you do to support children’s comparisons of different textures?\n\nWhat might you do to extend this activity and further explore texture?",
+    "%_player.Sec6FeelyText%"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL.webp",
+     "srcset": "hd/6ZaHtc1j7OL.webp 1x, hd/6ZaHtc1j7OL@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/5aeYpeXEgKR.webp",
+     "srcset": "hd/5aeYpeXEgKR.webp 1x, hd/5aeYpeXEgKR@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6NnEjDs3VX1_44100_128_0.mp3",
+     "duration": 60402,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 2.66,
+       "text": "Now let’s take a look at some other scenarios."
+      },
+      {
+       "start": 3.36,
+       "end": 7.81,
+       "text": "To focus children’s understanding of different vocabulary words associated with textures,"
+      },
+      {
+       "start": 7.9,
+       "end": 10.34,
+       "text": "an early childhood teacher makes a feely box,"
+      },
+      {
+       "start": 10.72,
+       "end": 13.89,
+       "text": "where items can be placed inside without children seeing them,"
+      },
+      {
+       "start": 14.11,
+       "end": 16.51,
+       "text": "but can put their hand in to feel the object."
+      },
+      {
+       "start": 17.57,
+       "end": 21.5,
+       "text": "Children have previously used feely boxes to guess what might be inside,"
+      },
+      {
+       "start": 21.63,
+       "end": 27.01,
+       "text": "but the teacher has not yet drawn specific attention to how the physical properties of these objects might be described"
+      },
+      {
+       "start": 27.03,
+       "end": 28.93,
+       "text": "in connection with these guessing activities."
+      },
+      {
+       "start": 29.54,
+       "end": 33.69,
+       "text": "To focus children’s understanding of different vocabulary words associated with texture,"
+      },
+      {
+       "start": 33.73,
+       "end": 38.4,
+       "text": "the teacher gathers several objects with distinctly different textures to use for this activity."
+      },
+      {
+       "start": 39.1,
+       "end": 46.15,
+       "text": "How would you implement this activity to support children’s understanding of different textures and associated vocabulary?"
+      },
+      {
+       "start": 46.5,
+       "end": 50.56,
+       "text": "What might you do to support children’s comparisons of different textures?"
+      },
+      {
+       "start": 51.14,
+       "end": 55.2,
+       "text": "What might you do to extend this activity and further explore texture?"
+      },
+      {
+       "start": 55.71,
+       "end": 60.02,
+       "text": "Write down some of your ideas in the box below. Click submit to continue."
+      }
+     ],
+     "orig": "media/6NnEjDs3VX1_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:Sec6FeelyText.1",
+     "label": "How would you implement this activity to support children’s understanding of different textures and associated vocabulary?",
+     "anchor": "How would you implement this activity to support children’s understanding of different textures and associated vocabulary?",
+     "starter": "How would you implement this activity to support children’s understanding of different textures and associated vocabulary? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec6FeelyText.2",
+     "label": "What might you do to support children’s comparisons of different textures?",
+     "anchor": "What might you do to support children’s comparisons of different textures?",
+     "starter": "What might you do to support children’s comparisons of different textures? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec6FeelyText.3",
+     "label": "What might you do to extend this activity and further explore texture?",
+     "anchor": "What might you do to extend this activity and further explore texture?",
+     "starter": "What might you do to extend this activity and further explore texture? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5Y5KhXn080S",
+   "title": "Scenario 2 – Making Playdough",
+   "lmsId": "Slide3",
+   "text": [
+    "How might you adapt this activity to support children’s understanding of how physical properties can change when combined?",
+    "What targeted vocabulary words would you use within this activity?",
+    "How might you extend this concept of physical properties to different areas of the classroom or outdoors?",
+    "Children are able to describe in detail how different materials look and feel in sensory tables and wants to draw their attention to how these materials’ physical properties can change when combined.",
+    "How might you adapt this activity to support children’s understanding of how physical properties can change when combined? \n\nWhat targeted vocabulary words would you use within this activity? \n\nHow might you extend this concept of physical properties to different areas of the classroom or outdoors?",
+    "%_player.Sec6PlaydoText%"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5zEIQ4BeSos_P_492_0_1379_1362.webp",
+     "srcset": "hd/5zEIQ4BeSos_P_492_0_1379_1362.webp 1x, hd/5zEIQ4BeSos_P_492_0_1379_1362@2x.webp 2x",
+     "width": 1024,
+     "height": 1010,
+     "kind": "photo",
+     "orig": "media/5zEIQ4BeSos_P_492_0_1379_1362.jpg",
+     "alt": "A smiling girl and a teacher look at something in the girl's hand."
+    },
+    {
+     "src": "hd/5hl23YwG9VL_P_246_0_1194_1192.webp",
+     "srcset": "hd/5hl23YwG9VL_P_246_0_1194_1192.webp 1x, hd/5hl23YwG9VL_P_246_0_1194_1192@2x.webp 2x",
+     "width": 1024,
+     "height": 1021,
+     "kind": "photo",
+     "orig": "media/5hl23YwG9VL_P_246_0_1194_1192.jpg",
+     "alt": "Hands press cookie cutters into white play dough."
+    },
+    {
+     "src": "hd/68s0xlndCfQ_P_366_0_1112_1114.webp",
+     "srcset": "hd/68s0xlndCfQ_P_366_0_1112_1114.webp 1x, hd/68s0xlndCfQ_P_366_0_1112_1114@2x.webp 2x",
+     "width": 1024,
+     "height": 1026,
+     "kind": "photo",
+     "orig": "media/68s0xlndCfQ_P_366_0_1112_1114.jpg",
+     "alt": "Children in aprons sift flour into a bowl."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6JD4a0lATJy_44100_128_0.mp3",
+     "duration": 67762,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 1.66,
+       "text": "Let's look at another scenario."
+      },
+      {
+       "start": 2.59,
+       "end": 5.82,
+       "text": "As part of typical activities in an early childhood classroom,"
+      },
+      {
+       "start": 5.89,
+       "end": 8.74,
+       "text": "young children help their teacher make playdough in the classroom."
+      },
+      {
+       "start": 9.73,
+       "end": 15.39,
+       "text": "This activity of making playdough focuses on children following different steps within the playdough recipe"
+      },
+      {
+       "start": 15.62,
+       "end": 17.25,
+       "text": "and mixing the ingredients together."
+      },
+      {
+       "start": 17.62,
+       "end": 22.98,
+       "text": "Afterward, children play with the playdough making different things as the teacher asks them what they’ve made."
+      },
+      {
+       "start": 23.49,
+       "end": 30.56,
+       "text": "Recently, the teacher has noticed that children are able to describe in detail how different materials look and feel in sensory tables"
+      },
+      {
+       "start": 31.04,
+       "end": 35.94,
+       "text": "and wants to draw their attention to how these materials’ physical properties can change when combined."
+      },
+      {
+       "start": 36.7,
+       "end": 43.84,
+       "text": "She decides to adapt her playdough activity to intentionally focus on how the physical properties of different materials can change."
+      },
+      {
+       "start": 44.1,
+       "end": 49.92,
+       "text": "How might you adapt this activity to support children’s understanding of how physical properties can change when combined?"
+      },
+      {
+       "start": 50.69,
+       "end": 53.95,
+       "text": "What targeted vocabulary words would you use within this activity?"
+      },
+      {
+       "start": 54.82,
+       "end": 60.64,
+       "text": "How might you extend this concept of physical properties to different areas of the classroom or outdoors?"
+      },
+      {
+       "start": 61.47,
+       "end": 63.78,
+       "text": "Write down some of your ideas in the box below."
+      },
+      {
+       "start": 64.22,
+       "end": 67.32,
+       "text": "When you're finished, click the submit button to continue."
+      }
+     ],
+     "orig": "media/6JD4a0lATJy_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:Sec6PlaydoText.1",
+     "label": "How might you adapt this activity to support children’s understanding of how physical properties can change when combined?",
+     "anchor": "How might you adapt this activity to support children’s understanding of how physical properties can change when combined?",
+     "starter": "How might you adapt this activity to support children’s understanding of how physical properties can change when combined? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec6PlaydoText.2",
+     "label": "What targeted vocabulary words would you use within this activity?",
+     "anchor": "What targeted vocabulary words would you use within this activity?",
+     "starter": "What targeted vocabulary words would you use within this activity? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:Sec6PlaydoText.3",
+     "label": "How might you extend this concept of physical properties to different areas of the classroom or outdoors?",
+     "anchor": "How might you extend this concept of physical properties to different areas of the classroom or outdoors?",
+     "starter": "How might you extend this concept of physical properties to different areas of the classroom or outdoors? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6iTDib68goA",
+   "title": "Explore Early Science Matters Lessons",
+   "lmsId": "Slide1",
+   "text": [
+    "Link below opens in new tab.\n\nWhen you are finished, return to this tab and press NEXT to continue.\n\nhttps://earlysciencematters.org/lessons/mixing-paint/",
+    "Review the lesson plan titled “Mixing Paint.” Think about what physical property concepts you might discuss with children if you implemented this lesson.  \n\nWrite a brief comment that shares some of your ideas around different types of physical properties in the lesson."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI.webp",
+     "srcset": "hd/6eiKd7kdvrI.webp 1x, hd/6eiKd7kdvrI@2x.webp 2x",
+     "width": 1024,
+     "height": 869,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI.png",
+     "alt": "Early Science Matters website lesson search page."
+    },
+    {
+     "src": "hd/6Z2b8B9E2Yz.webp",
+     "srcset": "hd/6Z2b8B9E2Yz.webp 1x, hd/6Z2b8B9E2Yz@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6Z2b8B9E2Yz.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6BM9McJZ01k_44100_128_0.mp3",
+     "duration": 49141,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 3.01,
+       "text": "Let’s visit the Early Science Matters website."
+      },
+      {
+       "start": 3.39,
+       "end": 8.29,
+       "text": "In the other courses you may have reviewed several science lessons focusing on different concepts."
+      },
+      {
+       "start": 8.64,
+       "end": 13.44,
+       "text": "Or if you’re taking these courses in order, you will explore lessons in other modules too."
+      },
+      {
+       "start": 14.3,
+       "end": 17.79,
+       "text": "This time, browse through different early science lessons"
+      },
+      {
+       "start": 17.89,
+       "end": 21.47,
+       "text": "and look for a title that you think is focused on physical properties."
+      },
+      {
+       "start": 22.21,
+       "end": 27.26,
+       "text": "Review the lesson and think about how early science processes are supported during this lesson."
+      },
+      {
+       "start": 27.9,
+       "end": 33.41,
+       "text": "Once you’ve explored a few lesson plans, review the lesson plan titled “Mixing Paint.”"
+      },
+      {
+       "start": 34.08,
+       "end": 39.17,
+       "text": "Think about what physical properties concepts you might discuss with children if you implemented this lesson."
+      },
+      {
+       "start": 39.74,
+       "end": 43.36,
+       "text": "At the bottom of the webpage, in the ‘Comment on this Lesson’ box,"
+      },
+      {
+       "start": 43.78,
+       "end": 48.96,
+       "text": "Write a brief comment that shares some of your ideas around different types of physical properties in the lesson."
+      }
+     ],
+     "orig": "media/6BM9McJZ01k_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "67jkbV3GEP9",
+   "title": "Revisit Initial Ideas about Physical Properties",
+   "lmsId": "Slide2",
+   "text": [
+    "%_player.Sec2LetsThink%",
+    "How did your initial ideas touch on physical properties concepts that we covered in this module?",
+    "Are there some areas that you were unsure of but now feel a little more confident in?",
+    "What areas of physical properties teaching might you be interested in learning more about?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aeYpeXEgKR.webp",
+     "srcset": "hd/5aeYpeXEgKR.webp 1x, hd/5aeYpeXEgKR@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6qvY6JdXni3_44100_128_0.mp3",
+     "duration": 41692,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 1.82,
+       "text": "As we wrap up this module,"
+      },
+      {
+       "start": 1.89,
+       "end": 6.3,
+       "text": "let’s take a look at your initial thoughts about physical properties in early science instruction."
+      },
+      {
+       "start": 7.2,
+       "end": 12.13,
+       "text": "How did your initial ideas touch on physical properties concepts that we covered in this module?"
+      },
+      {
+       "start": 12.99,
+       "end": 17.09,
+       "text": "Are there some areas that you were unsure of but now feel a little more confident in?"
+      },
+      {
+       "start": 18.08,
+       "end": 23.09,
+       "text": "What areas of physical properties teaching might you be interested in learning more about?"
+      },
+      {
+       "start": 23.49,
+       "end": 29.5,
+       "text": "Remember that physical properties concepts can be explored simply by observing and describing any object"
+      },
+      {
+       "start": 29.54,
+       "end": 33.38,
+       "text": "or material inside and outside of an early childhood classroom"
+      },
+      {
+       "start": 33.92,
+       "end": 37.6,
+       "text": "and can build up to discussions about changes in physical properties"
+      },
+      {
+       "start": 37.69,
+       "end": 41.64,
+       "text": "and comparisons of different objects' or materials' physical properties."
+      }
+     ],
+     "orig": "media/6qvY6JdXni3_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "slide:67jkbV3GEP9.1",
+     "label": "How did your initial ideas touch on physical properties concepts that we covered in this module?",
+     "anchor": "How did your initial ideas touch on physical properties concepts that we covered in this module?",
+     "starter": "How did your initial ideas touch on physical properties concepts that we covered in this module? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "slide:67jkbV3GEP9.2",
+     "label": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "anchor": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "starter": "Are there some areas that you were unsure of but now feel a little more confident in? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "slide:67jkbV3GEP9.3",
+     "label": "What areas of physical properties teaching might you be interested in learning more about?",
+     "anchor": "What areas of physical properties teaching might you be interested in learning more about?",
+     "starter": "What areas of physical properties teaching might you be interested in learning more about? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6A4yeGBesZN",
+   "title": "Now – what will you do in your classroom?",
+   "lmsId": "Slide3",
+   "text": [
+    "What will you do in your classroom to support children’s understanding of different physical properties?",
+    "What specifically will you do within early science activities to support learning of physical properties concepts?",
+    "What materials might you use that you already have in your classroom to develop physical properties activities and explorations?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL.webp",
+     "srcset": "hd/6ZaHtc1j7OL.webp 1x, hd/6ZaHtc1j7OL@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6Yi1fif5QxR_44100_128_0.mp3",
+     "duration": 36262,
+     "captions": [
+      {
+       "start": 0.48,
+       "end": 4.1,
+       "text": "Now that we’ve examined these physical properties early science concepts,"
+      },
+      {
+       "start": 4.13,
+       "end": 9.09,
+       "text": "what will you do in your classroom to support children’s understanding of different physical properties?"
+      },
+      {
+       "start": 10.05,
+       "end": 16.48,
+       "text": "What specifically will you do within early science activities to support learning of physical properties concepts?"
+      },
+      {
+       "start": 16.99,
+       "end": 23.01,
+       "text": "What materials might you use that you already have in your classroom to develop physical properties activities and explorations?"
+      },
+      {
+       "start": 23.04,
+       "end": 24.93,
+       "text": "In the box below,"
+      },
+      {
+       "start": 25.12,
+       "end": 28.74,
+       "text": "share a few ways in which you will put into practice the ideas from this module."
+      },
+      {
+       "start": 29.12,
+       "end": 31.55,
+       "text": "We recommend you also write these down for yourself"
+      },
+      {
+       "start": 31.74,
+       "end": 35.87,
+       "text": "so that these ideas can be used for your own early science instructional goals."
+      }
+     ],
+     "orig": "media/6Yi1fif5QxR_44100_128_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:intDesignList4.1",
+     "label": "What will you do in your classroom to support children’s understanding of different physical properties?",
+     "anchor": "What will you do in your classroom to support children’s understanding of different physical properties?",
+     "starter": "What will you do in your classroom to support children’s understanding of different physical properties? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList4.2",
+     "label": "What specifically will you do within early science activities to support learning of physical properties concepts?",
+     "anchor": "What specifically will you do within early science activities to support learning of physical properties concepts?",
+     "starter": "What specifically will you do within early science activities to support learning of physical properties concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:intDesignList4.3",
+     "label": "What materials might you use that you already have in your classroom to develop physical properties activities and explorations?",
+     "anchor": "What materials might you use that you already have in your classroom to develop physical properties activities and explorations?",
+     "starter": "What materials might you use that you already have in your classroom to develop physical properties activities and explorations? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5eLcIPBNfcj",
+   "title": "Final Quiz",
+   "lmsId": "Slide1",
+   "text": [
+    "FINAL QUIZ",
+    "You have just about completed this course.\n\nThere are just a few tasks left to do:\n\n\t1.\tTake the final quiz (10 questions).\n\n\t2.\tComplete the Course Evaluation.\n\n\t3.\tView your course certificate."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5XUA5jSVmao_44100_128_0.mp3",
+     "duration": 20722,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 3.01,
+       "text": "Congratulations, you have almost completed this module."
+      },
+      {
+       "start": 3.39,
+       "end": 7.04,
+       "text": "In order to receive your certificate, you will need to complete the final quiz."
+      },
+      {
+       "start": 7.46,
+       "end": 11.74,
+       "text": "The final quiz consists of 10 questions related to the topics discussed in this module."
+      },
+      {
+       "start": 12.45,
+       "end": 15.14,
+       "text": "When you finish the quiz, complete the course evaluation."
+      },
+      {
+       "start": 15.71,
+       "end": 19.81,
+       "text": "We hope you have enjoyed this Early Science Matters course on Physical Properties."
+      }
+     ],
+     "orig": "media/5XUA5jSVmao_44100_128_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6mndwC8HvEm",
+   "title": "Question 1 of 10",
+   "lmsId": "Slide2",
+   "text": [
+    "Question 1 of 10:",
+    "1. Transparency is a concept of physical properties that can be explored within an early childhood classroom…",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6p1cdAAx5l7"
+  },
+  {
+   "id": "5wvzISkgsZY",
+   "title": "Question 2 of 10",
+   "lmsId": "Slide3",
+   "text": [
+    "Question 2 of 10:",
+    "2. Chemical changes that occur when mixing materials are not related to physical properties.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6IL3u36h5KQ"
+  },
+  {
+   "id": "5j0ep2U0ZlK",
+   "title": "Question 3 of 10",
+   "lmsId": "Slide4",
+   "text": [
+    "Question 3 of 10:",
+    "3. Physical properties concepts can only be explored in the sensory table area of an early childhood classroom…",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "641f9RhDYZ5"
+  },
+  {
+   "id": "5uhNMleI1wW",
+   "title": "Question 4 of 10",
+   "lmsId": "Slide5",
+   "text": [
+    "Question 4 of 10:",
+    "4. Outdoor explorations, such as neighborhood walks or nature object searches, can be used to prompt children’s understanding of physical properties concepts…",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6HDNW2y8Hxs"
+  },
+  {
+   "id": "6a3r2Dpjh1A",
+   "title": "Question 5 of 10",
+   "lmsId": "Slide6",
+   "text": [
+    "Question 5 of 10:",
+    "5. Tools such as magnifying glasses, cameras, and flashlights can be used within explorations of physical properties concepts…",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "67WiUdAq6tm"
+  },
+  {
+   "id": "6dXL8wsKZog",
+   "title": "Question 6 of 10",
+   "lmsId": "Slide7",
+   "text": [
+    "Question 6 of 10:",
+    "6. Which of the following is NOT a typical state of matter that can be safely explored in an early childhood classroom?",
+    "A. Liquid",
+    "B. Plasma",
+    "C. Gas",
+    "D. Solid"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6WAtYy5hkV9"
+  },
+  {
+   "id": "65uPw1lRHbE",
+   "title": "Question 7 of 10",
+   "lmsId": "Slide8",
+   "text": [
+    "Question 7 of 10:",
+    "7. Which of the following concepts relates to physical properties of objects?",
+    "A. Speed",
+    "B. Structural Engineering",
+    "C. Transparency",
+    "D. Weather"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6UQf7MffjbB"
+  },
+  {
+   "id": "6eI4RfrGfVA",
+   "title": "Question 8 of 10",
+   "lmsId": "Slide9",
+   "text": [
+    "Question 8 of 10:",
+    "8. Which of the following is a way for children to explore how the physical properties of objects can change when combined?",
+    "A. Mixing sand and water",
+    "B. Making playdough",
+    "C. Cooking pancakes",
+    "D.  All of the above"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6DyaitXUdFj"
+  },
+  {
+   "id": "5tiKzrZrkM1",
+   "title": "Question 9 of 10",
+   "lmsId": "Slide10",
+   "text": [
+    "Question 9 of 10:",
+    "9. How might an early childhood teacher use early science processes to support physical properties concepts?",
+    "A. By watching videos about science",
+    "B. By telling children what colors an object is",
+    "C. By asking children to predict how an object might feel",
+    "D. By telling children how objects will feel before they touch them"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6cS8oDver1I"
+  },
+  {
+   "id": "6qYeDGbhk81",
+   "title": "Question 10 of 10",
+   "lmsId": "Slide11",
+   "text": [
+    "Question 10 of 10:",
+    "10. Indoor explorations of physical properties concepts…",
+    "A. are too messy for children.",
+    "B. can be connected to outdoor explorations.",
+    "C. can only be read about in books.",
+    "D. shouldn’t use new vocabulary that children don’t know."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6UPnzb6xokD"
+  },
+  {
+   "id": "6TkHlx1UZpE",
+   "title": "Results Slide",
+   "lmsId": "Slide12",
+   "text": [
+    "Results",
+    "Your Score:",
+    "%_player.6N14X2Km2Wu.$PercentScore%^%^ (%_player.6N14X2Km2Wu.$Score% points)",
+    "Passing Score:",
+    "%_player.6N14X2Km2Wu.$PassPercent%^%^ (%_player.6N14X2Km2Wu.$PassScore% points)",
+    "Result:",
+    "Here is your score on the final quiz. Your quiz score does not affect your\n\nability to claim your certificate"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "You did not pass."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Congratulations, you passed."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6nXg0vubUnb",
+   "title": "Answer Key",
+   "lmsId": "Slide13",
+   "text": [
+    "1.  Transparency is a concept of physical properties that can be explored within an early childhood classroom…\n\n\tTrue\n\n2.\tChemical changes that occur when mixing materials is not related to physical properties.\n\n\tFalse\n\n3.   Physical properties concepts can only be explored in the sensory table area of an early childhood classroom…\n\n\tFalse\n\n4. Outdoor explorations, such as neighborhood walks or nature object searches, can be used to prompt children’s understanding of physical properties concepts…\n\n\tTrue\n\n5.   Tools such as magnifying glasses, cameras, and flashlights can be used within explorations of physical properties concepts…\n\n\tTrue",
+    "6.  Which of the following is NOT a typical state of matter that can be safely explored in an early childhood classroom?\n\n\tB. Plasma\n\n7.  Which of the following concepts relates to physical properties of objects?\n\n      C. Transparency \n\n8.  Which of the following is a way for children to explore how the physical properties of objects can change when combined?\n\n        D. All of the above\n\n9.\tHow might an early childhood teacher use early science processes to support physical properties concepts?\n\n\tC. By asking children to predict how an object might  feel.\n\n10. Indoor explorations of physical properties concept\n\n\tB. Can be connected to outdoor explorations.",
+    "ANSWER KEY"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6adu3OBABSx",
+   "title": "Untitled Slide",
+   "lmsId": "Slide14",
+   "text": [
+    "Thank you for taking this course. You must complete\n\nthe course evaluation before you receive your certificate.",
+    "CONGRATULATIONS!"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  }
+ ],
+ "quiz": [
+  {
+   "id": "6YIw6Cgopdy",
+   "slide": "6AvEVsmTKXG",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Which type of physical property describes how an object blocks light from shining through it:",
+   "choices": [
+    {
+     "id": "choice_63zibLepwWF",
+     "text": "A. Gravity",
+     "correct": false
+    },
+    {
+     "id": "choice_5pNwNyd8GFF",
+     "text": "B. Opacity",
+     "correct": true
+    },
+    {
+     "id": "choice_5Yn6LKD6kGJ",
+     "text": "C. Centripetal force",
+     "correct": false
+    },
+    {
+     "id": "choice_6UXmoXsttTU",
+     "text": "D. Buoyancy",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct! Opacity is the amount that an object blocks light from shining through it.",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "6YU9Vc0WBQx",
+   "slide": "5pQDNkRtx4A",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "True or False?\n\nMixing sand and water results in a permanent change to their physical properties.",
+   "choices": [
+    {
+     "id": "choice_5t4wUVJF0vc",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6D0GrgukQ4s",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "I’m sorry that answer is incorrect.  Please try again."
+   }
+  },
+  {
+   "id": "6XkpruzkHbB",
+   "slide": "64pSQGcj09R",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "States of matter that can be explored within an early childhood classroom include solids, liquids, and gases.",
+   "choices": [
+    {
+     "id": "choice_63UqckIkFjm",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6460nGrQYhz",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "I’m sorry, that answer is not correct. Please try again."
+   }
+  },
+  {
+   "id": "5a27BB7PEAK",
+   "slide": "5ZRweluAvKF",
+   "section": "check",
+   "type": "matching",
+   "survey": false,
+   "prompt": "Using targeted, intentional vocabulary supports children’s understanding of the underlying science concepts of objects’ or materials’ physical properties.",
+   "choices": [
+    {
+     "id": "choice_6O7jL4SzhpE",
+     "text": "DrgCloudy - Cloudy",
+     "correct": true
+    },
+    {
+     "id": "choice_60vrAopXcsM",
+     "text": "DrgDull - Dull",
+     "correct": true
+    },
+    {
+     "id": "choice_5bLlhTMseQP",
+     "text": "DrgFuzzy - Fuzzy",
+     "correct": true
+    },
+    {
+     "id": "choice_6dNnshAtXUZ",
+     "text": "DrgHeavy - Heavy",
+     "correct": true
+    },
+    {
+     "id": "choice_61lYcXe7Cpj",
+     "text": "DrgShiny - Shiny",
+     "correct": true
+    },
+    {
+     "id": "choice_5XEDIyZ80un",
+     "text": "DrgSmooth - Smooth",
+     "correct": true
+    },
+    {
+     "id": "choice_6D9wIwjg1CI",
+     "text": "DrgSquishy - Squishy",
+     "correct": true
+    },
+    {
+     "id": "choice_6KbjbpMOd7S",
+     "text": "DrgTranslu - Translucent",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "60vLsJp7gYS",
+   "slide": "61RVynZIlOk",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Which of the following words describes texture properties of an object?",
+   "choices": [
+    {
+     "id": "choice_6YZ9LkmuGBa",
+     "text": "A. Shiny",
+     "correct": false
+    },
+    {
+     "id": "choice_6lpC7wysKQn",
+     "text": "B. Translucent",
+     "correct": false
+    },
+    {
+     "id": "choice_60taFjMXo1N",
+     "text": "C. Hard",
+     "correct": false
+    },
+    {
+     "id": "choice_6fBLZNBdWoS",
+     "text": "D. Rough",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "I’m sorry, that is not correct. Select another answer."
+   }
+  },
+  {
+   "id": "6fE1rRIcgvB",
+   "slide": "5wtwZKQKaAy",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "What area in a typical early childhood classroom allows children to mix materials, feel textures, and explore a wide array of physical properties concepts?",
+   "choices": [
+    {
+     "id": "choice_5qOalshnU52",
+     "text": "A. Library Area",
+     "correct": false
+    },
+    {
+     "id": "choice_6SQdOw57jvw",
+     "text": "B. Art Area",
+     "correct": true
+    },
+    {
+     "id": "choice_5qbxHIy0iUQ",
+     "text": "C. Manipulatives Area",
+     "correct": false
+    },
+    {
+     "id": "choice_5lSOdneC0Ru",
+     "text": "D. Puzzles and Games",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct!",
+    "incorrect": "That is not correct, please try again."
+   }
+  },
+  {
+   "id": "6p1cdAAx5l7",
+   "slide": "6mndwC8HvEm",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "1. Transparency is a concept of physical properties that can be explored within an early childhood classroom…",
+   "choices": [
+    {
+     "id": "choice_5YE34GojT10",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6lJPQGThUUP",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6IL3u36h5KQ",
+   "slide": "5wvzISkgsZY",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "2. Chemical changes that occur when mixing materials are not related to physical properties.",
+   "choices": [
+    {
+     "id": "choice_5oPWg82bOOu",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6jO4wsszqHC",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "641f9RhDYZ5",
+   "slide": "5j0ep2U0ZlK",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "3. Physical properties concepts can only be explored in the sensory table area of an early childhood classroom…",
+   "choices": [
+    {
+     "id": "choice_5kh87HhBE2s",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_6N27Ciggstm",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6HDNW2y8Hxs",
+   "slide": "5uhNMleI1wW",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "4. Outdoor explorations, such as neighborhood walks or nature object searches, can be used to prompt children’s understanding of physical properties concepts…",
+   "choices": [
+    {
+     "id": "choice_6e6NiECmb90",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6r7d0rfCFSM",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "67WiUdAq6tm",
+   "slide": "6a3r2Dpjh1A",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "5. Tools such as magnifying glasses, cameras, and flashlights can be used within explorations of physical properties concepts…",
+   "choices": [
+    {
+     "id": "choice_6VRXXsewVup",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6USFjwqtQ9M",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6WAtYy5hkV9",
+   "slide": "6dXL8wsKZog",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "6. Which of the following is NOT a typical state of matter that can be safely explored in an early childhood classroom?",
+   "choices": [
+    {
+     "id": "choice_6L8TiHRidB7",
+     "text": "A. Liquid",
+     "correct": false
+    },
+    {
+     "id": "choice_6YwUPaJb7ih",
+     "text": "B. Plasma",
+     "correct": true
+    },
+    {
+     "id": "choice_6Rmqvpw1Al4",
+     "text": "C. Gas",
+     "correct": false
+    },
+    {
+     "id": "choice_5tcKGOr5Esi",
+     "text": "D. Solid",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6UQf7MffjbB",
+   "slide": "65uPw1lRHbE",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "7. Which of the following concepts relates to physical properties of objects?",
+   "choices": [
+    {
+     "id": "choice_6b9OaR125wl",
+     "text": "A. Speed",
+     "correct": false
+    },
+    {
+     "id": "choice_6hjYugDgJNX",
+     "text": "B. Structural Engineering",
+     "correct": false
+    },
+    {
+     "id": "choice_6FC1yjU7dNn",
+     "text": "C. Transparency",
+     "correct": true
+    },
+    {
+     "id": "choice_6TJmbY1vPxh",
+     "text": "D. Weather",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6DyaitXUdFj",
+   "slide": "6eI4RfrGfVA",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "8. Which of the following is a way for children to explore how the physical properties of objects can change when combined?",
+   "choices": [
+    {
+     "id": "choice_6AgTh9KKRmz",
+     "text": "A. Mixing sand and water",
+     "correct": false
+    },
+    {
+     "id": "choice_6e79eL46Ymw",
+     "text": "B. Making playdough",
+     "correct": false
+    },
+    {
+     "id": "choice_6cGxegnPQbC",
+     "text": "C. Cooking pancakes",
+     "correct": false
+    },
+    {
+     "id": "choice_6DhDvPoAH9o",
+     "text": "D.  All of the above",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6cS8oDver1I",
+   "slide": "5tiKzrZrkM1",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "9. How might an early childhood teacher use early science processes to support physical properties concepts?",
+   "choices": [
+    {
+     "id": "choice_5du7zBikc3k",
+     "text": "A. By watching videos about science",
+     "correct": false
+    },
+    {
+     "id": "choice_62UM0rPfyOo",
+     "text": "B. By telling children what colors an object is",
+     "correct": false
+    },
+    {
+     "id": "choice_5eieoleeNmC",
+     "text": "C. By asking children to predict how an object might feel",
+     "correct": true
+    },
+    {
+     "id": "choice_5yLUCFoNFJ0",
+     "text": "D. By telling children how objects will feel before they touch them",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6UPnzb6xokD",
+   "slide": "6qYeDGbhk81",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "10. Indoor explorations of physical properties concepts…",
+   "choices": [
+    {
+     "id": "choice_5cIpuPG10Wy",
+     "text": "A. are too messy for children.",
+     "correct": false
+    },
+    {
+     "id": "choice_5z93E1kLiDT",
+     "text": "B. can be connected to outdoor explorations.",
+     "correct": true
+    },
+    {
+     "id": "choice_66XUbOFwlsC",
+     "text": "C. can only be read about in books.",
+     "correct": false
+    },
+    {
+     "id": "choice_6P1OEiDtXgh",
+     "text": "D. shouldn’t use new vocabulary that children don’t know.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  }
+ ],
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 17,
+   "graphic": 6,
+   "banner": 2,
+   "fragment": 8,
+   "blank": 0,
+   "audio": 32,
+   "video": 0
+  }
+ },
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ }
+}

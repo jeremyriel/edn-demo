@@ -1,0 +1,3619 @@
+{
+ "code": "ESM03",
+ "title": "Engineering",
+ "discipline": "science",
+ "brand": "Early Science Matters",
+ "source": {
+  "tool": "Articulate Storyline",
+  "version": "3.62.27443.0",
+  "path": "ESM03 Engineering NAVLOCK"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2022,
+ "license": "All rights reserved",
+ "duration": "About 26 minutes",
+ "slides": [
+  {
+   "id": "6oh2dTC6GZW",
+   "title": "Title & Sponsors",
+   "lmsId": "Slide1",
+   "text": [
+    "PROFESSIONAL DEVELOPMENT SERIES",
+    "This module contains audio.\n\nClosed Captions are available at bottom right.\n\nA pause button is in the player below.",
+    "Marjorie Pelino"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6CrX5BEuiHF_44100_160_0.mp3",
+     "duration": 13711,
+     "captions": [
+      {
+       "start": 0.45,
+       "end": 7.92,
+       "text": "<b>The Early Science Matters professional development series is brought to you by the Early Science Matters project at the University of Illinois at Chicago</b>"
+      },
+      {
+       "start": 8.51,
+       "end": 13.46,
+       "text": "<b>with generous funding by the Caplan Foundation for Early Childhood and a gift from  Marjorie Pelino. </b>"
+      }
+     ],
+     "orig": "media/6CrX5BEuiHF_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "66nLidt5wuS",
+   "title": "Welcome & Materials",
+   "lmsId": "Slide2",
+   "text": [
+    "WELCOME TO",
+    "ENGINEERING\n\nin the early childhood classroom",
+    "Engage/Reflect",
+    "Complete checks"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6kGwL0Aywdk_DX774_DY774_CX424_CY558.webp",
+     "srcset": "hd/6kGwL0Aywdk_DX774_DY774_CX424_CY558.webp 1x, hd/6kGwL0Aywdk_DX774_DY774_CX424_CY558@2x.webp 2x",
+     "width": 846,
+     "height": 1116,
+     "kind": "photo",
+     "orig": "media/6kGwL0Aywdk_DX774_DY774_CX424_CY558.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/68VrssdfYKB_DX414_DY414_CX207_CY201.webp",
+     "srcset": "hd/68VrssdfYKB_DX414_DY414_CX207_CY201.webp 1x, hd/68VrssdfYKB_DX414_DY414_CX207_CY201@2x.webp 2x",
+     "width": 414,
+     "height": 402,
+     "kind": "graphic",
+     "orig": "media/68VrssdfYKB_DX414_DY414_CX207_CY201.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6dM11R6zVCK_44100_160_0.mp3",
+     "duration": 44751,
+     "captions": [
+      {
+       "start": 0.83,
+       "end": 4.22,
+       "text": "<b>Welcome  to the Early Science Matters professional development series.</b>"
+      },
+      {
+       "start": 4.58,
+       "end": 11.31,
+       "text": "<b>Engineering is the third course in a nine-part series designed to support early science teaching and learning for teachers of young children.</b>"
+      },
+      {
+       "start": 12.1,
+       "end": 17.57,
+       "text": "<b>This course is divided into sections with opportunities for you to review the material, engage</b>"
+      },
+      {
+       "start": 17.6,
+       "end": 21.89,
+       "text": "<b>and reflect on young children’s learning, and to complete checks for understanding. \n</b>"
+      },
+      {
+       "start": 22.91,
+       "end": 25.47,
+       "text": "<b>At the end of this course, there is a final quiz.</b>"
+      },
+      {
+       "start": 25.76,
+       "end": 31.68,
+       "text": "<b>Once you have completed the quiz, you will receive your certificate of completion and you can move on to the next course in this series. </b>"
+      },
+      {
+       "start": 32.61,
+       "end": 35.58,
+       "text": "<b>Take a moment to grab some paper and something to write with.</b>"
+      },
+      {
+       "start": 36,
+       "end": 44.14,
+       "text": "You will need these materials in order to complete activities on the following screens. You may also wish to take notes, which may be helpful for the final quiz."
+      }
+     ],
+     "orig": "media/6dM11R6zVCK_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6DLxCYAN0Jt",
+   "title": "Related Modules",
+   "lmsId": "Slide3",
+   "text": [
+    "RELATED \n\nMODULES",
+    "Everyday routines",
+    "Curiosity & Wonder",
+    "Beginning Skills, Processes, & Tools",
+    "Engineering"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6a4C6G5x2Ed_DX904_DY904_CX710_CY599.webp",
+     "srcset": "hd/6a4C6G5x2Ed_DX904_DY904_CX710_CY599.webp 1x, hd/6a4C6G5x2Ed_DX904_DY904_CX710_CY599@2x.webp 2x",
+     "width": 1024,
+     "height": 863,
+     "kind": "photo",
+     "orig": "media/6a4C6G5x2Ed_DX904_DY904_CX710_CY599.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6fDteMGbXEv_P_0_0_424_409_DX1366_DY1366_CX424_CY409.webp",
+     "srcset": "hd/6fDteMGbXEv_P_0_0_424_409_DX1366_DY1366_CX424_CY409.webp 1x, hd/6fDteMGbXEv_P_0_0_424_409_DX1366_DY1366_CX424_CY409@2x.webp 2x",
+     "width": 848,
+     "height": 818,
+     "kind": "graphic",
+     "orig": "media/6fDteMGbXEv_P_0_0_424_409_DX1366_DY1366_CX424_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6XaM7n7cwBr_X_DX504_DY504_CX396_CY172.webp",
+     "srcset": "hd/6XaM7n7cwBr_X_DX504_DY504_CX396_CY172.webp 1x, hd/6XaM7n7cwBr_X_DX504_DY504_CX396_CY172@2x.webp 2x",
+     "width": 792,
+     "height": 342,
+     "kind": "photo",
+     "orig": "media/6XaM7n7cwBr_X_DX504_DY504_CX396_CY172.png",
+     "alt": "Illustrated flashlight."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6SdAnvKlVKE_44100_160_0.mp3",
+     "duration": 27531,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 11.02,
+       "text": "<b>As you explore this module, consider how engineering and engineering processes connect to concepts covered in both the Curiosity and Wonder module and the Beginning Skills, Processes, and Tools module.</b>"
+      },
+      {
+       "start": 12.58,
+       "end": 19.37,
+       "text": "<b>Engineering utilizes children’s curiosity and is supported through teacher’s intentional encouragement of science skills and processes.</b>"
+      },
+      {
+       "start": 20.45,
+       "end": 27.18,
+       "text": "<b>Engineering experiences exist within a child’s everyday routines and can be explored just like any other science discipline.</b>"
+      }
+     ],
+     "orig": "media/6SdAnvKlVKE_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5rI41wEMgB4",
+   "title": "Picture This",
+   "lmsId": "Slide1",
+   "text": [
+    "PICTURE THIS!",
+    "• What do you think this child is thinking \n\n  as she builds?",
+    "• What types of problems is she solving?",
+    "• What types of processes is she engaging?",
+    "• Has she used engineering processes?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6QZ9qHF8eQD_DX1018_DY1018_CX800_CY533.webp",
+     "srcset": "hd/6QZ9qHF8eQD_DX1018_DY1018_CX800_CY533.webp 1x, hd/6QZ9qHF8eQD_DX1018_DY1018_CX800_CY533@2x.webp 2x",
+     "width": 1024,
+     "height": 683,
+     "kind": "photo",
+     "orig": "media/6QZ9qHF8eQD_DX1018_DY1018_CX800_CY533.jpg",
+     "alt": "A girl carefully stacks colorful wooden blocks into a tower."
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5v5jCpYLLSh_DX512_DY512_CX268_CY402.webp",
+     "srcset": "hd/5v5jCpYLLSh_DX512_DY512_CX268_CY402.webp 1x, hd/5v5jCpYLLSh_DX512_DY512_CX268_CY402@2x.webp 2x",
+     "width": 534,
+     "height": 804,
+     "kind": "photo",
+     "orig": "media/5v5jCpYLLSh_DX512_DY512_CX268_CY402.jpg",
+     "alt": "A girl builds with wooden blocks on a table."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6I3QW2CZV70_44100_160_0.mp3",
+     "duration": 59352,
+     "captions": [
+      {
+       "start": 0.42,
+       "end": 5.02,
+       "text": "Picture this: A child is building in the block area of a preschool classroom."
+      },
+      {
+       "start": 5.47,
+       "end": 9.22,
+       "text": "She lines up blocks and checks to make sure they’re all straight in a row."
+      },
+      {
+       "start": 9.7,
+       "end": 16.97,
+       "text": "You can see the thoughtfulness in her building as she adds pillars to support another level of her structure, likely a house or building of some sort."
+      },
+      {
+       "start": 18.34,
+       "end": 22.62,
+       "text": "She adds square blocks representing windows to maintain symmetry in her building."
+      },
+      {
+       "start": 23.87,
+       "end": 31.01,
+       "text": "She then adds a roof and a cylinder for a chimney before adding the final blocks, two triangles to make the entry for her building."
+      },
+      {
+       "start": 32.93,
+       "end": 35.68,
+       "text": "<b>What do you think this child is thinking as she builds?</b>"
+      },
+      {
+       "start": 35.97,
+       "end": 42.58,
+       "text": "<b>What types of problems is she solving as she intentionally aligns and places specific shaped blocks to create her building?</b>"
+      },
+      {
+       "start": 43.65,
+       "end": 51,
+       "text": "<b>What types of processes is she engaging as she scrutinizes her building before moving blocks around to complete her overall vision for this building?</b>"
+      },
+      {
+       "start": 51.81,
+       "end": 54.69,
+       "text": "<b>Has she used engineering processes in her construction?</b>"
+      },
+      {
+       "start": 55.01,
+       "end": 56.45,
+       "text": "<b>Let’s see what she’s made</b>."
+      },
+      {
+       "start": 57.12,
+       "end": 58.59,
+       "text": "<b>It looks like she has.</b>"
+      }
+     ],
+     "orig": "media/6I3QW2CZV70_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5u3HxRzbhac",
+   "title": "Learning Outcomes",
+   "lmsId": "Slide2",
+   "text": [
+    "LEARNING OUTCOMES",
+    "Identify how young children can engage \n\nin engineering",
+    "Make connections between engineering \n\nand science investigations",
+    "Evaluate materials that may be used in engineering activities",
+    "Describe how engineering processes can \n\nbe used to support children’s thinking",
+    "Identify what engineering topics are \n\nmeaningful to young children"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.webp 1x, hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/68VrssdfYKB_DX414_DY414_CX207_CY201.webp",
+     "srcset": "hd/68VrssdfYKB_DX414_DY414_CX207_CY201.webp 1x, hd/68VrssdfYKB_DX414_DY414_CX207_CY201@2x.webp 2x",
+     "width": 414,
+     "height": 402,
+     "kind": "graphic",
+     "orig": "media/68VrssdfYKB_DX414_DY414_CX207_CY201.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/65id2KvFfgd_44100_160_0.mp3",
+     "duration": 23822,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 3.97,
+       "text": "<b>Upon completion of this course, participants should be able to:</b>"
+      },
+      {
+       "start": 4.06,
+       "end": 7.43,
+       "text": "<b>Identify how young children can engage in engineering</b>"
+      },
+      {
+       "start": 7.56,
+       "end": 11.41,
+       "text": "<b>Make connections between engineering and science investigations</b>"
+      },
+      {
+       "start": 11.55,
+       "end": 15.38,
+       "text": "<b>Evaluate materials that may be used in engineering activities</b>"
+      },
+      {
+       "start": 15.55,
+       "end": 19.7,
+       "text": "<b>Describe how engineering processes can be used to support children’s thinking</b>"
+      },
+      {
+       "start": 19.88,
+       "end": 23.31,
+       "text": "<b>Identify what engineering topics are meaningful to young children</b>"
+      }
+     ],
+     "orig": "media/65id2KvFfgd_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5wpqG1QJ3DI",
+   "title": "Draw This",
+   "lmsId": "Slide3",
+   "text": [
+    "LET’S DRAW",
+    "House",
+    "Airplane",
+    "Bridge",
+    "Your own everyday \n\nexperiences",
+    "Your own past experiences",
+    "Prominent features",
+    "Once you’re finished, save your drawings, because we’ll re-visit them later on in this course."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Timer goes here: %_player.timerOneMinutes% : %_player.timerOneSeconds%"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/6gHtxcwtGpX_DX740_DY740_CX415_CY415.webp",
+     "srcset": "hd/6gHtxcwtGpX_DX740_DY740_CX415_CY415.webp 1x, hd/6gHtxcwtGpX_DX740_DY740_CX415_CY415@2x.webp 2x",
+     "width": 830,
+     "height": 830,
+     "kind": "photo",
+     "orig": "media/6gHtxcwtGpX_DX740_DY740_CX415_CY415.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6kGwL0Aywdk_DX774_DY774_CX446_CY588.webp",
+     "srcset": "hd/6kGwL0Aywdk_DX774_DY774_CX446_CY588.webp 1x, hd/6kGwL0Aywdk_DX774_DY774_CX446_CY588@2x.webp 2x",
+     "width": 892,
+     "height": 1176,
+     "kind": "photo",
+     "orig": "media/6kGwL0Aywdk_DX774_DY774_CX446_CY588.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6PayjlvQ4Dl_DX780_DY780_CX391_CY613.webp",
+     "srcset": "hd/6PayjlvQ4Dl_DX780_DY780_CX391_CY613.webp 1x, hd/6PayjlvQ4Dl_DX780_DY780_CX391_CY613@2x.webp 2x",
+     "width": 782,
+     "height": 1224,
+     "kind": "photo",
+     "orig": "media/6PayjlvQ4Dl_DX780_DY780_CX391_CY613.png",
+     "alt": "An engineer in a hard hat and overalls holds a tablet."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5yzaN13YDJh_44100_160_0.mp3",
+     "duration": 58672,
+     "captions": [
+      {
+       "start": 0.36,
+       "end": 3.02,
+       "text": "<b>Grab your pencil and paper and draw the following:</b>"
+      },
+      {
+       "start": 3.17,
+       "end": 6.52,
+       "text": "<b> A house, an airplane, and a bridge.</b>"
+      },
+      {
+       "start": 6.69,
+       "end": 12.63,
+       "text": "<b>Now, think about these in terms of your own everyday experiences or your own past experiences.</b>"
+      },
+      {
+       "start": 12.74,
+       "end": 16.72,
+       "text": "<b>You might draw your own house or maybe an interesting house in your neighborhood;</b>"
+      },
+      {
+       "start": 16.9,
+       "end": 20.95,
+       "text": "<b>you’ll probably draw an airplane that you’ve seen recently or traveled on;</b>"
+      },
+      {
+       "start": 21.06,
+       "end": 25.46,
+       "text": "<b>and the bridge is probably one that you’ve driven on or walked over recently.</b>"
+      },
+      {
+       "start": 25.73,
+       "end": 32.66,
+       "text": "<b>Now mentally visualize what these three things look like and try to capture each one as you have pictured it in your head.</b>"
+      },
+      {
+       "start": 32.83,
+       "end": 38.38,
+       "text": "<b>You don’t need to be an expert artist, just think about some prominent features of each of these three items.</b>"
+      },
+      {
+       "start": 38.53,
+       "end": 46.56,
+       "text": "<b>Maybe you will focus on window placement or roof shape for the house; or support systems for your bridge; or the colors on the plane.</b>"
+      },
+      {
+       "start": 46.75,
+       "end": 51.67,
+       "text": "<b>Once you’re finished, save your drawings, because we’ll re-visit them later on in this course.</b>"
+      },
+      {
+       "start": 51.74,
+       "end": 57.68,
+       "text": "<b>This exercise should take approximately 10 minutes. When you are finished, click the next  button to continue.</b>"
+      }
+     ],
+     "orig": "media/5yzaN13YDJh_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6URtxXTVhqd",
+   "title": "What is Engineering?",
+   "lmsId": "Slide1",
+   "text": [
+    "WHAT IS ENGINEERING?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6PayjlvQ4Dl_DX780_DY780_CX311_CY487.webp",
+     "srcset": "hd/6PayjlvQ4Dl_DX780_DY780_CX311_CY487.webp 1x, hd/6PayjlvQ4Dl_DX780_DY780_CX311_CY487@2x.webp 2x",
+     "width": 620,
+     "height": 974,
+     "kind": "photo",
+     "orig": "media/6PayjlvQ4Dl_DX780_DY780_CX311_CY487.png",
+     "alt": "An engineer in a hard hat and overalls holds a tablet."
+    },
+    {
+     "src": "hd/6ecjGKZ4qAU_DX1366_DY1366_CX686_CY408.webp",
+     "srcset": "hd/6ecjGKZ4qAU_DX1366_DY1366_CX686_CY408.webp 1x, hd/6ecjGKZ4qAU_DX1366_DY1366_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ecjGKZ4qAU_DX1366_DY1366_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6l7ceaW7XWg_X_P_0_0_512_406_DX438_DY438_CX299_CY238.webp",
+     "srcset": "hd/6l7ceaW7XWg_X_P_0_0_512_406_DX438_DY438_CX299_CY238.webp 1x, hd/6l7ceaW7XWg_X_P_0_0_512_406_DX438_DY438_CX299_CY238@2x.webp 2x",
+     "width": 598,
+     "height": 474,
+     "kind": "graphic",
+     "orig": "media/6l7ceaW7XWg_X_P_0_0_512_406_DX438_DY438_CX299_CY238.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6OXiQDO7oQo_44100_160_0.mp3",
+     "duration": 30541,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 4.11,
+       "text": "<b>When you think about the word ‘engineering’, what comes to mind?</b>"
+      },
+      {
+       "start": 4.42,
+       "end": 11.8,
+       "text": "<b>Maybe you think about jobs that people do in the adult world or the plans that they come up with for creating buildings like the child from earlier did,</b>"
+      },
+      {
+       "start": 12.06,
+       "end": 16.15,
+       "text": "<b>or maybe you think of bridges or complicated items that we use every day.</b>"
+      },
+      {
+       "start": 16.35,
+       "end": 21.83,
+       "text": "<b>You might think about electrical engineers, structural engineers, or mechanical engineers.</b>"
+      },
+      {
+       "start": 22.05,
+       "end": 30.07,
+       "text": "<b>The adult world of engineering conjures up visions of blueprints, computer programs, and complicated designs that are planned and tested and built.</b>"
+      }
+     ],
+     "orig": "media/6OXiQDO7oQo_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6mpfVHF595b",
+   "title": "What is Engineering cont.",
+   "lmsId": "Slide2",
+   "text": [
+    "WHAT IS ENGINEERING?",
+    "PLAN",
+    "DESIGN",
+    "TEST"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/629NtUqzXqf_X_P_0_0_2048_1416_DX1266_DY1266_CX877_CY607.webp",
+     "srcset": "hd/629NtUqzXqf_X_P_0_0_2048_1416_DX1266_DY1266_CX877_CY607.webp 1x, hd/629NtUqzXqf_X_P_0_0_2048_1416_DX1266_DY1266_CX877_CY607@2x.webp 2x",
+     "width": 1024,
+     "height": 708,
+     "kind": "graphic",
+     "orig": "media/629NtUqzXqf_X_P_0_0_2048_1416_DX1266_DY1266_CX877_CY607.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6gLLoemCcYM_P_0_0_968_2048_DX976_DY976_CX337_CY713.webp",
+     "srcset": "hd/6gLLoemCcYM_P_0_0_968_2048_DX976_DY976_CX337_CY713.webp 1x, hd/6gLLoemCcYM_P_0_0_968_2048_DX976_DY976_CX337_CY713@2x.webp 2x",
+     "width": 674,
+     "height": 1426,
+     "kind": "photo",
+     "orig": "media/6gLLoemCcYM_P_0_0_968_2048_DX976_DY976_CX337_CY713.png",
+     "alt": "Illustrated girl with hair buns wearing a backpack."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5zHtxLbRwXt_44100_160_0.mp3",
+     "duration": 42532,
+     "captions": [
+      {
+       "start": 0.64,
+       "end": 12.34,
+       "text": "<b>The processes engineers use to plan, design, and test ideas are the same processes that can be part of a young child’s everyday experiences in an early childhood education setting.</b>"
+      },
+      {
+       "start": 12.48,
+       "end": 18.24,
+       "text": "<b>Think about different areas and materials that children might play in during a typical day in an early childhood setting.</b>"
+      },
+      {
+       "start": 18.41,
+       "end": 22.36,
+       "text": "They might <b>build with blocks, Legos, or connecting cubes. </b>"
+      },
+      {
+       "start": 22.46,
+       "end": 30.93,
+       "text": "<b>They might draw pictures of things they see in their neighborhood, use clay or playdough to make models, or paint pictures with a specific purpose in mind.</b>"
+      },
+      {
+       "start": 31.3,
+       "end": 35.6,
+       "text": "<b>They might use recyclable objects to build and create new things out of old.</b>"
+      },
+      {
+       "start": 35.93,
+       "end": 42.29,
+       "text": "<b>They might rearrange dramatic-play props to turn a dramatic-play area into a store or a doctor’s office.</b>"
+      }
+     ],
+     "orig": "media/5zHtxLbRwXt_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6I41m1kDrbv",
+   "title": "Intentional Design",
+   "lmsId": "Slide3",
+   "text": [
+    "Typical engineering processes"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/69VR6z6SpjS_P_0_0_942_1905_DX800_DY800_CX307_CY620.webp",
+     "srcset": "hd/69VR6z6SpjS_P_0_0_942_1905_DX800_DY800_CX307_CY620.webp 1x, hd/69VR6z6SpjS_P_0_0_942_1905_DX800_DY800_CX307_CY620@2x.webp 2x",
+     "width": 612,
+     "height": 1240,
+     "kind": "photo",
+     "orig": "media/69VR6z6SpjS_P_0_0_942_1905_DX800_DY800_CX307_CY620.png",
+     "alt": "Illustrated teacher in a yellow jacket holding a tablet."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5xHsKLkrDos_44100_160_0.mp3",
+     "duration": 24742,
+     "captions": [
+      {
+       "start": 0.61,
+       "end": 13.19,
+       "text": "<b>In all of these activities, young children are intentionally designing, either for potential future use in documenting their ideas, or for practical purposes such as building a bridge or street so that they can play with toy cars.</b>"
+      },
+      {
+       "start": 13.38,
+       "end": 19.33,
+       "text": "<b>Within these processes, children are following the typical engineering process that adult engineers use.</b>"
+      },
+      {
+       "start": 19.52,
+       "end": 23.68,
+       "text": "<b>Young children just might not be aware of these processes without the guidance of a teacher. </b>"
+      }
+     ],
+     "orig": "media/5xHsKLkrDos_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6UZil4hCPpU",
+   "title": "STEM Connections",
+   "lmsId": "Slide4",
+   "text": [
+    "CONNECTING THE ‘S’ & ‘E’ IN STEM",
+    "Children develop questions and seek answers",
+    "Seeking to find out information",
+    "Why?",
+    "As young children develop engineering skills and understand these processes, they will be able to use these similar processes in other scientific investigations and explorations."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6hwxBu8eDqi_P_122_412_1803_1650_DX268_DY268_CX185_CY169.webp",
+     "srcset": "hd/6hwxBu8eDqi_P_122_412_1803_1650_DX268_DY268_CX185_CY169.webp 1x, hd/6hwxBu8eDqi_P_122_412_1803_1650_DX268_DY268_CX185_CY169@2x.webp 2x",
+     "width": 368,
+     "height": 338,
+     "kind": "photo",
+     "orig": "media/6hwxBu8eDqi_P_122_412_1803_1650_DX268_DY268_CX185_CY169.jpg",
+     "alt": "A gray figure carries a large toy building brick."
+    },
+    {
+     "src": "hd/6fU8jcclh40_X_P_0_0_1518_1440_DX480_DY480_CX298_CY283.webp",
+     "srcset": "hd/6fU8jcclh40_X_P_0_0_1518_1440_DX480_DY480_CX298_CY283.webp 1x, hd/6fU8jcclh40_X_P_0_0_1518_1440_DX480_DY480_CX298_CY283@2x.webp 2x",
+     "width": 596,
+     "height": 566,
+     "kind": "photo",
+     "orig": "media/6fU8jcclh40_X_P_0_0_1518_1440_DX480_DY480_CX298_CY283.png",
+     "alt": "Illustrated boy looks at a seedling through a magnifying glass."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5y1Tc9ox8NB_44100_160_0.mp3",
+     "duration": 89811,
+     "captions": [
+      {
+       "start": 0.8,
+       "end": 4.54,
+       "text": "<b>While engineering is separated out from science in the acronym ‘STEM’,</b>"
+      },
+      {
+       "start": 4.6,
+       "end": 16.5,
+       "text": "<b>engineering processes follow similar—and in some cases identical—processes as typical science processes where children develop questions and seek answers to investigations.</b>"
+      },
+      {
+       "start": 16.74,
+       "end": 20.74,
+       "text": "<b>Engineering processes start with ideas that young children have.</b>"
+      },
+      {
+       "start": 20.96,
+       "end": 24.1,
+       "text": "<b>These ideas become the start of investigations. </b>"
+      },
+      {
+       "start": 24.29,
+       "end": 35.33,
+       "text": "<b>While this investigation might look a little different from a child exploring a concept in the natural sciences, they still are seeking to find out information in order to gain knowledge.</b>"
+      },
+      {
+       "start": 35.46,
+       "end": 41.62,
+       "text": "<b>In engineering, this typically results in children solving problems of an engineering design nature.</b>"
+      },
+      {
+       "start": 41.92,
+       "end": 53.63,
+       "text": "<b>If a child is building in the block area and their building keeps falling down, a teacher might ask them why they think their building is falling down, directing the child’s attention to the design of the building.</b>"
+      },
+      {
+       "start": 54.02,
+       "end": 65.72,
+       "text": "<b>This simple investigation will lead to a child analyzing their structure, finding out information, then incorporating that information into a stronger, more stable building.</b>"
+      },
+      {
+       "start": 65.95,
+       "end": 78.01,
+       "text": "<b>These processes parallel other processes within scientific disciplines so much, that often early learning standards will include science and engineering learning objectives under the same learning standard.</b>"
+      },
+      {
+       "start": 78.24,
+       "end": 89.54,
+       "text": "<b>Additionally, as young children develop engineering skills and understand these processes, they will be able to use these similar processes in other scientific investigations and explorations.</b>"
+      }
+     ],
+     "orig": "media/5y1Tc9ox8NB_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6DXNSYIZkN2",
+   "title": "Design and Evaluation",
+   "lmsId": "Slide5",
+   "text": [
+    "DESIGN AND EVALUATION",
+    "Engineering Design",
+    "The process of designing something that will be constructed or created",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6Kjj4LIG3xX_44100_160_0.mp3",
+     "duration": 32891,
+     "captions": [
+      {
+       "start": 0.03,
+       "end": 15.66,
+       "text": "<b>Engineering design—the process of designing something that will be constructed or created—follows a specific set of processes that can be used with teacher guidance so young children can participate in the full engineering design and evaluation process. </b>"
+      },
+      {
+       "start": 15.84,
+       "end": 21.61,
+       "text": "<b>These processes are what adult engineers do all the time in their engineering work.</b>"
+      },
+      {
+       "start": 21.88,
+       "end": 32.74,
+       "text": "<b>This process can be used in guiding young children you teach through the engineering design process as they generate new ideas, construct and create, and solve problems that arise.</b>"
+      }
+     ],
+     "orig": "media/6Kjj4LIG3xX_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6fTdJJPVPMe",
+   "title": "Cycles of Inquiry",
+   "lmsId": "Slide1",
+   "text": [
+    "Everyday\n\nExperiences",
+    "Knowledge\n\n& Ideas",
+    "+ Guidance",
+    "A child playing…",
+    "Look for intentional conversations",
+    "Ask questions",
+    "Offer advice",
+    "Improve design",
+    "CYCLES OF INQUIRY"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6eGdfAxmtYJ_44100_160_0.mp3",
+     "duration": 63161,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 7.11,
+       "text": "<b>Engineering design and evaluation processes are similar to cycles of inquiry that are used in scientific investigations.</b>"
+      },
+      {
+       "start": 7.26,
+       "end": 17.47,
+       "text": "<b>As children are naturally exploring engineering concepts in their everyday experiences, they have a wealth of knowledge and ideas about different things that can be built or created.</b>"
+      },
+      {
+       "start": 17.63,
+       "end": 27.31,
+       "text": "<b>However, they need guidance through the full engineering design and evaluation process in order to focus their attention on specific engineering concepts. </b>"
+      },
+      {
+       "start": 27.42,
+       "end": 30.19,
+       "text": "<b>Imagine a child playing alone in the block area.</b>"
+      },
+      {
+       "start": 30.27,
+       "end": 35.63,
+       "text": "<b>She’s building tall structures and then reenacting scenarios with those structures.</b>"
+      },
+      {
+       "start": 35.74,
+       "end": 46.4,
+       "text": "<b>While she might be thinking about some engineering concepts on her own, the presence of a teacher or other children could allow for intentional conversations about engineering to occur.</b>"
+      },
+      {
+       "start": 46.53,
+       "end": 56.78,
+       "text": "<b>The teacher could ask how she might expand the structure, or how she could re-build the structure if it falls over, helping her come up with ways to improve the design of the structure.</b>"
+      },
+      {
+       "start": 56.9,
+       "end": 62.7,
+       "text": "<b>Without a teacher in this interaction, the child may play without thinking about these engineering ideas.</b>"
+      }
+     ],
+     "orig": "media/6eGdfAxmtYJ_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6bmnzb0WTdt",
+   "title": "Engineering Processes",
+   "lmsId": "Slide2",
+   "text": [
+    "ENGINEERING PROCESSES",
+    "Here we go!",
+    "Let’s have fun!",
+    "Ooh, what if we do this, instead?",
+    "The child will likely not engage in the full engineering process on their own.",
+    "Engineering Cycles:",
+    "Designed",
+    "Built",
+    "Evaluated",
+    "Improved"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/66OO710eg3q_DX664_DY664_CX522_CY348.webp",
+     "srcset": "hd/66OO710eg3q_DX664_DY664_CX522_CY348.webp 1x, hd/66OO710eg3q_DX664_DY664_CX522_CY348@2x.webp 2x",
+     "width": 1024,
+     "height": 682,
+     "kind": "photo",
+     "orig": "media/66OO710eg3q_DX664_DY664_CX522_CY348.jpg",
+     "alt": "A teacher and a boy build with blocks at a table."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6l3iptoltYC_44100_160_0.mp3",
+     "duration": 38692,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 11.19,
+       "text": "<b>Additionally, the child will likely not engage in the full engineering process on their own and would instead engage in a cycle of inquiry around the design and use of the structure being built.</b>"
+      },
+      {
+       "start": 11.36,
+       "end": 24.03,
+       "text": "<b>While it is certainly fine to have children play independently, a teacher can observe a child’s play and then plan lessons and activities using engineering concepts that explore and support the child’s interest in constructive play</b>."
+      },
+      {
+       "start": 24.13,
+       "end": 28.48,
+       "text": "<b>In order to accomplish this, the teacher could plan lessons utilizing “cycles of inquiry”,</b>"
+      },
+      {
+       "start": 28.59,
+       "end": 38.43,
+       "text": "<b>or “engineering cycles” to explore how a structure can be designed, built, evaluated, and improved, in an ordered process from start to finish.</b>"
+      }
+     ],
+     "orig": "media/6l3iptoltYC_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6YO0A5mgaIK_44100_160_0.mp3",
+     "duration": 29752,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 6.87,
+       "text": "<b>Before we dive into engineering processes, remember that, like inquiry cycles, they can follow typical patterns.</b>"
+      },
+      {
+       "start": 7.04,
+       "end": 13.36,
+       "text": "<b>However, there may be times when children are more interested in exploring a topic that takes them away from their original idea,</b>"
+      },
+      {
+       "start": 13.42,
+       "end": 18.72,
+       "text": "<b>or there may be other times when the design process just doesn’t hold the child’s interest.</b>"
+      },
+      {
+       "start": 18.85,
+       "end": 22.4,
+       "text": "<b>Be flexible as you engage children in engineering processes.</b>"
+      },
+      {
+       "start": 22.62,
+       "end": 29.65,
+       "text": "<b>And while the following is a suggested cycle that you can use to engage children, it’s okay to deviate from the steps in this process.</b>"
+      }
+     ],
+     "orig": "media/6YO0A5mgaIK_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6YENdPJPm7W",
+   "title": "Steps 1 & 2",
+   "lmsId": "Slide3",
+   "text": [
+    "OBSERVE",
+    "Where might a child observe things?",
+    "Curiosity leads to ideas for solutions",
+    "IDENTIFY",
+    "Topics for observation",
+    "Find more ideas!"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.webp 1x, hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6P0RF89pn6Y_44100_160_0.mp3",
+     "duration": 66171,
+     "captions": [
+      {
+       "start": 0.29,
+       "end": 2.76,
+       "text": "<b>Step One: Observe.</b>"
+      },
+      {
+       "start": 2.94,
+       "end": 13.8,
+       "text": "<b>A child has plenty of opportunities to observe, whether that is taking regular neighborhood walks or recounting what they saw that morning on the way to school, or over the weekend when playing at home.</b>"
+      },
+      {
+       "start": 14.05,
+       "end": 19.1,
+       "text": "<b>Ideas that come out of curiosity about the world will apply to issues that arise during a school day.</b>"
+      },
+      {
+       "start": 19.23,
+       "end": 28.08,
+       "text": "<b>For instance, a child might recall seeing a stack of wood behind the school building after they ask, “Why does my block building keep falling over?”</b>"
+      },
+      {
+       "start": 28.26,
+       "end": 31.58,
+       "text": "<b>As teachers, we want to be observing what children are observing!</b>"
+      },
+      {
+       "start": 31.9,
+       "end": 37.33,
+       "text": "<b>That way we know what topics might be of interest for them as they explore engineering ideas.</b>"
+      },
+      {
+       "start": 37.5,
+       "end": 45.29,
+       "text": "<b>Chances are, you also saw that stack of wood behind the school and can prompt an inquiry based on that observation.</b>"
+      },
+      {
+       "start": 45.44,
+       "end": 47.85,
+       "text": "<b>Step two: Identify.</b>"
+      },
+      {
+       "start": 48,
+       "end": 56.56,
+       "text": "<b>Identify a topic that can be explored, such as the stability of a block building, and then discuss with the child what they know about this topic. </b>"
+      },
+      {
+       "start": 56.74,
+       "end": 59.94,
+       "text": "<b>Incorporate the child’s observations as you talk.</b>"
+      },
+      {
+       "start": 60.19,
+       "end": 65.6,
+       "text": "<b>Introduce an idea for what could be done, and have the child brainstorm ideas to do it.</b>"
+      }
+     ],
+     "orig": "media/6P0RF89pn6Y_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5utsAZO4mja",
+   "title": "Steps 3, 4, & 5",
+   "lmsId": "Slide4",
+   "text": [
+    "PLAN",
+    "CREATE",
+    "TEST"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6W3y23yHKbL_P_637_83_1001_1279_DX1046_DY1046_CX214_CY273.webp",
+     "srcset": "hd/6W3y23yHKbL_P_637_83_1001_1279_DX1046_DY1046_CX214_CY273.webp 1x, hd/6W3y23yHKbL_P_637_83_1001_1279_DX1046_DY1046_CX214_CY273@2x.webp 2x",
+     "width": 426,
+     "height": 546,
+     "kind": "photo",
+     "orig": "media/6W3y23yHKbL_P_637_83_1001_1279_DX1046_DY1046_CX214_CY273.jpg",
+     "alt": "A tower of wooden blocks with arches and a roof piece."
+    },
+    {
+     "src": "hd/6IQEKvUZTDu_DX644_DY644_CX319_CY380.webp",
+     "srcset": "hd/6IQEKvUZTDu_DX644_DY644_CX319_CY380.webp 1x, hd/6IQEKvUZTDu_DX644_DY644_CX319_CY380@2x.webp 2x",
+     "width": 636,
+     "height": 758,
+     "kind": "photo",
+     "orig": "media/6IQEKvUZTDu_DX644_DY644_CX319_CY380.png",
+     "alt": "Illustrated brick house."
+    },
+    {
+     "src": "hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.webp 1x, hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6EqIi0gZsWz_44100_160_0.mp3",
+     "duration": 36442,
+     "captions": [
+      {
+       "start": 0.35,
+       "end": 2.68,
+       "text": "<b>Step three: Plan.</b>"
+      },
+      {
+       "start": 2.82,
+       "end": 6.21,
+       "text": "<b>Develop a plan for what the idea or solution will look like. </b>"
+      },
+      {
+       "start": 6.4,
+       "end": 14.49,
+       "text": "<b>Typically, this would be a drawing, but could also be done using clay or playdough to create a three-dimensional model prior to building.</b>"
+      },
+      {
+       "start": 14.69,
+       "end": 16.7,
+       "text": "<b>Step four: Create.</b>"
+      },
+      {
+       "start": 16.9,
+       "end": 19.69,
+       "text": "<b>Next, get hands-on and have children create.</b>"
+      },
+      {
+       "start": 19.84,
+       "end": 26.72,
+       "text": "<b>Using specific materials that the child has identified, construct the actual thing based on the plan.</b>"
+      },
+      {
+       "start": 26.98,
+       "end": 29.42,
+       "text": "<b>Step Five: Test.</b>"
+      },
+      {
+       "start": 29.57,
+       "end": 32.3,
+       "text": "<b>After creating, test out the design.</b>"
+      },
+      {
+       "start": 32.44,
+       "end": 36.41,
+       "text": "<b>This includes evaluating whether it serves the purpose that it was intended to.</b>"
+      }
+     ],
+     "orig": "media/6EqIi0gZsWz_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6neL52GuiFI",
+   "title": "Steps 6, 7, & 8",
+   "lmsId": "Slide5",
+   "text": [
+    "ANALYZE",
+    "RE-TEST",
+    "CONCLUDE"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.webp 1x, hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/5trslGwYiGI_DX518_DY518_CX309_CY138.webp",
+     "srcset": "hd/5trslGwYiGI_DX518_DY518_CX309_CY138.webp 1x, hd/5trslGwYiGI_DX518_DY518_CX309_CY138@2x.webp 2x",
+     "width": 616,
+     "height": 276,
+     "kind": "photo",
+     "orig": "media/5trslGwYiGI_DX518_DY518_CX309_CY138.png",
+     "alt": "Illustrated wooden block."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5cNyDDzSHhT_44100_160_0.mp3",
+     "duration": 52791,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 2.62,
+       "text": "<b>Step Six: Analyze.</b>"
+      },
+      {
+       "start": 2.91,
+       "end": 5.7,
+       "text": "<b>How closely does it draw from the child’s plan? </b>"
+      },
+      {
+       "start": 5.89,
+       "end": 9.98,
+       "text": "<b>For example, does the building look like the plan that was drawn?</b>"
+      },
+      {
+       "start": 10.21,
+       "end": 14.6,
+       "text": "<b>If not, should we re-adjust the building or create a new plan?</b>"
+      },
+      {
+       "start": 14.75,
+       "end": 23.31,
+       "text": "<b>If the creation was intended to do something specific, like a bridge to hold ten wooden people, does it indeed hold ten wooden people, </b>"
+      },
+      {
+       "start": 23.55,
+       "end": 27.95,
+       "text": "<b>or does the creation need to be modified and improved?</b>"
+      },
+      {
+       "start": 28.1,
+       "end": 30.94,
+       "text": "<b>Step Seven: Re-test.</b>"
+      },
+      {
+       "start": 31.1,
+       "end": 36.38,
+       "text": "<b>Invite the child to make adjustments and then to re-test and evaluate the new design.</b>"
+      },
+      {
+       "start": 36.74,
+       "end": 44.95,
+       "text": "<b>This sub-cycle within the process of testing and evaluation could take place several times before the child is satisfied with their designs.</b>"
+      },
+      {
+       "start": 45.09,
+       "end": 47.23,
+       "text": "<b>Step Eight: Conclude.</b>"
+      },
+      {
+       "start": 47.39,
+       "end": 52.76,
+       "text": "<b>Ask the child to share their creations with others, and to share what they learned through the process.</b>"
+      }
+     ],
+     "orig": "media/5cNyDDzSHhT_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6eCh7kDjLiW",
+   "title": "Drag and Drop",
+   "lmsId": "Slide6",
+   "text": [
+    "PLAN",
+    "TEST",
+    "IDENTIFY",
+    "ANALYZE",
+    "RE-TEST",
+    "OBSERVE",
+    "CONCLUDE",
+    "CREATE",
+    "DRAG THE 8 STEPS INTO THE CORRECT ORDER:"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.webp 1x, hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [],
+   "video": [],
+   "question": "6NOUUQ84pdZ"
+  },
+  {
+   "id": "6XULpxAoszG",
+   "title": "Materials for Engineering",
+   "lmsId": "Slide1",
+   "text": [
+    "MATERIALS FOR ENGINEERING",
+    "What areas might there be?",
+    "What materials might be available for children to play with?",
+    "Which of those materials and areas might children use to explore engineering?",
+    "Write a list of all of these materials",
+    "Having a well-stocked classroom with a variety of different materials for children to choose from can provide children opportunities to examine characteristics of materials that might be useful for their engineering designs.",
+    "Which building do you think was easiest to build?",
+    "Which building do you think had design challenges during the constructing process that the child needed to solve and then improve for her design?",
+    "Which do you think was the sturdiest?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5pmqlG5mkoI_P_0_434_1530_1515_DX664_DY664_CX387_CY383.webp",
+     "srcset": "hd/5pmqlG5mkoI_P_0_434_1530_1515_DX664_DY664_CX387_CY383.webp 1x, hd/5pmqlG5mkoI_P_0_434_1530_1515_DX664_DY664_CX387_CY383@2x.webp 2x",
+     "width": 774,
+     "height": 766,
+     "kind": "photo",
+     "orig": "media/5pmqlG5mkoI_P_0_434_1530_1515_DX664_DY664_CX387_CY383.jpg",
+     "alt": "A child's ladder made of straws and blue clay joints."
+    },
+    {
+     "src": "hd/5xn4I3t6plS_DX1364_DY1364_CX881_CY643.webp",
+     "srcset": "hd/5xn4I3t6plS_DX1364_DY1364_CX881_CY643.webp 1x, hd/5xn4I3t6plS_DX1364_DY1364_CX881_CY643@2x.webp 2x",
+     "width": 1024,
+     "height": 747,
+     "kind": "graphic",
+     "orig": "media/5xn4I3t6plS_DX1364_DY1364_CX881_CY643.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6OJUgYyCpEv_DX1366_DY1366_CX468_CY280.webp",
+     "srcset": "hd/6OJUgYyCpEv_DX1366_DY1366_CX468_CY280.webp 1x, hd/6OJUgYyCpEv_DX1366_DY1366_CX468_CY280@2x.webp 2x",
+     "width": 934,
+     "height": 560,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv_DX1366_DY1366_CX468_CY280.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5dD0XenPtpD_44100_160_0.mp3",
+     "duration": 86232,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 5.27,
+       "text": "<b> The engineering example we used in the previous slides took place in the block area.</b>"
+      },
+      {
+       "start": 5.47,
+       "end": 11.64,
+       "text": "<b>However there are many other areas and materials that can be used to explore engineering concepts.</b>"
+      },
+      {
+       "start": 11.81,
+       "end": 14.43,
+       "text": "<b>Think about a typical early childhood classroom.</b>"
+      },
+      {
+       "start": 14.78,
+       "end": 20.55,
+       "text": "<b>What areas might there be? What materials might be available for children to play with?</b>"
+      },
+      {
+       "start": 20.9,
+       "end": 26.33,
+       "text": "<b>Now, which of those materials and areas might children use to explore engineering?</b>"
+      },
+      {
+       "start": 26.62,
+       "end": 29.66,
+       "text": "<b>Take a moment and write a list of all of these materials.</b>"
+      },
+      {
+       "start": 29.92,
+       "end": 35.2,
+       "text": "<b>When children are engineering, they may be using an assortment of materials in different areas of the classroom.</b>"
+      },
+      {
+       "start": 35.62,
+       "end": 48.61,
+       "text": "<b>So, having a well-stocked classroom with a variety of different materials for children to choose from can provide children opportunities to examine characteristics of materials that might be useful for their engineering designs.</b>"
+      },
+      {
+       "start": 48.96,
+       "end": 56.23,
+       "text": "<b>By having choices, children and teachers can discuss why a particular material might be better than another material when engineering.</b>"
+      },
+      {
+       "start": 56.54,
+       "end": 63.62,
+       "text": "<b>Additionally, more difficult materials might challenge some children in how they might design an idea for construction.</b>"
+      },
+      {
+       "start": 64.03,
+       "end": 68.77,
+       "text": "<b>For example, the first photo shows a building that a child has made from unit blocks.</b>"
+      },
+      {
+       "start": 69.06,
+       "end": 72.39,
+       "text": "<b>The second photo shows a building made of sticks and clay.</b>"
+      },
+      {
+       "start": 72.67,
+       "end": 75.4,
+       "text": "<b>Which building do you think was easiest to build?</b>"
+      },
+      {
+       "start": 75.68,
+       "end": 83.59,
+       "text": "<b>Which building do you think had design challenges during the constructing process that the child needed to solve and then improve for her design? </b>"
+      },
+      {
+       "start": 83.83,
+       "end": 85.76,
+       "text": "<b>Which do you think was the sturdiest? \n</b>"
+      }
+     ],
+     "orig": "media/5dD0XenPtpD_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:TextEntry1.1",
+     "label": "What areas might there be?",
+     "anchor": "What areas might there be?",
+     "starter": "What areas might there be? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry1.2",
+     "label": "What materials might be available for children to play with?",
+     "anchor": "What materials might be available for children to play with?",
+     "starter": "What materials might be available for children to play with? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry1.3",
+     "label": "Which of those materials and areas might children use to explore engineering?",
+     "anchor": "Which of those materials and areas might children use to explore engineering?",
+     "starter": "Which of those materials and areas might children use to explore engineering? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry1.4",
+     "label": "Which building do you think was easiest to build?",
+     "anchor": "Which building do you think was easiest to build?",
+     "starter": "Which building do you think was easiest to build? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry1.5",
+     "label": "Which building do you think had design challenges during the constructing process that the child needed to solve and then improve for her design?",
+     "anchor": "Which building do you think had design challenges during the constructing process that the child needed to solve and then improve for her design?",
+     "starter": "Which building do you think had design challenges during the constructing process that the child needed to solve and then improve for her design? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry1.6",
+     "label": "Which do you think was the sturdiest?",
+     "anchor": "Which do you think was the sturdiest?",
+     "starter": "Which do you think was the sturdiest? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6TFxJRsF581",
+   "title": "Constructive vs Creative",
+   "lmsId": "Slide2",
+   "text": [
+    "MATERIALS FOR ENGINEERING PART 2",
+    "Fixed dimensions",
+    "No specific dimensions",
+    "Select materials based on:",
+    "Developmental level",
+    "Experience with engineering",
+    "Experience solving problems"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/69VR6z6SpjS_P_0_0_942_1882_DX800_DY800_CX289_CY577.webp",
+     "srcset": "hd/69VR6z6SpjS_P_0_0_942_1882_DX800_DY800_CX289_CY577.webp 1x, hd/69VR6z6SpjS_P_0_0_942_1882_DX800_DY800_CX289_CY577@2x.webp 2x",
+     "width": 576,
+     "height": 1154,
+     "kind": "photo",
+     "orig": "media/69VR6z6SpjS_P_0_0_942_1882_DX800_DY800_CX289_CY577.png",
+     "alt": "Illustrated teacher in a yellow jacket holding a tablet."
+    },
+    {
+     "src": "hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/5nQyqs3a6wQ_DX428_DY428_CX336_CY197.webp",
+     "srcset": "hd/5nQyqs3a6wQ_DX428_DY428_CX336_CY197.webp 1x, hd/5nQyqs3a6wQ_DX428_DY428_CX336_CY197@2x.webp 2x",
+     "width": 672,
+     "height": 392,
+     "kind": "photo",
+     "orig": "media/5nQyqs3a6wQ_DX428_DY428_CX336_CY197.png",
+     "alt": "Illustrated colorful blocks in many shapes."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/63myQVDP9uA_44100_160_0.mp3",
+     "duration": 41641,
+     "captions": [
+      {
+       "start": 0.32,
+       "end": 7.24,
+       "text": "Materials for engineering can be put into two categories: constructive materials and creative materials."
+      },
+      {
+       "start": 7.46,
+       "end": 14.28,
+       "text": "Constructive materials include those materials that have fixed dimensions that cannot be changed such as blocks and Legos."
+      },
+      {
+       "start": 14.43,
+       "end": 22.07,
+       "text": "Creative materials are not confined by specific dimensions, and can therefore take on different shapes and be used for different purposes."
+      },
+      {
+       "start": 22.21,
+       "end": 27.38,
+       "text": "These include clay, malleable materials, and painting and drawing instruments."
+      },
+      {
+       "start": 27.65,
+       "end": 30.66,
+       "text": "Each of these materials can be used within the design process."
+      },
+      {
+       "start": 30.94,
+       "end": 41.28,
+       "text": "As a teacher of young children you can guide them in selecting materials that would be the most appropriate based on their developmental level and their experience with both engineering and solving problems."
+      }
+     ],
+     "orig": "media/63myQVDP9uA_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6gLKzBdmJMR",
+   "title": "Creative Pick Many",
+   "lmsId": "Slide3",
+   "text": [
+    "Please select the creative materials"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct materials, \n\nplease try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct materials. Remember, creative materials don’t have fixed dimensions."
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/64FmdLkLcez_P_132_8_1742_1150_DX492_DY492_CX330_CY218.webp",
+     "srcset": "hd/64FmdLkLcez_P_132_8_1742_1150_DX492_DY492_CX330_CY218.webp 1x, hd/64FmdLkLcez_P_132_8_1742_1150_DX492_DY492_CX330_CY218@2x.webp 2x",
+     "width": 660,
+     "height": 434,
+     "kind": "photo",
+     "orig": "media/64FmdLkLcez_P_132_8_1742_1150_DX492_DY492_CX330_CY218.jpg",
+     "alt": "A toy construction truck with a crane arm."
+    },
+    {
+     "src": "hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.webp 1x, hd/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6VWrF9qUMnP_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/5fnmzgECfzI_DX420_DY420_CX330_CY220.webp",
+     "srcset": "hd/5fnmzgECfzI_DX420_DY420_CX330_CY220.webp 1x, hd/5fnmzgECfzI_DX420_DY420_CX330_CY220@2x.webp 2x",
+     "width": 660,
+     "height": 438,
+     "kind": "photo",
+     "orig": "media/5fnmzgECfzI_DX420_DY420_CX330_CY220.jpg",
+     "alt": "A child's hand stacks plastic building bricks."
+    }
+   ],
+   "audio": [],
+   "video": [],
+   "question": "5wc0aWK4vgz"
+  },
+  {
+   "id": "5nWg7eoiWyU",
+   "title": "Pick Many",
+   "lmsId": "Slide4",
+   "text": [
+    "Please select the constructive materials"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct materials."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct materials. Remember, constructive materials have fixed dimensions."
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/63GufKNI5KS_P_0_43_2048_1427_DX420_DY420_CX297_CY207.webp",
+     "srcset": "hd/63GufKNI5KS_P_0_43_2048_1427_DX420_DY420_CX297_CY207.webp 1x, hd/63GufKNI5KS_P_0_43_2048_1427_DX420_DY420_CX297_CY207@2x.webp 2x",
+     "width": 592,
+     "height": 414,
+     "kind": "photo",
+     "orig": "media/63GufKNI5KS_P_0_43_2048_1427_DX420_DY420_CX297_CY207.jpg",
+     "alt": "Many hands pressed into wet gray clay."
+    },
+    {
+     "src": "hd/66c4Bux7wuw_P_0_0_2048_1302_DX420_DY420_CX325_CY207.webp",
+     "srcset": "hd/66c4Bux7wuw_P_0_0_2048_1302_DX420_DY420_CX325_CY207.webp 1x, hd/66c4Bux7wuw_P_0_0_2048_1302_DX420_DY420_CX325_CY207@2x.webp 2x",
+     "width": 650,
+     "height": 414,
+     "kind": "photo",
+     "orig": "media/66c4Bux7wuw_P_0_0_2048_1302_DX420_DY420_CX325_CY207.jpg",
+     "alt": "An open set of watercolor paints."
+    },
+    {
+     "src": "hd/6KBN5Z4H37g_P_-9_78_2048_1287_DX420_DY420_CX329_CY207.webp",
+     "srcset": "hd/6KBN5Z4H37g_P_-9_78_2048_1287_DX420_DY420_CX329_CY207.webp 1x, hd/6KBN5Z4H37g_P_-9_78_2048_1287_DX420_DY420_CX329_CY207@2x.webp 2x",
+     "width": 658,
+     "height": 414,
+     "kind": "photo",
+     "orig": "media/6KBN5Z4H37g_P_-9_78_2048_1287_DX420_DY420_CX329_CY207.jpg",
+     "alt": "Colored pencils in a wooden holder."
+    }
+   ],
+   "audio": [],
+   "video": [],
+   "question": "6eNhHyiwycL"
+  },
+  {
+   "id": "6JzX35rOJHY",
+   "title": "Learning Check 1",
+   "lmsId": "Slide1",
+   "text": [
+    "Learning Check #1",
+    "What types of activities are involved in engineering in an early childhood classroom? (select all that apply)",
+    "A.         Engineering is too difficult and shouldn’t be taught in early childhood.",
+    "B.          Store bought kits where children follow along to drawings of how to make something.",
+    "C.\tActivities that involve children planning, building, constructing, creating, and evaluating their designs.",
+    "D.\tActivities where children identify and recall engineering facts."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct.  Engineering involves overall processes including planning, building, constructing, creating, and evaluation designs."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5VgEEPx0Gu9_44100_160_0.mp3",
+     "duration": 13402,
+     "captions": [],
+     "orig": "media/5VgEEPx0Gu9_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6JmrZu2kPgr"
+  },
+  {
+   "id": "68jvRvBw9uH",
+   "title": "Learning Check 2",
+   "lmsId": "Slide2",
+   "text": [
+    "Learning Check #2",
+    "True or False?\n\nTeachers should buy special materials to explore engineering as they do not already have materials in their classrooms for children to explore engineering concepts.",
+    "True",
+    "False"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry that answer is incorrect.  Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "Very good. That answer is false. A typical early childhood classroom would have plenty of materials available that children use every day that can be used to explore engineering concepts."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "67ocJH5aPZH"
+  },
+  {
+   "id": "5txh6RyiufF",
+   "title": "Learning Check 3",
+   "lmsId": "Slide3",
+   "text": [
+    "Learning Check #3",
+    "True or False?\n\nCreating an engineering design and building or creating something is only the first part of the engineering process as children should then evaluate and improve their designs.",
+    "True",
+    "False"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that answer is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "Very good. This answer is true. The engineering process involves many steps starting with observation and involving cycles of designing, creating, evaluating, and improving designs."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5opyWLwIv9K"
+  },
+  {
+   "id": "6cp8u0BHfcv",
+   "title": "What Will Children Make?",
+   "lmsId": "Slide1",
+   "text": [
+    "WHAT MIGHT CHILDREN ENGINEER?",
+    "Make a list of things that children might design and create based on your experiences working with young children and the things that children might be interested in creating.",
+    "ACTIVITY",
+    "Let’s explore!"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/5vASlnR8RRJ_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5vASlnR8RRJ_DX1366_DY1366_CX683_CY409.webp 1x, hd/5vASlnR8RRJ_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "photo",
+     "orig": "media/5vASlnR8RRJ_DX1366_DY1366_CX683_CY409.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6csmGvCc0FU_44100_160_0.mp3",
+     "duration": 40152,
+     "captions": [
+      {
+       "start": 0.29,
+       "end": 6.68,
+       "text": "Now that we’ve examined what engineering in early childhood is and the processes for supporting young children’s engineering knowledge,"
+      },
+      {
+       "start": 6.71,
+       "end": 12.16,
+       "text": "let’s explore what children might actually design and create through the engineering process."
+      },
+      {
+       "start": 12.29,
+       "end": 22.42,
+       "text": "In the space provided , make a list of Things that children might design and create based on your experiences working with young children and the things that children might be interested in creating."
+      },
+      {
+       "start": 22.59,
+       "end": 29.92,
+       "text": "Think about young children that you’re teaching currently or have taught recently. When you’re finished, click Continue."
+      },
+      {
+       "start": 30.24,
+       "end": 39.79,
+       "text": "Now that you’ve made your list, let’s explore what children in a city might see in their everyday experiences that they can draw inspiration from in their engineering investigations."
+      }
+     ],
+     "orig": "media/6csmGvCc0FU_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:TextEntry",
+     "label": "Make a list of things that children might design and create based on your experiences working with young children and the things that children might be interested in creating.",
+     "anchor": null,
+     "starter": "Make a list of things that children might design and create based on your experiences working with young children and the things that children might be interested in creating.: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6CGSbhQxEky",
+   "title": "A Child's Explorations",
+   "lmsId": "Slide2",
+   "text": [
+    "MEANINGFUL CONNECTIONS",
+    "Shops\n\nParks\n\nSkyscrapers\n\nBridges\n\nSubways\n\nRestaurants\n\nLibraries",
+    "Urban",
+    "Suburban",
+    "Rural",
+    "Match engineering activities to objects or topics that children can see and investigate"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6qboczNO0kW_P_0_0_2048_1224_DX1376_DY1376_CX1081_CY646.webp",
+     "srcset": "hd/6qboczNO0kW_P_0_0_2048_1224_DX1376_DY1376_CX1081_CY646.webp 1x, hd/6qboczNO0kW_P_0_0_2048_1224_DX1376_DY1376_CX1081_CY646@2x.webp 2x",
+     "width": 1024,
+     "height": 612,
+     "kind": "photo",
+     "orig": "media/6qboczNO0kW_P_0_0_2048_1224_DX1376_DY1376_CX1081_CY646.jpg",
+     "alt": "A stone bridge and a cottage beside a pond."
+    },
+    {
+     "src": "hd/6ceKDnnZvPL_P_0_148_2048_1214_DX1372_DY1372_CX1079_CY640.webp",
+     "srcset": "hd/6ceKDnnZvPL_P_0_148_2048_1214_DX1372_DY1372_CX1079_CY640.webp 1x, hd/6ceKDnnZvPL_P_0_148_2048_1214_DX1372_DY1372_CX1079_CY640@2x.webp 2x",
+     "width": 1024,
+     "height": 606,
+     "kind": "photo",
+     "orig": "media/6ceKDnnZvPL_P_0_148_2048_1214_DX1372_DY1372_CX1079_CY640.jpg",
+     "alt": "Farm fields and barns from above."
+    },
+    {
+     "src": "hd/6pScxmr69sC_P_0_0_1178_2048_DX820_DY820_CX371_CY645.webp",
+     "srcset": "hd/6pScxmr69sC_P_0_0_1178_2048_DX820_DY820_CX371_CY645.webp 1x, hd/6pScxmr69sC_P_0_0_1178_2048_DX820_DY820_CX371_CY645@2x.webp 2x",
+     "width": 742,
+     "height": 1288,
+     "kind": "photo",
+     "orig": "media/6pScxmr69sC_P_0_0_1178_2048_DX820_DY820_CX371_CY645.jpg",
+     "alt": "A wind turbine beside a dirt road."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6c8X44xQBCx_44100_160_0.mp3",
+     "duration": 99601,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 5.42,
+       "text": "<b>Now, take a look at this list of objects that might be explored in the context of a city.</b>"
+      },
+      {
+       "start": 5.57,
+       "end": 15.65,
+       "text": "<b>Children may have daily experiences with any of these objects and might want to recreate what they see in their neighborhoods or on trips to the store or on their way to school.</b>"
+      },
+      {
+       "start": 15.9,
+       "end": 18.48,
+       "text": "<b>Were any of these objects on your list?</b>"
+      },
+      {
+       "start": 18.59,
+       "end": 21.42,
+       "text": "<b>They may or may not have been, and that’s okay.</b>"
+      },
+      {
+       "start": 21.54,
+       "end": 32.33,
+       "text": "<b>What children see in their daily lives is going to vary based on the type of area they live in, the size of their town, whether they are in an urban, suburban, or rural area.</b>"
+      },
+      {
+       "start": 32.48,
+       "end": 42.97,
+       "text": "<b>For instance, in a rural setting, buildings will look different and won’t be as concentrated as a major city, however young children will still be interested in the different buildings they see.</b>"
+      },
+      {
+       "start": 43.14,
+       "end": 50.34,
+       "text": "<b>They may see windmills, grain towers, or different types of fencing – each of these designed for specific purposes.</b>"
+      },
+      {
+       "start": 50.43,
+       "end": 56.96,
+       "text": "<b>They may see bridges that cross rivers or lakes and may be able to observe different types of support systems.</b>"
+      },
+      {
+       "start": 57.12,
+       "end": 67.16,
+       "text": "<b>Children can also explore their own home, from both the outside and inside as they examine different structural features such as stairs, walls, or beams</b>."
+      },
+      {
+       "start": 67.36,
+       "end": 79.4,
+       "text": "<b>What is meaningful and full of engineering opportunity for one child in a small town might not be meaningful to children in a major city because what they see and experience in their daily lives will be different.</b>"
+      },
+      {
+       "start": 79.58,
+       "end": 83.9,
+       "text": "<b>This does not mean that one setting is better than the other for engineering investigations.</b>"
+      },
+      {
+       "start": 84.22,
+       "end": 93.79,
+       "text": "<b>This simply means that teachers should match engineering activities to objects or topics that children can see and investigate in their neighborhoods and towns or cities.</b>"
+      },
+      {
+       "start": 93.86,
+       "end": 99.57,
+       "text": "<b>Therefore the list on this screen may or may not be meaningful for children living outside of a city.</b>"
+      }
+     ],
+     "orig": "media/6c8X44xQBCx_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5tw8sIuCOEc",
+   "title": "Example 1",
+   "lmsId": "Slide1",
+   "text": [
+    "ENGINEERING EXAMPLES",
+    "Is there a clear connection between the plan on the left and the final creation?",
+    "It is helpful to evaluate how well the plan was used in supporting children in the creation process.",
+    "A teacher can extend this free play into a structured engineering process.",
+    "In summary, the child:",
+    "— Chose an elevator",
+    "— Created a plan",
+    "— Constructed it with blocks",
+    "— Shared it how works"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5WJUjdfljox_P_102_0_1945_1365_DX476_DY476_CX356_CY250.webp",
+     "srcset": "hd/5WJUjdfljox_P_102_0_1945_1365_DX476_DY476_CX356_CY250.webp 1x, hd/5WJUjdfljox_P_102_0_1945_1365_DX476_DY476_CX356_CY250@2x.webp 2x",
+     "width": 712,
+     "height": 500,
+     "kind": "photo",
+     "orig": "media/5WJUjdfljox_P_102_0_1945_1365_DX476_DY476_CX356_CY250.jpg",
+     "alt": "A steel staircase inside a modern building."
+    },
+    {
+     "src": "hd/5pwbvQqIPIc_P_196_0_1545_1529_DX476_DY476_CX278_CY275.webp",
+     "srcset": "hd/5pwbvQqIPIc_P_196_0_1545_1529_DX476_DY476_CX278_CY275.webp 1x, hd/5pwbvQqIPIc_P_196_0_1545_1529_DX476_DY476_CX278_CY275@2x.webp 2x",
+     "width": 554,
+     "height": 550,
+     "kind": "graphic",
+     "orig": "media/5pwbvQqIPIc_P_196_0_1545_1529_DX476_DY476_CX278_CY275.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6XxU57IlB37_P_79_0_1672_1365_DX660_DY660_CX424_CY346.webp",
+     "srcset": "hd/6XxU57IlB37_P_79_0_1672_1365_DX660_DY660_CX424_CY346.webp 1x, hd/6XxU57IlB37_P_79_0_1672_1365_DX660_DY660_CX424_CY346@2x.webp 2x",
+     "width": 848,
+     "height": 692,
+     "kind": "photo",
+     "orig": "media/6XxU57IlB37_P_79_0_1672_1365_DX660_DY660_CX424_CY346.jpg",
+     "alt": "A teacher helps children draw at a table."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6gaPodjkV42_44100_160_0.mp3",
+     "duration": 91431,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 6.32,
+       "text": "<b>Let’s examine some items created by preschool-age children as they were engaging in engineering processes.</b>"
+      },
+      {
+       "start": 6.43,
+       "end": 8.66,
+       "text": "<b>What do you notice about these photos?</b>"
+      },
+      {
+       "start": 8.86,
+       "end": 13.76,
+       "text": "<b>On the left you see a drawing and on the right you see a structure built with table blocks</b>."
+      },
+      {
+       "start": 13.95,
+       "end": 16,
+       "text": "<b>What do think the child was building?</b>"
+      },
+      {
+       "start": 16.16,
+       "end": 21.46,
+       "text": "<b>Is there a clear connection between the plan on the left and the final creation?</b>"
+      },
+      {
+       "start": 21.63,
+       "end": 26.6,
+       "text": "<b>While we teachers focus on the engineering process itself, rather than on the end product,</b>"
+      },
+      {
+       "start": 26.72,
+       "end": 32.97,
+       "text": "<b>it is helpful to evaluate how well the plan was used in supporting children in the creation process.</b>"
+      },
+      {
+       "start": 33.15,
+       "end": 36.01,
+       "text": "<b>This child designed and built an elevator.</b>"
+      },
+      {
+       "start": 36.19,
+       "end": 44.32,
+       "text": "<b>He and his class, during cold winter months, had been taking regular walks around their school building instead of their typical neighborhood walks.</b>"
+      },
+      {
+       "start": 44.44,
+       "end": 52.08,
+       "text": "<b>During these walks, children observed different aspects of the inside of their building, which included several staircases and an elevator.</b>"
+      },
+      {
+       "start": 52.42,
+       "end": 58.38,
+       "text": "<b>The teacher then encouraged children to pick something to design and create following the engineering process.</b>"
+      },
+      {
+       "start": 58.56,
+       "end": 66.61,
+       "text": "<b>For example, after a walk, the teacher could ask the children what they saw that they could create in the classroom using specific materials.</b>"
+      },
+      {
+       "start": 66.85,
+       "end": 75.82,
+       "text": "<b>Older children will likely be building or creating these objects during free play. A teacher can extend this free play into a structured engineering process.</b>"
+      },
+      {
+       "start": 76.1,
+       "end": 87.53,
+       "text": "<b>So this child chose an elevator and in addition to creating a plan and constructing it with blocks, he shared how the elevator moves up and down, describing a simple pulley system that he imagined the elevator used.</b>"
+      },
+      {
+       "start": 87.77,
+       "end": 91.39,
+       "text": "<b>He wasn’t too far off in understanding how actual elevators work!</b>"
+      }
+     ],
+     "orig": "media/6gaPodjkV42_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6ColL7pCAAK",
+   "title": "Example 2",
+   "lmsId": "Slide2",
+   "text": [
+    "ENGINEERING EXAMPLES PART 2",
+    "It wasn’t until the creating portion of this process—when the child created an impressive bridge out of unit blocks—that it became clear to the teacher that the idea represented in her plan was that of a covered bridge.",
+    "Teachers may discover as the engineering process unfolds, how children were thinking, even if the children do not have language to express their ideas clearly."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5uZlFnHrh89_DX712_DY712_CX420_CY560.webp",
+     "srcset": "hd/5uZlFnHrh89_DX712_DY712_CX420_CY560.webp 1x, hd/5uZlFnHrh89_DX712_DY712_CX420_CY560@2x.webp 2x",
+     "width": 840,
+     "height": 1120,
+     "kind": "photo",
+     "orig": "media/5uZlFnHrh89_DX712_DY712_CX420_CY560.jpg",
+     "alt": "A child's tunnel built from wooden blocks with small cars inside."
+    },
+    {
+     "src": "hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6ReRF8CyQNk_DX496_DY496_CX389_CY292.webp",
+     "srcset": "hd/6ReRF8CyQNk_DX496_DY496_CX389_CY292.webp 1x, hd/6ReRF8CyQNk_DX496_DY496_CX389_CY292@2x.webp 2x",
+     "width": 778,
+     "height": 584,
+     "kind": "photo",
+     "orig": "media/6ReRF8CyQNk_DX496_DY496_CX389_CY292.jpg",
+     "alt": "A child's marker drawing of a fence or a row of buildings."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6OkecbXFCRs_44100_160_0.mp3",
+     "duration": 56501,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 1.94,
+       "text": "<b>Now let’s look at another example.</b>"
+      },
+      {
+       "start": 2.16,
+       "end": 9.98,
+       "text": "<b>Again, What do you notice about these photos? On the left you see a drawing and on the right you see a structure built with unit blocks.</b>"
+      },
+      {
+       "start": 10.11,
+       "end": 12.2,
+       "text": "<b>What do you think the child was building?</b>"
+      },
+      {
+       "start": 12.29,
+       "end": 16.83,
+       "text": "<b>Is there a clear connection between the plan on the left and the final creation?</b>"
+      },
+      {
+       "start": 16.99,
+       "end": 20.47,
+       "text": "<b>This child created an engineering design for a covered bridge.</b>"
+      },
+      {
+       "start": 20.54,
+       "end": 29.47,
+       "text": "<b>In her drawing she attempted to represent the covered portion of the bridge with arched lines, however she was unable to describe exactly what she was going to build.</b>"
+      },
+      {
+       "start": 29.66,
+       "end": 41.72,
+       "text": "<b>It wasn’t until the creating portion of this process——when the child created an impressive bridge out of unit blocks——that it became clear to the teacher that the idea represented in her plan was that of a covered bridge.</b>"
+      },
+      {
+       "start": 41.89,
+       "end": 49.88,
+       "text": "<b>Now, while we want to support precision in the making and execution of their plans, teachers may discover as the engineering process unfolds,</b>"
+      },
+      {
+       "start": 50.05,
+       "end": 55.52,
+       "text": "<b>how children were thinking, even if the children do not have the language to express their ideas clearly.</b>"
+      }
+     ],
+     "orig": "media/6OkecbXFCRs_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5l6401BrBiN",
+   "title": "Learning Check 4",
+   "lmsId": "Slide1",
+   "text": [
+    "Learning Check #4",
+    "Topics for engineering…\n\n(select all that apply)",
+    "A. Should come from teachers’ ideas",
+    "B. Should be meaningful to children’s lives",
+    "C. Are all the same for all children",
+    "D. Should come from children’s interests"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct! Engineering topics should come from children’s interests and be meaningful to their lives."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6JPjPUL83Wd_44100_160_0.mp3",
+     "duration": 9692,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 2.38,
+       "text": "<b>Here is our second Check for Understanding.</b>"
+      },
+      {
+       "start": 2.5,
+       "end": 4.7,
+       "text": "<b>There are 2 multiple choice questions.</b>"
+      },
+      {
+       "start": 4.86,
+       "end": 9.24,
+       "text": "<b>Make your choice by clicking on the answer and submitting to see if you are correct.</b>"
+      }
+     ],
+     "orig": "media/6JPjPUL83Wd_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "5cEGm6LxQSm"
+  },
+  {
+   "id": "5nvYEkz2kSd",
+   "title": "Learning Check 5",
+   "lmsId": "Slide2",
+   "text": [
+    "Learning Check #5",
+    "Which is an example of a constructive material for engineering activities?",
+    "A. Dolls",
+    "B. Wooden blocks",
+    "C. Clay",
+    "D. Paint"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is correct. All types of blocks are constructive materials."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5lVKB53ZPbK"
+  },
+  {
+   "id": "6rSSuZAjujI",
+   "title": "Engineering Conversations",
+   "lmsId": "Slide1",
+   "text": [
+    "ENGINEERING CONVERSATIONS",
+    "Different Design Possibilities",
+    "Encourage children to think like an engineer",
+    "Books offer opportunities for engineering to be conceptualized",
+    "However any book that contains illustrations of an object that a child may design and construct can serve as a conversation starter around engineering ideas."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5V0yOZ9ejlt_P_-71_116_2048_1296_DX694_DY694_CX546_CY346.webp",
+     "srcset": "hd/5V0yOZ9ejlt_P_-71_116_2048_1296_DX694_DY694_CX546_CY346.webp 1x, hd/5V0yOZ9ejlt_P_-71_116_2048_1296_DX694_DY694_CX546_CY346@2x.webp 2x",
+     "width": 1024,
+     "height": 647,
+     "kind": "photo",
+     "orig": "media/5V0yOZ9ejlt_P_-71_116_2048_1296_DX694_DY694_CX546_CY346.png",
+     "alt": "Illustrated boy reading a large open book."
+    },
+    {
+     "src": "hd/6pcvmFa2DPs_P_-26_5_979_1566_DX690_DY690_CX286_CY457.webp",
+     "srcset": "hd/6pcvmFa2DPs_P_-26_5_979_1566_DX690_DY690_CX286_CY457.webp 1x, hd/6pcvmFa2DPs_P_-26_5_979_1566_DX690_DY690_CX286_CY457@2x.webp 2x",
+     "width": 572,
+     "height": 914,
+     "kind": "photo",
+     "orig": "media/6pcvmFa2DPs_P_-26_5_979_1566_DX690_DY690_CX286_CY457.png",
+     "alt": "Illustrated boy in a green sweater holding a book and pencil."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6OMd0zjh0hu_44100_160_0.mp3",
+     "duration": 47602,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 2.91,
+       "text": "<b>Aside from engaging directly in the engineering process,</b>"
+      },
+      {
+       "start": 3.01,
+       "end": 9.85,
+       "text": "<b>once young children have engineering experiences, they will notice different design possibilities during different parts of their day,</b>"
+      },
+      {
+       "start": 10.08,
+       "end": 15.43,
+       "text": "<b>and you can encourage children to think like an engineer even when they’re not building or creating.</b>"
+      },
+      {
+       "start": 15.62,
+       "end": 20.38,
+       "text": "<b>For example, books offer opportunities for engineering to be conceptualized.</b>"
+      },
+      {
+       "start": 20.54,
+       "end": 27.68,
+       "text": "<b>In some books, the engineering connections are clear, such as in the Three Little Pigs, or Rosie Revere, Engineer.</b>"
+      },
+      {
+       "start": 27.81,
+       "end": 37.56,
+       "text": "<b>However any book that contains illustrations of an object that a child may design and construct can serve as a conversation starter around engineering ideas.</b>"
+      },
+      {
+       "start": 37.73,
+       "end": 40.86,
+       "text": "<b>Even the book itself can be designed and built.</b>"
+      },
+      {
+       "start": 41.09,
+       "end": 47.35,
+       "text": "<b>Watch this short video, and think of other books that you might use to engage children in engineering conversations.</b>"
+      }
+     ],
+     "orig": "media/6OMd0zjh0hu_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5jphKAXhCDX",
+   "title": "Activity: Find a Lesson",
+   "lmsId": "Slide2",
+   "text": [
+    "FIND A LESSON",
+    "Click to go to:\n\nhttps://earlysciencematters.org/find-a-lesson/",
+    "Review an engineering lesson plan and comment on it in the comments section at the bottom of the page."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI_DX800_DY800_CX628_CY533.webp",
+     "srcset": "hd/6eiKd7kdvrI_DX800_DY800_CX628_CY533.webp 1x, hd/6eiKd7kdvrI_DX800_DY800_CX628_CY533@2x.webp 2x",
+     "width": 1024,
+     "height": 870,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI_DX800_DY800_CX628_CY533.png",
+     "alt": "Early Science Matters website lesson search page."
+    },
+    {
+     "src": "hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.webp 1x, hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/63uD0b0DPKU_44100_160_0.mp3",
+     "duration": 25312,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 3.34,
+       "text": "<b>Let’s pause and visit the Early Science Matters website.</b>"
+      },
+      {
+       "start": 3.49,
+       "end": 9.36,
+       "text": "<b>In the previous courses you may have reviewed several science lessons focusing on different concepts.</b>"
+      },
+      {
+       "start": 9.47,
+       "end": 18.63,
+       "text": "<b>This time, review the engineering-based lesson plans to gather ideas that you can use to create your own lessons based on your children’s interests.</b>"
+      },
+      {
+       "start": 18.72,
+       "end": 25.08,
+       "text": "<b>In the website, review an engineering lesson plan and comment on it in the comments section at the bottom of the page.</b>"
+      }
+     ],
+     "orig": "media/63uD0b0DPKU_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6nzX01sPA41",
+   "title": "Drawings and Plans",
+   "lmsId": "Slide3",
+   "text": [
+    "DRAWINGS AND PLANS",
+    "Early Childhood Classroom",
+    "Think about different materials you might have available to use",
+    "This exercise should take about 10 minutes. When you’re finished, click Next to proceed."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6kGwL0Aywdk_DX774_DY774_CX462_CY608.webp",
+     "srcset": "hd/6kGwL0Aywdk_DX774_DY774_CX462_CY608.webp 1x, hd/6kGwL0Aywdk_DX774_DY774_CX462_CY608@2x.webp 2x",
+     "width": 924,
+     "height": 1216,
+     "kind": "photo",
+     "orig": "media/6kGwL0Aywdk_DX774_DY774_CX462_CY608.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_DX1372_DY1372_CX686_CY408.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5vT46xbYVcm_44100_160_0.mp3",
+     "duration": 37201,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 6.34,
+       "text": "<b>Let’s return to the drawings that you did at the beginning of this course: the house, the airplane, and the bridge.</b>"
+      },
+      {
+       "start": 6.5,
+       "end": 12.53,
+       "text": "<b>Take out another piece of paper. We’re going to draw again, but this t ime, put on your engineering cap.</b>"
+      },
+      {
+       "start": 12.64,
+       "end": 23.07,
+       "text": "<b>Think about a house, an airplane, and a bridge, but think of your drawings as plans——blueprints for how you might construct and create these things in an early childhood classroom.</b>"
+      },
+      {
+       "start": 23.23,
+       "end": 26.68,
+       "text": "<b>Think about different materials you might have available to use.</b>"
+      },
+      {
+       "start": 26.81,
+       "end": 30.97,
+       "text": "<b>Make the drawing in such a way that you could refer to it as you build in order to ensure that you were constructing the house, the airplane, and the bridge according to your original design.</b>"
+      },
+      {
+       "start": 31.14,
+       "end": 37.01,
+       "text": "<b>This exercise should take about 10 minutes. When you’re finished, click Continue to proceed.</b>"
+      }
+     ],
+     "orig": "media/5vT46xbYVcm_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6IDs6cjMZ3g",
+   "title": "Reflective Activity",
+   "lmsId": "Slide1",
+   "text": [
+    "REFLECTIONS",
+    "Reflect on the following:",
+    "1. What do you notice about your drawings?",
+    "2. How are they different?",
+    "3. Did you notice a shift in your own thinking when making decisions?",
+    "4. Now consider how a child’s drawings might be different if they draw as an engineer."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6kGwL0Aywdk_DX774_DY774_CX434_CY572.webp",
+     "srcset": "hd/6kGwL0Aywdk_DX774_DY774_CX434_CY572.webp 1x, hd/6kGwL0Aywdk_DX774_DY774_CX434_CY572@2x.webp 2x",
+     "width": 868,
+     "height": 1142,
+     "kind": "photo",
+     "orig": "media/6kGwL0Aywdk_DX774_DY774_CX434_CY572.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5rgKz0yUghh_44100_160_0.mp3",
+     "duration": 33462,
+     "captions": [
+      {
+       "start": 0.06,
+       "end": 2.82,
+       "text": "<b>Take a look at the two sets of drawings that you’ve made.</b>"
+      },
+      {
+       "start": 2.96,
+       "end": 9.13,
+       "text": "<b>Compare the drawings from the beginning of this course with the drawings you drew from an engineering perspective.</b>"
+      },
+      {
+       "start": 9.31,
+       "end": 15.42,
+       "text": "<b>Using the text box provided, reflect on the following questions in 4 to 6 sentences:</b>"
+      },
+      {
+       "start": 15.58,
+       "end": 18.01,
+       "text": "<b>What do you notice about your drawings?</b>"
+      },
+      {
+       "start": 18.18,
+       "end": 20.14,
+       "text": "<b>How are they different?</b>"
+      },
+      {
+       "start": 20.29,
+       "end": 24.36,
+       "text": "<b>Did you notice a shift in your own thinking when making decisions?</b>"
+      },
+      {
+       "start": 24.67,
+       "end": 33.16,
+       "text": "<b>Now consider how a child’s drawings might be different if they draw as an engineer? When you are finished, click the next arrow.</b>"
+      }
+     ],
+     "orig": "media/5rgKz0yUghh_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:TextEntry2.1",
+     "label": "1. What do you notice about your drawings?",
+     "anchor": "1. What do you notice about your drawings?",
+     "starter": "1. What do you notice about your drawings? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry2.2",
+     "label": "2. How are they different?",
+     "anchor": "2. How are they different?",
+     "starter": "2. How are they different? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry2.3",
+     "label": "3. Did you notice a shift in your own thinking when making decisions?",
+     "anchor": "3. Did you notice a shift in your own thinking when making decisions?",
+     "starter": "3. Did you notice a shift in your own thinking when making decisions? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:TextEntry2.4",
+     "label": "4. Now consider how a child’s drawings might be different if they draw as an engineer.",
+     "anchor": "4. Now consider how a child’s drawings might be different if they draw as an engineer.",
+     "starter": "4. Now consider how a child’s drawings might be different if they draw as an engineer.: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6TV21arZs1u",
+   "title": "Final Quiz",
+   "lmsId": "Slide1",
+   "text": [
+    "FINAL QUIZ",
+    "You have just about completed this course.\n\nThere are just a few tasks left to do:\n\n\t1.\tTake the final quiz (10 questions).\n\n\t2.\tComplete the Course Evaluation.\n\n\t3.\tView your course certificate."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5mRaYAYuAB3_44100_160_0.mp3",
+     "duration": 23822,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 3.47,
+       "text": "<b>Congratulations, you have almost completed this module.</b>"
+      },
+      {
+       "start": 3.65,
+       "end": 9.15,
+       "text": "<b>In order to receive your certificate, you will need to complete the final quiz and the course evaluation.</b>"
+      },
+      {
+       "start": 9.34,
+       "end": 14.8,
+       "text": "<b>The final quiz consists of 10 questions related to the topics discussed in this module.</b>"
+      },
+      {
+       "start": 14.98,
+       "end": 18.3,
+       "text": "<b>When you finish the quiz, complete the course evaluation.</b>"
+      },
+      {
+       "start": 18.36,
+       "end": 23.2,
+       "text": "<b>We hope you have enjoyed this professional development course on Engineering in early childhood.</b>"
+      }
+     ],
+     "orig": "media/5mRaYAYuAB3_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5vfeEI8Jki2",
+   "title": "Question 1 of 10",
+   "lmsId": "Slide2",
+   "text": [
+    "Question 1 of 10:",
+    "1. Engineering includes planning, designing, building, and analyzing.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6g0Ai4equUu"
+  },
+  {
+   "id": "5fBJnahc91G",
+   "title": "Question 2 of 10",
+   "lmsId": "Slide3",
+   "text": [
+    "Question 2 of 10:",
+    "2. Engineering is too complicated for young children to understand.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "626d6l1vTXT"
+  },
+  {
+   "id": "6SLsdSF1bUO",
+   "title": "Question 3 of 10",
+   "lmsId": "Slide4",
+   "text": [
+    "Question 3 of 10:",
+    "3. Early childhood classrooms already have materials suitable for children to explore engineering concepts.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5iQRQJleOuc"
+  },
+  {
+   "id": "6cSq9eA3bs7",
+   "title": "Question 4 of 10",
+   "lmsId": "Slide5",
+   "text": [
+    "Question 4 of 10:",
+    "4. Ideas for designing engineering objects should come from young children’s interests and experiences in their communities.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6FJMrtz6BHO"
+  },
+  {
+   "id": "65iEBHWZhEu",
+   "title": "Question 5 of 10",
+   "lmsId": "Slide6",
+   "text": [
+    "Question 5 of 10:",
+    "5. Early childhood teachers should let children play independently without asking them questions about things they build or construct.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6bFIsm0jy5Z"
+  },
+  {
+   "id": "5pDm7K85Oj6",
+   "title": "Question 6 of 10",
+   "lmsId": "Slide7",
+   "text": [
+    "Question 6 of 10:",
+    "6. Which is an example of a creative material for creating? (Select one)",
+    "A. Unit Blocks",
+    "B. Magnatiles",
+    "C. Clay",
+    "D. Dolls"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5Z58eQofmJI"
+  },
+  {
+   "id": "6Fh85jyOoQY",
+   "title": "Question 7 of 10",
+   "lmsId": "Slide8",
+   "text": [
+    "Question 7 of 10:",
+    "7. Which areas of the classroom might children engage in conversations about engineering concepts? (Select one)",
+    "A. Block area",
+    "B. Book area",
+    "C. Art area",
+    "D. All of the above"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5pqgrwZo1bU"
+  },
+  {
+   "id": "5uHIfZciD47",
+   "title": "Question 8 of 10",
+   "lmsId": "Slide9",
+   "text": [
+    "Question 8 of 10:",
+    "8. What types of objects should children create engineering plans around? (Select one)",
+    "A. Boats",
+    "B. Objects they see in their daily experiences",
+    "C. Bridges",
+    "D. Cars"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5ocW6stSmx6"
+  },
+  {
+   "id": "68GpfV8olj7",
+   "title": "Question 9 of 10",
+   "lmsId": "Slide10",
+   "text": [
+    "Question 9 of 10:",
+    "9. How might an early childhood teacher support children’s understanding of engineering concepts? (Select one)",
+    "A. Give them worksheets to complete",
+    "B. Tell them what to build",
+    "C. Engage them in conversations about what they have built or created",
+    "D. Leave them alone"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5e6zvSn8NEh"
+  },
+  {
+   "id": "6QAV9VaXlF7",
+   "title": "Question 10 of 10:",
+   "lmsId": "Slide11",
+   "text": [
+    "10. What is important in children’s engineering design plans? (Select one)",
+    "A. That they create accurate representations of what they will build",
+    "B. That they only design simple objects to build",
+    "C. That they represent children’s ideas for the engineering process",
+    "D. That children show strong fine motor skills"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "60jjDzdleKX"
+  },
+  {
+   "id": "5WEVFvSUMPj",
+   "title": "Results Slide",
+   "lmsId": "Slide12",
+   "text": [
+    "Results",
+    "Your Score:",
+    "%_player.5pKpvWehkVs.$PercentScore%^%^ (%_player.5pKpvWehkVs.$Score% points)",
+    "Passing Score:",
+    "%_player.5pKpvWehkVs.$PassPercent%^%^ (%_player.5pKpvWehkVs.$PassScore% points)",
+    "Result:",
+    "Here is your score on the final quiz. Your quiz score does not affect your\n\nability to claim your certificate"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "You did not pass."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Congratulations, you passed."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6XA7WpqaKfq",
+   "title": "Answer Key",
+   "lmsId": "Slide13",
+   "text": [
+    "1.\tEngineering includes planning, designing, building, and analyzing.\n\n\tTrue\n\n2.\tEngineering is too complicated for young children to understand.\n\n\tFalse\n\n3.\tEarly childhood classrooms already have materials suitable for children to explore engineering concepts.\n\n\tTrue\n\n4.\tIdeas for designing engineering objects should come from young children’s interests and experiences in their communities.\n\n\tTrue\n\n5.\tEarly childhood teachers should let children play independently without asking them questions about things they build or construct.\n\n\tFalse",
+    "6.\tWhich is an example of a creative material \rfor creating?\n\n\tClay\n\n7.\tWhich areas of the classroom might children engage in conversations about engineering concepts?\n\n\tBlock area. Book area, Art area.\n\n8.\tWhat types of objects should children create engineering plans around?\n\n\tObjects they see in their daily experiences\n\n9.\tHow might an early childhood teacher support children’s understanding of engineering concepts?\n\n\tEngage them in conversations about what they have \rbuilt or created\n\n10.\tWhat is important in children’s engineering \rdesign plans?\n\n\tThat they represent children’s ideas for the engineering process",
+    "ANSWER KEY"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "5thOHI71T2n",
+   "title": "Untitled Slide",
+   "lmsId": "Slide14",
+   "text": [
+    "Thank you for taking this course. You must complete\n\nthe course evaluation before you receive your certificate.",
+    "CONGRATULATIONS!"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  }
+ ],
+ "quiz": [
+  {
+   "id": "6NOUUQ84pdZ",
+   "slide": "6eCh7kDjLiW",
+   "section": "check",
+   "type": "matching",
+   "survey": false,
+   "prompt": "DRAG THE 8 STEPS INTO THE CORRECT ORDER:",
+   "choices": [
+    {
+     "id": "choice_6UECVoz5aLi",
+     "text": "Analyze  - ANALYZE",
+     "correct": true
+    },
+    {
+     "id": "choice_5iJrO6TtwsK",
+     "text": "Conclude - CONCLUDE",
+     "correct": true
+    },
+    {
+     "id": "choice_5Y9UYULlg1c",
+     "text": "Create - CREATE",
+     "correct": true
+    },
+    {
+     "id": "choice_6UYNn5zxTb4",
+     "text": "Identify - IDENTIFY",
+     "correct": true
+    },
+    {
+     "id": "choice_6Ws6wDBZeLt",
+     "text": "Observe - OBSERVE",
+     "correct": true
+    },
+    {
+     "id": "choice_5qwkodmQIDr",
+     "text": "Plan - PLAN",
+     "correct": true
+    },
+    {
+     "id": "choice_6KbxTc3F9oH",
+     "text": "Re-test - RE-TEST",
+     "correct": true
+    },
+    {
+     "id": "choice_6BIIPW3s5bA",
+     "text": "Test - TEST",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "5wc0aWK4vgz",
+   "slide": "6gLKzBdmJMR",
+   "section": "check",
+   "type": "multipleresponse",
+   "survey": false,
+   "prompt": "Please select the creative materials",
+   "choices": [
+    {
+     "id": "choice_65o4f260bdq",
+     "text": "Blocks",
+     "correct": false
+    },
+    {
+     "id": "choice_6f63Z5w5Czi",
+     "text": "Crayons",
+     "correct": true
+    },
+    {
+     "id": "choice_63ADGYTeTFs",
+     "text": "Duplo",
+     "correct": false
+    },
+    {
+     "id": "choice_5vnHPX7UwXl",
+     "text": "Legos",
+     "correct": false
+    },
+    {
+     "id": "choice_5eqEPicb5Z8",
+     "text": "Paints",
+     "correct": true
+    },
+    {
+     "id": "choice_5bBbYEZjE7M",
+     "text": "Playdough",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct materials. Remember, creative materials don’t have fixed dimensions.",
+    "incorrect": "You did not select the correct materials, \n\nplease try again."
+   }
+  },
+  {
+   "id": "6eNhHyiwycL",
+   "slide": "5nWg7eoiWyU",
+   "section": "check",
+   "type": "multipleresponse",
+   "survey": false,
+   "prompt": "Please select the constructive materials",
+   "choices": [
+    {
+     "id": "choice_6FZoc0pi4hp",
+     "text": "Blocks",
+     "correct": true
+    },
+    {
+     "id": "choice_63JspdsBZIi",
+     "text": "Clay",
+     "correct": false
+    },
+    {
+     "id": "choice_5rozeESEu4b",
+     "text": "Duplo",
+     "correct": true
+    },
+    {
+     "id": "choice_6YfQ9i2F5FV",
+     "text": "Lego",
+     "correct": true
+    },
+    {
+     "id": "choice_6bNMs6gUi6W",
+     "text": "Paints",
+     "correct": false
+    },
+    {
+     "id": "choice_6YVtzZ0SAbM",
+     "text": "Pencils",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct materials. Remember, constructive materials have fixed dimensions.",
+    "incorrect": "You did not select the correct materials."
+   }
+  },
+  {
+   "id": "6JmrZu2kPgr",
+   "slide": "6JzX35rOJHY",
+   "section": "check",
+   "type": "multipleresponse",
+   "survey": false,
+   "prompt": "What types of activities are involved in engineering in an early childhood classroom? (select all that apply)",
+   "choices": [
+    {
+     "id": "choice_6MTNBIE44ps",
+     "text": "A.         Engineering is too difficult and shouldn’t be taught in early childhood.",
+     "correct": false
+    },
+    {
+     "id": "choice_5hFGE9DCOHW",
+     "text": "B.          Store bought kits where children follow along to drawings of how to make something.",
+     "correct": false
+    },
+    {
+     "id": "choice_6eTZh96Y7Dh",
+     "text": "C.\tActivities that involve children planning, building, constructing, creating, and evaluating their designs.",
+     "correct": true
+    },
+    {
+     "id": "choice_5h6Zxg71qRa",
+     "text": "D.\tActivities where children identify and recall engineering facts.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct.  Engineering involves overall processes including planning, building, constructing, creating, and evaluation designs.",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "67ocJH5aPZH",
+   "slide": "68jvRvBw9uH",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "True or False?\n\nTeachers should buy special materials to explore engineering as they do not already have materials in their classrooms for children to explore engineering concepts.",
+   "choices": [
+    {
+     "id": "choice_6baSS5BvvsV",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_5yy2tRG3iok",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Very good. That answer is false. A typical early childhood classroom would have plenty of materials available that children use every day that can be used to explore engineering concepts.",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "5opyWLwIv9K",
+   "slide": "5txh6RyiufF",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "True or False?\n\nCreating an engineering design and building or creating something is only the first part of the engineering process as children should then evaluate and improve their designs.",
+   "choices": [
+    {
+     "id": "choice_5u0P2BCqX7c",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_5c50dOKlEKs",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Very good. This answer is true. The engineering process involves many steps starting with observation and involving cycles of designing, creating, evaluating, and improving designs.",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "5cEGm6LxQSm",
+   "slide": "5l6401BrBiN",
+   "section": "check",
+   "type": "multipleresponse",
+   "survey": false,
+   "prompt": "Topics for engineering…\n\n(select all that apply)",
+   "choices": [
+    {
+     "id": "choice_6ldQ7Q1mJ4J",
+     "text": "A. Should come from teachers’ ideas",
+     "correct": false
+    },
+    {
+     "id": "choice_60ab4tLj0W6",
+     "text": "B. Should be meaningful to children’s lives",
+     "correct": true
+    },
+    {
+     "id": "choice_6AzZFCbfFva",
+     "text": "C. Are all the same for all children",
+     "correct": false
+    },
+    {
+     "id": "choice_6i6VKWxSnVt",
+     "text": "D. Should come from children’s interests",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct! Engineering topics should come from children’s interests and be meaningful to their lives.",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "5lVKB53ZPbK",
+   "slide": "5nvYEkz2kSd",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Which is an example of a constructive material for engineering activities?",
+   "choices": [
+    {
+     "id": "choice_6DEkFVy9Ut5",
+     "text": "A. Dolls",
+     "correct": false
+    },
+    {
+     "id": "choice_6pF0DQ63mtP",
+     "text": "B. Wooden blocks",
+     "correct": true
+    },
+    {
+     "id": "choice_67YakJiRHOD",
+     "text": "C. Clay",
+     "correct": false
+    },
+    {
+     "id": "choice_5nzSyg0j1QI",
+     "text": "D. Paint",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct. All types of blocks are constructive materials.",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  },
+  {
+   "id": "6g0Ai4equUu",
+   "slide": "5vfeEI8Jki2",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "1. Engineering includes planning, designing, building, and analyzing.",
+   "choices": [
+    {
+     "id": "choice_6IsPevm1v2b",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6knsqAl4oQO",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "626d6l1vTXT",
+   "slide": "5fBJnahc91G",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "2. Engineering is too complicated for young children to understand.",
+   "choices": [
+    {
+     "id": "choice_6fGeBNikFrb",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_5zUnaCektKu",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5iQRQJleOuc",
+   "slide": "6SLsdSF1bUO",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "3. Early childhood classrooms already have materials suitable for children to explore engineering concepts.",
+   "choices": [
+    {
+     "id": "choice_5vn4TzHIO0H",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6KODoZpumnQ",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6FJMrtz6BHO",
+   "slide": "6cSq9eA3bs7",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "4. Ideas for designing engineering objects should come from young children’s interests and experiences in their communities.",
+   "choices": [
+    {
+     "id": "choice_5naKoQt7kK3",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_66mMo8SVw6M",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "6bFIsm0jy5Z",
+   "slide": "65iEBHWZhEu",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "5. Early childhood teachers should let children play independently without asking them questions about things they build or construct.",
+   "choices": [
+    {
+     "id": "choice_6ppIc042WmD",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_5xFdB0lklHt",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5Z58eQofmJI",
+   "slide": "5pDm7K85Oj6",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "6. Which is an example of a creative material for creating? (Select one)",
+   "choices": [
+    {
+     "id": "choice_6Jk2UT19tfd",
+     "text": "A. Unit Blocks",
+     "correct": false
+    },
+    {
+     "id": "choice_6dzgD7Fo2G3",
+     "text": "B. Magnatiles",
+     "correct": false
+    },
+    {
+     "id": "choice_5sINYymt3di",
+     "text": "C. Clay ",
+     "correct": true
+    },
+    {
+     "id": "choice_5zM83mHGvtZ",
+     "text": "D. Dolls",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5pqgrwZo1bU",
+   "slide": "6Fh85jyOoQY",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "7. Which areas of the classroom might children engage in conversations about engineering concepts? (Select one)",
+   "choices": [
+    {
+     "id": "choice_5qmdWNro0mb",
+     "text": "A. Block area",
+     "correct": false
+    },
+    {
+     "id": "choice_6kmt7wRrbga",
+     "text": "B. Book area",
+     "correct": false
+    },
+    {
+     "id": "choice_6GShi1ni91x",
+     "text": "C. Art area ",
+     "correct": false
+    },
+    {
+     "id": "choice_5l8Nwd2oajW",
+     "text": "D. All of the above",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5ocW6stSmx6",
+   "slide": "5uHIfZciD47",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "8. What types of objects should children create engineering plans around? (Select one)",
+   "choices": [
+    {
+     "id": "choice_6IdI7TGXrlz",
+     "text": "A. Boats ",
+     "correct": false
+    },
+    {
+     "id": "choice_66s6aUQQxD1",
+     "text": "B. Objects they see in their daily experiences",
+     "correct": true
+    },
+    {
+     "id": "choice_6Tcnpxawf9v",
+     "text": "C. Bridges ",
+     "correct": false
+    },
+    {
+     "id": "choice_5dwNOHDotDY",
+     "text": "D. Cars",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5e6zvSn8NEh",
+   "slide": "68GpfV8olj7",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "9. How might an early childhood teacher support children’s understanding of engineering concepts? (Select one)",
+   "choices": [
+    {
+     "id": "choice_5mBwhfNuLXU",
+     "text": "A. Give them worksheets to complete",
+     "correct": false
+    },
+    {
+     "id": "choice_6pyiB3W3nNi",
+     "text": "B. Tell them what to build",
+     "correct": false
+    },
+    {
+     "id": "choice_6KCuN1Zv1yA",
+     "text": "C. Engage them in conversations about what they have built or created",
+     "correct": true
+    },
+    {
+     "id": "choice_65g2rIMYCh1",
+     "text": "D. Leave them alone",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "60jjDzdleKX",
+   "slide": "6QAV9VaXlF7",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "10. What is important in children’s engineering design plans? (Select one)",
+   "choices": [
+    {
+     "id": "choice_6EydpcKMwCN",
+     "text": "A. That they create accurate representations of what they will build",
+     "correct": false
+    },
+    {
+     "id": "choice_6OXigHK4GsN",
+     "text": "B. That they only design simple objects to build",
+     "correct": false
+    },
+    {
+     "id": "choice_6MLt9XMh8wD",
+     "text": "C. That they represent children’s ideas for the engineering process",
+     "correct": true
+    },
+    {
+     "id": "choice_5eVfGNQVth0",
+     "text": "D. That children show strong fine motor skills",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  }
+ ],
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 38,
+   "graphic": 13,
+   "banner": 2,
+   "fragment": 11,
+   "blank": 0,
+   "audio": 30,
+   "video": 0
+  }
+ },
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ }
+}

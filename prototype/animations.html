@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animation concepts | Early Discovery Network</title>
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+<style>
+  .stagebox { background: var(--hero); border-radius: 18px; aspect-ratio: 16 / 9; display: grid; place-items: center; overflow: hidden; }
+  .stagebox svg { width: 70%; height: auto; }
+  .logo-grow .stem { stroke-dasharray: 70; stroke-dashoffset: 70; animation: draw 1.2s .6s ease-out forwards; }
+  .logo-grow .leaf { transform-box: fill-box; transform-origin: bottom right; transform: scale(0); animation: pop .5s 1.6s cubic-bezier(.3,1.6,.5,1) forwards; }
+  .logo-grow .leaf.r { transform-origin: bottom left; animation-delay: 1.9s; }
+  .logo-grow .dot { transform-box: fill-box; transform-origin: center; transform: scale(0); animation: pop .4s cubic-bezier(.3,1.6,.5,1) forwards; }
+  .logo-grow .d2 { animation-delay: .15s; } .logo-grow .d3 { animation-delay: .3s; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes pop { to { transform: scale(1); } }
+  .count .dot { animation: bounce 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .count .dot:nth-child(2) { animation-delay: .2s; } .count .dot:nth-child(3) { animation-delay: .4s; }
+  @keyframes bounce { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-26px); } }
+  .confetti rect { animation: fall 2.6s linear infinite; transform-box: fill-box; }
+  @keyframes fall { from { transform: translateY(-140px) rotate(0); } to { transform: translateY(260px) rotate(540deg); } }
+  .replay { margin-top: 10px; }
+</style>
+</head>
+<body data-page="animations">
+<main id="main">
+  <div class="page-head"><div class="wrap"><h1>Animation concepts</h1><p>Vector motion studies for the site. Each one renders sharp at any size.</p></div></div>
+  <section class="block"><div class="wrap grid g2">
+    <article class="panel">
+      <h2>1. Sprout logo intro</h2>
+      <div class="stagebox"><svg viewBox="0 0 120 120" class="logo-grow" id="growSvg" role="img" aria-label="The sprout logo grows from the dot path">
+        <circle class="dot" cx="30" cy="102" r="9" fill="#c2410c"/><circle class="dot d2" cx="56" cy="102" r="9" fill="#ffc94a"/><circle class="dot d3" cx="96" cy="102" r="9" fill="#4a90c9"/>
+        <path class="stem" d="M76 106 V46" stroke="#2a7230" stroke-width="7" stroke-linecap="round"/>
+        <path class="leaf" d="M76 62 C56 62 46 48 48 30 C66 30 76 44 76 62Z" fill="#2a7230"/>
+        <path class="leaf r" d="M76 54 C96 54 106 40 104 22 C86 22 76 36 76 54Z" fill="#2a7230" opacity=".75"/></svg></div>
+      <p>Use on first load, the app splash screen and video intros.</p>
+      <button class="btn btn-ghost btn-sm replay" type="button" id="replay">Replay</button>
+    </article>
+    <article class="panel">
+      <h2>2. Counting dots loader</h2>
+      <div class="stagebox"><svg viewBox="0 0 120 60" class="count" role="img" aria-label="Three dots hop in turn">
+        <circle class="dot" cx="30" cy="40" r="10" fill="#c2410c"/><circle class="dot" cx="60" cy="40" r="10" fill="#ffc94a"/><circle class="dot" cx="90" cy="40" r="10" fill="#4a90c9"/></svg></div>
+      <p>Use it for loading pages, quizzes and certificates.</p>
+    </article>
+    <article class="panel">
+      <h2>3. Hero scene</h2>
+      <div class="stagebox"><a href="index.html" class="btn btn-primary">See it on the home page</a></div>
+      <p>Floating number blocks, a kite, a turning sun and a growing sprout.</p>
+    </article>
+    <article class="panel">
+      <h2>4. Certificate celebration</h2>
+      <div class="stagebox"><svg viewBox="0 0 320 180" class="confetti" role="img" aria-label="Confetti falls around a certificate">
+        <rect x="90" y="40" width="140" height="100" rx="6" fill="#fff" stroke="#2a7230" stroke-width="6" style="animation:none"/>
+        <circle cx="210" cy="124" r="16" fill="#c2410c"/><text x="210" y="129" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" font-family="Poppins">2.0</text>
+        </svg></div>
+      <p>Plays once after a learner passes a final quiz.</p>
+    </article>
+  </div></section>
+  <section class="block alt"><div class="wrap">
+    <h2>Production plan</h2>
+    <ul>
+      <li>Concepts here use lightweight SVG and CSS.</li>
+      <li>Final versions export as Lottie JSON for the web and the Moodle app.</li>
+      <li>Video intros render at 3840 by 2160 from the same vector files.</li>
+      <li>Every animation honors the reduced motion setting.</li>
+    </ul>
+  </div></section>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+  const conf = document.querySelector(".confetti");
+  const cols = ["#c2410c", "#ffc94a", "#4a90c9", "#2a7230"];
+  for (let i = 0; i < 26; i++) {
+    const r = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    r.setAttribute("x", 10 + Math.random() * 300); r.setAttribute("y", -10); r.setAttribute("width", 6); r.setAttribute("height", 10);
+    r.setAttribute("fill", cols[i % 4]); r.style.animationDelay = (-Math.random() * 2.6) + "s"; conf.appendChild(r);
+  }
+  document.getElementById("replay").onclick = () => { const s = document.getElementById("growSvg"); const c = s.cloneNode(true); s.replaceWith(c); };
+</script>
+</body>
+</html>

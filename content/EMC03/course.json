@@ -1,0 +1,1937 @@
+{
+ "code": "EMC03",
+ "title": "Patterns",
+ "discipline": "math",
+ "brand": "Early Math Counts",
+ "source": {
+  "tool": "Articulate Storyline 360 source",
+  "path": "Patterns.story"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2024,
+ "license": "All rights reserved",
+ "slides": [
+  {
+   "id": "R6a5301tmjJb",
+   "title": "Attention Please",
+   "scene": "Main",
+   "text": [
+    "Attention, Please",
+    "Before you begin…\nMake sure your sound is ON\rand your volume is UP.",
+    "Attention, Please"
+   ],
+   "notes": [
+    "May I have your attention please.  Before you begin, make sure your sound is ON and your volume is Up.  \rClick on Next or Previous to move through the program."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5Xj7pLOeloi.mp3",
+     "captions": [],
+     "orig": "media/R5Xj7pLOeloi.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5jO1kafT1fO",
+   "title": "MATH Sponsors",
+   "scene": "Main",
+   "text": [
+    "Math At Home:\rMath Access for Teachers and Home Care Providers\r A Developmentally Appropriate Free Access Online Professional Development Site In Math Literacy For Family Child Care Providers"
+   ],
+   "notes": [
+    "Math at Home is brought to you by a generous donation from the Chicago Mercantile Exchange Group Foundation and support from the University of Illinois at Chicago."
+   ],
+   "images": [
+    {
+     "src": "hd/R6Ri2nt6oGNS.webp",
+     "srcset": "hd/R6Ri2nt6oGNS.webp 1x, hd/R6Ri2nt6oGNS@2x.webp 2x",
+     "width": 1024,
+     "height": 547,
+     "kind": "photo",
+     "orig": "media/R6Ri2nt6oGNS.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6IROEG0afSB.mp3",
+     "captions": [],
+     "orig": "media/R6IROEG0afSB.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R61s9KbIdtgS",
+   "title": "Welcome",
+   "scene": "Main",
+   "text": [
+    "Patterns",
+    "Course # 3\n1-Hour Training"
+   ],
+   "notes": [
+    "Welcome to Math at Home’s early childhood professional development program.  My name is Jennifer Asimow and I will be your facilitator for this course. Patterns is the third course in an eight-part series designed to support math competencies in teachers of young children.  This course is divided into sections with opportunities for you to review the material and check for understanding. At the end, there is a short, self-correcting quiz.  Once you pass the quiz, you will receive your certificate of completion and you can move on to Course #4. Take moment now to get some paper and something to write with as you might want to take notes as you move through the program.  These will also help you complete the quiz at the end."
+   ],
+   "images": [
+    {
+     "src": "hd/R6atraOWP4uo.webp",
+     "srcset": "hd/R6atraOWP4uo.webp 1x, hd/R6atraOWP4uo@2x.webp 2x",
+     "width": 490,
+     "height": 222,
+     "kind": "photo",
+     "orig": "media/R6atraOWP4uo.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6WlvfND1ssA.webp",
+     "srcset": "hd/R6WlvfND1ssA.webp 1x, hd/R6WlvfND1ssA@2x.webp 2x",
+     "width": 626,
+     "height": 330,
+     "kind": "photo",
+     "orig": "media/R6WlvfND1ssA.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6kzMyQ86O1J.webp",
+     "srcset": "hd/R6kzMyQ86O1J.webp 1x, hd/R6kzMyQ86O1J@2x.webp 2x",
+     "width": 288,
+     "height": 312,
+     "kind": "photo",
+     "orig": "media/R6kzMyQ86O1J.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6JTxRYcTOlX.mp3",
+     "captions": [],
+     "orig": "media/R6JTxRYcTOlX.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6F3Hhq4mtuR",
+   "title": "Definition and Rationale",
+   "scene": "Main",
+   "text": [
+    "Why is it Important to Understand Patterns?\nPatterns are all around us, from the designs on our socks to the tiles in the bathroom.  Patterning is also a foundational math skill that supports children as they sort, classify, and organize. Recognizing patterns allows children to plan, sequence, and make predictions.",
+    "What is a Pattern?\nA pattern is defined as a series that is arranged by a set of rules and is repeated at least twice. Patterns are predictable, replicable, and extendable.",
+    "Show Examples"
+   ],
+   "notes": [
+    "There are patterns all around you.  Take a moment to look down at the floor or up at the ceiling to see if there are patterns in the room you are in?  A pattern is a series that repeats itself and is defined by a set of rules.  For example, when building a fence, the rule might be that you place 4 short posts in the ground followed by one long post, and then repeat the pattern until the fence is complete.  The rule might be for safety, or for beauty, or for the best use of space.  The rules don’t matter.  What matters is that the pattern repeats itself.  Even in nature, patterns exist and they, too, follow rules. As children begin to recognize patterns in the world, they learn to extend them and replicate them.  These are important foundational math skills that will be very important as they develop."
+   ],
+   "images": [
+    {
+     "src": "hd/R6n5qrtnSPYO.webp",
+     "srcset": "hd/R6n5qrtnSPYO.webp 1x, hd/R6n5qrtnSPYO@2x.webp 2x",
+     "width": 1024,
+     "height": 1028,
+     "kind": "photo",
+     "orig": "media/R6n5qrtnSPYO.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6gvhd2CnLHi.webp",
+     "srcset": "hd/R6gvhd2CnLHi.webp 1x, hd/R6gvhd2CnLHi@2x.webp 2x",
+     "width": 578,
+     "height": 466,
+     "kind": "photo",
+     "orig": "media/R6gvhd2CnLHi.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6MMgp2fxWQp.mp3",
+     "captions": [],
+     "orig": "media/R6MMgp2fxWQp.mp3"
+    },
+    {
+     "src": "hd/R6OWY9CgTGD4.mp3",
+     "captions": [],
+     "orig": "media/R6OWY9CgTGD4.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6MmZVPZ0065",
+   "title": "Definition and Rationale (cont.)",
+   "scene": "Main",
+   "text": [
+    "Definition and Rationale",
+    "The National Council of Teachers of Mathematics (NCTM) includes patterns in the broad standard of Algebra. By second grade, children should be able to:\nSort, classify, and order objects by size, number, and other properties\nRecognize, describe, and extend patterns such as sequences of sounds and shapes, and simple numeric patterns and translate from one representation to another\nAnalyze how both repeating and growing patterns are generated."
+   ],
+   "notes": [
+    "When we hear the word Algebra, we don’t naturally think “young children.”  However, the National Council of Teachers of Mathematics include patterns in their list of standards for children as a foundational necessity for later algebraic thinking. The early childhood standards in the broad content area of algebra have listed the outcomes for young children so they include sorting, classifying, and ordering objects by size, number and other properties.  In addition, young children should be able to recognize, describe, and extend patterns and define and analyze the properties of repeating and growing patterns."
+   ],
+   "images": [
+    {
+     "src": "hd/R5bEWxUaSpay.webp",
+     "srcset": "hd/R5bEWxUaSpay.webp 1x, hd/R5bEWxUaSpay@2x.webp 2x",
+     "width": 720,
+     "height": 404,
+     "kind": "photo",
+     "orig": "media/R5bEWxUaSpay.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6KXiTVXDcKV.mp3",
+     "captions": [],
+     "orig": "media/R6KXiTVXDcKV.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6L01EUvqjLn",
+   "title": "Learning Outcomes",
+   "scene": "Main",
+   "text": [
+    "Upon completion of this course, participants should be able to:\nDefine patterns and identify their characteristics.\nRecognize the ways ordering, sequencing, and patterning are connected.\nPlan activities that involve patterns.\nRecognize the developmental sequences of children's understandings of patterning.\nPlan for supporting children's developmental understandings of patterns."
+   ],
+   "notes": [
+    "Once you have completed this course, you will be able to:  Define what a pattern is and identify different kinds of patterns.  You will recognize the ways ordering, sequencing and patterning are connected and plan activities for young children around patterns.  In addition, you will recognize the typical developmental trajectory of young children’s understandings of patterns and support those understandings through careful planning.\nAt certain points in this course, you will have an opportunity to Check Your Understandings by answering a few questions based on the content that has been covered.  If you struggle with any of these questions, you can go back over the content as many times as needed until you feel confident that you have met the learning outcomes for this course."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6J3RHPHyWXY.mp3",
+     "captions": [],
+     "orig": "media/R6J3RHPHyWXY.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6TueLW4QHbj",
+   "title": "Overview of Patterns",
+   "scene": "Main",
+   "text": [
+    "Increase Your Knowledge",
+    "Click the icon on the right for a video about patterns.  (The video will open in a new browser window.)",
+    "What are patterns?\nPatterns are a set of things (e.g., objects, sounds, colors, shapes, etc.) that repeat themselves in a predictable way.\nThere are many examples in children’s literature that use predictable patterns to support children’s developmental understandings of sequencing, ordering, and patterning.  Other ways of supporting children’s development in this area include playing games with found items or items found in nature."
+   ],
+   "notes": [
+    "As teachers of young children, we need to ensure our own understandings of the academic disciplines in areas such as mathematics.  The Math at Home site has developed several short video tutorials designed for adults who work with young children.  These are a simple way to review math content so we can support young children in their learning.\nClick on the link to watch this short video that provides and overview of why Patterns are a foundational mathematical concept for young children.  Consider the examples the narrator provides about how and where teachers of young children can support children’s developmental understandings of this concept."
+   ],
+   "images": [
+    {
+     "src": "hd/R5pHZQN6XuLt.webp",
+     "srcset": "hd/R5pHZQN6XuLt.webp 1x, hd/R5pHZQN6XuLt@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R5pHZQN6XuLt.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5wOethkv4cf.mp3",
+     "captions": [],
+     "orig": "media/R5wOethkv4cf.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6fXUxYVk3Jc",
+   "title": "Check for Understanding 1",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [
+    "Here is your first check for understanding.  There are three multiple choice questions in this check.  Read each question carefully and choose your answer by clicking on your choice and submitting.  Once you have all three questions correctly, you can move on."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6cRritTBOl2.mp3",
+     "captions": [],
+     "orig": "media/R6cRritTBOl2.mp3"
+    },
+    {
+     "src": "hd/R6LzmbJOHvA9.mp3",
+     "captions": [],
+     "orig": "media/R6LzmbJOHvA9.wav"
+    },
+    {
+     "src": "hd/R60croNbNwjR.mp3",
+     "captions": [],
+     "orig": "media/R60croNbNwjR.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6fXUxYVk3Jc"
+  },
+  {
+   "id": "R5Wdj9TWRXq0",
+   "title": "Check for Understanding 2",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [
+    "Click on your answer and submit  to see if you are correct for question #2."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6dSTRwUazLP.mp3",
+     "captions": [],
+     "orig": "media/R6dSTRwUazLP.mp3"
+    },
+    {
+     "src": "hd/R5bPQaPc5AqQ.mp3",
+     "captions": [],
+     "orig": "media/R5bPQaPc5AqQ.wav"
+    },
+    {
+     "src": "hd/R60croNbNwjR.mp3",
+     "captions": [],
+     "orig": "media/R60croNbNwjR.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5Wdj9TWRXq0"
+  },
+  {
+   "id": "R6nexFIEpxfk",
+   "title": "Check for Understanding 3",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding"
+   ],
+   "notes": [
+    "Here is your 3rd and final question for this check.  Choose your answer and submit to see If you are correct."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6BWG8Xhcequ.mp3",
+     "captions": [],
+     "orig": "media/R6BWG8Xhcequ.mp3"
+    },
+    {
+     "src": "hd/R5Zx3OSMhVht.mp3",
+     "captions": [],
+     "orig": "media/R5Zx3OSMhVht.wav"
+    },
+    {
+     "src": "hd/R6RznZOATitH.mp3",
+     "captions": [],
+     "orig": "media/R6RznZOATitH.mp3"
+    }
+   ],
+   "video": [],
+   "question": "R6nexFIEpxfk"
+  },
+  {
+   "id": "R6ShlwLztEaf",
+   "title": "Show and Tell",
+   "scene": "Main",
+   "text": [
+    "Click the link for a related video.  (The video will open in a new browser window.)",
+    "Identifying patterns is another that way children make sense of mathematical relationships.\nFirst, the child must identify the rule(s) of the pattern.  Once the child identifies what the rules are, he or she can make generalizations and predictions."
+   ],
+   "notes": [
+    "In this video, the child replicates the pattern once he identifies the rule of the pattern.  Watch how he also extends the pattern with the help of his teacher.  Identifying the rule and then labeling it is very helpful to the child as he works to create and extend."
+   ],
+   "images": [
+    {
+     "src": "hd/R6NrkswBDCUO.webp",
+     "srcset": "hd/R6NrkswBDCUO.webp 1x, hd/R6NrkswBDCUO@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6NrkswBDCUO.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5YdIFQeuolV.mp3",
+     "captions": [],
+     "orig": "media/R5YdIFQeuolV.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "slide:R6ShlwLztEaf",
+     "label": "My thoughts about show and tell",
+     "anchor": null,
+     "starter": "My thoughts about show and tell: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "R65VkxW6H92k",
+   "title": "Identifying and Labeling Patterns",
+   "scene": "Main",
+   "text": [
+    "Once children identify a pattern such as, “Cat, Dog, Dog, Cat,” and can replicate and extend it, you can introduce symbolic representation of pattern rules by replacing the identifying attribute with As and Bs.\nThis ability is algebraic thinking.",
+    "Identifying and\rLabeling Patterns"
+   ],
+   "notes": [
+    "Identifying and labeling a pattern as “Up, Down, Up, Down” and then “Yellow, Green Blue, Yellow Green Blue” is important for the very young child because replacing these concrete and observable attributes with symbols is not developmentally appropriate.  However, in due time, and with the support of adults, children will begin to identify the rules of the pattern with symbols such as “ABAB” or “ABCABC.”  Later, children will encounter algebra and will use these skills as they replace numbers with symbols and follow general rules about numbers and number relationships."
+   ],
+   "images": [
+    {
+     "src": "hd/R6JUVB4SUVkf.webp",
+     "srcset": "hd/R6JUVB4SUVkf.webp 1x, hd/R6JUVB4SUVkf@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R6JUVB4SUVkf.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6gTt46Uvuc8.mp3",
+     "captions": [],
+     "orig": "media/R6gTt46Uvuc8.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6hG3GPvbMyq",
+   "title": "Check for Understanding 4",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "Teachers should use observable and concrete attributes to label patterns before they use symbols."
+   ],
+   "notes": [
+    "This is your second check for understanding.  In this check, there are 3 statements that are either True or False.  Once you answer all three correctly, you can move on."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6ICmF0w0Qig.mp3",
+     "captions": [],
+     "orig": "media/R6ICmF0w0Qig.mp3"
+    },
+    {
+     "src": "hd/R5cM0iEgAzFr.mp3",
+     "captions": [],
+     "orig": "media/R5cM0iEgAzFr.wav"
+    },
+    {
+     "src": "hd/R5uI0dAU5aXL.mp3",
+     "captions": [],
+     "orig": "media/R5uI0dAU5aXL.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6hG3GPvbMyq"
+  },
+  {
+   "id": "R6p8jwwuPvoE",
+   "title": "Check for Understanding 5",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "Children should not be encouraged to make predictions about patterns."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5Xwv71xes9L.mp3",
+     "captions": [],
+     "orig": "media/R5Xwv71xes9L.mp3"
+    },
+    {
+     "src": "hd/R5yaWrrZX76U.mp3",
+     "captions": [],
+     "orig": "media/R5yaWrrZX76U.wav"
+    },
+    {
+     "src": "hd/R5z1jTiXTYRe.mp3",
+     "captions": [],
+     "orig": "media/R5z1jTiXTYRe.wav"
+    }
+   ],
+   "video": [],
+   "question": "R6p8jwwuPvoE"
+  },
+  {
+   "id": "R5dFOalZgpVK",
+   "title": "Check for Understanding 6",
+   "scene": "Main",
+   "text": [
+    "Check for Understanding",
+    "As children become more comfortable with patterns, they can be introduced to more complex patterns."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R62JJHcTT2QV.mp3",
+     "captions": [],
+     "orig": "media/R62JJHcTT2QV.mp3"
+    },
+    {
+     "src": "hd/R6aZRHQgSS8v.mp3",
+     "captions": [],
+     "orig": "media/R6aZRHQgSS8v.wav"
+    },
+    {
+     "src": "hd/R62CBYkvfScn.mp3",
+     "captions": [],
+     "orig": "media/R62CBYkvfScn.wav"
+    }
+   ],
+   "video": [],
+   "question": "R5dFOalZgpVK"
+  },
+  {
+   "id": "R5zhthhYw4Vx",
+   "title": "Developmental Trajectory: 2 to 3",
+   "scene": "Main",
+   "text": [
+    "Developmental Trajectory",
+    "Developmental Trajectory",
+    "2 to 3\rYears",
+    "Recognize patterns. Children may also be able to describe the pattern.",
+    "Some basic ways teachers can support the development of key concepts and skills in the area of measurement in the classroom",
+    "Age\rRange",
+    "What Children Can Do Related to Patterns"
+   ],
+   "notes": [
+    "Children as young as two will begin to recognize a pattern.  They know that in the book “Chicka, Chicka, Boom, Boom” that every time they hear “at the top” the next words are “of the coconut tree.”  This repeats over and over during the book and they begin to predict when it will happen, possibly even saying the words themselves."
+   ],
+   "images": [
+    {
+     "src": "hd/R6eNCqwpklrP.webp",
+     "srcset": "hd/R6eNCqwpklrP.webp 1x, hd/R6eNCqwpklrP@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R6eNCqwpklrP.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R66BanwLWNtr.mp3",
+     "captions": [],
+     "orig": "media/R66BanwLWNtr.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6kyYRdZDIAk",
+   "title": "Developmental Trajectory: 4 to 5",
+   "scene": "Main",
+   "text": [
+    "Developmental Trajectory",
+    "Developmental Trajectory (cont.)",
+    "2 to 3\rYears",
+    "Recognize patterns. Children may also be able to describe the pattern.",
+    "Some basic ways teachers can support the development of key concepts and skills in the area of measurement in the classroom",
+    "4 to 5\rYears",
+    "Fix, duplicate, and extend simple repeating patterns.",
+    "Age\rRange",
+    "What Children Can Do Related to Patterns"
+   ],
+   "notes": [
+    "At ages 4 and 5, children can look at a pattern and know if it breaks the rule.  When a teacher asks the children to line up, “Boy, girl, boy, girl” and they see that there are 2 boys standing next to one another, they are quick to identify the problem and fix it.  They can easily extend simple repeating patterns, and some will be able to extend more complex patterns."
+   ],
+   "images": [
+    {
+     "src": "hd/R6W6K7FbAcmL.webp",
+     "srcset": "hd/R6W6K7FbAcmL.webp 1x, hd/R6W6K7FbAcmL@2x.webp 2x",
+     "width": 1024,
+     "height": 683,
+     "kind": "photo",
+     "orig": "media/R6W6K7FbAcmL.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6jbAVYcTLxo.mp3",
+     "captions": [],
+     "orig": "media/R6jbAVYcTLxo.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5zMGtj92B5Z",
+   "title": "Developmental Trajectory: 6 to 7",
+   "scene": "Main",
+   "text": [
+    "Developmental Trajectory",
+    "Developmental Trajectory (cont.)",
+    "2 to 3\rYears",
+    "Recognize patterns. Children may also be able to describe the pattern.",
+    "Some basic ways teachers can support the development of key concepts and skills in the area of measurement in the classroom",
+    "4 to 5\rYears",
+    "Fix, duplicate, and extend simple repeating patterns.",
+    "6 to 7\nYears",
+    "Recognize the unit that is repeated.  Later children can express growing patterns numerically.",
+    "Age\rRange",
+    "What Children Can Do Related to Patterns",
+    "Examples of a growing pattern"
+   ],
+   "notes": [
+    "Once children are school aged, they can recognize a growing pattern.  These are patterns that increase or decrease in value such as block towers that increase by one, or decrease by two.  Look at the picture to see an example of a growing pattern."
+   ],
+   "images": [
+    {
+     "src": "hd/R5rjJJeaOnin.webp",
+     "srcset": "hd/R5rjJJeaOnin.webp 1x, hd/R5rjJJeaOnin@2x.webp 2x",
+     "width": 1024,
+     "height": 576,
+     "kind": "photo",
+     "orig": "media/R5rjJJeaOnin.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R6U60eeCS3PJ.webp",
+     "srcset": "hd/R6U60eeCS3PJ.webp 1x, hd/R6U60eeCS3PJ@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R6U60eeCS3PJ.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5zFNxLjD6Pz.mp3",
+     "captions": [],
+     "orig": "media/R5zFNxLjD6Pz.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6rJzrf69Q58",
+   "title": "Patterns in Number",
+   "scene": "Main",
+   "text": [
+    "Exploring patterns supports children’s ability to:\nMake generalizations about number relationships\nCount\nProblem-solve",
+    "Growing Patterns in Counting:\nCounting by ones, twos and tens",
+    "Identifying Patterns in Number:\nMultiples of 10 end in 0s",
+    "Decade Words:\nTwenty – Two tens\nThirty – Three tens\nForty – Four tens\nPatterns in Number Words",
+    "Ones Digits:\nRepeat as a pattern, such as\n21, 22, 23, 24, 25\n121, 122, 123,124\n1001, 1002, 1003, 1004",
+    "Examples of Patterns in Number"
+   ],
+   "notes": [
+    "As children become more comfortable creating patterns, recognizing patterns, extending patterns, and replicating patterns, they will begin to observe patterns that are found in numbers.  We all know that multiples of 10 always end in a 0.  That is a patterns that repeats itself all the way to infinity.  Using a large number chart with 10 rows of 10 numbers going up to 100 is a wonderful way for children to begin identifying patterns in numbers."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R5xAbOmtHfCL.mp3",
+     "captions": [],
+     "orig": "media/R5xAbOmtHfCL.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6XspcYpKD1E",
+   "title": "The 100s Chart",
+   "scene": "Main",
+   "text": [
+    "100s Chart",
+    "This simple 100s chart is a very useful tool for supporting number sense and the identification of patterns.\nWhen using the 100s chart, ask the children:\nTo look across\nTo look down\nAsk what patterns they see."
+   ],
+   "notes": [
+    "This simple Hundreds Chart is a very useful tool in an early childhood program.  Not only can it support children’s Number Sense awareness, but it provides a perfect vehicle for identifying patterns in number.  The patterns might not be immediately recognizable for very young children, but using the chart on a regular basis will acquaint them the way numbers work.  Try to think of this as a tool for all sorts of number activity and encourage children to use it when they are playing with number."
+   ],
+   "images": [
+    {
+     "src": "hd/R68Kw67NLcd3.webp",
+     "srcset": "hd/R68Kw67NLcd3.webp 1x, hd/R68Kw67NLcd3@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R68Kw67NLcd3.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5XhclFuZdzX.mp3",
+     "captions": [],
+     "orig": "media/R5XhclFuZdzX.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6XrfiIYspiC",
+   "title": "Visit a Classroom 1",
+   "scene": "Main",
+   "text": [
+    "Let’s Visit a Classroom",
+    "Let’s Visit a Classroom:\rCreating and Extending Patterns",
+    "Playing with patterns is a wonderful way to support young children’s understandings.\nClick the image below to play a video of children creating and extending patterns in the classroom.  Notice how the teacher does not focus on “accuracy” as much as she encourages participation in a fun and engaging way."
+   ],
+   "notes": [
+    "In this video, the teacher plays with patterns as a regular part of the day.  Watch how she creates simple, difficult, and increasingly complex patterns for the children to extend.  Watch how the children point to each unifix block as they try to determine the rules so they can follow them."
+   ],
+   "images": [
+    {
+     "src": "hd/R63hvt3IBq3F.webp",
+     "srcset": "hd/R63hvt3IBq3F.webp 1x, hd/R63hvt3IBq3F@2x.webp 2x",
+     "width": 1024,
+     "height": 577,
+     "kind": "graphic",
+     "orig": "media/R63hvt3IBq3F.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6HDmOxh5w4N.mp3",
+     "captions": [],
+     "orig": "media/R6HDmOxh5w4N.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6hA73j3RiYI",
+   "title": "Visit a Classroom 2",
+   "scene": "Main",
+   "text": [
+    "Let’s Visit a Classroom",
+    "Click the image on the right to play a video showing an example.  Notice how the language of the book repeats and the pattern of the story grows.",
+    "Let’s Visit a Classroom:\rRead Aloud",
+    "Children’s books often use patterns of language to engage children."
+   ],
+   "notes": [
+    "In this second classroom, the teacher is reading “I Ain’t Gonna Paint No More” to a group of 3 year olds.  Notice how the language in the story repeats….every time the character paints another part of her body, she say’s “I ain’t gonna paint no more.”  That is the pattern of the story and it is also very predictable.  There is a growing pattern as well in this story.  The character adds one more body part to her painting until she paints her whole body."
+   ],
+   "images": [
+    {
+     "src": "hd/R5d0g7bz2gJS.webp",
+     "srcset": "hd/R5d0g7bz2gJS.webp 1x, hd/R5d0g7bz2gJS@2x.webp 2x",
+     "width": 1024,
+     "height": 768,
+     "kind": "photo",
+     "orig": "media/R5d0g7bz2gJS.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/R64Vzl49yyOa.webp",
+     "srcset": "hd/R64Vzl49yyOa.webp 1x, hd/R64Vzl49yyOa@2x.webp 2x",
+     "width": 902,
+     "height": 676,
+     "kind": "photo",
+     "orig": "media/R64Vzl49yyOa.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R616WvqjvfJo.mp3",
+     "captions": [],
+     "orig": "media/R616WvqjvfJo.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6eaw9MfHrEj",
+   "title": "MATH Blog",
+   "scene": "Main",
+   "text": [
+    "Visit the Math at Home Blog",
+    "Get in on the Discussion",
+    "Click the icon to the right to visit the Math at Home blog.  (The blog will open in a new browser window.)\nScroll through some of the blog posts about patterns.",
+    "Get in on the discussion by adding a comment or responding to the post."
+   ],
+   "notes": [
+    "Click on the link to visit the Math at Home blog.  Remember, you can search by keywords.  Scroll through the blog posts and choose one about patterns that speaks to you.  Read through the conversation and add a question or a response.  You can subscribe to the Math Blog at the bottom of the page. Once you have finished, exit out of the website and return to this module."
+   ],
+   "images": [
+    {
+     "src": "hd/R6p4Dld7UkQ9.webp",
+     "srcset": "hd/R6p4Dld7UkQ9.webp 1x, hd/R6p4Dld7UkQ9@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6p4Dld7UkQ9.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6N9DNXMK0gM.mp3",
+     "captions": [],
+     "orig": "media/R6N9DNXMK0gM.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6LI7Qk1sMkp",
+   "title": "Hear from Experts",
+   "scene": "Main",
+   "text": [
+    "Let’s Hear from\ran Expert",
+    "Let’s Visit a Classroom",
+    "Click the icon on the right for a video from experts on math in early childhood.  (The video will open in a new browser window.)",
+    "As you watch the video, ask yourself:\nDo you see a pattern in the drawing?\nCan you define the rules of the pattern?\nCan you replicate the pattern?\nCan you extend it?\nDoes it grow?"
+   ],
+   "notes": [],
+   "images": [
+    {
+     "src": "hd/R6G8V3uX2GCb.webp",
+     "srcset": "hd/R6G8V3uX2GCb.webp 1x, hd/R6G8V3uX2GCb@2x.webp 2x",
+     "width": 324,
+     "height": 164,
+     "kind": "photo",
+     "orig": "media/R6G8V3uX2GCb.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R5UftEvjUmaC.mp3",
+     "captions": [],
+     "orig": "media/R5UftEvjUmaC.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5sKQNseATB0",
+   "title": "MATH Lesson",
+   "scene": "Main",
+   "text": [
+    "Lesson Plans",
+    "Click the icon on the right for a lesson that supports the understanding of patterns.  (The lesson will open in a new browser window.)",
+    "Find a MATH Lesson",
+    "After reviewing the lesson, please submit a few comments about the lesson in the “Comments” section of the lesson."
+   ],
+   "notes": [
+    "Click on this link that will take you to the Math at Home lessons.  Use the search engine to explore lessons connected to patterns.  You can begin searching using key words like “sequence” or “pattern” and see what comes up.  Once you find a lesson that speaks to you, write your name in the comments box and write a few comments about the lesson."
+   ],
+   "images": [
+    {
+     "src": "hd/R6SaFlkBarsj.webp",
+     "srcset": "hd/R6SaFlkBarsj.webp 1x, hd/R6SaFlkBarsj@2x.webp 2x",
+     "width": 640,
+     "height": 560,
+     "kind": "photo",
+     "orig": "media/R6SaFlkBarsj.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/R6Nv49ixuzSn.mp3",
+     "captions": [],
+     "orig": "media/R6Nv49ixuzSn.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R5ybOWJj8Mrp",
+   "title": "Quiz Introduction",
+   "scene": "Quiz",
+   "text": [
+    "Final Quiz",
+    "You have just about completed this course.  There are just a few tasks left to do:\nComplete the final quiz (20 questions, coming up next).\nComplete the course evaluation.\nView your certificate.",
+    "Final Quiz"
+   ],
+   "notes": [
+    "Congratulations.  You have almost completed this module. In order to receive your certificate you will need to complete the final quiz.  The final quiz consists of questions related to the topics discussed in this module.  When you finish the quiz, complete the course evaluation  We hope you have enjoyed this module about Patterns."
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/R6GcJSk6b42l.mp3",
+     "captions": [],
+     "orig": "media/R6GcJSk6b42l.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "R6j4jzgsXfJs",
+   "title": "Final Quiz",
+   "scene": "Quiz",
+   "text": [],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R6GZsbgcS5wC",
+   "title": "Results",
+   "scene": "Quiz",
+   "text": [
+    "Quiz Results",
+    "Thank you.  We hope that you have enjoyed Patterns.\nPlease return to the main course page."
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6HMyxRYce3T"
+  },
+  {
+   "id": "R6WfAJn63F24",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6WfAJn63F24"
+  },
+  {
+   "id": "R6bSA8YvHRMP",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6bSA8YvHRMP"
+  },
+  {
+   "id": "R6FtXzO71iY5",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6FtXzO71iY5"
+  },
+  {
+   "id": "R67Y8ixNGgul",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R67Y8ixNGgul"
+  },
+  {
+   "id": "R68U2WsI3GhH",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R68U2WsI3GhH"
+  },
+  {
+   "id": "R68rPAJ4zKCZ",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R68rPAJ4zKCZ"
+  },
+  {
+   "id": "R6GzS0gY7MPY",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6GzS0gY7MPY"
+  },
+  {
+   "id": "R5lrKRMDZo4c",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5lrKRMDZo4c"
+  },
+  {
+   "id": "R5l6IXO5voEe",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5l6IXO5voEe"
+  },
+  {
+   "id": "R5voUNkDU4Me",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5voUNkDU4Me"
+  },
+  {
+   "id": "R6N3R4N57yF5",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6N3R4N57yF5"
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5rSDnE6ABus"
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5v5d14bmQ5a"
+  },
+  {
+   "id": "R5xYhLc2kfq0",
+   "title": "Check for Understanidng",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5xYhLc2kfq0"
+  },
+  {
+   "id": "R6MtNjsvzlLK",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R6MtNjsvzlLK"
+  },
+  {
+   "id": "R5VHr13CHfHD",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5VHr13CHfHD"
+  },
+  {
+   "id": "R60SxSCethgQ",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R60SxSCethgQ"
+  },
+  {
+   "id": "R5dr2KRW1Y5t",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5dr2KRW1Y5t"
+  },
+  {
+   "id": "R5vYUQP3khHf",
+   "title": "Check for Understanding",
+   "scene": "Final Quiz",
+   "text": [
+    "Final Quiz"
+   ],
+   "notes": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "R5vYUQP3khHf"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "R6fXUxYVk3Jc",
+   "slide": "R6fXUxYVk3Jc",
+   "section": "check",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "A pattern is an arrangement that __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "is replicable",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "is extendable",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "repeats itself",
+     "correct": true
+    },
+    {
+     "id": "c3",
+     "text": "is unpredictable",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct.  Patterns are replicable – they can be copied.  They are extendable – you can add to them, and they repeat themselves.  In fact, a pattern is only a pattern if it repeats itself at least twice.",
+    "incorrect": "I’m sorry.  That answer is incorrect.  Click on Try Again, to reread the question and choose a different answer."
+   }
+  },
+  {
+   "id": "R5Wdj9TWRXq0",
+   "slide": "R5Wdj9TWRXq0",
+   "section": "check",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "Which characteristic is true about patterns?",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "They exist in nature.",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "They are only produced by humans.",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "They are complicated.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That answer is correct.  Patterns exist in nature all around us.  There are patterns on sea shells, within flower petals, and on tree leaves.",
+    "incorrect": "That answer is incorrect.  Click “Try Again” to go back and reread the question and submit another choice."
+   }
+  },
+  {
+   "id": "R6nexFIEpxfk",
+   "slide": "R6nexFIEpxfk",
+   "section": "check",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "When children begin creating patterns, they must first be able to __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "identify attributes and categorize the information",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "identify the pattern template ABAB",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "recognize differences and similarities",
+     "correct": true
+    },
+    {
+     "id": "c3",
+     "text": "do simple addition",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct.  Before children can create patterns themselves, they must first be able to identify characteristics or attributes of items and then put them into categories based on similarities and differences.  They don’t need to know or be able to label a pattern template such as ABAB, or ABBA.  That comes later.",
+    "incorrect": "I’m sorry.  That answer is incorrect.  Click on Try Again, to reread the question and choose a different answer."
+   }
+  },
+  {
+   "id": "R6hG3GPvbMyq",
+   "slide": "R6hG3GPvbMyq",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is correct.  Teachers should use observable and concrete attributes to label patterns before using symbols.",
+    "incorrect": "That answer is incorrect. Teachers should use observable and concrete attributes to label patterns before using symbols."
+   }
+  },
+  {
+   "id": "R6p8jwwuPvoE",
+   "slide": "R6p8jwwuPvoE",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "This answer is false.  Children should be making predictions about “what comes next” when playing and working with patterns.",
+    "incorrect": "That answer is incorrect.  Predicting “what comes next” is one of the most important reasons we work with young children and patterns."
+   }
+  },
+  {
+   "id": "R5dFOalZgpVK",
+   "slide": "R5dFOalZgpVK",
+   "section": "check",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Check for Understanding",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "This one is true.  Increasing the complexity of patterns should follow the children’s developmental understandings.",
+    "incorrect": "That answer is incorrect. Increasing the complexity of patterns should follow the children’s developmental understandings."
+   }
+  },
+  {
+   "id": "R6HMyxRYce3T",
+   "slide": "R6HMyxRYce3T",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "There are patterns in numbers.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6WfAJn63F24",
+   "slide": "R6WfAJn63F24",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "An example of a pattern that is found in numbers is that all numbers that are multiples of 10 end in 0.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True,"
+   }
+  },
+  {
+   "id": "R6bSA8YvHRMP",
+   "slide": "R6bSA8YvHRMP",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "A series can be defined as a pattern even if it doesn’t repeat itself at all.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R6FtXzO71iY5",
+   "slide": "R6FtXzO71iY5",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Classifying and ordering are skills that support patterning.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R67Y8ixNGgul",
+   "slide": "R67Y8ixNGgul",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Children identify patterns before they create them.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R68U2WsI3GhH",
+   "slide": "R68U2WsI3GhH",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Understanding patterns is a foundational mathematics skill later used in algebra.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R68rPAJ4zKCZ",
+   "slide": "R68rPAJ4zKCZ",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Teachers should begin using pattern cards with young children that have As and Bs as the pattern template before using concrete attributes.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R6GzS0gY7MPY",
+   "slide": "R6GzS0gY7MPY",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Teachers should set up specific activities in the classroom that support children’s exploration of patterns.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R5lrKRMDZo4c",
+   "slide": "R5lrKRMDZo4c",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Children should be introduced to increasingly complex patterns when they are developmentally ready.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R5l6IXO5voEe",
+   "slide": "R5l6IXO5voEe",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Labeling a pattern with words that describe the concrete and observable attributes of the items in the pattern supports children as they begin to recognize patterns.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R5voUNkDU4Me",
+   "slide": "R5voUNkDU4Me",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "In a mixed-age classroom, teachers can support children’s developmental understandings of patterns using the same materials for children of various ages.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is True."
+   }
+  },
+  {
+   "id": "R6N3R4N57yF5",
+   "slide": "R6N3R4N57yF5",
+   "section": "final",
+   "type": "trueFalseIntr",
+   "survey": false,
+   "prompt": "Number charts should only be used when children are starting preschool.",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "True",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "False",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is False."
+   }
+  },
+  {
+   "id": "R5rSDnE6ABus",
+   "slide": "R5rSDnE6ABus",
+   "section": "final",
+   "type": "multiChoiceIntr",
+   "survey": false,
+   "prompt": "What is the relationship between prediction and patterns?",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Prediction is an important skill in understanding patterns.",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "There is little importance to the relationship between prediction and understanding patterns.",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Prediction is too difficult for young children to do when they are creating patterns.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is: Prediction is an important skill in understanding patterns."
+   }
+  },
+  {
+   "id": "R5v5d14bmQ5a",
+   "slide": "R5v5d14bmQ5a",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Where can patterns be found?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "In nature",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "On clothing",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "In songs",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are In nature, On clothing, and In songs."
+   }
+  },
+  {
+   "id": "R5xYhLc2kfq0",
+   "slide": "R5xYhLc2kfq0",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "What characterstic(s) does a growing pattern change in?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Size",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Number",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Dimension",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are Size, Number, and Dimension."
+   }
+  },
+  {
+   "id": "R6MtNjsvzlLK",
+   "slide": "R6MtNjsvzlLK",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "When reading children’s literature, teachers should look for patterns in __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "the words",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "the pictures",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "the rhythm",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are the words, the pictures, and the rhythm."
+   }
+  },
+  {
+   "id": "R5VHr13CHfHD",
+   "slide": "R5VHr13CHfHD",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "Where can activities that include patterns be found in the early childhood environment?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Children’s literature",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Children’s songs",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "The art area",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are Children’s literature, Children’s songs, and The art area."
+   }
+  },
+  {
+   "id": "R60SxSCethgQ",
+   "slide": "R60SxSCethgQ",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "What should 2-year-olds typically be able to do in terms of patterns?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Identify the characteristics of a growing pattern.",
+     "correct": false
+    },
+    {
+     "id": "c1",
+     "text": "Replace concrete attributes of patterns with symbolic ones.",
+     "correct": false
+    },
+    {
+     "id": "c2",
+     "text": "Identify simple patterns.",
+     "correct": true
+    },
+    {
+     "id": "c3",
+     "text": "Identify growing patterns.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answer is Identify simple patterns."
+   }
+  },
+  {
+   "id": "R5dr2KRW1Y5t",
+   "slide": "R5dr2KRW1Y5t",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "What can 4- and 5-year-olds typically do in terms of patterns?  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "Fix simple patterns that have an error in their repeating section.",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "Duplicate simple patterns.",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "Extend simple patterns.",
+     "correct": true
+    },
+    {
+     "id": "c3",
+     "text": "Express growing patterns numerically.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are fix simple patterns that have an error in their repeating section, duplicate simple patterns, and extend simple patterns."
+   }
+  },
+  {
+   "id": "R5vYUQP3khHf",
+   "slide": "R5vYUQP3khHf",
+   "section": "final",
+   "type": "multiRespIntr",
+   "survey": false,
+   "prompt": "While playing with large, colored beads, teachers can support children’s understandings of patterns by __________.  (Mark all of the correct answers.)",
+   "choices": [
+    {
+     "id": "c0",
+     "text": "giving children a pattern to copy.",
+     "correct": true
+    },
+    {
+     "id": "c1",
+     "text": "beginning a pattern and asking children to extend it.",
+     "correct": true
+    },
+    {
+     "id": "c2",
+     "text": "placing random beads on a lacing string and encouraging children to guess.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "Incorrect.  The correct answers are giving children a pattern to copy and beginning a pattern and asking children to extend it."
+   }
+  }
+ ],
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ },
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 48,
+   "graphic": 1,
+   "banner": 5,
+   "fragment": 0,
+   "blank": 0,
+   "audio": 38,
+   "video": 0
+  }
+ }
+}

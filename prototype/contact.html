@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact us | Early Discovery Network</title>
+<meta name="description" content="Contact Early Discovery Network LLC.">
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+</head>
+<body data-page="contact">
+<main id="main">
+  <div class="page-head"><div class="wrap"><h1>Contact us</h1><p>Questions about courses, centers or research? Send us a note.</p></div></div>
+
+  <section class="block"><div class="wrap dash">
+    <form class="panel" id="cf" novalidate>
+      <h2>Send a message</h2>
+      <label for="cn">Your name</label><input id="cn" type="text" autocomplete="name" required>
+      <label for="ce">Email</label><input id="ce" type="email" autocomplete="email" required>
+      <label for="ct">Topic</label>
+      <select id="ct"><option>Course question</option><option>Center or group pricing</option><option>Certificates and hours</option><option>Accessibility request</option><option>Research study</option><option>Something else</option></select>
+      <label for="cm">Message</label><textarea id="cm" required></textarea>
+      <p id="cerr" role="alert" class="warn"></p>
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p class="hint">This prototype form sends nothing. The live form uses Moodle's contact form with spam protection.</p>
+    </form>
+    <aside class="panel">
+      <h2>Early Discovery Network LLC</h2>
+      <p>Email: hello@earlydiscovery.example (placeholder)</p>
+      <p>Mailing address to come</p>
+      <p>Replies come within two business days.</p>
+      <h3 style="margin-top:20px">Accessibility requests</h3>
+      <p>Tell us what you need. We provide transcripts, large print and other formats at no cost.</p>
+    </aside>
+  </div></section>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+document.getElementById("cf").addEventListener("submit", e => {
+  e.preventDefault();
+  const ok = ["cn", "ce", "cm"].every(id => document.getElementById(id).value.trim());
+  document.getElementById("cerr").textContent = ok ? "" : "Please fill in your name, email and message.";
+  if (ok) { EDN.toast("Thanks. Your message is on its way."); e.target.reset(); }
+});
+</script>
+</body>
+</html>

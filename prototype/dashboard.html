@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Learning | Early Discovery Network</title>
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+</head>
+<body data-page="dashboard">
+<main id="main">
+  <div class="page-head"><div class="wrap">
+    <h1 id="hello">Welcome back</h1>
+    <p>Pick up where you left off. Your hours and certificates live here too.</p>
+  </div></div>
+  <section class="block"><div class="wrap">
+    <div class="grid g4 stats" aria-label="Summary">
+      <div class="panel"><div class="stat" id="sCourses">0</div><p>Courses in progress</p></div>
+      <div class="panel"><div class="stat" id="sDone">0</div><p>Courses finished</p></div>
+      <div class="panel"><div class="stat" id="sHours">0</div><p>PD hours earned</p></div>
+      <div class="panel"><div class="stat" id="sStreak">3</div><p>Week learning streak</p></div>
+    </div>
+  </div></section>
+  <section class="block" style="padding-top:0"><div class="wrap dash">
+    <div>
+      <h2>My courses</h2>
+      <div id="myCourses" class="grid"></div>
+      <h2 style="margin-top:32px">Recommended next</h2>
+      <div class="grid g2" id="recs"></div>
+    </div>
+    <aside>
+      <div class="panel" id="licensure">
+        <h2 style="font-size:1.2rem">Illinois credit</h2>
+        <table><thead><tr><th scope="col">System</th><th scope="col">Status</th></tr></thead><tbody>
+          <tr><td>Gateways to Opportunity<br><span class="hint" id="gwId">Registry ID not added</span></td><td><span class="status ok">Linked</span></td></tr>
+          <tr><td>ISBE ELIS<br><span class="hint" id="ieinId">IEIN not added</span></td><td><span class="status warn">Pending</span></td></tr>
+        </tbody></table>
+        <h3 style="font-size:1rem;margin-top:16px">Hour reports</h3>
+        <ul id="reports" style="padding-left:18px"></ul>
+        <a class="btn btn-ghost btn-sm" href="profile.html">Edit licensure details</a>
+      </div>
+      <div class="panel" style="margin-top:18px">
+        <h2 style="font-size:1.2rem">Certificates</h2>
+        <p id="certCount"></p>
+        <a class="btn btn-primary btn-sm" href="certificates.html">Open my certificates</a>
+      </div>
+      <div class="panel" style="margin-top:18px">
+        <h2 style="font-size:1.2rem">Messages</h2>
+        <ul style="padding-left:18px">
+          <li>You are two lessons from finishing Force and Motion.</li>
+          <li>New course Computational Thinking launches in spring.</li>
+          <li>Text reminders are off. Turn them on in your profile.</li>
+        </ul>
+      </div>
+    </aside>
+  </div></section>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+(function () {
+  const $ = s => document.querySelector(s);
+  const user = EDN.store.get("user", { first: "Jordan", last: "Rivera" });
+  $("#hello").textContent = "Welcome back, " + user.first;
+  if (user.gw) $("#gwId").textContent = "Registry ID " + user.gw;
+  if (user.iein) $("#ieinId").textContent = "IEIN " + user.iein;
+  const enrolled = EDN.store.get("enrolled", ["ESM01", "ESM05"]);
+  const progress = EDN.store.get("progress", { ESM01: 100, ESM05: 62 });
+  const done = enrolled.filter(id => (progress[id] || 0) >= 100);
+  const list = enrolled.map(id => EDN_COURSES.find(c => c.id === id));
+  $("#myCourses").innerHTML = list.map(c => {
+    const p = progress[c.id] || 0;
+    return `<article class="panel" style="display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center">
+      <div><h3 style="margin:0 0 4px;font-size:1.1rem">${c.title}</h3><p class="hint" style="margin:0 0 8px">${c.d === "science" ? "Early Science Matters" : "Early Math Counts"} &middot; ${c.hours} PD ${c.hours === 1 ? "hour" : "hours"}</p>
+      <div class="progress" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100" aria-label="${c.title} progress"><span style="width:${p}%"></span></div>
+      <p class="hint" style="margin:6px 0 0">${p}% complete</p></div>
+      <a class="btn ${p >= 100 ? "btn-ghost" : "btn-primary"} btn-sm" href="${p >= 100 ? "certificates.html" : "player.html?id=" + c.id}">${p >= 100 ? "Certificate" : p ? "Resume" : "Start"}<span class="sr-only"> ${c.title}</span></a>
+      <a class="hint" href="journal.html?id=${c.id}" style="grid-column:1/-1">My journal for ${c.title}</a></article>`;
+  }).join("");
+  $("#sCourses").textContent = enrolled.length - done.length;
+  $("#sDone").textContent = done.length;
+  $("#sHours").textContent = done.reduce((s, id) => s + EDN_COURSES.find(c => c.id === id).hours, 0);
+  $("#certCount").textContent = done.length + (done.length === 1 ? " certificate ready to download." : " certificates ready to download.");
+  $("#reports").innerHTML = done.map(id => `<li>${EDN_COURSES.find(c => c.id === id).title}: sent to Gateways</li>`).join("") || "<li>No reports yet.</li>";
+  const topics = new Set(list.flatMap(c => c.topics));
+  $("#recs").innerHTML = EDN_COURSES.filter(c => !enrolled.includes(c.id)).map(c => [c, c.topics.filter(t => topics.has(t)).length])
+    .sort((a, b) => b[1] - a[1]).slice(0, 2).map(([c]) => EDN.card(c)).join("");
+})();
+</script>
+</body>
+</html>

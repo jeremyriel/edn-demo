@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning | Early Discovery Network</title>
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+<style>
+  .frame-wrap { max-width: 1280px; margin: 0 auto; padding: 12px; }
+  .frame-wrap iframe { width: 100%; height: calc(100vh - 180px); min-height: 560px; border: 1px solid #d5d8e0; border-radius: 16px; background: #fff; }
+  .frame-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+</style>
+</head>
+<body data-page="player">
+<main id="main">
+  <div class="frame-wrap">
+    <div class="frame-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="dashboard.html">My Learning</a> / <span id="crumb"></span></nav>
+      <span id="lmsStatus" class="hint" role="status"></span>
+    </div>
+    <div id="playerBar"><iframe id="sco" title="Course player" allow="fullscreen; autoplay"></iframe></div>
+    <p class="hint">This prototype runs the same SCORM 1.2 package Moodle will host. A local stand-in for the Moodle SCORM API saves your place in this browser.</p>
+  </div>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+(function () {
+  const id = new URLSearchParams(location.search).get("id") || "ESM05";
+  const c = EDN_COURSES.find(x => x.id === id) || EDN_COURSES[0];
+  document.getElementById("crumb").textContent = c.title;
+  document.title = c.title + " | Early Discovery Network";
+  /* SCORM 1.2 API stand-in. Moodle supplies the real API on the live site. */
+  const key = "edn.scorm." + id;
+  const data = JSON.parse(localStorage.getItem(key) || "{}");
+  const stat = () => document.getElementById("lmsStatus").textContent = "Status: " + (data["cmi.core.lesson_status"] || "not attempted") + (data["cmi.core.score.raw"] ? ", best score " + data["cmi.core.score.raw"] + "%" : "");
+  window.API = {
+    LMSInitialize: () => "true", LMSFinish: () => "true", LMSGetLastError: () => "0", LMSGetErrorString: () => "", LMSGetDiagnostic: () => "",
+    LMSGetValue: k => k === "cmi.core.student_name" ? "Rivera, Jordan" : (data[k] || ""),
+    LMSSetValue: (k, v) => { data[k] = v; return "true"; },
+    LMSCommit: () => { localStorage.setItem(key, JSON.stringify(data)); stat(); return "true"; }
+  };
+  stat();
+  window.addEventListener("message", e => {
+    if (e.origin !== location.origin || e.source !== document.getElementById("sco").contentWindow) return;
+    if (e.data && e.data.edn === "journal") { location.href = "journal.html?id=" + encodeURIComponent(id); return; }
+    if (!e.data || e.data.edn !== "progress") return;
+    const prog = EDN.store.get("progress", { ESM01: 100, ESM05: 62 });
+    const done = e.data.status === "passed" || e.data.status === "completed";
+    prog[id] = done ? 100 : Math.min(99, e.data.pct);
+    EDN.store.set("progress", prog);
+    const enrolled = new Set(EDN.store.get("enrolled", ["ESM01", "ESM05"])); enrolled.add(id); EDN.store.set("enrolled", [...enrolled]);
+  });
+  document.getElementById("sco").src = `../packages/player/index.html?course=${encodeURIComponent("../../content/" + id + "/")}&title=${encodeURIComponent(c.title)}`;
+})();
+</script>
+</body>
+</html>

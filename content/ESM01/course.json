@@ -1,0 +1,1584 @@
+{
+ "code": "ESM01",
+ "title": "Introductory Course",
+ "discipline": "science",
+ "brand": "Early Science Matters",
+ "source": {
+  "tool": "Articulate Storyline",
+  "version": "3.62.27443.0",
+  "path": "ESM01 Introductory Course NAVLOCK"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2022,
+ "license": "All rights reserved",
+ "duration": "About 9 minutes",
+ "slides": [
+  {
+   "id": "6ZbEFATpTra",
+   "title": "Title Page",
+   "lmsId": "Slide1",
+   "text": [
+    "PROFESSIONAL DEVELOPMENT SERIES",
+    "This module contains audio.\rClosed Captions are available at bottom right\rA pause button is in the player below.",
+    "Marjorie Pelino"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5vCzC7drP6g_44100_160_0.mp3",
+     "duration": 13402,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 6.14,
+       "text": "The Early Science Matters professional development series is brought to you by the Caplan Foundation for Early Childhood"
+      },
+      {
+       "start": 6.37,
+       "end": 8.8,
+       "text": "and a generous donation from Marjorie Pelino,"
+      },
+      {
+       "start": 9.06,
+       "end": 11.94,
+       "text": "with support from the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/5vCzC7drP6g_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6E1jufHqbAR",
+   "title": "Welcome",
+   "lmsId": "Slide2",
+   "text": [
+    "Early Science Matters Professional Development Series",
+    "1. Curiosity and Wonder",
+    "2. Engineering",
+    "3. Force and Motion",
+    "4. Weather and Seasons",
+    "5. Beginning Skills, \n\n    Processes and Tools",
+    "6. Growth and Change",
+    "7. Physical Properties",
+    "8. Earth, Water and Air"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI_DX1462_DY1462_CX618_CY525.webp",
+     "srcset": "hd/6eiKd7kdvrI_DX1462_DY1462_CX618_CY525.webp 1x, hd/6eiKd7kdvrI_DX1462_DY1462_CX618_CY525@2x.webp 2x",
+     "width": 1024,
+     "height": 868,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI_DX1462_DY1462_CX618_CY525.png",
+     "alt": "Early Science Matters website home page with a lesson search and a girl smelling a sunflower."
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5aIQpcstSiJ_44100_160_0.mp3",
+     "duration": 13402,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 3.55,
+       "text": "Welcome to the Early Science Matters professional development series."
+      },
+      {
+       "start": 3.81,
+       "end": 9.57,
+       "text": "This introductory module will acquaint you with this series and the resources from the Early Science Matters website,"
+      },
+      {
+       "start": 9.82,
+       "end": 12.42,
+       "text": "which we will be referring to throughout several modules."
+      }
+     ],
+     "orig": "media/5aIQpcstSiJ_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6DMyCq7tRCI",
+   "title": "Learning Outcomes",
+   "lmsId": "Slide3",
+   "text": [
+    "Identify what early science consists of",
+    "LEARNING OUTCOMES",
+    "Feel comfortable with the resources in the Early Science Matters website",
+    "Be familiar with the module components"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI_DX1462_DY1462_CX489_CY415.webp",
+     "srcset": "hd/6eiKd7kdvrI_DX1462_DY1462_CX489_CY415.webp 1x, hd/6eiKd7kdvrI_DX1462_DY1462_CX489_CY415@2x.webp 2x",
+     "width": 976,
+     "height": 830,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI_DX1462_DY1462_CX489_CY415.png",
+     "alt": "Early Science Matters website home page with a lesson search and a girl smelling a sunflower."
+    },
+    {
+     "src": "hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.webp 1x, hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6gRGCa2xw1D_44100_160_0.mp3",
+     "duration": 16381,
+     "captions": [
+      {
+       "start": 1.18,
+       "end": 4.83,
+       "text": "Upon completion of this course, participants should be able to:"
+      },
+      {
+       "start": 5.06,
+       "end": 8.4,
+       "text": "Identify what early science consists of"
+      },
+      {
+       "start": 8.51,
+       "end": 11.61,
+       "text": "Be familiar with the module components"
+      },
+      {
+       "start": 11.74,
+       "end": 15.33,
+       "text": "Feel comfortable with the resources in the Early Science Matters website"
+      }
+     ],
+     "orig": "media/6gRGCa2xw1D_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6QiRIzqVWqb",
+   "title": "Why Early Science",
+   "lmsId": "Slide1",
+   "text": [
+    "IS SCIENCE LEARNING NECESSARY IN EARLY CHILDHOOD?",
+    "YES!"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6PfguSCR3pq_P_0_553_2048_1057_DX586_DY586_CX454_CY234.webp",
+     "srcset": "hd/6PfguSCR3pq_P_0_553_2048_1057_DX586_DY586_CX454_CY234.webp 1x, hd/6PfguSCR3pq_P_0_553_2048_1057_DX586_DY586_CX454_CY234@2x.webp 2x",
+     "width": 908,
+     "height": 468,
+     "kind": "photo",
+     "orig": "media/6PfguSCR3pq_P_0_553_2048_1057_DX586_DY586_CX454_CY234.png",
+     "alt": "Cartoon red brick school building."
+    },
+    {
+     "src": "hd/5dLbgOePYym_P_14_-2_1454_1455_DX540_DY540_CX302_CY302.webp",
+     "srcset": "hd/5dLbgOePYym_P_14_-2_1454_1455_DX540_DY540_CX302_CY302.webp 1x, hd/5dLbgOePYym_P_14_-2_1454_1455_DX540_DY540_CX302_CY302@2x.webp 2x",
+     "width": 602,
+     "height": 604,
+     "kind": "photo",
+     "orig": "media/5dLbgOePYym_P_14_-2_1454_1455_DX540_DY540_CX302_CY302.jpg",
+     "alt": "A teacher and three children study leaves and insects in glass jars at a table."
+    },
+    {
+     "src": "hd/61OIahYf4F4_P_340_0_1366_1367_DX638_DY638_CX335_CY335.webp",
+     "srcset": "hd/61OIahYf4F4_P_340_0_1366_1367_DX638_DY638_CX335_CY335.webp 1x, hd/61OIahYf4F4_P_340_0_1366_1367_DX638_DY638_CX335_CY335@2x.webp 2x",
+     "width": 668,
+     "height": 670,
+     "kind": "photo",
+     "orig": "media/61OIahYf4F4_P_340_0_1366_1367_DX638_DY638_CX335_CY335.jpg",
+     "alt": "A smiling preschool girl rests her cheek on her hand and reaches toward the camera."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5lgpGoyZZd3_44100_160_0.mp3",
+     "duration": 53521,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 2.75,
+       "text": "Is science learning necessary in early childhood?"
+      },
+      {
+       "start": 3.14,
+       "end": 8.79,
+       "text": "Do young children have the ability to understand science concepts before they enter kindergarten?"
+      },
+      {
+       "start": 8.99,
+       "end": 14.84,
+       "text": "In short, the answer to both of these questions is a loud ‘Yes’!"
+      },
+      {
+       "start": 15.07,
+       "end": 24.66,
+       "text": "Early science research has shown that preschool children develop the ability to think scientifically and engage in early science processes before kindergarten."
+      },
+      {
+       "start": 24.86,
+       "end": 32.37,
+       "text": "Young children begin to make scientific connections to the world around them as they being to reason and think scientifically."
+      },
+      {
+       "start": 32.53,
+       "end": 41.31,
+       "text": "Additionally, early science learning supports young children’s learning in other developmental areas as they engage in extended scientific explorations."
+      },
+      {
+       "start": 41.41,
+       "end": 45.57,
+       "text": "Language development can be supported as young children expand their vocabulary"
+      },
+      {
+       "start": 45.63,
+       "end": 48.58,
+       "text": "to include language not only for science concepts,"
+      },
+      {
+       "start": 48.77,
+       "end": 53.5,
+       "text": "but also to describe science processes that drive early science investigations."
+      }
+     ],
+     "orig": "media/5lgpGoyZZd3_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6pMWigrST3S",
+   "title": "What is Early Science",
+   "lmsId": "Slide2",
+   "text": [
+    "Take a few minutes and make a list of what specific ideas and concepts are included in early science.",
+    "WHAT IS EARLY SCIENCE?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL_DX1264_DY1264_CX686_CY408.webp",
+     "srcset": "hd/6ZaHtc1j7OL_DX1264_DY1264_CX686_CY408.webp 1x, hd/6ZaHtc1j7OL_DX1264_DY1264_CX686_CY408@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_DX1264_DY1264_CX686_CY408.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.webp 1x, hd/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6SBURuUsKyE_44100_160_0.mp3",
+     "duration": 17871,
+     "captions": [
+      {
+       "start": 1.09,
+       "end": 4.38,
+       "text": "Now that we’ve discussed why early science learning is important,"
+      },
+      {
+       "start": 4.7,
+       "end": 7.67,
+       "text": "let’s think about what early science is."
+      },
+      {
+       "start": 7.87,
+       "end": 14.46,
+       "text": "Take a few minutes and make a list of what specific ideas and concepts are included in early science."
+      },
+      {
+       "start": 14.64,
+       "end": 17.83,
+       "text": "When you're finished, click Next."
+      }
+     ],
+     "orig": "media/6SBURuUsKyE_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:TextEntry",
+     "label": "Take a few minutes and make a list of what specific ideas and concepts are included in early science.",
+     "anchor": null,
+     "starter": "Take a few minutes and make a list of what specific ideas and concepts are included in early science.: ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "67AieB90Wds",
+   "title": "Overview of Modules Part1",
+   "lmsId": "Slide3",
+   "text": [
+    "OVERVIEW OF MODULES",
+    "Curiosity and\n\n Wonder",
+    "Engineering",
+    "Force and\n\nMotion",
+    "Weather and\n\nSeasons",
+    "Beginning Skills\n\nProcesses & Tools",
+    "Growth &\n\nChange",
+    "Physical\n\nProperties",
+    "Earth, Water\n\nand Air",
+    "EARLY SCIENCE",
+    "NATURAL SCIENCE",
+    "PHYSICAL SCIENCE",
+    "SCIENCE PROCESSES"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6YavyHW0Vln_P_0_0_2048_1213_DX638_DY638_CX501_CY297.webp",
+     "srcset": "hd/6YavyHW0Vln_P_0_0_2048_1213_DX638_DY638_CX501_CY297.webp 1x, hd/6YavyHW0Vln_P_0_0_2048_1213_DX638_DY638_CX501_CY297@2x.webp 2x",
+     "width": 1002,
+     "height": 594,
+     "kind": "photo",
+     "orig": "media/6YavyHW0Vln_P_0_0_2048_1213_DX638_DY638_CX501_CY297.png",
+     "alt": "Spring flowers with purple iris, red tulips and yellow daffodils."
+    },
+    {
+     "src": "hd/6DxxxA6201c_P_-12_121_1477_1477_DX244_DY244_CX138_CY138.webp",
+     "srcset": "hd/6DxxxA6201c_P_-12_121_1477_1477_DX244_DY244_CX138_CY138.webp 1x, hd/6DxxxA6201c_P_-12_121_1477_1477_DX244_DY244_CX138_CY138@2x.webp 2x",
+     "width": 274,
+     "height": 276,
+     "kind": "photo",
+     "orig": "media/6DxxxA6201c_P_-12_121_1477_1477_DX244_DY244_CX138_CY138.jpg",
+     "alt": "A striped hot air balloon floats in a clear blue sky."
+    },
+    {
+     "src": "hd/6XuWktdTGRg_P_11_-21_1366_1367_DX574_DY574_CX83_CY83.webp",
+     "srcset": "hd/6XuWktdTGRg_P_11_-21_1366_1367_DX574_DY574_CX83_CY83.webp 1x, hd/6XuWktdTGRg_P_11_-21_1366_1367_DX574_DY574_CX83_CY83@2x.webp 2x",
+     "width": 164,
+     "height": 166,
+     "kind": "photo",
+     "orig": "media/6XuWktdTGRg_P_11_-21_1366_1367_DX574_DY574_CX83_CY83.jpg",
+     "alt": "A boy in safety goggles pours liquid from a beaker into test tubes."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/672FeDvEnmb_44100_160_0.mp3",
+     "duration": 53521,
+     "captions": [
+      {
+       "start": 0.86,
+       "end": 5.18,
+       "text": "Let’s see if your list matches some of the areas that we’ve outline in this series."
+      },
+      {
+       "start": 5.5,
+       "end": 8.61,
+       "text": "Early science contains a wide array of content areas."
+      },
+      {
+       "start": 8.93,
+       "end": 11.55,
+       "text": "While you might think of natural science content,"
+      },
+      {
+       "start": 11.71,
+       "end": 14.94,
+       "text": "early science includes physical science concepts as well,"
+      },
+      {
+       "start": 15.07,
+       "end": 19.6,
+       "text": "n addition to the process in which children explore early science topics."
+      },
+      {
+       "start": 19.78,
+       "end": 28.89,
+       "text": "The Early Science Matters professional development series consists of different content areas of early science and examines early science processes."
+      },
+      {
+       "start": 28.9,
+       "end": 32.75,
+       "text": "These modules includes:\nCuriosity and Wonder"
+      },
+      {
+       "start": 32.93,
+       "end": 34.43,
+       "text": "Engineering"
+      },
+      {
+       "start": 34.66,
+       "end": 36.54,
+       "text": "Force and Motion"
+      },
+      {
+       "start": 36.67,
+       "end": 38.62,
+       "text": "Weather and Seasons"
+      },
+      {
+       "start": 38.72,
+       "end": 42.04,
+       "text": "Beginning Skills, Processes, and Tools"
+      },
+      {
+       "start": 42.18,
+       "end": 43.84,
+       "text": "Growth and Change"
+      },
+      {
+       "start": 43.97,
+       "end": 45.8,
+       "text": "Physical Properties"
+      },
+      {
+       "start": 45.95,
+       "end": 47.95,
+       "text": "Earth, Water, and Air"
+      },
+      {
+       "start": 48.16,
+       "end": 51.62,
+       "text": "Click on each title to hear what we'll be covering in each module."
+      }
+     ],
+     "orig": "media/672FeDvEnmb_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6PB5mUNUBXg_44100_160_0.mp3",
+     "duration": 7472,
+     "captions": [
+      {
+       "start": 0.64,
+       "end": 6.99,
+       "text": "Earth, Water, and Air examines natural science concepts that can be explored inside and outside of the classroom."
+      }
+     ],
+     "orig": "media/6PB5mUNUBXg_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/60QKbgpfJ6a_44100_160_0.mp3",
+     "duration": 10451,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 5.84,
+       "text": "Physical Properties examines different states of matter, changes to physical forms of different objects,"
+      },
+      {
+       "start": 5.9,
+       "end": 9.34,
+       "text": "and how these ideas can be explored in an early childhood setting."
+      }
+     ],
+     "orig": "media/60QKbgpfJ6a_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5z2tw0libgj_44100_160_0.mp3",
+     "duration": 7472,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 2.37,
+       "text": "Growth and Change examines natural science"
+      },
+      {
+       "start": 2.62,
+       "end": 7.2,
+       "text": "and how children can observe things that grow and change naturally in their neighborhoods."
+      }
+     ],
+     "orig": "media/5z2tw0libgj_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5z8QclHq6KV_44100_160_0.mp3",
+     "duration": 13402,
+     "captions": [
+      {
+       "start": 0.8,
+       "end": 7.26,
+       "text": "Beginning Skills, Processes, and Tools identifies how early science is specifically supported through instructional"
+      },
+      {
+       "start": 7.3,
+       "end": 12.86,
+       "text": "approaches that take young children through the scientific method while exploring early science concepts."
+      }
+     ],
+     "orig": "media/5z8QclHq6KV_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6EecJBMoC4h_44100_160_0.mp3",
+     "duration": 7472,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 7.19,
+       "text": "Weather and Seasons examines how observation of weather and seasons can prompt children’s scientific thinking throughout the year."
+      }
+     ],
+     "orig": "media/6EecJBMoC4h_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5rEL81z0GJd_44100_160_0.mp3",
+     "duration": 7472,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 6.86,
+       "text": "Force and Motion focuses on children’s explorations of physical science and what forces cause objects to move."
+      }
+     ],
+     "orig": "media/5rEL81z0GJd_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5q8LRJWxF2M_44100_160_0.mp3",
+     "duration": 10451,
+     "captions": [
+      {
+       "start": 0.67,
+       "end": 4.42,
+       "text": "Engineering explores how young children build and create naturally,"
+      },
+      {
+       "start": 4.64,
+       "end": 9.7,
+       "text": "and how these activities can be used to promote critical thinking skills and scientific processes."
+      }
+     ],
+     "orig": "media/5q8LRJWxF2M_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6Pbk9TB3bTG_44100_160_0.mp3",
+     "duration": 14892,
+     "captions": [
+      {
+       "start": 0.93,
+       "end": 6.27,
+       "text": "Curiosity and Wonder explores how young children demonstrate curiosity and wonder about the world,"
+      },
+      {
+       "start": 6.5,
+       "end": 14.08,
+       "text": "and how young children’s curiosity and wonder can be used to plan activities and experiences that support early science learning."
+      }
+     ],
+     "orig": "media/6Pbk9TB3bTG_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5d8gHozOW4f",
+   "title": "Illinois Early Learning Standards",
+   "lmsId": "Slide4",
+   "text": [
+    "ILLINOIS EARLY LEARNING STANDARDS",
+    "NEXT GENERATION SCIENCE STANDARDS",
+    "CLICK HERE TO VISIT THE ILLINOIS EARLY LEARNING PROJECT WEBSITE:",
+    "https://illinoisearlylearning.org/ields/ields-science/",
+    "WHAT?",
+    "HOW?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6Wk494cMHFn_DX712_DY712_CX560_CY316.webp",
+     "srcset": "hd/6Wk494cMHFn_DX712_DY712_CX560_CY316.webp 1x, hd/6Wk494cMHFn_DX712_DY712_CX560_CY316@2x.webp 2x",
+     "width": 1024,
+     "height": 576,
+     "kind": "graphic",
+     "orig": "media/6Wk494cMHFn_DX712_DY712_CX560_CY316.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6kOpm5bPN8T_44100_160_0.mp3",
+     "duration": 32731,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 5.38,
+       "text": "The Early Science Matters professional development series is guided by the Illinois Early Learning Standards"
+      },
+      {
+       "start": 5.66,
+       "end": 8.12,
+       "text": "and the Next Generation Science Standards."
+      },
+      {
+       "start": 8.26,
+       "end": 13.6,
+       "text": "These learning standards provide insight into the ‘what’ and ‘how’ of early science learning."
+      },
+      {
+       "start": 13.76,
+       "end": 17.73,
+       "text": "Take a few minutes to scan through the Illinois Early Learning Standards for science"
+      },
+      {
+       "start": 17.76,
+       "end": 22.6,
+       "text": "to familiarize yourself with appropriate science content for preschool-age children."
+      },
+      {
+       "start": 22.71,
+       "end": 27.14,
+       "text": "Click on the link below to visit the website, which will open in a new tab."
+      },
+      {
+       "start": 27.44,
+       "end": 32.28,
+       "text": "When you are finished looking at the website, return to this course and click Next when you are ready to proceed."
+      }
+     ],
+     "orig": "media/6kOpm5bPN8T_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "60hVNyBXciE",
+   "title": "Support Early Science",
+   "lmsId": "Slide1",
+   "text": [
+    "A",
+    "Supporting young children’s observation skills",
+    "B",
+    "Identifying early science questions that can be explored",
+    "C",
+    "Developing ideas and hypotheses",
+    "D",
+    "Experimenting with science ideas",
+    "E",
+    "Collecting information about a science idea",
+    "Making conclusions about how their science questions were answered",
+    "F",
+    "How can we support early science?",
+    "5. Beginning Skills, \n\nProcesses and Tools",
+    "Children can:",
+    "Ask science questions",
+    "Seek answers",
+    "Teachers can:",
+    "Guide children’s answers",
+    "Plan activities and related lessons"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/63xpX2uRiBN_P_232_3_1364_1364_DX504_DY504_CX264_CY264.webp",
+     "srcset": "hd/63xpX2uRiBN_P_232_3_1364_1364_DX504_DY504_CX264_CY264.webp 1x, hd/63xpX2uRiBN_P_232_3_1364_1364_DX504_DY504_CX264_CY264@2x.webp 2x",
+     "width": 526,
+     "height": 528,
+     "kind": "photo",
+     "orig": "media/63xpX2uRiBN_P_232_3_1364_1364_DX504_DY504_CX264_CY264.jpg",
+     "alt": "Children sit on a classroom rug and laugh together."
+    },
+    {
+     "src": "hd/5dg2mQjgoA3_X_P_35_0_1089_1333_DX1258_DY1258_CX527_CY645.webp",
+     "srcset": "hd/5dg2mQjgoA3_X_P_35_0_1089_1333_DX1258_DY1258_CX527_CY645.webp 1x, hd/5dg2mQjgoA3_X_P_35_0_1089_1333_DX1258_DY1258_CX527_CY645@2x.webp 2x",
+     "width": 1024,
+     "height": 1251,
+     "kind": "photo",
+     "orig": "media/5dg2mQjgoA3_X_P_35_0_1089_1333_DX1258_DY1258_CX527_CY645.jpg",
+     "alt": "A teacher kneels beside children working at a classroom table."
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6d8XuzUKzs6_44100_160_0.mp3",
+     "duration": 43131,
+     "captions": [
+      {
+       "start": 0.03,
+       "end": 3.04,
+       "text": "What are some questions you could ask a young child when"
+      },
+      {
+       "start": 3.23,
+       "end": 5.73,
+       "text": "supporting young children's observation skills"
+      },
+      {
+       "start": 6.24,
+       "end": 9.84,
+       "text": "Identifying ealy science questions that can be explored"
+      },
+      {
+       "start": 10.02,
+       "end": 12.53,
+       "text": "Developing ideas and hypotheses"
+      },
+      {
+       "start": 12.7,
+       "end": 15.47,
+       "text": "Experimenting with science ideas"
+      },
+      {
+       "start": 15.71,
+       "end": 18.7,
+       "text": "Collecting information about a science idea"
+      },
+      {
+       "start": 18.85,
+       "end": 22.42,
+       "text": "Making conclusions about how their science questions where answered"
+      },
+      {
+       "start": 22.75,
+       "end": 30.4,
+       "text": "We’ll examine these processes not only in the Beginning Skills, Processes, and Tools module, but in other content-focused modules."
+      },
+      {
+       "start": 30.59,
+       "end": 36.03,
+       "text": "As you complete these modules, always keep in mind how you can support young children in becoming scientists."
+      }
+     ],
+     "orig": "media/6d8XuzUKzs6_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6mlraS7Hx7r_44100_160_0.mp3",
+     "duration": 38692,
+     "captions": [
+      {
+       "start": 0.83,
+       "end": 3.26,
+       "text": "Now that we’ve discussed what early science is,"
+      },
+      {
+       "start": 3.52,
+       "end": 7.2,
+       "text": "how can we support early science in an early childhood setting?"
+      },
+      {
+       "start": 7.39,
+       "end": 13.83,
+       "text": "While we devote an entire module to early science processes in Beginning Skills, Processes, and Tools,"
+      },
+      {
+       "start": 13.95,
+       "end": 19.43,
+       "text": "let’s briefly think about how you might support young children’s early science learning right now."
+      },
+      {
+       "start": 19.58,
+       "end": 27.8,
+       "text": "Just like adult scientists, young children can be scientists by asking science questions and seeking answers to those questions."
+      },
+      {
+       "start": 28,
+       "end": 33.06,
+       "text": "Teachers can guide young children in answering those questions by planning activities and lessons"
+      },
+      {
+       "start": 33.18,
+       "end": 37.98,
+       "text": "where children explore a science concept through firsthand, hands-on experiences."
+      }
+     ],
+     "orig": "media/6mlraS7Hx7r_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5zebEKpa0Xc_44100_160_0.mp3",
+     "duration": 8961,
+     "captions": [
+      {
+       "start": 0.86,
+       "end": 8.36,
+       "text": "Guide children in conversations to discuss everything that happened during a science exploration and what they learned through the process."
+      }
+     ],
+     "orig": "media/5zebEKpa0Xc_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/67RMqy1w3Hz_44100_160_0.mp3",
+     "duration": 5981,
+     "captions": [
+      {
+       "start": 0.38,
+       "end": 5.42,
+       "text": "Prompt children through drawing or writing what they observe in a science exploration."
+      }
+     ],
+     "orig": "media/67RMqy1w3Hz_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5ribe5GvJii_44100_160_0.mp3",
+     "duration": 7472,
+     "captions": [
+      {
+       "start": 0.9,
+       "end": 6.91,
+       "text": "Set up activities where children can test their ideas to find out if they are correct or not and why they were correct or not."
+      }
+     ],
+     "orig": "media/5ribe5GvJii_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6QxJH6WDnm2_44100_160_0.mp3",
+     "duration": 5981,
+     "captions": [
+      {
+       "start": 0.45,
+       "end": 5.7,
+       "text": "Support a child in describing what they think might happen or how they understand a science idea."
+      }
+     ],
+     "orig": "media/6QxJH6WDnm2_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5aAmUTML8Ga_44100_160_0.mp3",
+     "duration": 4492,
+     "captions": [
+      {
+       "start": 0.54,
+       "end": 3.23,
+       "text": "Ask a child what they are currently wondering about."
+      }
+     ],
+     "orig": "media/5aAmUTML8Ga_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6qjM4xHIEsH_44100_160_0.mp3",
+     "duration": 4492,
+     "captions": [
+      {
+       "start": 0.48,
+       "end": 4.46,
+       "text": "Ask a child to describe the specific details of what they see."
+      }
+     ],
+     "orig": "media/6qjM4xHIEsH_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5qOxhVPL7rd",
+   "title": "Module Logistics",
+   "lmsId": "Slide2",
+   "text": [
+    "MODULE LOGISTICS",
+    "TAKE NOTES",
+    "LEARNING\n\nOUTCOMES",
+    "PHOTOS &\n\nEXAMPLES",
+    "ACTIVITY",
+    "EXPECTATIONS",
+    "LEARNING\n\nCHECKS"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.webp 1x, hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6be5ozi5QMe_DX594_DY594_CX127_CY167.webp",
+     "srcset": "hd/6be5ozi5QMe_DX594_DY594_CX127_CY167.webp 1x, hd/6be5ozi5QMe_DX594_DY594_CX127_CY167@2x.webp 2x",
+     "width": 254,
+     "height": 334,
+     "kind": "photo",
+     "orig": "media/6be5ozi5QMe_DX594_DY594_CX127_CY167.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6NeeOX4q3NN_44100_160_0.mp3",
+     "duration": 49082,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 5.79,
+       "text": "Now let’s discuss what you might expect in a module in the Early Science Matters professional development series."
+      },
+      {
+       "start": 5.98,
+       "end": 10.5,
+       "text": "We’ll ask you to have some sort of writing instrument and paper for most modules."
+      },
+      {
+       "start": 10.88,
+       "end": 13.73,
+       "text": "You’ll use this to write down ideas, take notes,"
+      },
+      {
+       "start": 13.79,
+       "end": 17.7,
+       "text": "and in some modules create drawings to participate in some activities."
+      },
+      {
+       "start": 17.79,
+       "end": 23.25,
+       "text": "Each module will begin with a brief activity to get you thinking about early science."
+      },
+      {
+       "start": 23.46,
+       "end": 26.99,
+       "text": "We’ll present learning outcomes, just like we did earlier in this module."
+      },
+      {
+       "start": 27.17,
+       "end": 29.92,
+       "text": "We’ll cover early science ideas in different ways"
+      },
+      {
+       "start": 30.08,
+       "end": 36.88,
+       "text": "and present photos and examples to show what each module’s topic might look like in an early childhood setting."
+      },
+      {
+       "start": 36.96,
+       "end": 40.16,
+       "text": "At different places in a module, there will be “Checks for Understanding”."
+      },
+      {
+       "start": 40.54,
+       "end": 46.48,
+       "text": "We’ll ask you a multiple choice or true/false question about we’ve covered in a module up until that point."
+      },
+      {
+       "start": 46.72,
+       "end": 47.78,
+       "text": "Let’s try one now."
+      }
+     ],
+     "orig": "media/6NeeOX4q3NN_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6A90SlpT7qC",
+   "title": "Check for Understanding",
+   "lmsId": "Slide3",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Which of the following is a module title in the Early Science Matters Series? (select all that apply)",
+    "A. Geometry",
+    "B. Biology",
+    "C. Force and Motion",
+    "D. Chemistry"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is incorrect. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That is Correct! Force and Motion is a module in this professional development series."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5j1RIZDi9hE_44100_160_0.mp3",
+     "duration": 11942,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 3.3,
+       "text": "Let's stop here and check for understanding before we move on."
+      },
+      {
+       "start": 3.62,
+       "end": 6.94,
+       "text": "There is one multiple choice question that makes up this check."
+      },
+      {
+       "start": 7.01,
+       "end": 10.72,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      }
+     ],
+     "orig": "media/5j1RIZDi9hE_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6oMIgkM1hcO"
+  },
+  {
+   "id": "69KXgxcQ5Vy",
+   "title": "Final Quiz",
+   "lmsId": "Slide1",
+   "text": [
+    "FINAL QUIZ"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/67PpLh3r6YL_44100_160_0.mp3",
+     "duration": 10451,
+     "captions": [
+      {
+       "start": 0.51,
+       "end": 6.9,
+       "text": "In addition to checks for understanding, at the end of a module you will complete a Final Quiz consisting of 10 questions."
+      },
+      {
+       "start": 7.07,
+       "end": 9.86,
+       "text": "You must take the Final Quiz before you can complete the module."
+      }
+     ],
+     "orig": "media/67PpLh3r6YL_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6RGlv7QfkL0",
+   "title": "Early Science Matters Website",
+   "lmsId": "Slide1",
+   "text": [
+    "EARLY SCIENCE MATTERS WEBSITE",
+    "Curiosity and Wonder \n\nVideo"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/65PjXXOLAQy_P_0_0_2048_804_DX730_DY730_CX574_CY226.webp",
+     "srcset": "hd/65PjXXOLAQy_P_0_0_2048_804_DX730_DY730_CX574_CY226.webp 1x, hd/65PjXXOLAQy_P_0_0_2048_804_DX730_DY730_CX574_CY226@2x.webp 2x",
+     "width": 1024,
+     "height": 401,
+     "kind": "graphic",
+     "orig": "media/65PjXXOLAQy_P_0_0_2048_804_DX730_DY730_CX574_CY226.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6FYx35M9kmD_P_-31_0_1295_840_DX534_DY534_CX420_CY272.webp",
+     "srcset": "hd/6FYx35M9kmD_P_-31_0_1295_840_DX534_DY534_CX420_CY272.webp 1x, hd/6FYx35M9kmD_P_-31_0_1295_840_DX534_DY534_CX420_CY272@2x.webp 2x",
+     "width": 838,
+     "height": 544,
+     "kind": "photo",
+     "orig": "media/6FYx35M9kmD_P_-31_0_1295_840_DX534_DY534_CX420_CY272.png",
+     "alt": "Website lesson plan titled Who's Hiding, with a list of materials."
+    },
+    {
+     "src": "hd/6WIBydvTHkh_P_1345_2_684_835_DX840_DY840_CX221_CY269.webp",
+     "srcset": "hd/6WIBydvTHkh_P_1345_2_684_835_DX840_DY840_CX221_CY269.webp 1x, hd/6WIBydvTHkh_P_1345_2_684_835_DX840_DY840_CX221_CY269@2x.webp 2x",
+     "width": 442,
+     "height": 538,
+     "kind": "photo",
+     "orig": "media/6WIBydvTHkh_P_1345_2_684_835_DX840_DY840_CX221_CY269.png",
+     "alt": "Website video card for Beginning skills, processes and tools, showing a boy planting in a garden."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5VugCZH7Isp_44100_160_0.mp3",
+     "duration": 22332,
+     "captions": [
+      {
+       "start": 0.58,
+       "end": 9.01,
+       "text": "In most modules, you will be directed to external resources on our companion website: Early Science Matters at earlysciencematters.org."
+      },
+      {
+       "start": 9.18,
+       "end": 14.54,
+       "text": "This website provides many resources including lesson plans and an early science blog."
+      },
+      {
+       "start": 14.72,
+       "end": 17.7,
+       "text": "Additionally, you will find short informational videos,"
+      },
+      {
+       "start": 17.73,
+       "end": 21.66,
+       "text": "an early science glossary, and links to other early science resources."
+      }
+     ],
+     "orig": "media/5VugCZH7Isp_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5h4yJJ1SNbA",
+   "title": "Website: Lesson Plans",
+   "lmsId": "Slide2",
+   "text": [
+    "FIND A LESSON",
+    "CLICK THE LINK\n\n(Link opens in new tab; press NEXT to continue when you return)\n\n\n\nhttps://earlysciencematters.org/find-a-lesson/",
+    "Instructions: In the comment section at the bottom of the page, write a brief comment sharing how you think this lesson would prompt young children’s science thinking and what science ideas children might observe in your neighborhood.",
+    "NEIGHBORHOOD WALK"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI_DX1462_DY1462_CX588_CY499.webp",
+     "srcset": "hd/6eiKd7kdvrI_DX1462_DY1462_CX588_CY499.webp 1x, hd/6eiKd7kdvrI_DX1462_DY1462_CX588_CY499@2x.webp 2x",
+     "width": 1024,
+     "height": 869,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI_DX1462_DY1462_CX588_CY499.png",
+     "alt": "Early Science Matters website home page with a lesson search and a girl smelling a sunflower."
+    },
+    {
+     "src": "hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.webp 1x, hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6coREn4RAxN_44100_160_0.mp3",
+     "duration": 34222,
+     "captions": [
+      {
+       "start": 0.64,
+       "end": 6.89,
+       "text": "Let’s take some time now and explore the Early Science Matters website so you are familiar with it for the other modules."
+      },
+      {
+       "start": 7.17,
+       "end": 12.24,
+       "text": "Go to the website (earlysciencematters.org) and click on Find a Lesson."
+      },
+      {
+       "start": 12.45,
+       "end": 15.89,
+       "text": "Take some time to look at some early science lesson plans."
+      },
+      {
+       "start": 16.03,
+       "end": 21.09,
+       "text": "Once you have browsed lessons, take a look at the lesson titled ‘Neighborhood Walk’"
+      },
+      {
+       "start": 21.3,
+       "end": 24.22,
+       "text": "Review the lesson,  at the bottom of the page"
+      },
+      {
+       "start": 24.32,
+       "end": 30.34,
+       "text": "in the ‘Leave a Comment’ box, write a brief comment sharing how you think the lesson would prompt young children’s science thinking"
+      },
+      {
+       "start": 30.53,
+       "end": 33.86,
+       "text": "and what science ideas children might observe in your neighborhood."
+      }
+     ],
+     "orig": "media/6coREn4RAxN_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5dNqKnVKJ9q",
+   "title": "Website: Blog",
+   "lmsId": "Slide3",
+   "text": [
+    "https://earlysciencematters.org/rock-and-roll/",
+    "What science concepts do you think they will be interested in that will get them excited about science learning?",
+    "CLICK THE LINK\n\n(Links open in new tab; press NEXT to continue when you return)\n\nhttps://earlysciencematters.org/blog/",
+    "ROCK AND ROLL",
+    "EARLY SCIENCE MATTERS: BLOG"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5tsTlILccT8_P_284_0_1479_1479_DX722_DY722_CX410_CY410.webp",
+     "srcset": "hd/5tsTlILccT8_P_284_0_1479_1479_DX722_DY722_CX410_CY410.webp 1x, hd/5tsTlILccT8_P_284_0_1479_1479_DX722_DY722_CX410_CY410@2x.webp 2x",
+     "width": 820,
+     "height": 820,
+     "kind": "photo",
+     "orig": "media/5tsTlILccT8_P_284_0_1479_1479_DX722_DY722_CX410_CY410.jpg",
+     "alt": "A teacher shows an abacus to children seated at a table in a bright classroom."
+    },
+    {
+     "src": "hd/5aeYpeXEgKR_X_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_X_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_X_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_X_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6OQund1iF8V_44100_160_0.mp3",
+     "duration": 35712,
+     "captions": [
+      {
+       "start": 0.58,
+       "end": 3.78,
+       "text": "Now let’s examine the Early Science Matters blog."
+      },
+      {
+       "start": 3.97,
+       "end": 8.31,
+       "text": "o to earlysciencematters.org and click on ‘Blog’."
+      },
+      {
+       "start": 8.48,
+       "end": 11.3,
+       "text": "Take some time to review some blog posts."
+      },
+      {
+       "start": 11.49,
+       "end": 16.47,
+       "text": "Once you have reviewed the blog, take a look at the blog entry titled “Rock and Roll”."
+      },
+      {
+       "start": 16.61,
+       "end": 19.02,
+       "text": "Take some time and read the blog entry."
+      },
+      {
+       "start": 19.17,
+       "end": 22.91,
+       "text": "Now, think about what makes children in your classroom ‘buzz’."
+      },
+      {
+       "start": 23.14,
+       "end": 28.64,
+       "text": "What science concepts do you think they will be interested in that will get them excited about science learning?"
+      },
+      {
+       "start": 28.99,
+       "end": 34.59,
+       "text": "Think about these ideas as you complete modules and how you can make children ‘buzz’ through science learning!"
+      }
+     ],
+     "orig": "media/6OQund1iF8V_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6JVzzdCS0BJ",
+   "title": "Module Order",
+   "lmsId": "Slide1",
+   "text": [
+    "MODULE ORDER",
+    "1. Curiosity and Wonder",
+    "2. Engineering",
+    "3. Force and Motion",
+    "4. Weather and Seasons",
+    "5. Beginning Skills, \n\nProcesses and Tools",
+    "6. Growth and Change",
+    "7. Physical Properties",
+    "8. Earth, Water and Air"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.webp 1x, hd/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5rc4gOdgm5x_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6Ghu0n0YiNB_44100_160_0.mp3",
+     "duration": 31242,
+     "captions": [
+      {
+       "start": 0.51,
+       "end": 7.37,
+       "text": "The Early Science Matters professional development series has been developed in a specific order that we think supports you learning best,"
+      },
+      {
+       "start": 7.68,
+       "end": 15.47,
+       "text": "however modules can be taken in any order you would like if there are specific early science concepts you’d like to examine."
+      },
+      {
+       "start": 15.56,
+       "end": 22.91,
+       "text": "Regardless of order, we highly recommend that you complete the Curiosity and Wonder module prior completing other modules."
+      },
+      {
+       "start": 23.23,
+       "end": 25.73,
+       "text": "We also recommend completing all modules"
+      },
+      {
+       "start": 25.76,
+       "end": 30.02,
+       "text": "as this will provide you with well-rounded support for all early science areas."
+      }
+     ],
+     "orig": "media/6Ghu0n0YiNB_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5bwukALLXxA",
+   "title": "Keep a Journal",
+   "lmsId": "Slide2",
+   "text": [
+    "KEEP A JOURNAL FOR NOTETAKING",
+    "CLICK THIS LINK TO DOWNLOAD THE JOURNAL",
+    "Note: The journal is also available in the Resources tab at the top right (MS Word doc)"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp",
+     "srcset": "hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.webp 1x, hd/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR_DX1366_DY1366_CX683_CY409.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6be5ozi5QMe_DX596_DY596_CX355_CY468.webp",
+     "srcset": "hd/6be5ozi5QMe_DX596_DY596_CX355_CY468.webp 1x, hd/6be5ozi5QMe_DX596_DY596_CX355_CY468@2x.webp 2x",
+     "width": 708,
+     "height": 934,
+     "kind": "photo",
+     "orig": "media/6be5ozi5QMe_DX596_DY596_CX355_CY468.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6jdA6iKrPEx_44100_160_0.mp3",
+     "duration": 17871,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 5.54,
+       "text": "Finally, as you complete the modules, we recommend that you keep a journal about your science instruction"
+      },
+      {
+       "start": 5.92,
+       "end": 10.38,
+       "text": "and how the content covered in the Early Science Modules can be applied in your classroom."
+      },
+      {
+       "start": 10.56,
+       "end": 17.24,
+       "text": "We’ve developed a downloadable journal that can help guide your reflections about early science instruction as you complete modules."
+      }
+     ],
+     "orig": "media/6jdA6iKrPEx_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5weJofVsz9E",
+   "title": "Congratulations!",
+   "lmsId": "Slide3",
+   "text": [
+    "Thank you for taking this course. You must complete\n\nthe course evaluation before you receive your certificate.",
+    "CONGRATULATIONS!"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/60UgperWHX6_44100_160_0.mp3",
+     "duration": 19361,
+     "captions": [
+      {
+       "start": 0.96,
+       "end": 4.45,
+       "text": "Congratulations, you have completed this introductory module."
+      },
+      {
+       "start": 4.61,
+       "end": 8.5,
+       "text": "This module does not have a final quiz, but all the other modules will."
+      },
+      {
+       "start": 8.6,
+       "end": 13.96,
+       "text": "You will need to complete the course evaluation for this module in order to receive your certificate."
+      },
+      {
+       "start": 14.25,
+       "end": 18.38,
+       "text": "We hope you have enjoyed this introductory Early Science Matters module."
+      }
+     ],
+     "orig": "media/60UgperWHX6_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  }
+ ],
+ "quiz": [
+  {
+   "id": "6oMIgkM1hcO",
+   "slide": "6A90SlpT7qC",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Which of the following is a module title in the Early Science Matters Series? (select all that apply)",
+   "choices": [
+    {
+     "id": "choice_6lJFzdwytI6",
+     "text": "A. Geometry",
+     "correct": false
+    },
+    {
+     "id": "choice_5ajENRz6cqN",
+     "text": "B. Biology",
+     "correct": false
+    },
+    {
+     "id": "choice_67NHu5uPfvq",
+     "text": "C. Force and Motion",
+     "correct": true
+    },
+    {
+     "id": "choice_5ahRE28Fmxr",
+     "text": "D. Chemistry",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That is Correct! Force and Motion is a module in this professional development series.",
+    "incorrect": "That is incorrect. Please try again."
+   }
+  }
+ ],
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 16,
+   "graphic": 7,
+   "banner": 5,
+   "fragment": 1,
+   "blank": 0,
+   "audio": 29,
+   "video": 0
+  }
+ },
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My profile | Early Discovery Network</title>
+<link rel="stylesheet" href="assets/edn.css">
+<script src="../branding/brand-data.js"></script>
+<script src="assets/courses.js"></script>
+<script src="assets/art.js"></script>
+</head>
+<body data-page="profile">
+<main id="main">
+  <div class="page-head"><div class="wrap"><h1>My profile</h1><p>Manage licensure links, messages and your data.</p></div></div>
+  <section class="block"><div class="wrap grid g2">
+    <form class="panel" onsubmit="event.preventDefault();EDN.toast('Profile saved.')">
+      <h2>Illinois licensure</h2>
+      <label for="p-gw">Gateways Registry ID</label><input id="p-gw" type="text" inputmode="numeric">
+      <label for="p-iein">ISBE IEIN</label><input id="p-iein" type="text" inputmode="numeric">
+      <label class="check" style="margin-top:12px"><input type="checkbox" checked> Send completed hours to Gateways for me</label>
+      <label class="check"><input type="checkbox" checked> Send completed hours to ISBE ELIS for me</label>
+      <h2 style="margin-top:24px">Messages</h2>
+      <label class="check"><input type="checkbox" checked> Course reminders by email</label>
+      <label class="check"><input type="checkbox"> Course reminders by text</label>
+      <label class="check"><input type="checkbox"> Course reminders by WhatsApp</label>
+      <label class="check"><input type="checkbox"> News about new courses and sales</label>
+      <button class="btn btn-primary" type="submit" style="margin-top:14px">Save profile</button>
+    </form>
+    <div class="panel">
+      <h2>Privacy and data</h2>
+      <p>Research consent: <span id="consentState">not answered</span></p>
+      <p><a href="consent.html">Review or change my research choice</a></p>
+      <p><button class="btn btn-ghost btn-sm" type="button" onclick="EDN.toast('The live site emails a download link for your data.')">Download my data</button></p>
+      <p><button class="btn btn-ghost btn-sm" type="button" onclick="EDN.toast('The live site starts a deletion request for review.')">Request account deletion</button></p>
+      <h2 style="margin-top:24px">Security</h2>
+      <p>Two-step sign in keeps your account safe.</p>
+      <button class="btn btn-ghost btn-sm" type="button" onclick="EDN.toast('The live site opens the authenticator setup.')">Turn on two-step sign in</button>
+    </div>
+  </div></section>
+</main>
+<script src="assets/edn.js"></script>
+<script>
+const u = EDN.store.get("user", {}); document.getElementById("p-gw").value = u.gw || ""; document.getElementById("p-iein").value = u.iein || "";
+const c = EDN.store.get("consent", null); if (c) document.getElementById("consentState").textContent = c.decision.toLowerCase() + " on " + c.at.slice(0, 10);
+</script>
+</body>
+</html>

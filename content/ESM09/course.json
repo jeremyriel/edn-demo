@@ -1,0 +1,3992 @@
+{
+ "code": "ESM09",
+ "title": "Weather and Seasons",
+ "discipline": "science",
+ "brand": "Early Science Matters",
+ "source": {
+  "tool": "Articulate Storyline",
+  "version": "3.77.30587.0",
+  "path": "ESM09 Weather and Seasons final upload"
+ },
+ "passPercent": 80,
+ "copyrightYear": 2022,
+ "license": "All rights reserved",
+ "duration": "About 25 minutes",
+ "slides": [
+  {
+   "id": "6NUWOda9TdP",
+   "title": "Title Page/Sponsors",
+   "lmsId": "Slide1",
+   "text": [
+    "PROFESSIONAL DEVELOPMENT SERIES",
+    "Marjorie Pelino",
+    "This module contains audio.\rClosed Captions are available at bottom right\rA pause button is in the player below."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6fJ2jxi88qB_44100_160_0.mp3",
+     "duration": 12826,
+     "captions": [
+      {
+       "start": 0.51,
+       "end": 6.43,
+       "text": "The Early Science Matters professional development series is brought to you by the Caplan Foundation for Early Childhood"
+      },
+      {
+       "start": 6.78,
+       "end": 8.96,
+       "text": "and a generous donation from Marjorie Pelino,"
+      },
+      {
+       "start": 9.16,
+       "end": 12.79,
+       "text": "with support from the University of Illinois at Chicago."
+      }
+     ],
+     "orig": "media/6fJ2jxi88qB_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6j9TBYtY4uz",
+   "title": "Welcome!",
+   "lmsId": "Slide2",
+   "text": [
+    "Early Science Matters Professional Development Series",
+    "1. Curiosity and Wonder",
+    "2. Engineering",
+    "3. Beginning Skills, \n\n    Processes and Tools",
+    "4. Weather and Seasons",
+    "5. Force and Motion",
+    "6. Physical Properties",
+    "7. Growth and Change",
+    "8. Earth, Water and Air",
+    "Review\n\nMaterial",
+    "Engage &\n\nReflect",
+    "Complete Checks\n\n for Understanding",
+    "At the end of this course there is a short quiz.",
+    "Once you have completed the quiz, you will receive\n\nyour certificate of completion.",
+    "Certificate"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6nH5Uo2Zg6P_P_0_544_1919_710.webp",
+     "srcset": "hd/6nH5Uo2Zg6P_P_0_544_1919_710.webp 1x, hd/6nH5Uo2Zg6P_P_0_544_1919_710@2x.webp 2x",
+     "width": 1024,
+     "height": 378,
+     "kind": "photo",
+     "orig": "media/6nH5Uo2Zg6P_P_0_544_1919_710.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6LmMt0RGiVY.webp",
+     "srcset": "hd/6LmMt0RGiVY.webp 1x, hd/6LmMt0RGiVY@2x.webp 2x",
+     "width": 1024,
+     "height": 1348,
+     "kind": "photo",
+     "orig": "media/6LmMt0RGiVY.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5zGpM4N6zRF_44100_160_0.mp3",
+     "duration": 41090,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 3.3,
+       "text": "Welcome to the Early Science Matters professional development series."
+      },
+      {
+       "start": 3.71,
+       "end": 12.18,
+       "text": "Weather and Seasons is the ninth course in a nine-part series designed to support early science teaching and learning for teachers of young children."
+      },
+      {
+       "start": 12.42,
+       "end": 16.45,
+       "text": "This course is divided into sections with opportunities for you to review the material,"
+      },
+      {
+       "start": 16.7,
+       "end": 19.1,
+       "text": "engage and reflect on young children’s learning,"
+      },
+      {
+       "start": 19.14,
+       "end": 20.9,
+       "text": "and to complete checks for understanding."
+      },
+      {
+       "start": 21.5,
+       "end": 23.81,
+       "text": "At the end of this course, there is a short quiz."
+      },
+      {
+       "start": 24.26,
+       "end": 30.23,
+       "text": "Once you have completed the quiz, you will receive your certificate of completion and you can move on to the next course in this series."
+      },
+      {
+       "start": 30.69,
+       "end": 33.31,
+       "text": "Take a moment to grab some paper and something to write with."
+      },
+      {
+       "start": 33.76,
+       "end": 35.87,
+       "text": "You will need these for activities in this course"
+      },
+      {
+       "start": 36.06,
+       "end": 38.53,
+       "text": "and you might want to take notes as you move through the course."
+      },
+      {
+       "start": 38.68,
+       "end": 41.04,
+       "text": "This may also be helpful for the final quiz."
+      }
+     ],
+     "orig": "media/5zGpM4N6zRF_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5VcyDucs5Qr",
+   "title": "Connections to Other Modules",
+   "lmsId": "Slide3",
+   "text": [
+    "Growth and Change",
+    "Earth, Water,\r and Air",
+    "Curiosity & Wonder",
+    "Weather & Seasons",
+    "Weather and seasons concepts can be explored as children observe and discuss:\n\nWeather\n\nForces that create weather",
+    "Forces that create weather",
+    "Weather",
+    "Weather and seasons concepts can be explored as children observe and discuss:"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5hcKv5rdmgb_44100_160_0.mp3",
+     "duration": 34978,
+     "captions": [
+      {
+       "start": 0.03,
+       "end": 1.43,
+       "text": "As you explore this module,"
+      },
+      {
+       "start": 1.76,
+       "end": 7.05,
+       "text": "consider how Weather and Seasons are connected to other concepts that will be covered in other modules."
+      },
+      {
+       "start": 7.2,
+       "end": 10.46,
+       "text": "Consider how Weather and Seasons are connected to Growth and Change,"
+      },
+      {
+       "start": 11.14,
+       "end": 17.24,
+       "text": "Earth Water, and Air, Curiosity and Wonder, and other Early Science Matters modules."
+      },
+      {
+       "start": 17.57,
+       "end": 22.75,
+       "text": "Weather and Seasons concepts can be explored by children every day in early childhood classrooms"
+      },
+      {
+       "start": 23.01,
+       "end": 28.07,
+       "text": "as children observe and discuss weather and the forces that create weather every day,"
+      },
+      {
+       "start": 28.32,
+       "end": 32.1,
+       "text": "including how the weather can be brought into an early childhood classroom"
+      },
+      {
+       "start": 32.13,
+       "end": 34.84,
+       "text": "through data collection and analysis activities."
+      }
+     ],
+     "orig": "media/5hcKv5rdmgb_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "604UTPMsmRx",
+   "title": "What Makes the Weather?",
+   "lmsId": "Slide4",
+   "text": [
+    "IN AN EARLY CHILDHOOD CLASSROOM…",
+    "“What makes \n\nthe weather?”",
+    "The question \n\n“what makes the weather?” might have been too difficult for children to answer",
+    "How might you respond if you were the teacher in this classroom?",
+    "What experiences, activities, and routines might you plan and implement?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/683CMnNEG3v_X_P_0_303_785_1243.webp",
+     "srcset": "hd/683CMnNEG3v_X_P_0_303_785_1243.webp 1x, hd/683CMnNEG3v_X_P_0_303_785_1243@2x.webp 2x",
+     "width": 1024,
+     "height": 1622,
+     "kind": "photo",
+     "orig": "media/683CMnNEG3v_X_P_0_303_785_1243.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6BxTm9rEKvN_80_P_108_92_553_1198.webp",
+     "srcset": "hd/6BxTm9rEKvN_80_P_108_92_553_1198.webp 1x, hd/6BxTm9rEKvN_80_P_108_92_553_1198@2x.webp 2x",
+     "width": 1024,
+     "height": 2218,
+     "kind": "photo",
+     "orig": "media/6BxTm9rEKvN_80_P_108_92_553_1198.jpg",
+     "alt": "Raindrops on a window with green trees behind it."
+    },
+    {
+     "src": "hd/6BxTm9rEKvN_80_P_737_83_554_1184.webp",
+     "srcset": "hd/6BxTm9rEKvN_80_P_737_83_554_1184.webp 1x, hd/6BxTm9rEKvN_80_P_737_83_554_1184@2x.webp 2x",
+     "width": 1024,
+     "height": 2186,
+     "kind": "photo",
+     "orig": "media/6BxTm9rEKvN_80_P_737_83_554_1184.jpg",
+     "alt": "Raindrops on a window with green trees behind it."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6KB1UH6seTS_44100_160_0.mp3",
+     "duration": 93388,
+     "captions": [
+      {
+       "start": 0.03,
+       "end": 1.79,
+       "text": "In an early childhood classroom,"
+      },
+      {
+       "start": 2.34,
+       "end": 4.9,
+       "text": "s a classroom of children get ready for outdoor play,"
+      },
+      {
+       "start": 5.41,
+       "end": 7.74,
+       "text": "they notice that it has begun to rain very hard."
+      },
+      {
+       "start": 8.1,
+       "end": 11.36,
+       "text": "One child exclaims “We’ll get all wet if we go outside”."
+      },
+      {
+       "start": 11.87,
+       "end": 14.5,
+       "text": "Another shares “But there will be puddles to play in!”"
+      },
+      {
+       "start": 14.85,
+       "end": 18.56,
+       "text": "Another child wonders aloud “Where does the rain come from?”"
+      },
+      {
+       "start": 18.75,
+       "end": 22.52,
+       "text": "The teacher, knowing that outdoor play time might have to wait until later,"
+      },
+      {
+       "start": 22.84,
+       "end": 25.7,
+       "text": "asks children “What makes the weather?”"
+      },
+      {
+       "start": 26.18,
+       "end": 33.36,
+       "text": "The children look puzzled and don’t say anything other than it’s raining outside and realize their outdoor play plans might have to change."
+      },
+      {
+       "start": 33.73,
+       "end": 35.81,
+       "text": "Finally, one child says,"
+      },
+      {
+       "start": 36.13,
+       "end": 41.44,
+       "text": "“it was sunny earlier, maybe the sun is gone now since I can’t see it. All I see is dark clouds.”"
+      },
+      {
+       "start": 42.05,
+       "end": 45.47,
+       "text": "Another child asks the teacher, “Why can’t it be sunny now?”"
+      },
+      {
+       "start": 45.98,
+       "end": 49.42,
+       "text": "The teacher realizes that her question of ‘what makes the weather’"
+      },
+      {
+       "start": 49.66,
+       "end": 52.38,
+       "text": "might have been a bit too difficult for children to answer"
+      },
+      {
+       "start": 52.86,
+       "end": 54.88,
+       "text": "and isn’t too sure how she might respond."
+      },
+      {
+       "start": 55.62,
+       "end": 58.62,
+       "text": "How might you respond if you were the teacher in this classroom?"
+      },
+      {
+       "start": 59.17,
+       "end": 63.8,
+       "text": "What experiences, activities, and routines might you plan and implement with children"
+      },
+      {
+       "start": 63.8,
+       "end": 67.87,
+       "text": "to support their understanding of weather and seasons to help them answer the question of"
+      },
+      {
+       "start": 68.03,
+       "end": 69.06,
+       "text": "‘what makes the weather’?"
+      },
+      {
+       "start": 69.57,
+       "end": 70.5,
+       "text": "In this module,"
+      },
+      {
+       "start": 70.59,
+       "end": 75.04,
+       "text": "we’ll examine how children’s daily experiences with weather and seasons concepts"
+      },
+      {
+       "start": 75.2,
+       "end": 79.1,
+       "text": "can lead to rich early science learning with intentional teacher guidance."
+      },
+      {
+       "start": 79.62,
+       "end": 83.04,
+       "text": "We’ll also examine how specific weather and seasons activities"
+      },
+      {
+       "start": 83.1,
+       "end": 85.86,
+       "text": "can lead to rich early science learning opportunities,"
+      },
+      {
+       "start": 86.27,
+       "end": 89.92,
+       "text": "and how teachers can engage and support children’s understanding of the role that"
+      },
+      {
+       "start": 89.95,
+       "end": 93.25,
+       "text": "weather and seasons concepts play in our daily lives."
+      }
+     ],
+     "orig": "media/6KB1UH6seTS_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6OhA2AOzy63",
+   "title": "Learning Outcomes",
+   "lmsId": "Slide5",
+   "text": [
+    "LEARNING OUTCOMES",
+    "Identify how weather and seasons are connected to early science learning",
+    "Examine how to incorporate ideas of weather and seasons into daily routines and discussions",
+    "Explore how to engage young children’s scientific thinking through weather and seasons explorations",
+    "Plan science activities around weather and seasons concepts"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6OJUgYyCpEv.webp",
+     "srcset": "hd/6OJUgYyCpEv.webp 1x, hd/6OJUgYyCpEv@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5YzNRvITZfg_44100_160_0.mp3",
+     "duration": 23718,
+     "captions": [
+      {
+       "start": 0.45,
+       "end": 4,
+       "text": "Upon completion of this course, participants should be able to:"
+      },
+      {
+       "start": 4.45,
+       "end": 8.06,
+       "text": "Identify how weather and seasons are connected to early science learning"
+      },
+      {
+       "start": 8.51,
+       "end": 14.25,
+       "text": "Examine how to incorporate ideas of weather and seasons into daily routines and discussions"
+      },
+      {
+       "start": 14.62,
+       "end": 19.39,
+       "text": "Explore how to engage young children’s scientific thinking through weather and seasons explorations"
+      },
+      {
+       "start": 19.9,
+       "end": 23.69,
+       "text": "Plan meaningful science activities around weather and seasons concepts"
+      }
+     ],
+     "orig": "media/5YzNRvITZfg_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6LhGwMdvmge",
+   "title": "Let's Think!",
+   "lmsId": "Slide6",
+   "text": [
+    "LET’S THINK!",
+    "WEATHER",
+    "What area of science do you think weather is related to?",
+    "How might weather be an early science concept that can be taught within an early childhood classroom?",
+    "How might a child explore weather in an early childhood classroom?",
+    "SEASONS",
+    "How do you think seasons are related to early science instruction?",
+    "How might weather and seasons, as individual areas of science, be related to each other?",
+    "What common experiences might a young child have   \n\nwith weather and seasons that can be used to support science learning in an early childhood classroom?",
+    "YOUR EXPERIENCES",
+    "What are your experiences with exploring early science  concepts of weather and seasons?",
+    "Where in your classroom might you support young  children’s development of these early science concepts weather and seasons?",
+    "What area of science do you think weather is related to? \n\nHow might weather be an early science concept that can be taught within an early childhood classroom? \n\nHow might a child explore weather in an early childhood classroom?\n\nHow do you think seasons are related to early science instruction? \n\nHow might weather and seasons, as individual areas of science, be related to each other? \n\nWhat common experiences might a young child have with weather and seasons that can be used to support science learning in an early childhood classroom? \n\nWhat are your experiences with exploring early science weather and seasons? \n\nWhere in your classroom might you support young children’s development of these early science concepts weather and seasons?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5ZIb1B8Su0P_80_P_580_9_1280_1279.webp",
+     "srcset": "hd/5ZIb1B8Su0P_80_P_580_9_1280_1279.webp 1x, hd/5ZIb1B8Su0P_80_P_580_9_1280_1279@2x.webp 2x",
+     "width": 1024,
+     "height": 1024,
+     "kind": "photo",
+     "orig": "media/5ZIb1B8Su0P_80_P_580_9_1280_1279.jpg",
+     "alt": "A teacher talks with children at a classroom table."
+    },
+    {
+     "src": "hd/5y7a0XHGdZu_X_80_P_1024_0_856_855.webp",
+     "srcset": "hd/5y7a0XHGdZu_X_80_P_1024_0_856_855.webp 1x, hd/5y7a0XHGdZu_X_80_P_1024_0_856_855@2x.webp 2x",
+     "width": 1024,
+     "height": 1024,
+     "kind": "photo",
+     "orig": "media/5y7a0XHGdZu_X_80_P_1024_0_856_855.jpg",
+     "alt": "A young boy with curly hair looks to the side."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5oKFvY4MaHE_44100_160_0.mp3",
+     "duration": 53759,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 1.41,
+       "text": "Before we begin,"
+      },
+      {
+       "start": 1.73,
+       "end": 5.5,
+       "text": "let’s think about the early science ideas we will explore within this module."
+      },
+      {
+       "start": 6.14,
+       "end": 9.06,
+       "text": "What area of science do you think weather is related to?"
+      },
+      {
+       "start": 9.6,
+       "end": 14.02,
+       "text": "How might weather be an early science concept that can be taught within an early childhood classroom?"
+      },
+      {
+       "start": 14.56,
+       "end": 18.3,
+       "text": "How might a child explore weather in an early childhood classroom?"
+      },
+      {
+       "start": 18.88,
+       "end": 19.97,
+       "text": "What about seasons?"
+      },
+      {
+       "start": 20.51,
+       "end": 23.58,
+       "text": "How do you think seasons are related to early science instruction?"
+      },
+      {
+       "start": 24.06,
+       "end": 28.61,
+       "text": "How might weather and seasons, as individual areas of science, be related to each other?"
+      },
+      {
+       "start": 29.11,
+       "end": 36.82,
+       "text": "What common experiences might a young child have with weather and seasons that can be used to support science learning in an early childhood classroom?"
+      },
+      {
+       "start": 37.28,
+       "end": 38.24,
+       "text": "And finally,"
+      },
+      {
+       "start": 38.56,
+       "end": 42.62,
+       "text": "what are your experiences with exploring early science weather and seasons?"
+      },
+      {
+       "start": 43.17,
+       "end": 49.54,
+       "text": "Where in your classroom might you support young children’s development of these early science concepts weather and seasons?"
+      },
+      {
+       "start": 49.73,
+       "end": 53.59,
+       "text": "In the box, write your ideas of weather and seasons in early science."
+      }
+     ],
+     "orig": "media/5oKFvY4MaHE_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:varLetsThinkMain.1",
+     "label": "What area of science do you think weather is related to?",
+     "anchor": "What area of science do you think weather is related to?",
+     "starter": "What area of science do you think weather is related to? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThinkMain.2",
+     "label": "How might weather be an early science concept that can be taught within an early childhood classroom?",
+     "anchor": "How might weather be an early science concept that can be taught within an early childhood classroom?",
+     "starter": "How might weather be an early science concept that can be taught within an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThinkMain.3",
+     "label": "How might a child explore weather in an early childhood classroom?",
+     "anchor": "How might a child explore weather in an early childhood classroom?",
+     "starter": "How might a child explore weather in an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThinkMain.4",
+     "label": "How do you think seasons are related to early science instruction?",
+     "anchor": "How do you think seasons are related to early science instruction?",
+     "starter": "How do you think seasons are related to early science instruction? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThinkMain.5",
+     "label": "How might weather and seasons, as individual areas of science, be related to each other?",
+     "anchor": "How might weather and seasons, as individual areas of science, be related to each other?",
+     "starter": "How might weather and seasons, as individual areas of science, be related to each other? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThinkMain.6",
+     "label": "What are your experiences with exploring early science concepts of weather and seasons?",
+     "anchor": "What are your experiences with exploring early science concepts of weather and seasons?",
+     "starter": "What are your experiences with exploring early science concepts of weather and seasons? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThinkMain.7",
+     "label": "Where in your classroom might you support young children’s development of these early science concepts weather and seasons?",
+     "anchor": "Where in your classroom might you support young children’s development of these early science concepts weather and seasons?",
+     "starter": "Where in your classroom might you support young children’s development of these early science concepts weather and seasons? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThinkMain.8",
+     "label": "What common experiences might a young child have with weather and seasons that can be used to support science learning in an early childhood classroom?",
+     "anchor": "What common experiences might a young child have with weather and seasons that can be used to support science learning in an early childhood classroom?",
+     "starter": "What common experiences might a young child have with weather and seasons that can be used to support science learning in an early childhood classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varLetsThinkMain.9",
+     "label": "What are your experiences with exploring early science weather and seasons?",
+     "anchor": "What are your experiences with exploring early science weather and seasons?",
+     "starter": "What are your experiences with exploring early science weather and seasons? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6mJtDwjL7oB",
+   "title": "What Do Weather & Seasons Have to do With Early Science?",
+   "lmsId": "Slide7",
+   "text": [
+    "WHAT DO WEATHER & SEASONS \n\nHAVE TO DO WITH EARLY SCIENCE?",
+    "We can consider weather and seasons concepts that young children can observe in outdoor experiences in their environment as well as observation and discussion of patterns of weather and seasons in indoor classroom experiences.",
+    "WIND",
+    "Patterns of weather",
+    "Prediction of\n\nfuture weather",
+    "In addition to observable weather and seasons characteristics, concepts related to what causes weather can be examined, which involves some beginning astronomy concepts related to the earth, sun, moon, and stars."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6UZdHTExsbo_P_0_0_1526_1812.webp",
+     "srcset": "hd/6UZdHTExsbo_P_0_0_1526_1812.webp 1x, hd/6UZdHTExsbo_P_0_0_1526_1812@2x.webp 2x",
+     "width": 1024,
+     "height": 1216,
+     "kind": "photo",
+     "orig": "media/6UZdHTExsbo_P_0_0_1526_1812.png",
+     "alt": "Illustrated green tree."
+    },
+    {
+     "src": "hd/6SmeuS9QEV5_P_0_0_2048_1345.webp",
+     "srcset": "hd/6SmeuS9QEV5_P_0_0_2048_1345.webp 1x, hd/6SmeuS9QEV5_P_0_0_2048_1345@2x.webp 2x",
+     "width": 1024,
+     "height": 672,
+     "kind": "photo",
+     "orig": "media/6SmeuS9QEV5_P_0_0_2048_1345.png",
+     "alt": "Illustrated table."
+    },
+    {
+     "src": "hd/5xRIiwYmJfv_80_P_155_180_1209_1867.webp",
+     "srcset": "hd/5xRIiwYmJfv_80_P_155_180_1209_1867.webp 1x, hd/5xRIiwYmJfv_80_P_155_180_1209_1867@2x.webp 2x",
+     "width": 1024,
+     "height": 1580,
+     "kind": "photo",
+     "orig": "media/5xRIiwYmJfv_80_P_155_180_1209_1867.jpg",
+     "alt": "A child in a winter coat builds a snowman."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6MmsoLsiRsD_44100_160_0.mp3",
+     "duration": 160104,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 4.22,
+       "text": "Weather and seasons, for the purposes of examining early science concepts,"
+      },
+      {
+       "start": 4.83,
+       "end": 10.07,
+       "text": "relate to conditions and patterns of the natural environment and climate that can be observed over time."
+      },
+      {
+       "start": 10.4,
+       "end": 13.76,
+       "text": "While we might mimic and manipulate objects in the classroom,"
+      },
+      {
+       "start": 13.82,
+       "end": 16.96,
+       "text": "such as a fan for wind or a flashlight for the sun,"
+      },
+      {
+       "start": 17.3,
+       "end": 26.44,
+       "text": "the main component of weather and seasons in early science learning addresses direct experiences with weather and seasons through observation."
+      },
+      {
+       "start": 26.69,
+       "end": 32.44,
+       "text": "This means that weather and seasons concepts primarily deal with localized contexts."
+      },
+      {
+       "start": 32.61,
+       "end": 37.02,
+       "text": "If you live in an area that experiences a range of temperatures and weather conditions,"
+      },
+      {
+       "start": 37.18,
+       "end": 42.69,
+       "text": "with distinct seasons, then children’s observation experiences of the weather and seasons"
+      },
+      {
+       "start": 42.85,
+       "end": 51.07,
+       "text": "will encompass more than children in an area of the world that might have more subtle season changes with minor changes in temperatures."
+      },
+      {
+       "start": 51.3,
+       "end": 53.02,
+       "text": "Therefore, in early science,"
+      },
+      {
+       "start": 53.22,
+       "end": 60.4,
+       "text": "we can consider weather and seasons concepts that young children can observe in outdoor experiences in their environment"
+      },
+      {
+       "start": 60.67,
+       "end": 66.8,
+       "text": "as well as observation and discussion of patterns of weather and seasons in indoor classroom experiences."
+      },
+      {
+       "start": 67.04,
+       "end": 73.06,
+       "text": "While we will see that early science discussions and analysis of weather and seasons can occur in indoor classroom activities,"
+      },
+      {
+       "start": 73.09,
+       "end": 85.83,
+       "text": "weather and seasons concepts explorations are best begun with observation activities in outdoor experiences where children can experience, safely of course, differences in weather and seasons."
+      },
+      {
+       "start": 86.3,
+       "end": 89.54,
+       "text": "What then are weather and seasons early science concepts?"
+      },
+      {
+       "start": 90.14,
+       "end": 93.95,
+       "text": "Weather and seasons concepts, like all early science concepts"
+      },
+      {
+       "start": 94.53,
+       "end": 99.17,
+       "text": "can be seen as developmental, where simple concepts build upon each other"
+      },
+      {
+       "start": 99.3,
+       "end": 104.45,
+       "text": "in order for children to begin to explore and understand more complex science concepts."
+      },
+      {
+       "start": 104.96,
+       "end": 108.51,
+       "text": "Weather concepts relate not only to what the immediate weather is like,"
+      },
+      {
+       "start": 108.77,
+       "end": 111.62,
+       "text": "but also patterns of weather and prediction of future weather."
+      },
+      {
+       "start": 112.22,
+       "end": 115.04,
+       "text": "These obviously vary based on regional weather patterns"
+      },
+      {
+       "start": 115.26,
+       "end": 117.34,
+       "text": "and will be specific to the weather where you live."
+      },
+      {
+       "start": 117.95,
+       "end": 124.07,
+       "text": "Seasons involve concepts relate to predictable changes in weather that occur on a yearly basis."
+      },
+      {
+       "start": 124.22,
+       "end": 128.29,
+       "text": "While we may think of seasons as a relatively easy concept to understand,"
+      },
+      {
+       "start": 128.52,
+       "end": 133.82,
+       "text": "a young child has only experienced each season a handful of times since their birth"
+      },
+      {
+       "start": 134.18,
+       "end": 137.44,
+       "text": "and does not have a deep understanding of why seasons change."
+      },
+      {
+       "start": 138.05,
+       "end": 141.38,
+       "text": "In addition to observable weather and seasons characteristics,"
+      },
+      {
+       "start": 141.41,
+       "end": 144.64,
+       "text": "concepts related to what causes weather can be examined,"
+      },
+      {
+       "start": 145.06,
+       "end": 151.27,
+       "text": "which involves some beginning astronomy concepts related to the earth, sun, moon, and stars."
+      },
+      {
+       "start": 151.65,
+       "end": 154.53,
+       "text": "Let’s examine these concepts of weather and seasons further"
+      },
+      {
+       "start": 154.91,
+       "end": 159.92,
+       "text": "and explore how young children might experience these concepts within an early childhood classroom."
+      }
+     ],
+     "orig": "media/6MmsoLsiRsD_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6V58GQT4b9t",
+   "title": "Weather",
+   "lmsId": "Slide8",
+   "text": [
+    "WEATHER",
+    "Weather\n\nThe state of the atmosphere with respect to heat or cold, wetness or dryness, calm or storm, clearness or cloudiness.",
+    "Outfits",
+    "This provides an easy entrance to discussions about the weather with young children to begin to observe how the weather affects our daily lives.",
+    "“What’s the weather \rlike outside?”",
+    "How might we support children’s further development of weather concepts?",
+    "Was it the same intensity of rain like it was yesterday?",
+    "How is it the \rsame or different?",
+    "These types of questions provide children with opportunities to think deeper about different characteristics of weather."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5zf6QOXmc1w_P_0_0_1934_1232.webp",
+     "srcset": "hd/5zf6QOXmc1w_P_0_0_1934_1232.webp 1x, hd/5zf6QOXmc1w_P_0_0_1934_1232@2x.webp 2x",
+     "width": 1024,
+     "height": 651,
+     "kind": "photo",
+     "orig": "media/5zf6QOXmc1w_P_0_0_1934_1232.png",
+     "alt": "Illustrated orange and white striped windsock."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/65pB9xzmxfM_44100_160_0.mp3",
+     "duration": 89390,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 6.14,
+       "text": "The Merriam-Webster dictionary defines weather as “the state of the atmosphere with respect to heat or cold,"
+      },
+      {
+       "start": 6.18,
+       "end": 11.79,
+       "text": "wetness or dryness, calm or storm, clearness or cloudiness.”"
+      },
+      {
+       "start": 11.97,
+       "end": 15.78,
+       "text": "In this sense, young children have experiences with the weather every day,"
+      },
+      {
+       "start": 16.03,
+       "end": 18.66,
+       "text": "and throughout the day whether they pay attention to it or not."
+      },
+      {
+       "start": 19.2,
+       "end": 23.84,
+       "text": "When we get up in the morning, we select clothes appropriate for the weather so that we’re comfortable."
+      },
+      {
+       "start": 24.35,
+       "end": 28.26,
+       "text": "This provides an easy entrance to discussions about the weather with young children"
+      },
+      {
+       "start": 28.64,
+       "end": 31.87,
+       "text": "to begin to observe how the weather affects their daily lives."
+      },
+      {
+       "start": 32.51,
+       "end": 37.02,
+       "text": "Beyond this, we begin to make simple observations with children every day."
+      },
+      {
+       "start": 37.44,
+       "end": 41.18,
+       "text": "“What’s the weather like outside?” we might ask young children routinely."
+      },
+      {
+       "start": 41.82,
+       "end": 46.18,
+       "text": "It might already be a routine in your classroom that you might discuss during circle time."
+      },
+      {
+       "start": 46.75,
+       "end": 49.57,
+       "text": "We might use simple terms to describe the weather like"
+      },
+      {
+       "start": 49.6,
+       "end": 53.95,
+       "text": "sunny, rainy, cloudy, windy, or snowy."
+      },
+      {
+       "start": 54.34,
+       "end": 59.3,
+       "text": "But beyond this, how might we support children’s further development of weather concepts?"
+      },
+      {
+       "start": 59.84,
+       "end": 64.54,
+       "text": "While our dictionary definition identifies the weather as an immediate state,"
+      },
+      {
+       "start": 64.99,
+       "end": 68.67,
+       "text": "consider the science processes that we want young children to engage in."
+      },
+      {
+       "start": 69.18,
+       "end": 73.98,
+       "text": "If it’s rainy today, was it the same intensity of rain like it was yesterday?"
+      },
+      {
+       "start": 74.24,
+       "end": 75.94,
+       "text": "How is it the same or different?"
+      },
+      {
+       "start": 76.64,
+       "end": 82.79,
+       "text": "If it’s sunny outside, does that mean that it will necessarily be hot? Can it be sunny and cold?"
+      },
+      {
+       "start": 83.17,
+       "end": 86.88,
+       "text": "These types of questions provide children with opportunities to think deeper"
+      },
+      {
+       "start": 86.98,
+       "end": 88.93,
+       "text": "about different characteristics of weather."
+      }
+     ],
+     "orig": "media/65pB9xzmxfM_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5WafX3v5KaA",
+   "title": "Seasons",
+   "lmsId": "Slide9",
+   "text": [
+    "SEASONS",
+    "Concepts related \rto seasons in early science should be intentional",
+    "Should draw on the observable patterns of weather that follow seasons in your geographical area.",
+    "Plan extended, yearlong experiences into your daily routines"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5stkCxLZM9o_80_P_403_0_1317_1506.webp",
+     "srcset": "hd/5stkCxLZM9o_80_P_403_0_1317_1506.webp 1x, hd/5stkCxLZM9o_80_P_403_0_1317_1506@2x.webp 2x",
+     "width": 1024,
+     "height": 1170,
+     "kind": "photo",
+     "orig": "media/5stkCxLZM9o_80_P_403_0_1317_1506.jpg",
+     "alt": "A smiling girl holds a kale leaf over one eye."
+    },
+    {
+     "src": "hd/61YN04kXd49_80_P_326_0_1350_1366.webp",
+     "srcset": "hd/61YN04kXd49_80_P_326_0_1350_1366.webp 1x, hd/61YN04kXd49_80_P_326_0_1350_1366@2x.webp 2x",
+     "width": 1024,
+     "height": 1036,
+     "kind": "photo",
+     "orig": "media/61YN04kXd49_80_P_326_0_1350_1366.jpg",
+     "alt": "A girl shows her butterfly drawing to a teacher."
+    },
+    {
+     "src": "hd/6NOgfdyS6fy_80_P_105_415_1259_1432.webp",
+     "srcset": "hd/6NOgfdyS6fy_80_P_105_415_1259_1432.webp 1x, hd/6NOgfdyS6fy_80_P_105_415_1259_1432@2x.webp 2x",
+     "width": 1024,
+     "height": 1164,
+     "kind": "photo",
+     "orig": "media/6NOgfdyS6fy_80_P_105_415_1259_1432.jpg",
+     "alt": "Two children laugh and play in fall leaves."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/64wsH99rmH7_44100_160_0.mp3",
+     "duration": 70059,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 2.82,
+       "text": "Seasons refer to general types of weather,"
+      },
+      {
+       "start": 3.33,
+       "end": 6.56,
+       "text": "including patterns of precipitation and temperature,"
+      },
+      {
+       "start": 6.91,
+       "end": 9.82,
+       "text": "and how weather shifts in predictable ways throughout the year."
+      },
+      {
+       "start": 10.37,
+       "end": 13.89,
+       "text": "As shifts in seasons take place over an extended period of time,"
+      },
+      {
+       "start": 14.08,
+       "end": 17.76,
+       "text": "it may be a more difficult science concept to explore with children"
+      },
+      {
+       "start": 17.95,
+       "end": 20.64,
+       "text": "without a clear plan that extends throughout the school year."
+      },
+      {
+       "start": 21.25,
+       "end": 24.96,
+       "text": "To this extent, concepts related to seasons in early science"
+      },
+      {
+       "start": 25.12,
+       "end": 32.24,
+       "text": "should be intentional and draw on the observable patterns of weather that follow seasons in your geographical area."
+      },
+      {
+       "start": 32.48,
+       "end": 37.41,
+       "text": "Consider how you might use storybooks that depict a specific season that you experience in your area"
+      },
+      {
+       "start": 38.05,
+       "end": 40.64,
+       "text": "and how you might use extended planning throughout the school year."
+      },
+      {
+       "start": 41.06,
+       "end": 46.14,
+       "text": "Think about the types of events and outdoor activities that accompany each season in your area to make"
+      },
+      {
+       "start": 46.18,
+       "end": 49.41,
+       "text": "connections to real-world experiences that children may have."
+      },
+      {
+       "start": 49.98,
+       "end": 55.17,
+       "text": "Intentionally planning for observation and documentation of weather across the entire school year"
+      },
+      {
+       "start": 55.2,
+       "end": 61.14,
+       "text": "will provide children with opportunities to examine weather shifts, including temperature shifts, throughout the year."
+      },
+      {
+       "start": 61.38,
+       "end": 66.14,
+       "text": "Consider how you might plan extended, yearlong experiences into your daily routines"
+      },
+      {
+       "start": 66.18,
+       "end": 69.82,
+       "text": "to support children’s understanding of science concepts related to seasons."
+      }
+     ],
+     "orig": "media/64wsH99rmH7_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5kI8NujQ4UP",
+   "title": "Weather & Seasons in Your Local Context",
+   "lmsId": "Slide10",
+   "text": [
+    "WEATHER AND SEASONS\rIN YOUR LOCAL CONTEXT",
+    "Experiences should primarily be first-hand where children can make direct connections to the concepts they are exploring.",
+    "MILDER",
+    "FREQUENT, LIGHT RAIN",
+    "Look for a clear connection to the weather and seasons children will experience firsthand",
+    "WINTER",
+    "SPRING",
+    "SUMMER",
+    "FALL"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6lUUfvgGnWE_80_P_661_0_835_1572.webp",
+     "srcset": "hd/6lUUfvgGnWE_80_P_661_0_835_1572.webp 1x, hd/6lUUfvgGnWE_80_P_661_0_835_1572@2x.webp 2x",
+     "width": 1024,
+     "height": 1925,
+     "kind": "photo",
+     "orig": "media/6lUUfvgGnWE_80_P_661_0_835_1572.jpg",
+     "alt": "A sunset over a pond and fields."
+    },
+    {
+     "src": "hd/6AJDHVavu1E_80_P_458_0_726_1367.webp",
+     "srcset": "hd/6AJDHVavu1E_80_P_458_0_726_1367.webp 1x, hd/6AJDHVavu1E_80_P_458_0_726_1367@2x.webp 2x",
+     "width": 1024,
+     "height": 1925,
+     "kind": "photo",
+     "orig": "media/6AJDHVavu1E_80_P_458_0_726_1367.jpg",
+     "alt": "A path under pink cherry blossom trees."
+    },
+    {
+     "src": "hd/6L2sj1V4TzI_80_P_621_0_727_1365.webp",
+     "srcset": "hd/6L2sj1V4TzI_80_P_621_0_727_1365.webp 1x, hd/6L2sj1V4TzI_80_P_621_0_727_1365@2x.webp 2x",
+     "width": 1024,
+     "height": 1920,
+     "kind": "photo",
+     "orig": "media/6L2sj1V4TzI_80_P_621_0_727_1365.jpg",
+     "alt": "Tall palm trees against a blue sky."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6c2XAjVKCXY_44100_160_0.mp3",
+     "duration": 86464,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 3.3,
+       "text": "As you may have heard in other Early Science Matters courses,"
+      },
+      {
+       "start": 3.74,
+       "end": 7.9,
+       "text": "experiences in early science should primarily be first-hand"
+      },
+      {
+       "start": 8,
+       "end": 11.46,
+       "text": "where children can make direct connections to the concepts they are exploring."
+      },
+      {
+       "start": 12.03,
+       "end": 13.98,
+       "text": "Therefore, with weather and seasons,"
+      },
+      {
+       "start": 14.24,
+       "end": 20.16,
+       "text": "it’s important to plan meaningful early science experiences based on the weather patterns and seasons that occur"
+      },
+      {
+       "start": 20.29,
+       "end": 22.56,
+       "text": "within your local geographical context."
+      },
+      {
+       "start": 22.98,
+       "end": 27.3,
+       "text": "For example, in Illinois, where the Early Science Matters team is located,"
+      },
+      {
+       "start": 27.71,
+       "end": 34.36,
+       "text": "we experience a range of 4 seasons, with cold and snowy winters and warm humid summers,"
+      },
+      {
+       "start": 34.46,
+       "end": 38.45,
+       "text": "and spring and fall seasons slightly shorter than our winters and summers."
+      },
+      {
+       "start": 38.75,
+       "end": 41.28,
+       "text": "Therefore, for a teacher in our area,"
+      },
+      {
+       "start": 41.6,
+       "end": 47.02,
+       "text": "it would make sense to have early science experiences that coincide with these 4 seasons."
+      },
+      {
+       "start": 47.02,
+       "end": 50.05,
+       "text": "We also experience short periods of heavy rain,"
+      },
+      {
+       "start": 50.08,
+       "end": 56.66,
+       "text": "wind, and thunderstorms that might be discussed, observed, and documented (safely indoors for these of course!)."
+      },
+      {
+       "start": 57.02,
+       "end": 60.32,
+       "text": "In contrast, in the Pacific northwest of the United States,"
+      },
+      {
+       "start": 60.51,
+       "end": 65.86,
+       "text": "seasons tend to be a bit milder in intensity with frequent light rain, for the most part."
+      },
+      {
+       "start": 66.05,
+       "end": 69.76,
+       "text": "Experiencing snow depends on whether you live in areas with mountains."
+      },
+      {
+       "start": 70.08,
+       "end": 75.17,
+       "text": "Teachers in these areas likely would want to plan different experiences than those in Illinois."
+      },
+      {
+       "start": 75.68,
+       "end": 79.58,
+       "text": "While we might be tempted to explore all 4 seasons in a general way,"
+      },
+      {
+       "start": 79.62,
+       "end": 82.24,
+       "text": "there should be a clear connection to the weather"
+      },
+      {
+       "start": 82.37,
+       "end": 86.27,
+       "text": "and seasons that children will encounter firsthand in their areas."
+      }
+     ],
+     "orig": "media/6c2XAjVKCXY_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6q9lk6A9fLo",
+   "title": "Sun, Mood, and Stars",
+   "lmsId": "Slide11",
+   "text": [
+    "SUN, MOON, & STARS",
+    "“What makes the weather?”",
+    "The causes of weather patterns and seasonal shifts",
+    "ASTRONOMY"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL_80.webp",
+     "srcset": "hd/6ZaHtc1j7OL_80.webp 1x, hd/6ZaHtc1j7OL_80@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_80.jpg",
+     "alt": ""
+    },
+    {
+     "src": "hd/6OJUgYyCpEv.webp",
+     "srcset": "hd/6OJUgYyCpEv.webp 1x, hd/6OJUgYyCpEv@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6OJUgYyCpEv.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5pVkRdylrZ0_44100_160_0.mp3",
+     "duration": 67029,
+     "captions": [
+      {
+       "start": 0.22,
+       "end": 3.17,
+       "text": "As we began this course,"
+      },
+      {
+       "start": 3.42,
+       "end": 6.8,
+       "text": "we shared a scenario where a teacher asks children, “What makes the weather?”"
+      },
+      {
+       "start": 6.86,
+       "end": 10.69,
+       "text": "Well, let’s think, what actually makes the weather?"
+      },
+      {
+       "start": 11.23,
+       "end": 16.4,
+       "text": "It’s a complicated answer to describe the earth’s atmosphere, wind streams and currents,"
+      },
+      {
+       "start": 16.48,
+       "end": 19.97,
+       "text": "and general patterns that occur due to the earth revolving around the sun."
+      },
+      {
+       "start": 20.45,
+       "end": 23.33,
+       "text": "The true in-depth answer to what makes the weather"
+      },
+      {
+       "start": 23.39,
+       "end": 26.05,
+       "text": "certainly is too complicated to answer in preschool,"
+      },
+      {
+       "start": 26.59,
+       "end": 28.29,
+       "text": "and unless you’re a meteorologist,"
+      },
+      {
+       "start": 28.42,
+       "end": 31.97,
+       "text": "most adults likely cannot give a clear answer to this complicated question."
+      },
+      {
+       "start": 32.64,
+       "end": 36.45,
+       "text": "So, then, where do we start to begin to answer this question"
+      },
+      {
+       "start": 36.77,
+       "end": 42.11,
+       "text": "as we do want children to start to develop an understanding of the causes of weather patterns and seasonal shifts?"
+      },
+      {
+       "start": 42.59,
+       "end": 45.47,
+       "text": "We can start by examining concepts of astronomy,"
+      },
+      {
+       "start": 46.05,
+       "end": 51.39,
+       "text": "such as the sun, moon, and stars and their relation to the movements of our planet."
+      },
+      {
+       "start": 51.65,
+       "end": 54.4,
+       "text": "While we won’t go in-depth in astronomy concepts,"
+      },
+      {
+       "start": 54.75,
+       "end": 58.75,
+       "text": "consider how the movements of the earth around the sun create changes in weather"
+      },
+      {
+       "start": 59.14,
+       "end": 62.79,
+       "text": "– notably with changes in day and night and the shifts in weather,"
+      },
+      {
+       "start": 62.9,
+       "end": 66.78,
+       "text": "most predictably with temperature, with these changes between day and night."
+      }
+     ],
+     "orig": "media/5pVkRdylrZ0_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5qWZx3mgkun",
+   "title": "Weather Processes - Observations, Classification, and Prediction",
+   "lmsId": "Slide12",
+   "text": [
+    "WEATHER PROCESSES",
+    "We want young children to \rengage in science processes",
+    "OBSERVATION",
+    "CLASSIFICATION",
+    "PREDICTION",
+    "Observing the weather\n\nDiscussing what is observed \n\nDocumenting what is observed and discussed",
+    "Documenting what is observed and discussed",
+    "Discussing what is observed",
+    "Observing the weather",
+    "Identifying types of weather through specific description beyond basic weather types",
+    "heavy rain\n\nshowers\n\ndownpours\n\ndrizzle\n\nhaze",
+    "haze",
+    "drizzle",
+    "downpours",
+    "showers",
+    "heavy rain",
+    "Sun’s direction\n\nHow sunny it is\n\nPartly sunny\n\nClear\n\nBright",
+    "Bright",
+    "Clear",
+    "Partly sunny",
+    "How sunny it is",
+    "Sun’s direction",
+    "Involves making guesses about future weather patterns based on existing knowledge of past weather patterns."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6gn08CR3xgj_P_210_169_678_683.webp",
+     "srcset": "hd/6gn08CR3xgj_P_210_169_678_683.webp 1x, hd/6gn08CR3xgj_P_210_169_678_683@2x.webp 2x",
+     "width": 1024,
+     "height": 1031,
+     "kind": "graphic",
+     "orig": "media/6gn08CR3xgj_P_210_169_678_683.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5qFicIuCUBP_P_174_139_669_669.webp",
+     "srcset": "hd/5qFicIuCUBP_P_174_139_669_669.webp 1x, hd/5qFicIuCUBP_P_174_139_669_669@2x.webp 2x",
+     "width": 1024,
+     "height": 1024,
+     "kind": "graphic",
+     "orig": "media/5qFicIuCUBP_P_174_139_669_669.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/66Qvz7I95rw_P_231_215_587_595.webp",
+     "srcset": "hd/66Qvz7I95rw_P_231_215_587_595.webp 1x, hd/66Qvz7I95rw_P_231_215_587_595@2x.webp 2x",
+     "width": 1024,
+     "height": 1037,
+     "kind": "graphic",
+     "orig": "media/66Qvz7I95rw_P_231_215_587_595.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6gp29Jdyjh2_44100_160_0.mp3",
+     "duration": 94432,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 3.01,
+       "text": "As we’ve discussed in other Early Science Matters modules,"
+      },
+      {
+       "start": 3.04,
+       "end": 8.48,
+       "text": "in addition to discrete science knowledge, we want young children to engage in science processes."
+      },
+      {
+       "start": 9.12,
+       "end": 12.38,
+       "text": "What then are science processes related to weather and seasons?"
+      },
+      {
+       "start": 12.54,
+       "end": 17.77,
+       "text": "These processes include observation, classification, and prediction."
+      },
+      {
+       "start": 18.24,
+       "end": 20.7,
+       "text": "Weather observation involves observing the weather,"
+      },
+      {
+       "start": 21.22,
+       "end": 23.9,
+       "text": "discussing what is observed and documenting these,"
+      },
+      {
+       "start": 24.16,
+       "end": 27.65,
+       "text": "either with children’s drawings or teacher-guided data collection."
+      },
+      {
+       "start": 28.26,
+       "end": 31.46,
+       "text": "Weather classification involves identifying types of weather"
+      },
+      {
+       "start": 31.68,
+       "end": 38.03,
+       "text": "through specific description beyond basic weather types such as sunny, rainy, or cloudy."
+      },
+      {
+       "start": 38.24,
+       "end": 40.67,
+       "text": "This includes describing type of rainfall,"
+      },
+      {
+       "start": 40.93,
+       "end": 46.6,
+       "text": "such as heavy rain, showers, downpours, drizzle, haze;"
+      },
+      {
+       "start": 47.01,
+       "end": 49.18,
+       "text": "or what sunny might include"
+      },
+      {
+       "start": 49.25,
+       "end": 50.88,
+       "text": "such as the direction of the sun,"
+      },
+      {
+       "start": 51.04,
+       "end": 55.7,
+       "text": "how sunny it is, such as partly sunny, clear, bright, etc."
+      },
+      {
+       "start": 55.85,
+       "end": 59.26,
+       "text": "These classification processes identify a weather type,"
+      },
+      {
+       "start": 59.78,
+       "end": 63.33,
+       "text": "but then expand on what might be included in a category of weather."
+      },
+      {
+       "start": 63.9,
+       "end": 67.84,
+       "text": "Weather prediction involves making guesses about future weather patterns"
+      },
+      {
+       "start": 68.13,
+       "end": 70.85,
+       "text": "based on existing knowledge of past weather patterns."
+      },
+      {
+       "start": 71.55,
+       "end": 77.28,
+       "text": "While we don’t have access to predictive weather models in early childhood classroom that meteorologists might have,"
+      },
+      {
+       "start": 77.28,
+       "end": 81.38,
+       "text": "we can ask young children to make educated guesses about future weather."
+      },
+      {
+       "start": 82.02,
+       "end": 84.61,
+       "text": "By collecting weather data in a systematic way,"
+      },
+      {
+       "start": 85.22,
+       "end": 88.99,
+       "text": "rather than reporting the weather daily without collecting this information,"
+      },
+      {
+       "start": 89.06,
+       "end": 94.26,
+       "text": "children can begin to notice patterns about the weather in order to make these educated guesses."
+      }
+     ],
+     "orig": "media/6gp29Jdyjh2_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5jxdOl9xIxP",
+   "title": "Check for Understanding #1",
+   "lmsId": "Slide13",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "Within early science, seasons are…",
+    "Any shift in weather patterns.",
+    "Not a part of early science learning that children can understand.",
+    "Long term patterns where overall temperature and weather conditions shift in predictable ways.",
+    "Learned the same way by all children no matter the local climate."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/6EjyYcyfJrR_44100_160_0.mp3",
+     "duration": 16718,
+     "captions": [
+      {
+       "start": 0.26,
+       "end": 3.9,
+       "text": "Before we examine weather and seasons in early childhood classrooms,"
+      },
+      {
+       "start": 4,
+       "end": 7.07,
+       "text": "let’s stop here and check for understanding before we move on."
+      },
+      {
+       "start": 7.71,
+       "end": 12.43,
+       "text": "There are one multiple choice and two true/false questions that make up this check."
+      },
+      {
+       "start": 12.77,
+       "end": 16.61,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      }
+     ],
+     "orig": "media/6EjyYcyfJrR_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6BuEgYrMIUu"
+  },
+  {
+   "id": "5h1iKQQ16re",
+   "title": "Check for Understanding #2",
+   "lmsId": "Slide14",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "True",
+    "False",
+    "True or False?\n\nAny weather condition, like rain, sun, or clouds, can be described in many different ways according to specific observable factors."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5xfRVfcupSL"
+  },
+  {
+   "id": "5kEyNJM5Ybw",
+   "title": "Check for Understanding #3",
+   "lmsId": "Slide15",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "True",
+    "False",
+    "True or False?\n\nConcepts of astronomy, such as the moon, sun, and stars can be part of discussions about weather and seasons."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "I’m sorry, that is not correct. Please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5hNq5FtMbY6"
+  },
+  {
+   "id": "6G66IlfYlPH",
+   "title": "Interactivity: In the Early Childhood Classroom",
+   "lmsId": "Slide16",
+   "text": [
+    "INTERACTIVITY\n\nWEATHER & SEASONS IN AN EARLY CHILDHOOD CLASSROOM",
+    "OBSERVE",
+    "MEASURE",
+    "DOCUMENT",
+    "Tally the type of weather each day of a month",
+    "Display a photo of the weather for each day of the school year",
+    "Collect rain \rin a cup",
+    "Identify the weather each day",
+    "Take the outdoor\rtemperature",
+    "Display children’s drawings of the \rdaily weather",
+    "Create a chart that describes each weather type for the week",
+    "Describe what type of rainfall is occurring",
+    "Compare the weather to the previous day’s",
+    "Instructions: Drag each activity onto the correct type"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "Great job!"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "hd/6BxTm9rEKvN_80_P_108_92_553_1198.webp",
+     "srcset": "hd/6BxTm9rEKvN_80_P_108_92_553_1198.webp 1x, hd/6BxTm9rEKvN_80_P_108_92_553_1198@2x.webp 2x",
+     "width": 1024,
+     "height": 2218,
+     "kind": "photo",
+     "orig": "media/6BxTm9rEKvN_80_P_108_92_553_1198.jpg",
+     "alt": "Raindrops on a window with green trees behind it."
+    },
+    {
+     "src": "hd/6BxTm9rEKvN_80_P_737_83_554_1184.webp",
+     "srcset": "hd/6BxTm9rEKvN_80_P_737_83_554_1184.webp 1x, hd/6BxTm9rEKvN_80_P_737_83_554_1184@2x.webp 2x",
+     "width": 1024,
+     "height": 2186,
+     "kind": "photo",
+     "orig": "media/6BxTm9rEKvN_80_P_737_83_554_1184.jpg",
+     "alt": "Raindrops on a window with green trees behind it."
+    },
+    {
+     "src": "hd/6BxTm9rEKvN_80_P_1387_83_539_1184.webp",
+     "srcset": "hd/6BxTm9rEKvN_80_P_1387_83_539_1184.webp 1x, hd/6BxTm9rEKvN_80_P_1387_83_539_1184@2x.webp 2x",
+     "width": 1024,
+     "height": 2247,
+     "kind": "photo",
+     "orig": "media/6BxTm9rEKvN_80_P_1387_83_539_1184.jpg",
+     "alt": "Raindrops on a window with green trees behind it."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6FJAziSXaRn_44100_160_0.mp3",
+     "duration": 31791,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 4.29,
+       "text": "Now that we’ve examined what weather and seasons concepts are in early science,"
+      },
+      {
+       "start": 4.58,
+       "end": 9.03,
+       "text": "let’s discuss how we might explore these concepts in an early childhood classroom."
+      },
+      {
+       "start": 9.38,
+       "end": 12.16,
+       "text": "Within the actual classroom, observing,"
+      },
+      {
+       "start": 12.29,
+       "end": 18.78,
+       "text": "measuring, documenting weather over time is at the heart of weather and seasons concepts."
+      },
+      {
+       "start": 18.85,
+       "end": 23.62,
+       "text": "Think of the ways that you might observe, measure, and document weather and seasons in your classroom."
+      },
+      {
+       "start": 24.06,
+       "end": 27.3,
+       "text": "Now, see if you can group the following activities"
+      },
+      {
+       "start": 27.42,
+       "end": 28.93,
+       "text": "with ways to either observe"
+      },
+      {
+       "start": 29.03,
+       "end": 31.74,
+       "text": "measure, or document weather and seasons."
+      }
+     ],
+     "orig": "media/6FJAziSXaRn_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "5oKGjVgpEbu"
+  },
+  {
+   "id": "6qjpDz4oFV0",
+   "title": "Exploring Weather & Seasons Outdoors",
+   "lmsId": "Slide17",
+   "text": [
+    "EXPLORING WEATHER & SEASONS OUTDOORS",
+    "A teacher can plan regular outdoor activities and observations to bring back to the classroom for ongoing observation and documentation of weather patterns."
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/66Qvz7I95rw_P_67_0_843_410.webp",
+     "srcset": "hd/66Qvz7I95rw_P_67_0_843_410.webp 1x, hd/66Qvz7I95rw_P_67_0_843_410@2x.webp 2x",
+     "width": 1024,
+     "height": 498,
+     "kind": "photo",
+     "orig": "media/66Qvz7I95rw_P_67_0_843_410.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6okAe79CnX9_P_0_0_975_328.webp",
+     "srcset": "hd/6okAe79CnX9_P_0_0_975_328.webp 1x, hd/6okAe79CnX9_P_0_0_975_328@2x.webp 2x",
+     "width": 1024,
+     "height": 344,
+     "kind": "graphic",
+     "orig": "media/6okAe79CnX9_P_0_0_975_328.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6oKP4AsKQOL_44100_160_0.mp3",
+     "duration": 50703,
+     "captions": [
+      {
+       "start": 0.29,
+       "end": 3.04,
+       "text": "While we can observe weather safely from inside a classroom,"
+      },
+      {
+       "start": 3.39,
+       "end": 10.06,
+       "text": "outdoor experiences provide opportunities for young children to experience different weather conditions throughout the year."
+      },
+      {
+       "start": 10.21,
+       "end": 16.22,
+       "text": "A teacher can plan regular outdoor activities and observations to bring back to the classroom for ongoing observation"
+      },
+      {
+       "start": 16.26,
+       "end": 18.82,
+       "text": "and documentation of weather patterns."
+      },
+      {
+       "start": 19.39,
+       "end": 24.67,
+       "text": "Also, outdoor experiences allow children the opportunity to feel the weather firsthand."
+      },
+      {
+       "start": 25.31,
+       "end": 29.54,
+       "text": "Consider how children might feel and explore wind on a windy day."
+      },
+      {
+       "start": 29.81,
+       "end": 32.58,
+       "text": "Think about how documenting directions of the sun"
+      },
+      {
+       "start": 32.67,
+       "end": 38.27,
+       "text": "and shadows can allow children to make connections about how the weather results from movements of the earth."
+      },
+      {
+       "start": 38.78,
+       "end": 42.02,
+       "text": "Have discussions about where those puddles came from after a rainfall,"
+      },
+      {
+       "start": 42.14,
+       "end": 46.34,
+       "text": "or why the snow sticks around in an outdoor play area when it’s cold outside."
+      },
+      {
+       "start": 47,
+       "end": 50.66,
+       "text": "Of course, these experiences will depend on your local weather patterns."
+      }
+     ],
+     "orig": "media/6oKP4AsKQOL_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5vSrzKTS8z8",
+   "title": "Data Collection and Analysis",
+   "lmsId": "Slide18",
+   "text": [
+    "DATA COLLECTION & ANALYSIS",
+    "Continued discussions and collection of weather data throughout the school year can allow young children to notice differences in weather shifts throughout different seasons in the year.",
+    "TEMPERATURE GRAPH",
+    "JAN",
+    "FEB",
+    "MAR",
+    "APR",
+    "What are some other ways you might collect data about the weather over time?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6X392qQr5Yg_80_P_571_0_1362_1365.webp",
+     "srcset": "hd/6X392qQr5Yg_80_P_571_0_1362_1365.webp 1x, hd/6X392qQr5Yg_80_P_571_0_1362_1365@2x.webp 2x",
+     "width": 1024,
+     "height": 1026,
+     "kind": "photo",
+     "orig": "media/6X392qQr5Yg_80_P_571_0_1362_1365.jpg",
+     "alt": "A child presses a hand to a rainy window with fall leaves."
+    },
+    {
+     "src": "hd/6K9RspdeoJR_X_80_P_701_0_1042_1365.webp",
+     "srcset": "hd/6K9RspdeoJR_X_80_P_701_0_1042_1365.webp 1x, hd/6K9RspdeoJR_X_80_P_701_0_1042_1365@2x.webp 2x",
+     "width": 1024,
+     "height": 1341,
+     "kind": "photo",
+     "orig": "media/6K9RspdeoJR_X_80_P_701_0_1042_1365.jpg",
+     "alt": "A teacher and children use colored pencils at a table."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6TG2ok3IMBG_44100_160_0.mp3",
+     "duration": 74580,
+     "captions": [
+      {
+       "start": 0.13,
+       "end": 5.57,
+       "text": "While weather activities can focus on immediate weather conditions or changes in weather across a week,"
+      },
+      {
+       "start": 5.86,
+       "end": 9.95,
+       "text": "continued discussions and collection of weather data throughout the school year"
+      },
+      {
+       "start": 10.05,
+       "end": 15.61,
+       "text": "can allow young children to notice differences in weather shifts throughout different seasons in the year."
+      },
+      {
+       "start": 15.74,
+       "end": 18.23,
+       "text": "These long-term data collection activities"
+      },
+      {
+       "start": 18.38,
+       "end": 20.26,
+       "text": "don’t need to take up much of your day"
+      },
+      {
+       "start": 20.7,
+       "end": 26.07,
+       "text": "and easily can be incorporated into daily activities like circle time or classroom jobs."
+      },
+      {
+       "start": 26.4,
+       "end": 31.68,
+       "text": "A dedicated weather reporter job can include not only looking outside to describe the weather,"
+      },
+      {
+       "start": 31.97,
+       "end": 35.55,
+       "text": "but can also include a recording of the temperature or rainfall for the day."
+      },
+      {
+       "start": 36.03,
+       "end": 38.98,
+       "text": "This information can be added to an ongoing graph"
+      },
+      {
+       "start": 39.01,
+       "end": 44.3,
+       "text": "or chart and then analyzed periodically throughout the year to identify weather patterns."
+      },
+      {
+       "start": 44.61,
+       "end": 48.9,
+       "text": "If you live in an area with temperature changes through different seasons during the year,"
+      },
+      {
+       "start": 49.09,
+       "end": 52.7,
+       "text": "a temperature graph across several months will visually show"
+      },
+      {
+       "start": 52.93,
+       "end": 56.7,
+       "text": "how the temperature changes throughout the year in a predictable manner."
+      },
+      {
+       "start": 57.06,
+       "end": 60,
+       "text": "Similarly, precipitation measurements of rain"
+      },
+      {
+       "start": 60.03,
+       "end": 64.35,
+       "text": "or snow can show how rain or snow might occur in a pattern across the year."
+      },
+      {
+       "start": 64.96,
+       "end": 68.96,
+       "text": "What are some other ways in which you might collect data about the weather over time"
+      },
+      {
+       "start": 69.28,
+       "end": 72.51,
+       "text": "to support children’s understanding of weather and seasons concepts?"
+      },
+      {
+       "start": 72.71,
+       "end": 74.53,
+       "text": "Make a list in the box below."
+      }
+     ],
+     "orig": "media/6TG2ok3IMBG_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:varData",
+     "label": "What are some other ways you might collect data about the weather over time?",
+     "anchor": "What are some other ways you might collect data about the weather over time?",
+     "starter": "What are some other ways you might collect data about the weather over time? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6h0JWEDOBpI",
+   "title": "Check for Understanding #4",
+   "lmsId": "Slide19",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "To support young children’s understanding of weather patterns, an early childhood teacher can…",
+    "Have informal discussions with children about the weather.",
+    "Have children make weather observations and predictions daily.",
+    "Guide children’s collection and analysis of observed weather through charts or graphs.",
+    "All of the above"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "This is partially correct, but another answer fits better!"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5yH9U4EP9Zy_44100_160_0.mp3",
+     "duration": 10970,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 2.78,
+       "text": "Let’s pause here for our second Check for Understanding."
+      },
+      {
+       "start": 3.42,
+       "end": 6.53,
+       "text": "There are 2 multiple choice questions about weather and seasons."
+      },
+      {
+       "start": 6.85,
+       "end": 10.86,
+       "text": "Make your choice by clicking on the answer and submitting to see if you are correct."
+      }
+     ],
+     "orig": "media/5yH9U4EP9Zy_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "question": "6MwAC3hvmD7"
+  },
+  {
+   "id": "6n5jmeNhyJe",
+   "title": "Check for Understanding #5",
+   "lmsId": "Slide20",
+   "text": [
+    "CHECK FOR UNDERSTANDING",
+    "How could a teacher support young children’s understanding of seasons?",
+    "Showing children videos of different climates around the world.",
+    "Through observation and documentation of the weather over time.",
+    "Making snowman arts projects during winter.",
+    "By having a child’s classroom job be the weather reporter."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "That is not correct, please try again."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5eV3PvAafbK"
+  },
+  {
+   "id": "6Xpiq2AHsrq",
+   "title": "Let's Revisit the Classroom Example",
+   "lmsId": "Slide21",
+   "text": [
+    "“What makes \n\nthe weather?”",
+    "The question \n\n“what makes the weather?” might have been too difficult for children to answer",
+    "LET’S REVISIT THE CLASSROOM EXAMPLE",
+    "How might you extend this experience to develop an early science activity or project focused on weather and seasons?",
+    "How would you extend this scenario to focus regular, systematic observation to intentionally draw children’s attention to weather and seasons concepts over several days or weeks?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6BxTm9rEKvN_80_P_108_92_553_1198.webp",
+     "srcset": "hd/6BxTm9rEKvN_80_P_108_92_553_1198.webp 1x, hd/6BxTm9rEKvN_80_P_108_92_553_1198@2x.webp 2x",
+     "width": 1024,
+     "height": 2218,
+     "kind": "photo",
+     "orig": "media/6BxTm9rEKvN_80_P_108_92_553_1198.jpg",
+     "alt": "Raindrops on a window with green trees behind it."
+    },
+    {
+     "src": "hd/6BxTm9rEKvN_80_P_737_83_554_1184.webp",
+     "srcset": "hd/6BxTm9rEKvN_80_P_737_83_554_1184.webp 1x, hd/6BxTm9rEKvN_80_P_737_83_554_1184@2x.webp 2x",
+     "width": 1024,
+     "height": 2186,
+     "kind": "photo",
+     "orig": "media/6BxTm9rEKvN_80_P_737_83_554_1184.jpg",
+     "alt": "Raindrops on a window with green trees behind it."
+    },
+    {
+     "src": "hd/6BxTm9rEKvN_80_P_1387_83_539_1184.webp",
+     "srcset": "hd/6BxTm9rEKvN_80_P_1387_83_539_1184.webp 1x, hd/6BxTm9rEKvN_80_P_1387_83_539_1184@2x.webp 2x",
+     "width": 1024,
+     "height": 2247,
+     "kind": "photo",
+     "orig": "media/6BxTm9rEKvN_80_P_1387_83_539_1184.jpg",
+     "alt": "Raindrops on a window with green trees behind it."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6A0tgZrKwMH_44100_160_0.mp3",
+     "duration": 55535,
+     "captions": [
+      {
+       "start": 0.03,
+       "end": 4.99,
+       "text": "In an early childhood classroom, as a classroom of children get ready for outdoor play,"
+      },
+      {
+       "start": 5.41,
+       "end": 7.81,
+       "text": "they notice that it has begun to rain very hard."
+      },
+      {
+       "start": 8.1,
+       "end": 11.52,
+       "text": "One child exclaims “We’ll get all wet if we go outside”."
+      },
+      {
+       "start": 11.87,
+       "end": 14.59,
+       "text": "Another shares “But there will be puddles to play in!”"
+      },
+      {
+       "start": 14.85,
+       "end": 18.34,
+       "text": "Another child wonders aloud “Where does the rain come from?”"
+      },
+      {
+       "start": 18.75,
+       "end": 22.66,
+       "text": "The teacher, knowing that outdoor play time might have to wait until later,"
+      },
+      {
+       "start": 23.01,
+       "end": 25.97,
+       "text": "asks children “What makes the weather?”"
+      },
+      {
+       "start": 26.18,
+       "end": 33.54,
+       "text": "The children look puzzled and don’t say anything other than it’s raining outside and realize their outdoor play plans might have to change."
+      },
+      {
+       "start": 33.73,
+       "end": 35.9,
+       "text": "Finally, one child says,"
+      },
+      {
+       "start": 36.13,
+       "end": 41.6,
+       "text": "“it was sunny earlier, maybe the sun is gone now since I can’t see it. All I see is dark clouds.”"
+      },
+      {
+       "start": 42.05,
+       "end": 45.6,
+       "text": "Another child asks the teacher, “Why can’t it be sunny now?”"
+      },
+      {
+       "start": 45.98,
+       "end": 49.34,
+       "text": "The teacher realizes that her question of ‘what makes the weather’"
+      },
+      {
+       "start": 49.66,
+       "end": 52.67,
+       "text": "might have been a bit too difficult for children to answer"
+      },
+      {
+       "start": 52.84,
+       "end": 55.49,
+       "text": "and isn’t too sure how she might respond."
+      }
+     ],
+     "orig": "media/6A0tgZrKwMH_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/6T6Efxs2qgm_44100_160_0.mp3",
+     "duration": 7967,
+     "captions": [
+      {
+       "start": 0.1,
+       "end": 2.46,
+       "text": "Now that we’ve examined these early science concepts"
+      },
+      {
+       "start": 2.78,
+       "end": 5.89,
+       "text": "let’s revisit the classroom scenario from the beginning of the module."
+      },
+      {
+       "start": 6.08,
+       "end": 7.93,
+       "text": "That scenario was:"
+      }
+     ],
+     "orig": "media/6T6Efxs2qgm_44100_160_0.mp3"
+    },
+    {
+     "src": "hd/5ry0Yt4KGFT_44100_160_0.mp3",
+     "duration": 20375,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 6.82,
+       "text": "How might you extend this experience to develop an early science activity or project focused on weather and seasons?"
+      },
+      {
+       "start": 7.23,
+       "end": 12.21,
+       "text": "How would you extend this scenario to focus regular, systematic observation"
+      },
+      {
+       "start": 12.51,
+       "end": 17.38,
+       "text": "to intentionally draw children’s attention to weather and seasons concepts over several days or weeks?"
+      },
+      {
+       "start": 17.68,
+       "end": 20.34,
+       "text": "Write down some of your ideas in the box:"
+      }
+     ],
+     "orig": "media/5ry0Yt4KGFT_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:varYourIdeas.1",
+     "label": "How might you extend this experience to develop an early science activity or project focused on weather and seasons?",
+     "anchor": "How might you extend this experience to develop an early science activity or project focused on weather and seasons?",
+     "starter": "How might you extend this experience to develop an early science activity or project focused on weather and seasons? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varYourIdeas.2",
+     "label": "How would you extend this scenario to focus regular, systematic observation to intentionally draw children’s attention to weather and seasons concepts over several days or weeks?",
+     "anchor": "How would you extend this scenario to focus regular, systematic observation to intentionally draw children’s attention to weather and seasons concepts over several days or weeks?",
+     "starter": "How would you extend this scenario to focus regular, systematic observation to intentionally draw children’s attention to weather and seasons concepts over several days or weeks? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5ZzHZLmEuHf",
+   "title": "Scenario 1: Wind Strength and Directions",
+   "lmsId": "Slide22",
+   "text": [
+    "WIND STRENGTH & DIRECTION\n\nScenario 1",
+    "How would you use this opportunity to discuss science concepts related to weather and seasons with these children?",
+    "How might you extend this learning opportunity to indoor classroom activities or other outdoor observations across several days?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5eM58Ym6yNj_P_0_0_1977_789.webp",
+     "srcset": "hd/5eM58Ym6yNj_P_0_0_1977_789.webp 1x, hd/5eM58Ym6yNj_P_0_0_1977_789@2x.webp 2x",
+     "width": 1024,
+     "height": 408,
+     "kind": "photo",
+     "orig": "media/5eM58Ym6yNj_P_0_0_1977_789.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/66Qvz7I95rw_P_67_0_843_410.webp",
+     "srcset": "hd/66Qvz7I95rw_P_67_0_843_410.webp 1x, hd/66Qvz7I95rw_P_67_0_843_410@2x.webp 2x",
+     "width": 1024,
+     "height": 498,
+     "kind": "photo",
+     "orig": "media/66Qvz7I95rw_P_67_0_843_410.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/6rZnqIFUBuO_X.webp",
+     "srcset": "hd/6rZnqIFUBuO_X.webp 1x, hd/6rZnqIFUBuO_X@2x.webp 2x",
+     "width": 1024,
+     "height": 1478,
+     "kind": "photo",
+     "orig": "media/6rZnqIFUBuO_X.png",
+     "alt": "Illustrated tree with orange fall leaves."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5WYJoLzxrsq_44100_160_0.mp3",
+     "duration": 33958,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 2.72,
+       "text": "Let’s examine some other scenarios."
+      },
+      {
+       "start": 2.75,
+       "end": 5.54,
+       "text": "During outdoor gross motor play on a windy day,"
+      },
+      {
+       "start": 5.79,
+       "end": 8.99,
+       "text": "a child’s hat blows off their head during a strong gust of wind."
+      },
+      {
+       "start": 9.66,
+       "end": 13.28,
+       "text": "The child notices how the wind carried the hat briefly in one direction,"
+      },
+      {
+       "start": 13.38,
+       "end": 16.16,
+       "text": "and how fallen leaves also are being blown in that direction."
+      },
+      {
+       "start": 16.67,
+       "end": 19.74,
+       "text": "As the teacher, how would you use this opportunity"
+      },
+      {
+       "start": 19.9,
+       "end": 23.74,
+       "text": "to discuss science concepts related to weather and seasons with these children?"
+      },
+      {
+       "start": 24.45,
+       "end": 31.66,
+       "text": "How might you extend this learning opportunity to indoor classroom activities or other outdoor observations across several days?"
+      },
+      {
+       "start": 31.85,
+       "end": 33.91,
+       "text": "Write down some of your ideas in the box below."
+      }
+     ],
+     "orig": "media/5WYJoLzxrsq_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:varScen1.1",
+     "label": "How would you use this opportunity to discuss science concepts related to weather and seasons with these children?",
+     "anchor": "How would you use this opportunity to discuss science concepts related to weather and seasons with these children?",
+     "starter": "How would you use this opportunity to discuss science concepts related to weather and seasons with these children? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varScen1.2",
+     "label": "How might you extend this learning opportunity to indoor classroom activities or other outdoor observations across several days?",
+     "anchor": "How might you extend this learning opportunity to indoor classroom activities or other outdoor observations across several days?",
+     "starter": "How might you extend this learning opportunity to indoor classroom activities or other outdoor observations across several days? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "5oGl8J02zx4",
+   "title": "Scenario 2: Sun and Shadows",
+   "lmsId": "Slide23",
+   "text": [
+    "SUN AND SHADOWS\n\nScenario 2",
+    "What would you do to generate discussion about science concepts related to weather and seasons with these children?",
+    "How might you extend this learning opportunity to other times of the day to allow children to understand concepts related to the sun and shadows?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5ZYXI8EHabO_X_RG_P_-6_20_893_1826.webp",
+     "srcset": "hd/5ZYXI8EHabO_X_RG_P_-6_20_893_1826.webp 1x, hd/5ZYXI8EHabO_X_RG_P_-6_20_893_1826@2x.webp 2x",
+     "width": 1024,
+     "height": 2091,
+     "kind": "graphic",
+     "orig": "media/5ZYXI8EHabO_X_RG_P_-6_20_893_1826.png",
+     "alt": "Illustrated girl in a school uniform."
+    },
+    {
+     "src": "hd/5eM58Ym6yNj_P_0_0_1977_789.webp",
+     "srcset": "hd/5eM58Ym6yNj_P_0_0_1977_789.webp 1x, hd/5eM58Ym6yNj_P_0_0_1977_789@2x.webp 2x",
+     "width": 1024,
+     "height": 408,
+     "kind": "photo",
+     "orig": "media/5eM58Ym6yNj_P_0_0_1977_789.png",
+     "alt": ""
+    },
+    {
+     "src": "hd/5ZYXI8EHabO_P_0_0_894_1446.webp",
+     "srcset": "hd/5ZYXI8EHabO_P_0_0_894_1446.webp 1x, hd/5ZYXI8EHabO_P_0_0_894_1446@2x.webp 2x",
+     "width": 1024,
+     "height": 1656,
+     "kind": "photo",
+     "orig": "media/5ZYXI8EHabO_P_0_0_894_1446.png",
+     "alt": "Illustrated girl in a school uniform."
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5fTH21wVYWF_44100_160_0.mp3",
+     "duration": 43180,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 2.05,
+       "text": "Let’s examine one more scenario."
+      },
+      {
+       "start": 2.62,
+       "end": 6.14,
+       "text": "When a child arrived in an early childhood classroom on a sunny morning,"
+      },
+      {
+       "start": 6.85,
+       "end": 11.14,
+       "text": "they excitedly share that they saw their shadow and it was longer than them."
+      },
+      {
+       "start": 11.46,
+       "end": 13.73,
+       "text": "Later in the morning during outdoor play time,"
+      },
+      {
+       "start": 13.82,
+       "end": 18.18,
+       "text": "a child notices that their shadow is considerably shorter than what they remember from earlier."
+      },
+      {
+       "start": 18.46,
+       "end": 21.02,
+       "text": "The child shares this observation with other children"
+      },
+      {
+       "start": 21.22,
+       "end": 24.83,
+       "text": "and a teacher as they are a little let down that their shadow isn’t long anymore."
+      },
+      {
+       "start": 25.54,
+       "end": 27.2,
+       "text": "As the teacher in this classroom,"
+      },
+      {
+       "start": 27.23,
+       "end": 32.51,
+       "text": "what would you do to generate discussion about science concepts related to weather and seasons with these children?"
+      },
+      {
+       "start": 33.06,
+       "end": 36.67,
+       "text": "How might you extend this learning opportunity to other times of the day"
+      },
+      {
+       "start": 36.93,
+       "end": 40.51,
+       "text": "to allow children to understand concepts related to the sun and shadows?"
+      },
+      {
+       "start": 40.74,
+       "end": 43.03,
+       "text": "Write down some of your ideas in the box."
+      }
+     ],
+     "orig": "media/5fTH21wVYWF_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:varScen2.1",
+     "label": "What would you do to generate discussion about science concepts related to weather and seasons with these children?",
+     "anchor": "What would you do to generate discussion about science concepts related to weather and seasons with these children?",
+     "starter": "What would you do to generate discussion about science concepts related to weather and seasons with these children? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varScen2.2",
+     "label": "How might you extend this learning opportunity to other times of the day to allow children to understand concepts related to the sun and shadows?",
+     "anchor": "How might you extend this learning opportunity to other times of the day to allow children to understand concepts related to the sun and shadows?",
+     "starter": "How might you extend this learning opportunity to other times of the day to allow children to understand concepts related to the sun and shadows? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "699aoXbfNdT",
+   "title": "Explore Early Science Matters Lesson Plans",
+   "lmsId": "Slide24",
+   "text": [
+    "Explore Early Science Matters Lessons",
+    "When you are finished leaving a comment, return to this tab and press NEXT to continue.",
+    "Review the lesson plan titled “Weather Trends and Patterns”. (Link opens in new tab, and course will pause.) \n\nThink about what weather and seasons concepts you might discuss with children if you implemented this lesson and examined weather in a systematic way in your classroom.\n\nWrite a brief comment that shares some of your ideas.",
+    "https://earlysciencematters.org/lessons-by-title/",
+    "(Link above opens in a new tab and the course will pause)",
+    "Browse the Lessons",
+    "Review “Weather Trends & Patterns”"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6eiKd7kdvrI.webp",
+     "srcset": "hd/6eiKd7kdvrI.webp 1x, hd/6eiKd7kdvrI@2x.webp 2x",
+     "width": 1024,
+     "height": 869,
+     "kind": "photo",
+     "orig": "media/6eiKd7kdvrI.png",
+     "alt": "Early Science Matters website lesson search page."
+    },
+    {
+     "src": "hd/6Z2b8B9E2Yz.webp",
+     "srcset": "hd/6Z2b8B9E2Yz.webp 1x, hd/6Z2b8B9E2Yz@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6Z2b8B9E2Yz.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5dkOV4rq8Of_44100_160_0.mp3",
+     "duration": 49710,
+     "captions": [
+      {
+       "start": 0.06,
+       "end": 2.18,
+       "text": "Let’s visit the Early Science Matters website."
+      },
+      {
+       "start": 2.69,
+       "end": 7.62,
+       "text": "In the other courses you may have reviewed several science lessons focusing on different concepts."
+      },
+      {
+       "start": 8.13,
+       "end": 12.29,
+       "text": "Or if you’re taking these courses out of order, you will explore lessons in other modules too."
+      },
+      {
+       "start": 12.86,
+       "end": 16.45,
+       "text": "This time, browse through different early science lessons"
+      },
+      {
+       "start": 16.58,
+       "end": 19.87,
+       "text": "and look for a title that you think is focused on weather and seasons."
+      },
+      {
+       "start": 20.32,
+       "end": 22.05,
+       "text": "Explore some lesson plans"
+      },
+      {
+       "start": 22.11,
+       "end": 26.56,
+       "text": "and think about how weather and seasons concepts are supported during some lessons you’ve reviewed."
+      },
+      {
+       "start": 27.1,
+       "end": 29.15,
+       "text": "Once you’ve explored a few lesson plans,"
+      },
+      {
+       "start": 29.18,
+       "end": 32.45,
+       "text": "review the lesson plan titled “Weather Trends and Patterns”"
+      },
+      {
+       "start": 33.06,
+       "end": 36.83,
+       "text": "Think about what weather and seasons concepts you might discuss with children"
+      },
+      {
+       "start": 36.99,
+       "end": 41.9,
+       "text": "if you implemented this lesson and examined weather in a systematic way in your classroom."
+      },
+      {
+       "start": 42.18,
+       "end": 45.98,
+       "text": "At the bottom of the webpage, in the ‘Comment on this Lesson’ box,"
+      },
+      {
+       "start": 46.1,
+       "end": 49.67,
+       "text": "share a brief comment that shares some of your ideas in the lesson."
+      }
+     ],
+     "orig": "media/5dkOV4rq8Of_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "5y3NZT3zymk",
+   "title": "Explore the Early Science Matters Blog",
+   "lmsId": "Slide25",
+   "text": [
+    "Browse Blog Entries",
+    "https://earlysciencematters.org/blog/",
+    "(Link above opens in new tab and course will pause)",
+    "Find one blog entry that focused on weather & seasons concepts that you think applies to your classroom teaching.\n\nAt the bottom of the blog entry, leave a comment sharing how you might implement these weather & seasons early science approaches within your classroom.",
+    "At the bottom of the blog entry, leave a comment sharing how you might implement these weather & seasons early science approaches within your classroom.",
+    "Find one blog entry that focused on weather & seasons concepts that you think applies to your classroom teaching.",
+    "Explore Early Science Matters Blog"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5kJUlhCPmjJ.webp",
+     "srcset": "hd/5kJUlhCPmjJ.webp 1x, hd/5kJUlhCPmjJ@2x.webp 2x",
+     "width": 1024,
+     "height": 957,
+     "kind": "photo",
+     "orig": "media/5kJUlhCPmjJ.png",
+     "alt": "Early Science Matters blog page."
+    },
+    {
+     "src": "hd/6Z2b8B9E2Yz.webp",
+     "srcset": "hd/6Z2b8B9E2Yz.webp 1x, hd/6Z2b8B9E2Yz@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/6Z2b8B9E2Yz.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5edN98XyI5b_44100_160_0.mp3",
+     "duration": 31372,
+     "captions": [
+      {
+       "start": 0.19,
+       "end": 4,
+       "text": "Now let’s examine weather and seasons concepts in the Early Science Matters blog."
+      },
+      {
+       "start": 4.35,
+       "end": 8.31,
+       "text": "Go to earlysciencematters.org and click on ‘Blog’."
+      },
+      {
+       "start": 8.74,
+       "end": 15.46,
+       "text": "Take some time to review some blog posts that you think address concepts that we’ve covered in the module around weather and seasons."
+      },
+      {
+       "start": 15.58,
+       "end": 16.93,
+       "text": "Once you have reviewed the blog,"
+      },
+      {
+       "start": 17.28,
+       "end": 22.88,
+       "text": "find one blog entry that focused on weather and seasons concepts that you think applies to your classroom teaching."
+      },
+      {
+       "start": 23.04,
+       "end": 31.24,
+       "text": "At the bottom of the blog entry, leave a comment sharing how you might implement these weather and seasons early science approaches within your classroom."
+      }
+     ],
+     "orig": "media/5edN98XyI5b_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "6ZpiQhWfmOL",
+   "title": "Revisit Initial Ideas about Weather & Science",
+   "lmsId": "Slide26",
+   "text": [
+    "REVISIT YOUR IDEAS",
+    "How did your initial ideas touch on weather and seasons concepts that we covered in this module?",
+    "Are there some areas that you were unsure of but now feel a little more confident in?",
+    "What areas of weather & seasons teaching might you be interested in learning more about?",
+    "%_player.varLetsThinkMain%"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/5aeYpeXEgKR.webp",
+     "srcset": "hd/5aeYpeXEgKR.webp 1x, hd/5aeYpeXEgKR@2x.webp 2x",
+     "width": 1024,
+     "height": 613,
+     "kind": "graphic",
+     "orig": "media/5aeYpeXEgKR.png",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/6MrpRWqxs4o_44100_160_0.mp3",
+     "duration": 46784,
+     "captions": [
+      {
+       "start": 0.16,
+       "end": 1.66,
+       "text": "As we wrap up this module,"
+      },
+      {
+       "start": 2.21,
+       "end": 7.04,
+       "text": "let’s take a look at your initial thoughts about weather and seasons in early science instruction."
+      },
+      {
+       "start": 7.26,
+       "end": 12.16,
+       "text": "How did your initial ideas touch on weather and seasons concepts that we covered in this module?"
+      },
+      {
+       "start": 12.77,
+       "end": 15.07,
+       "text": "Are there some areas that you were unsure of"
+      },
+      {
+       "start": 15.39,
+       "end": 17.44,
+       "text": "but now feel a little more confident in?"
+      },
+      {
+       "start": 18.02,
+       "end": 22.91,
+       "text": "What areas of weather and seasons teaching might you be interested in learning more about?"
+      },
+      {
+       "start": 23.52,
+       "end": 31.03,
+       "text": "Remember that weather and seasons concepts can be observed or explored daily in both outdoor and indoor experiences."
+      },
+      {
+       "start": 31.46,
+       "end": 38.53,
+       "text": "While you may not plan specific, in-depth weather and seasons lessons, activities, or projects every day with young children,"
+      },
+      {
+       "start": 38.8,
+       "end": 41.44,
+       "text": "consider teach-able moments throughout the day"
+      },
+      {
+       "start": 41.56,
+       "end": 46.56,
+       "text": "when you can spontaneously support children’s understanding of weather and seasons science ideas."
+      }
+     ],
+     "orig": "media/6MrpRWqxs4o_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "slide:6ZpiQhWfmOL.1",
+     "label": "How did your initial ideas touch on weather and seasons concepts that we covered in this module?",
+     "anchor": "How did your initial ideas touch on weather and seasons concepts that we covered in this module?",
+     "starter": "How did your initial ideas touch on weather and seasons concepts that we covered in this module? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "slide:6ZpiQhWfmOL.2",
+     "label": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "anchor": "Are there some areas that you were unsure of but now feel a little more confident in?",
+     "starter": "Are there some areas that you were unsure of but now feel a little more confident in? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "slide:6ZpiQhWfmOL.3",
+     "label": "What areas of weather & seasons teaching might you be interested in learning more about?",
+     "anchor": "What areas of weather & seasons teaching might you be interested in learning more about?",
+     "starter": "What areas of weather & seasons teaching might you be interested in learning more about? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6XBd2kvTZxs",
+   "title": "Now-What Will You Do In Your Classroom?",
+   "lmsId": "Slide27",
+   "text": [
+    "What will you do in your classroom to support children’s early science understanding?",
+    "What specifically will you do within early science activities to support children’s learning of weather and seasons concepts?",
+    "How might your understanding of ideas guide you through science explorations and observations in your classroom?"
+   ],
+   "layers": [],
+   "images": [
+    {
+     "src": "hd/6ZaHtc1j7OL_80.webp",
+     "srcset": "hd/6ZaHtc1j7OL_80.webp 1x, hd/6ZaHtc1j7OL_80@2x.webp 2x",
+     "width": 1024,
+     "height": 609,
+     "kind": "graphic",
+     "orig": "media/6ZaHtc1j7OL_80.jpg",
+     "alt": ""
+    }
+   ],
+   "audio": [
+    {
+     "src": "hd/5aIF5TB7geH_44100_160_0.mp3",
+     "duration": 33828,
+     "captions": [
+      {
+       "start": 0.06,
+       "end": 3.49,
+       "text": "Now that we’ve examined weather and seasons early science concepts,"
+      },
+      {
+       "start": 3.78,
+       "end": 7.87,
+       "text": "what will you do in your classroom to support children’s early science understanding?"
+      },
+      {
+       "start": 8.38,
+       "end": 15.21,
+       "text": "What specifically will you do within early science activities to support children’s learning of weather and seasons concepts?"
+      },
+      {
+       "start": 15.42,
+       "end": 21.25,
+       "text": "How might your understanding of ideas guide you through science explorations and observations in your classroom?"
+      },
+      {
+       "start": 21.73,
+       "end": 26.62,
+       "text": "In the box,  share a few ways in which you will put into practice the ideas from this module."
+      },
+      {
+       "start": 27.07,
+       "end": 33.52,
+       "text": "We recommend you also write these down for yourself so that can be used for your own early science instructional goals."
+      }
+     ],
+     "orig": "media/5aIF5TB7geH_44100_160_0.mp3"
+    }
+   ],
+   "video": [],
+   "prompts": [
+    {
+     "id": "var:varRefl25.1",
+     "label": "What will you do in your classroom to support children’s early science understanding?",
+     "anchor": "What will you do in your classroom to support children’s early science understanding?",
+     "starter": "What will you do in your classroom to support children’s early science understanding? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varRefl25.2",
+     "label": "What specifically will you do within early science activities to support children’s learning of weather and seasons concepts?",
+     "anchor": "What specifically will you do within early science activities to support children’s learning of weather and seasons concepts?",
+     "starter": "What specifically will you do within early science activities to support children’s learning of weather and seasons concepts? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    },
+    {
+     "id": "var:varRefl25.3",
+     "label": "How might your understanding of ideas guide you through science explorations and observations in your classroom?",
+     "anchor": "How might your understanding of ideas guide you through science explorations and observations in your classroom?",
+     "starter": "How might your understanding of ideas guide you through science explorations and observations in your classroom? ",
+     "multiline": true,
+     "revisit": false,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "6j2twb4LG1J",
+   "title": "Final Quiz",
+   "lmsId": "Slide28",
+   "text": [
+    "FINAL QUIZ",
+    "You have just about completed this course.\n\nThere are just a few tasks left to do:\n\n\t1.\tTake the final quiz (10 questions).\n\n\t2.\tComplete the Course Evaluation.\n\n\t3.\tView your course certificate."
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [
+    {
+     "src": "hd/5ewZcIhtJ4c_44100_160_0.mp3",
+     "duration": 20193,
+     "captions": [
+      {
+       "start": 0.03,
+       "end": 2.98,
+       "text": "Congratulations, you have almost completed this module."
+      },
+      {
+       "start": 3.3,
+       "end": 7.17,
+       "text": "In order to receive your certificate, you will need to complete the final quiz."
+      },
+      {
+       "start": 7.62,
+       "end": 12.26,
+       "text": "The final quiz consists of 10 questions related to the topics discussed in this module."
+      },
+      {
+       "start": 12.61,
+       "end": 15.55,
+       "text": "When you finish the quiz, complete the course evaluation."
+      },
+      {
+       "start": 15.71,
+       "end": 20.08,
+       "text": "We hope you have enjoyed this Early Science Matters course on Weather and Seasons."
+      }
+     ],
+     "orig": "media/5ewZcIhtJ4c_44100_160_0.mp3"
+    }
+   ],
+   "video": []
+  },
+  {
+   "id": "65A8fzMgVB2",
+   "title": "Question 1 of 10",
+   "lmsId": "Slide29",
+   "text": [
+    "Question 1 of 10:",
+    "Early childhood teachers should provide activities about all 4 seasons regardless of geographical location and local weather patterns.",
+    "True",
+    "False"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5Zq1iQAvrXN"
+  },
+  {
+   "id": "5vUVbiFodU2",
+   "title": "Question 2 of 10",
+   "lmsId": "Slide30",
+   "text": [
+    "Question 2 of 10:",
+    "Discussions about the earth in relation to the sun supports young children’s understanding of weather patterns and shifts.",
+    "True",
+    "False"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5agNt5FEByi"
+  },
+  {
+   "id": "6OjP8XN7jAv",
+   "title": "Question 3 of 10",
+   "lmsId": "Slide31",
+   "text": [
+    "Question 3 of 10:",
+    "Early childhood teachers can support weather concepts by planning activities that include observation, measurement, and documentation of weather.",
+    "True",
+    "False"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6GhQteDPNz9"
+  },
+  {
+   "id": "5cpwjVbC1Pf",
+   "title": "Question 4 of 10",
+   "lmsId": "Slide32",
+   "text": [
+    "Question 4 of 10:",
+    "Young children should only observe weather patterns and properties from inside an early childhood classroom.",
+    "True",
+    "False"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6e72NYKB5VP"
+  },
+  {
+   "id": "6VgqE32VKQT",
+   "title": "Question 5 of 10",
+   "lmsId": "Slide33",
+   "text": [
+    "Question 5 of 10:",
+    "Weather concepts related to wind and sun can be explored firsthand through outdoor explorations with young children.",
+    "True",
+    "False"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6GVgYEnWNrs"
+  },
+  {
+   "id": "6q5GFxl4rWV",
+   "title": "Question 6 of 10",
+   "lmsId": "Slide34",
+   "text": [
+    "Documenting different types of weather",
+    "Predicting future weather",
+    "Explaining where weather comes from",
+    "Weather patterns",
+    "Which of the following is NOT a weather concept that can easily be explored with young children?",
+    "Question 6 of 10:"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6BpUir4OuEg"
+  },
+  {
+   "id": "6pXPQxD8Aqr",
+   "title": "Question 7 of 10",
+   "lmsId": "Slide35",
+   "text": [
+    "Discussing what clothing should be worn during each season.",
+    "Recording the outdoor temperature each day on a graph.",
+    "Identifying if the weather is sunny, rainy, or cloudy.",
+    "Using predictive weather models.",
+    "Young children can measure aspects of the weather by…",
+    "Question 7 of 10:"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5of9ftrTru5"
+  },
+  {
+   "id": "6FccVp5vvXX",
+   "title": "Question 8 of 10",
+   "lmsId": "Slide36",
+   "text": [
+    "All of the above",
+    "Discussing ways in which the weather shifts throughout the year.",
+    "Predicting what the weather will be like tomorrow.",
+    "Observing weather patterns over time.",
+    "Which of the following is a way for children to explore weather and seasons concepts?",
+    "Question 8 of 10:"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "60sDlPaqGRT"
+  },
+  {
+   "id": "6pOdYj2NoAg",
+   "title": "Question 9 of 10",
+   "lmsId": "Slide37",
+   "text": [
+    "By setting up a space where children can see outside and document what they see",
+    "By putting weather and seasons books in the library area",
+    "By telling them if they need a coat or not to go outside",
+    "By showing them videos of weather reports from the news",
+    "How might an early childhood teacher create a space where children can observe weather and seasons concepts?",
+    "Question 9 of 10:"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "6WciwnSvcDx"
+  },
+  {
+   "id": "5knODgusVo3",
+   "title": "Question 10 of 10",
+   "lmsId": "Slide38",
+   "text": [
+    "By sharing that different countries use different measurement scales for temperature.",
+    "By discussing atmospheric conditions that cause large scale weather patterns.",
+    "With simple discussions of what the weather is like each day.",
+    "By watching informational videos about each season.",
+    "Weather and seasons concepts should be introduced to children…",
+    "Question 10 of 10:"
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Incorrect",
+      "You did not select the correct response."
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Correct",
+      "That's right!  You selected the correct response."
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": [],
+   "question": "5xLsNX9VHbZ"
+  },
+  {
+   "id": "6QPJAjeMts7",
+   "title": "Quiz Results",
+   "lmsId": "Slide39",
+   "text": [
+    "QUIZ RESULTS",
+    "YOUR SCORE",
+    "PASSING SCORE: %_player.5avkRpxzHMc.$PassPercent%^%^",
+    "YOUR POINTS",
+    "PASSING POINTS: %_player.5avkRpxzHMc.$PassScore%",
+    "Here is your score on the final quiz. Your quiz score does not affect your ability to claim your certificate."
+   ],
+   "layers": [
+    {
+     "name": "",
+     "text": [
+      "Sorry, you didn't pass.",
+      "%_player.5avkRpxzHMc.$PercentScore%^%^",
+      "%_player.5avkRpxzHMc.$Score%",
+      "Review Quiz"
+     ]
+    },
+    {
+     "name": "",
+     "text": [
+      "Nice job, you passed!",
+      "%_player.5avkRpxzHMc.$PercentScore%^%^",
+      "%_player.5avkRpxzHMc.$Score%",
+      "Review Quiz"
+     ]
+    }
+   ],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "6Pc6HltB6Hk",
+   "title": "Answer Key",
+   "lmsId": "Slide40",
+   "text": [
+    "Early childhood teachers should provide activities about all 4 seasons regardless of geographical location and local weather patterns.\r\tFalse\n\nDiscussions about the earth in relation to the sun supports young children’s understanding of weather patterns and shifts.\r\tTrue\n\nEarly childhood teachers can support weather concepts by planning activities that include observation, measurement, and documentation of weather.\r\tTrue\n\nYoung children should only observe weather patterns and properties from inside and early childhood classroom.\r\tFalse\n\nWeather concepts related to wind and sun can be explored firsthand through outdoor explorations with young children.\r\tTrue",
+    "Which of the following is NOT a weather concept that can easily be explored with young children\r\tB. Explaining where weather comes from\n\nYoung children can measure aspects of the weather by:\r\tC. Recording the outdoor temperature each day on\r\ta graph.\n\nWhich of the following is a way for children to explore weather and seasons concepts?\r\tD. All of the above\n\nHow might an early childhood teacher create a space where children can observe weather and seasons concepts?\r\tD. By setting up a space where children can see\r\toutside and document what they see\n\nWeather and seasons concepts should be introduced to children…\r\tB. with simple discussions of what the weather is\r\tlike each day",
+    "ANSWER KEY"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  },
+  {
+   "id": "61SXHBAV3TY",
+   "title": "Congratulations!",
+   "lmsId": "Slide41",
+   "text": [
+    "Thank you for taking this course. You must complete\n\nthe course evaluation before you receive your certificate.",
+    "CONGRATULATIONS!"
+   ],
+   "layers": [],
+   "images": [],
+   "audio": [],
+   "video": []
+  }
+ ],
+ "quiz": [
+  {
+   "id": "6BuEgYrMIUu",
+   "slide": "5jxdOl9xIxP",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Within early science, seasons are…",
+   "choices": [
+    {
+     "id": "choice_6PUxiIybuyZ",
+     "text": "Any shift in weather patterns.",
+     "correct": false
+    },
+    {
+     "id": "choice_6TrXGRntooa",
+     "text": "Learned the same way by all children no matter the local climate.",
+     "correct": false
+    },
+    {
+     "id": "choice_6rUWjESLxBX",
+     "text": "Long term patterns where overall temperature and weather conditions shift in predictable ways.",
+     "correct": true
+    },
+    {
+     "id": "choice_5nCrcNYS21a",
+     "text": "Not a part of early science learning that children can understand.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "I’m sorry, that is not correct. Please try again."
+   }
+  },
+  {
+   "id": "5xfRVfcupSL",
+   "slide": "5h1iKQQ16re",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "True or False?\n\nAny weather condition, like rain, sun, or clouds, can be described in many different ways according to specific observable factors.",
+   "choices": [
+    {
+     "id": "choice_5oC1q1sBsCa",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6AP6Xi4nMAW",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "I’m sorry, that is not correct. Please try again."
+   }
+  },
+  {
+   "id": "5hNq5FtMbY6",
+   "slide": "5kEyNJM5Ybw",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "True or False?\n\nConcepts of astronomy, such as the moon, sun, and stars can be part of discussions about weather and seasons.",
+   "choices": [
+    {
+     "id": "choice_6OsBb5TrID9",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6ZX0ILGnxc9",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "I’m sorry, that is not correct. Please try again."
+   }
+  },
+  {
+   "id": "5oKGjVgpEbu",
+   "slide": "6G66IlfYlPH",
+   "section": "check",
+   "type": "matching",
+   "survey": false,
+   "prompt": "INTERACTIVITY\n\nWEATHER & SEASONS IN AN EARLY CHILDHOOD CLASSROOM",
+   "choices": [
+    {
+     "id": "choice_5kgqEKYNgwL",
+     "text": "dragChartWeek - Create a chart that describes each weather type for the week",
+     "correct": true
+    },
+    {
+     "id": "choice_6WHLm1JjeKO",
+     "text": "dragCollect - Collect rain in a cup",
+     "correct": true
+    },
+    {
+     "id": "choice_6QUEGpTkI81",
+     "text": "dragCompareWeather - Compare the weather to the previous day’s",
+     "correct": true
+    },
+    {
+     "id": "choice_5tBPesEdKPY",
+     "text": "dragCurrentTemperature - Take the outdoortemperature",
+     "correct": true
+    },
+    {
+     "id": "choice_5lQbzJ01y62",
+     "text": "dragDescribeRainfall - Describe what type of rainfall is occurring",
+     "correct": true
+    },
+    {
+     "id": "choice_689p1Nm2XHh",
+     "text": "dragDisplay - Display children’s drawings of the daily weather",
+     "correct": true
+    },
+    {
+     "id": "choice_5gAkLV7L0tB",
+     "text": "dragIdentify - Identify the weather each day",
+     "correct": true
+    },
+    {
+     "id": "choice_6rkm7ZuYTub",
+     "text": "dragPhoto - Display a photo of the weather for each day of the school year",
+     "correct": true
+    },
+    {
+     "id": "choice_633250wmuka",
+     "text": "dragTally - Tally the type of weather each day of a month",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "Great job!",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "6MwAC3hvmD7",
+   "slide": "6h0JWEDOBpI",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "To support young children’s understanding of weather patterns, an early childhood teacher can…",
+   "choices": [
+    {
+     "id": "choice_5oavbtoDtw4",
+     "text": "All of the above",
+     "correct": true
+    },
+    {
+     "id": "choice_5vtpvUSj3M6",
+     "text": "Guide children’s collection and analysis of observed weather through charts or graphs.",
+     "correct": false
+    },
+    {
+     "id": "choice_6dmCu7hhlhk",
+     "text": "Have children make weather observations and predictions daily.",
+     "correct": false
+    },
+    {
+     "id": "choice_6eKgWV0XymV",
+     "text": "Have informal discussions with children about the weather.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "This is partially correct, but another answer fits better!"
+   }
+  },
+  {
+   "id": "5eV3PvAafbK",
+   "slide": "6n5jmeNhyJe",
+   "section": "check",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "How could a teacher support young children’s understanding of seasons?",
+   "choices": [
+    {
+     "id": "choice_6NAnfoIp2in",
+     "text": "By having a child’s classroom job be the weather reporter.",
+     "correct": false
+    },
+    {
+     "id": "choice_5XmGSd9sgd4",
+     "text": "Making snowman arts projects during winter.",
+     "correct": false
+    },
+    {
+     "id": "choice_6QqPGqB02Ns",
+     "text": "Showing children videos of different climates around the world.",
+     "correct": false
+    },
+    {
+     "id": "choice_5vThk0vbhn0",
+     "text": "Through observation and documentation of the weather over time.",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "That is not correct, please try again."
+   }
+  },
+  {
+   "id": "5Zq1iQAvrXN",
+   "slide": "65A8fzMgVB2",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Early childhood teachers should provide activities about all 4 seasons regardless of geographical location and local weather patterns.",
+   "choices": [
+    {
+     "id": "choice_5rTi3ML0ekl",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_5hkSRLaPg7a",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "",
+    "incorrect": ""
+   }
+  },
+  {
+   "id": "5agNt5FEByi",
+   "slide": "5vUVbiFodU2",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Discussions about the earth in relation to the sun supports young children’s understanding of weather patterns and shifts.",
+   "choices": [
+    {
+     "id": "choice_5iXwAq7uKUE",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_61kDqsNJ9IT",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "6GhQteDPNz9",
+   "slide": "6OjP8XN7jAv",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Early childhood teachers can support weather concepts by planning activities that include observation, measurement, and documentation of weather.",
+   "choices": [
+    {
+     "id": "choice_62mRWiWVr0n",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_6lZ5qxQRGEo",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "6e72NYKB5VP",
+   "slide": "5cpwjVbC1Pf",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Young children should only observe weather patterns and properties from inside an early childhood classroom.",
+   "choices": [
+    {
+     "id": "choice_6m1DCr31F2F",
+     "text": "False",
+     "correct": true
+    },
+    {
+     "id": "choice_5x8h6cP4qbK",
+     "text": "True",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "6GVgYEnWNrs",
+   "slide": "6VgqE32VKQT",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Weather concepts related to wind and sun can be explored firsthand through outdoor explorations with young children.",
+   "choices": [
+    {
+     "id": "choice_6lUhUVv1nXg",
+     "text": "False",
+     "correct": false
+    },
+    {
+     "id": "choice_5wog7JwBIu7",
+     "text": "True",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "6BpUir4OuEg",
+   "slide": "6q5GFxl4rWV",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Which of the following is NOT a weather concept that can easily be explored with young children?",
+   "choices": [
+    {
+     "id": "choice_5m504YFvait",
+     "text": "Documenting different types of weather",
+     "correct": false
+    },
+    {
+     "id": "choice_6HSqv9SkkTP",
+     "text": "Explaining where weather comes from",
+     "correct": true
+    },
+    {
+     "id": "choice_5lNqljoBe6j",
+     "text": "Predicting future weather",
+     "correct": false
+    },
+    {
+     "id": "choice_6dj7I6sw6Ep",
+     "text": "Weather patterns",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "5of9ftrTru5",
+   "slide": "6pXPQxD8Aqr",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Young children can measure aspects of the weather by…",
+   "choices": [
+    {
+     "id": "choice_6QBmoL4EqGK",
+     "text": "Discussing what clothing should be worn during each season.",
+     "correct": false
+    },
+    {
+     "id": "choice_6mG0pWBbTHq",
+     "text": "Identifying if the weather is sunny, rainy, or cloudy.",
+     "correct": false
+    },
+    {
+     "id": "choice_68cslvkch0Q",
+     "text": "Recording the outdoor temperature each day on a graph.",
+     "correct": true
+    },
+    {
+     "id": "choice_5xm3V9MIAnS",
+     "text": "Using predictive weather models.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "60sDlPaqGRT",
+   "slide": "6FccVp5vvXX",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Which of the following is a way for children to explore weather and seasons concepts?",
+   "choices": [
+    {
+     "id": "choice_5ZrrTFS32gc",
+     "text": "All of the above",
+     "correct": true
+    },
+    {
+     "id": "choice_6o503dJZxzA",
+     "text": "Discussing ways in which the weather shifts throughout the year.",
+     "correct": false
+    },
+    {
+     "id": "choice_6LFzeMXoQnu",
+     "text": "Observing weather patterns over time.",
+     "correct": false
+    },
+    {
+     "id": "choice_5VbxszHe5JR",
+     "text": "Predicting what the weather will be like tomorrow.",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "6WciwnSvcDx",
+   "slide": "6pOdYj2NoAg",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "How might an early childhood teacher create a space where children can observe weather and seasons concepts?",
+   "choices": [
+    {
+     "id": "choice_64GM3ZlKAPN",
+     "text": "By putting weather and seasons books in the library area",
+     "correct": false
+    },
+    {
+     "id": "choice_6laEFQejebU",
+     "text": "By setting up a space where children can see outside and document what they see",
+     "correct": true
+    },
+    {
+     "id": "choice_6jGPWti5dG0",
+     "text": "By showing them videos of weather reports from the news",
+     "correct": false
+    },
+    {
+     "id": "choice_5nnx6Gpg4G3",
+     "text": "By telling them if they need a coat or not to go outside",
+     "correct": false
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "You did not select the correct response."
+   }
+  },
+  {
+   "id": "5xLsNX9VHbZ",
+   "slide": "5knODgusVo3",
+   "section": "final",
+   "type": "multiplechoice",
+   "survey": false,
+   "prompt": "Weather and seasons concepts should be introduced to children…",
+   "choices": [
+    {
+     "id": "choice_5cLZlmQFTCI",
+     "text": "By discussing atmospheric conditions that cause large scale weather patterns.",
+     "correct": false
+    },
+    {
+     "id": "choice_5WA6P90OnPn",
+     "text": "By sharing that different countries use different measurement scales for temperature.",
+     "correct": false
+    },
+    {
+     "id": "choice_6XirsFY6fx8",
+     "text": "By watching informational videos about each season.",
+     "correct": false
+    },
+    {
+     "id": "choice_5u0UQDPUU67",
+     "text": "With simple discussions of what the weather is like each day.",
+     "correct": true
+    }
+   ],
+   "points": 10,
+   "feedback": {
+    "correct": "That's right!  You selected the correct response.",
+    "incorrect": "You did not select the correct response."
+   }
+  }
+ ],
+ "journal": {
+  "closing": [
+   {
+    "id": "close:1",
+    "label": "Which idea from this course will you try with children first?",
+    "anchor": null,
+    "starter": "Which idea from this course will you try with children first? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:2",
+    "label": "What materials, space and time will you use?",
+    "anchor": null,
+    "starter": "What materials, space and time will you use? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:3",
+    "label": "How will you notice and record what children learn?",
+    "anchor": null,
+    "starter": "How will you notice and record what children learn? ",
+    "multiline": true,
+    "required": true
+   },
+   {
+    "id": "close:4",
+    "label": "What questions do you still have?",
+    "anchor": null,
+    "starter": "What questions do you still have? ",
+    "multiline": true,
+    "required": true
+   }
+  ],
+  "title": "My Learning Journal",
+  "requireAnswers": true
+ },
+ "media": {
+  "regenerated": true,
+  "pipeline": "Real-ESRGAN x4 + WebP srcset, ffmpeg loudnorm -16 LUFS",
+  "stats": {
+   "photo": 26,
+   "graphic": 9,
+   "banner": 3,
+   "fragment": 6,
+   "blank": 0,
+   "audio": 27,
+   "video": 0
+  }
+ }
+}
